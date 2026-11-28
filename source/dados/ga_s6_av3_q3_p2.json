@@ -1,0 +1,247 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-av3-t1-q3-06",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 7,
+      "tema": "Reta que fura a esfera",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q3 · Q06",
+      "enunciado": "Determine os pontos de interseção da reta que passa pelos pontos A = (1, −6, 15) e B = (1, 18, −9) e a circunferência de equação x² + y² + z² − 2x − 4y − 6z − 2 = 0. (O texto do Moodle diz circunferência, mas a equação é de esfera.)",
+      "alternativas": [
+        {
+          "t": "P₁ = (1, 2, 7) e P₂ = (1, −2, 3)",
+          "certa": false,
+          "erro": "O ponto (1, 2, 7) serve, mas (1, −2, 3) não. Ele está na esfera, mas fora da reta: y + z = 1, e na reta y + z vale sempre 9."
+        },
+        {
+          "t": "P₁ = (1, 6, 3) e P₂ = (1, 2, 7)",
+          "certa": true
+        },
+        {
+          "t": "P₁ = (1, 6, 3) e P₂ = (5, 2, 3)",
+          "certa": false,
+          "erro": "O ponto (5, 2, 3) está na esfera, mas não na reta. Todo ponto da reta tem x = 1, e esse tem x = 5."
+        },
+        {
+          "t": "P₁ = (1, 6, 3) e P₂ = (−3, 2, 3)",
+          "certa": false,
+          "erro": "O ponto (−3, 2, 3) está na esfera, mas fora da reta, que tem x = 1 em todos os pontos."
+        },
+        {
+          "t": "P₁ = (1, 6, 3) e P₂ = (1, 2, −1)",
+          "certa": false,
+          "erro": "O ponto (1, 2, −1) está na esfera, com x = 1, mas fora da reta: y + z = 1, e a reta pede y + z = 9."
+        }
+      ],
+      "dica": "Todos os pontos da reta têm x = 1 e y + z = 9. Leve isso para a equação da esfera e resolva uma equação do segundo grau.",
+      "resposta": "A direção da reta é B − A = (0, 24, −24), ou (0, 1, −1). A reta é x = 1, z = 9 − y. A esfera, completando os quadrados, é (x − 1)² + (y − 2)² + (z − 3)² = 16. Com x = 1 e z = 9 − y: (y − 2)² + (6 − y)² = 16, que vira y² − 8y + 12 = 0. Então y = 2 ou y = 6, com z = 7 ou z = 3. Os pontos são (1, 6, 3) e (1, 2, 7).",
+      "ouro": "Ponto de interseção precisa obedecer à reta e à esfera ao mesmo tempo.",
+      "jeitos": {
+        "visual": "A reta é um fio esticado entre A e B. Como x vale 1 nos dois, o fio inteiro fica no plano x = 1. A esfera, cortada nesse plano, vira uma circunferência de raio 4 e centro (1, 2, 3). Fio e circunferência estão no mesmo plano, então se cruzam em até dois pontos. O trabalho é achar onde.",
+        "receita": [
+          "Direção da reta: B − A = (0, 24, −24), ou seja, (0, 1, −1).",
+          "A reta tem x = 1 e y + z = 9.",
+          "Complete os quadrados: (x − 1)² + (y − 2)² + (z − 3)² = 16.",
+          "Com x = 1 e z = 9 − y: (y − 2)² + (6 − y)² = 16, que dá y² − 8y + 12 = 0.",
+          "Resolva: y = 2 ou y = 6. Os pontos são (1, 2, 7) e (1, 6, 3)."
+        ],
+        "cotidiano": "Um fio de varal atravessa um bambolê que está no mesmo plano do fio. Quantas vezes o fio fura o bambolê? Duas: a entrada e a saída. Você acha os dois pontos igualando a posição do fio ao desenho do bambolê. Cada ponto precisa obedecer às duas regras ao mesmo tempo.",
+        "trabalho": "É o cruzamento de duas tabelas. A reta é uma lista de pontos que obedecem a x = 1 e y + z = 9. A esfera é a lista dos que obedecem à equação do raio. A interseção é o registro presente nas duas, como numa conciliação em que só vale o título que aparece dos dois lados. Os pontos que estão só numa lista são falsos positivos.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Achei (5, 2, 3). Está na esfera, 16 de distância ao quadrado do centro. Serve?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Está na reta também? Qual é o x de todo ponto da reta?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A e B têm x = 1, então a reta toda tem x = 1. O 5 não serve."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então use x = 1 e y + z = 9 na equação da esfera."
+          },
+          {
+            "quem": "Você",
+            "fala": "Sai y² − 8y + 12 = 0, com y = 2 ou y = 6."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E os z correspondentes?"
+          },
+          {
+            "quem": "Você",
+            "fala": "z = 7 e z = 3. Pontos (1, 2, 7) e (1, 6, 3)."
+          }
+        ],
+        "erro": "O erro comum é escolher pontos que estão na esfera, mas fora da reta. (5, 2, 3) e (1, −2, 3) ficam a 4 do centro, mas fogem da reta. Outro erro é esquecer que x fica fixo em 1. Um ponto só serve se bater nas duas condições, e quatro dos cinco pares aqui falham numa delas.",
+        "confira": "Teste (1, 6, 3). Na reta: 6 + 3 = 9. Na esfera: 1 + 36 + 9 − 2 − 24 − 18 − 2 = 0, pois 46 − 46 = 0. Teste (1, 2, 7). Na reta: 2 + 7 = 9. Na esfera: 1 + 4 + 49 − 2 − 8 − 42 − 2 = 0, pois 54 − 54 = 0. Os dois passam.",
+        "atalho": "Descarte pelo plano da reta antes de fazer conta. Todo ponto da reta tem x = 1 e y + z = 9. Entre os cinco pares, só (1, 6, 3) com (1, 2, 7) cumpre isso nos dois pontos. Os demais têm x = 5, x = −3 ou y + z = 1. Faça só a conferência na esfera, como acima."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q3-07",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 3,
+      "tema": "Raio do corte da esfera",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q3 · Q07",
+      "enunciado": "Verdadeiro ou falso? Uma superfície esférica de raio 26 cm é cortada por um plano situado a uma distância de 10 cm do centro da superfície esférica, determinando uma circunferência. Logo, o raio desta circunferência é 24 cm.",
+      "alternativas": [
+        {
+          "t": "Falso: o raio da circunferência é 26 − 10 = 16 cm.",
+          "certa": false,
+          "erro": "Subtrair as medidas não vale: raio, distância e raio do corte formam um triângulo retângulo. A conta é com Pitágoras, 26² − 10² = 576, e a raiz é 24."
+        },
+        {
+          "t": "Falso: um plano a 10 cm do centro não corta uma esfera de raio 26 cm.",
+          "certa": false,
+          "erro": "Um plano corta a esfera sempre que a distância ao centro é menor que o raio. Aqui 10 < 26, então corta."
+        },
+        {
+          "t": "Falso: r² = 26² + 10² = 776, e a raiz de 776 não dá 24.",
+          "certa": false,
+          "erro": "O sinal é de menos, e não de mais. Além disso, 776 passa de 26² = 676: o corte teria raio maior que a própria esfera, o que é impossível."
+        },
+        {
+          "t": "Falso: o raio da circunferência é 26 cm, o mesmo da esfera.",
+          "certa": false,
+          "erro": "O corte só tem o raio da esfera quando o plano passa pelo centro, com distância 0. Com distância 10, o corte é menor."
+        },
+        {
+          "t": "Verdadeiro: r² = 26² − 10² = 576, e a raiz de 576 é 24.",
+          "certa": true
+        }
+      ],
+      "dica": "O raio da esfera é a hipotenusa. A distância do centro ao plano e o raio do corte são os catetos.",
+      "resposta": "Verdadeiro. Os três valores formam um triângulo retângulo: R = 26 é a hipotenusa, d = 10 é um cateto, r é o outro. Então r² = 26² − 10² = 676 − 100 = 576, e r = 24 cm.",
+      "ouro": "R² = d² + r²: o raio da esfera é a hipotenusa.",
+      "jeitos": {
+        "visual": "Desenhe a esfera cortada ao meio, de lado. Do centro, trace três segmentos: um até a casca da esfera (26), um reto até o plano (10) e um do pé desse segmento até a borda do corte (r). Eles formam um triângulo retângulo, com o 26 na hipotenusa. O que falta é o outro cateto.",
+        "receita": [
+          "Identifique: R = 26 e d = 10.",
+          "Monte Pitágoras: R² = d² + r².",
+          "Isole: r² = 26² − 10² = 676 − 100.",
+          "Conclua r² = 576.",
+          "A raiz de 576 é 24. A frase é verdadeira."
+        ],
+        "cotidiano": "Um queijo redondo cortado por uma faca que passa longe do meio. Quanto mais longe do centro, menor é a fatia. Com a faca no centro, a fatia tem o raio inteiro, 26. Com a faca a 10 do centro, a fatia encolhe para 24. Se a faca encostasse na casca, a fatia viraria um ponto.",
+        "trabalho": "É como o saldo depois de um desconto fixo na base. Do total R² = 676, o corte tira 10² = 100 pelo afastamento do plano, e sobram 576 para o raio do corte. Nenhuma das duas medidas é subtraída direto, 26 − 10. Primeiro eleva ao quadrado, depois subtrai, depois tira a raiz. Fazer na ordem errada dá o número errado.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "26 − 10 dá 16. Falso?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Essas medidas se subtraem direto?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. Formam um triângulo retângulo, com 26 na hipotenusa."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então qual é a conta?"
+          },
+          {
+            "quem": "Você",
+            "fala": "r² = 676 − 100 = 576, e r = 24."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Bate com o enunciado: Verdadeiro."
+          }
+        ],
+        "erro": "O deslize comum é subtrair as medidas direto, 26 − 10 = 16. Outro é somar os quadrados, o que daria um raio de corte maior que a esfera. O raio da esfera é sempre o maior dos três lados: ele entra com o sinal positivo, e os outros dois se subtraem dele depois de elevados ao quadrado.",
+        "confira": "Teste a volta: 10² + 24² = 100 + 576 = 676, e 26² = 676. Os catetos 10 e 24 fecham com a hipotenusa 26. O corte tem de caber dentro da esfera, e 24 < 26, o que também confere.",
+        "atalho": "Reconheça a tripla 5, 12, 13. Dobrada, vira 10, 24, 26. Os números do enunciado são exatamente esses: hipotenusa 26, cateto 10, então o outro cateto é 24. Sem raiz, sem conta longa. Esse reconhecimento serve para outras provas com Pitágoras."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q3-08",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 6,
+      "tema": "Cinco afirmações sobre uma esfera",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q3 · Q08",
+      "enunciado": "Classifique, na ordem, como verdadeira (V) ou falsa (F), cada afirmação sobre a superfície esférica de equação x² + y² + z² − 2x − 4y + 4z = 0. (1) O ponto P = (−1, 2, −2) é um ponto da superfície esférica. (2) O ponto P = (3, 2, −1) é um ponto interior à superfície esférica. (3) O raio da superfície esférica é r = 4. (4) O ponto P = (2, 0, −2) é um ponto exterior à superfície esférica. (5) O centro da superfície esférica é (1, 2, −2).",
+      "alternativas": [
+        {
+          "t": "V, V, F, F, V: o ponto (−1, 2, −2) está na superfície.",
+          "certa": false,
+          "erro": "O item 1 está errado. O ponto (−1, 2, −2) fica a distância ao quadrado 4 do centro, e o raio ao quadrado é 9. Como 4 < 9, ele é interior, não está na superfície."
+        },
+        {
+          "t": "F, V, F, V, V: o ponto (2, 0, −2) é exterior.",
+          "certa": false,
+          "erro": "O item 4 está errado. O ponto (2, 0, −2) fica a distância ao quadrado 5 do centro, menor que 9. Ele é interior, e não exterior."
+        },
+        {
+          "t": "F, V, V, F, V: o raio é 4.",
+          "certa": false,
+          "erro": "O item 3 está errado. O raio ao quadrado é 1 + 4 + 4 = 9, então o raio é 3, e não 4."
+        },
+        {
+          "t": "F, V, F, F, V: o 1º e o 4º pontos ficam dentro, o raio é 3 e o centro confere.",
+          "certa": true
+        },
+        {
+          "t": "F, F, F, F, V: o ponto (3, 2, −1) não é interior.",
+          "certa": false,
+          "erro": "O item 2 está errado. O ponto (3, 2, −1) fica a distância ao quadrado 4 + 0 + 1 = 5 do centro, menor que 9. Ele é interior."
+        }
+      ],
+      "dica": "Complete os quadrados para achar o centro e o raio ao quadrado. Compare a distância ao quadrado de cada ponto com esse número.",
+      "resposta": "Completando os quadrados: (x − 1)² + (y − 2)² + (z + 2)² = 9, centro (1, 2, −2) e r = 3. (1) (−1, 2, −2): distância² = 4, interior: F. (2) (3, 2, −1): distância² = 5, interior: V. (3) r = 4: F, pois r = 3. (4) (2, 0, −2): distância² = 5, interior, e não exterior: F. (5) O centro (1, 2, −2): V. Resposta: F, V, F, F, V.",
+      "ouro": "Distância² < R² é interior, igual é na superfície, maior é exterior.",
+      "jeitos": {
+        "visual": "Veja a esfera como uma bola de centro (1, 2, −2) e raio 3. Cada ponto é testado pela distância ao centro: menor que 3, está dentro; igual a 3, está na casca; maior que 3, está fora. Compare sempre a distância ao quadrado com 9, que evita a raiz. Os dois pontos testados ficam a 4 e a 5, bem dentro.",
+        "receita": [
+          "Complete os quadrados: (x − 1)² + (y − 2)² + (z + 2)² = 9. Centro (1, 2, −2), raio 3.",
+          "Para cada ponto, calcule a distância ao quadrado até o centro.",
+          "Compare com 9: menor é interior, igual é da superfície, maior é exterior.",
+          "Os resultados são 4, 5 e 5 para os três pontos.",
+          "Monte a linha: F, V, F, F, V."
+        ],
+        "cotidiano": "Pense num estádio redondo. Cada ponto do campo está dentro, no portão ou fora, e a medida é a distância ao centro do gramado. Aqui, dois dos pontos ficam dentro do estádio e longe do portão: as distâncias ao quadrado são 4 e 5, e o portão fica em 9. Nenhum deles toca a casca.",
+        "trabalho": "É um teste de limite numa auditoria. O valor 9 é o limite, e cada ponto é um lançamento: abaixo do limite está na faixa, igual está no limite, acima está fora. Os cinco itens viram uma coluna de V e F, testada linha a linha, sem deixar o total esconder o erro. Dois pontos têm o mesmo valor 5 e caem na mesma faixa.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O ponto (2, 0, −2) está a distância ao quadrado 5. É exterior?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Compare com o raio ao quadrado. Qual é?"
+          },
+          {
+            "quem": "Você",
+            "fala": "9. Então 5 é menor: o ponto está dentro."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. E o raio da esfera?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A raiz de 9, ou seja, 3. O item do raio 4 é falso."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o item 4 também é falso e a linha final é F, V, F, F, V."
+          }
+        ],
+        "erro": "O deslize comum é achar que 5 passa de alguma coisa, sendo que 5 é menor que 9, então o ponto está dentro. Outro é tomar 9 como raio: 9 é o raio ao quadrado, e o raio é 3. Um terceiro é comparar a distância com 9, sem elevar ao quadrado dos dois lados.",
+        "confira": "Substitua o ponto na equação original: o resultado é a distância ao quadrado menos 9. Para (−1, 2, −2) dá −5, para (3, 2, −1) dá −4, para (2, 0, −2) dá −4. Negativo é interior, zero seria a superfície, positivo seria exterior. Nenhum dos três é zero ou positivo.",
+        "atalho": "Substitua direto: o valor da equação em cada ponto vale distância² − 9. Os pontos dão −5, −4 e −4, todos negativos, então todos são interiores. Isso derruba os itens 1 e 4 de uma vez. Centro e raio vêm de metade dos coeficientes com o sinal trocado, e da raiz de 9."
+      }
+    }
+  ]
+}

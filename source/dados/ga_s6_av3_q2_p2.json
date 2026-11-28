@@ -1,0 +1,174 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-av3-t1-q2-06",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 10,
+      "tema": "Associar propriedades às cônicas",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q2 · Q06",
+      "enunciado": "Sobre o nosso estudo sobre circunferências, elipses, hipérboles e parábolas, associe, na ordem, cada uma das 15 linhas a uma das opções: Circunferência, Parábola, Elipse ou Hipérbole. Linhas: 1) e = 1; 2) c > a; 3) possui 4 vértices; 4) d(P, F₁) + d(P, F₂) = 2a; 5) |d(P, F₁) − d(P, F₂)| = 2a; 6) possui 2 vértices; 7) a² = b² + c²; 8) 0 < e < 1; 9) a > c; 10) e > 1; 11) e = 0; 12) possui 1 vértice; 13) d(P, F) = d(P, diretriz); 14) c² = a² + b²; 15) d(P, F) = r.",
+      "alternativas": [
+        {"t": "Parábola: 1, 12, 13; Hipérbole: 2, 5, 6, 10, 14; Elipse: 3, 4, 8; Circunferência: 7, 9, 11, 15", "certa": false, "erro": "As linhas 7 (a² = b² + c²) e 9 (a > c) foram para a circunferência. Pela convenção do professor, as duas são da elipse, mesmo valendo com c = 0. A circunferência fica com e = 0 (11) e d(P, F) = r (15)."},
+        {"t": "Parábola: 1, 12, 13; Hipérbole: 2, 3, 5, 10, 14; Elipse: 4, 6, 7, 8, 9; Circunferência: 11, 15", "certa": false, "erro": "As linhas 3 e 6 estão trocadas. A elipse tem 4 vértices (dois no eixo maior e dois no menor), e a hipérbole tem 2 vértices, os do eixo real."},
+        {"t": "Parábola: 1, 12, 15; Hipérbole: 2, 5, 6, 10, 14; Elipse: 3, 4, 7, 8, 9; Circunferência: 11, 13", "certa": false, "erro": "As linhas 13 e 15 estão trocadas. Distância ao foco igual à distância à diretriz é a definição da parábola. Distância ao ponto fixo igual a r é a definição da circunferência."},
+        {"t": "Parábola: 1, 12, 13; Hipérbole: 5, 6, 9, 10, 14; Elipse: 2, 3, 4, 7, 8; Circunferência: 11, 15", "certa": false, "erro": "As linhas 2 e 9 estão trocadas. Na hipérbole, c é maior que a (c > a). Na elipse, a é maior que c (a > c)."},
+        {"t": "Parábola: 1, 12, 13; Hipérbole: 2, 5, 6, 10, 14; Elipse: 3, 4, 7, 8, 9; Circunferência: 11, 15", "certa": true}
+      ],
+      "dica": "Monte quatro grupos e leve cada linha para o seu. Excentricidade: 0 circunferência, entre 0 e 1 elipse, 1 parábola, acima de 1 hipérbole. Depois separe pelo número de vértices e pela definição.",
+      "resposta": "Parábola: 1, 12, 13. Hipérbole: 2, 5, 6, 10, 14. Elipse: 3, 4, 7, 8, 9. Circunferência: 11, 15. Cada grupo reúne a excentricidade, o número de vértices, a definição por distâncias e a relação entre a, b e c da curva.",
+      "ouro": "**Excentricidade** resume tudo: e = 0 circunferência, 0 < e < 1 elipse, e = 1 parábola, e > 1 hipérbole. Os vértices são 4, 2 e 1.",
+      "jeitos": {
+        "visual": "Pense em quatro cartões de identidade. O da parábola diz e = 1, 1 vértice e distância ao foco igual à distância à diretriz. O da hipérbole diz e > 1, 2 vértices, diferença constante e c² = a² + b². O da elipse diz 0 < e < 1, 4 vértices, soma constante e a² = b² + c². O da circunferência diz e = 0 e distância r ao centro.",
+        "receita": [
+          "Primeiro as excentricidades: 11 (e = 0) é circunferência, 8 (0 < e < 1) é elipse, 1 (e = 1) é parábola e 10 (e > 1) é hipérbole.",
+          "Depois os vértices: 12 (1 vértice) é parábola, 6 (2 vértices) é hipérbole e 3 (4 vértices) é elipse.",
+          "Depois as definições por distâncias: 4 (soma) é elipse, 5 (diferença em módulo) é hipérbole, 13 (foco e diretriz) é parábola e 15 (distância r) é circunferência.",
+          "Depois as relações entre a, b e c: 7 (a² = b² + c²) e 9 (a > c) são da elipse; 2 (c > a) e 14 (c² = a² + b²) são da hipérbole.",
+          "Confira que as 15 linhas foram usadas, uma vez cada: 3 + 5 + 5 + 2 = 15."
+        ],
+        "cotidiano": "É como separar a papelada de quatro clientes numa mesa. Cada documento traz uma pista: um número, uma regra, uma forma. Você não precisa ler tudo; basta reconhecer a pista que só pertence a um cliente. O e = 1 só pode ser de um, e o c > a só de outro.",
+        "trabalho": "É uma classificação de contas em quatro grupos, como o plano de contas. Cada linha é um lançamento e cada cônica é uma conta. A regra é olhar o sinal que identifica a conta, que aqui é a excentricidade, e só depois o detalhe. Conferir no fim se o total de linhas bate com o de lançamentos evita sobra ou falta: 15 linhas, 15 lançamentos.",
+        "conversa": [
+          {"quem": "Você", "fala": "São 15 linhas. Por onde começo?"},
+          {"quem": "Monitor", "fala": "Pelas que dizem e. Qual cônica tem e = 1?"},
+          {"quem": "Você", "fala": "A parábola. E e > 1 é a hipérbole, 0 < e < 1 é a elipse e e = 0 é a circunferência."},
+          {"quem": "Monitor", "fala": "Agora os vértices: 1, 2 e 4."},
+          {"quem": "Você", "fala": "1 é da parábola, 2 da hipérbole e 4 da elipse."},
+          {"quem": "Monitor", "fala": "Sobram as definições e as relações com a, b e c. Cuidado com 7 e 9: são da elipse."}
+        ],
+        "erro": "A armadilha é a circunferência: como ela é uma elipse com c = 0, as linhas a² = b² + c² e a > c parecem servir a ela. Pela convenção do professor, elas pertencem à elipse. Outras trocas comuns são c > a com a > c, e 2 vértices com 4 vértices.",
+        "confira": "Conte os grupos: parábola 3 linhas, hipérbole 5, elipse 5 e circunferência 2. A soma dá 15. Depois confira os pares simétricos: 4 e 5 (soma e diferença), 7 e 14 (a² = b² + c² contra c² = a² + b²), 2 e 9 (c > a contra a > c). Cada par tem uma linha em cada grupo.",
+        "atalho": "Decore o cartão de três números por cônica: excentricidade, vértices e relação. Parábola: 1, 1, nenhuma. Hipérbole: maior que 1, 2, c² = a² + b². Elipse: entre 0 e 1, 4, a² = b² + c². Circunferência: 0, distância r ao centro. Com isso, cada linha cai no cartão certo em poucos segundos."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q2-07",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Parâmetro k para elipse com focos no eixo y",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q2 · Q07",
+      "enunciado": "A equação da curva x²/(k − 5) + y²/(20 − 2k) = 1 pode ser a equação de uma elipse, ou a equação de uma circunferência, ou a equação de uma hipérbole no plano xy. Calcule o valor de k para que a referida equação torne-se a equação de uma elipse com as coordenadas dos focos no eixo y.",
+      "alternativas": [
+        {"t": "k < 5", "certa": false, "erro": "Com k < 5, o denominador k − 5 fica negativo, e a equação vira y² menos x² sobre números positivos: uma hipérbole. Por exemplo, k = 4 dá −x² + y²/12 = 1."},
+        {"t": "5 < k < 10", "certa": false, "erro": "Nesta faixa os dois denominadores são positivos, então é elipse, mas os focos nem sempre ficam no eixo y. Com k = 9 sai x²/4 + y²/2 = 1, que tem focos no eixo x."},
+        {"t": "5 < k < 25/3", "certa": true},
+        {"t": "25/3 < k < 10", "certa": false, "erro": "Aqui é elipse, mas com focos no eixo x: o denominador do x², k − 5, passa o do y², 20 − 2k. Com k = 9 sai x²/4 + y²/2 = 1. Os focos no eixo y exigem 20 − 2k maior que k − 5."},
+        {"t": "k > 10", "certa": false, "erro": "Com k > 10, o denominador 20 − 2k fica negativo, e a curva vira uma hipérbole. Por exemplo, k = 11 dá x²/6 − y²/2 = 1."}
+      ],
+      "dica": "Elipse pede os dois denominadores positivos. Focos no eixo y pedem que o denominador do y² seja o maior. Monte as três desigualdades e junte as faixas.",
+      "resposta": "5 < k < 25/3. Elipse: k − 5 > 0 (k > 5) e 20 − 2k > 0 (k < 10). Focos no eixo y: o maior denominador fica sob o y², 20 − 2k > k − 5, que dá 25 > 3k, ou k < 25/3. Como 25/3 é menor que 10, a faixa final é 5 < k < 25/3.",
+      "ouro": "Elipse: **os dois denominadores positivos**. Focos no eixo da variável de **maior** denominador. Em k = 25/3 os dois se igualam e a curva é circunferência.",
+      "jeitos": {
+        "visual": "Desenhe uma reta de k de 0 a 12 e marque os pontos 5, 25/3 (cerca de 8,3) e 10. Antes do 5, hipérbole. Entre 5 e 25/3, elipse alta, com focos no eixo y. Em 25/3, circunferência. Entre 25/3 e 10, elipse larga, com focos no eixo x. Depois do 10, hipérbole de novo. A faixa pedida é a segunda.",
+        "receita": [
+          "Elipse exige k − 5 > 0, ou seja, k > 5.",
+          "Elipse também exige 20 − 2k > 0, ou seja, k < 10.",
+          "Focos no eixo y exigem o maior denominador sob o y²: 20 − 2k > k − 5.",
+          "Resolva: 20 + 5 > k + 2k, então 25 > 3k, e k < 25/3.",
+          "Junte as três condições: k > 5 e k < 25/3 (que já é menor que 10). Resposta: 5 < k < 25/3."
+        ],
+        "cotidiano": "Pense numa bandeja oval, deitada ou em pé. A forma depende de qual lado é maior. Se o y² tem o denominador maior, a bandeja é mais alta que larga, e os pregos do barbante ficam no eixo y. O k funciona como um botão que estica ou achata a bandeja, até virar redonda em 25/3.",
+        "trabalho": "É um filtro com três condições, como uma consulta SQL com WHERE e dois AND. Cada desigualdade elimina um pedaço de k, e o resultado é a interseção: só passam os valores que atendem a todas. Se você esquecer uma condição, a consulta devolve linhas demais, como acontece com a alternativa que inclui k perto de 10.",
+        "conversa": [
+          {"quem": "Você", "fala": "Para ser elipse, os denominadores precisam ser positivos?"},
+          {"quem": "Monitor", "fala": "Sim, os dois. O que isso dá para k?"},
+          {"quem": "Você", "fala": "k − 5 > 0 dá k > 5, e 20 − 2k > 0 dá k < 10."},
+          {"quem": "Monitor", "fala": "E os focos no eixo y? Qual denominador precisa ser o maior?"},
+          {"quem": "Você", "fala": "O do y². 20 − 2k > k − 5, que dá k < 25/3."},
+          {"quem": "Monitor", "fala": "25/3 é menor ou maior que 10? E qual é a faixa final?"}
+        ],
+        "erro": "O erro principal é parar nas duas primeiras condições e marcar 5 < k < 10, esquecendo a condição dos focos. Outro é inverter a desigualdade e marcar a faixa dos focos no eixo x, 25/3 < k < 10. O terceiro é errar a conta 3k < 25, que dá 25/3, e não 25 − 3.",
+        "confira": "Teste três valores. Com k = 7, os denominadores são 2 e 6: x²/2 + y²/6 = 1, focos no eixo y. Com k = 25/3, ambos valem 10/3: circunferência. Com k = 9, são 4 e 2: focos no eixo x. Só o primeiro está na faixa 5 < k < 25/3.",
+        "atalho": "Faça só a desigualdade dos focos, que é a mais forte: 20 − 2k > k − 5 dá k < 25/3. Depois some a condição mínima k > 5, que garante o denominador do x² positivo. A faixa 5 < k < 25/3 já cumpre também k < 10, então não precisa de mais uma conta."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q2-08",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Parábola a partir do foco e da diretriz",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q2 · Q08",
+      "enunciado": "Determine a equação reduzida da parábola de foco F = (1, 3) e diretriz r: x = 5.",
+      "alternativas": [
+        {"t": "y + 3 = (1/8)(x − 3)²", "certa": false, "erro": "Esta parábola tem eixo vertical, com foco em (3, −1) e diretriz horizontal y = −5. Com a diretriz x = 5, vertical, o eixo da parábola é horizontal, e o quadrado vai no y."},
+        {"t": "x + 2 = (1/12)(y − 3)²", "certa": false, "erro": "O eixo está certo, e o foco (1, 3) também, mas o vértice (−2, 3) não fica no meio do foco e da diretriz. Esta parábola tem diretriz x = −5. O vértice certo é (3, 3), e p = 2, não 3."},
+        {"t": "y + 2 = (1/12)(x − 3)²", "certa": false, "erro": "Esta parábola tem eixo vertical, com foco (3, 1) e diretriz y = −5. O foco pedido é (1, 3), e a diretriz x = 5 é vertical, então o quadrado precisa estar no y."},
+        {"t": "x − 3 = −(1/8)(y − 3)²", "certa": true},
+        {"t": "x + 3 = (1/8)(y − 3)²", "certa": false, "erro": "O eixo está certo, mas o vértice (−3, 3) e a abertura para a direita estão errados: o foco desta parábola é (−1, 3) e a diretriz é x = −5. O vértice certo é (3, 3), abrindo para a esquerda."}
+      ],
+      "dica": "O vértice é o ponto médio entre o foco e a diretriz. Meça p, que é a distância do vértice ao foco. Veja para que lado o foco fica da diretriz para saber o sentido da abertura.",
+      "resposta": "x − 3 = −(1/8)(y − 3)². Foco (1, 3) e diretriz x = 5: o vértice é (3, 3) e p = 2. O foco está à esquerda da diretriz, então a parábola abre para a esquerda: (y − 3)² = −4p(x − 3) = −8(x − 3), isto é, x − 3 = −(1/8)(y − 3)².",
+      "ouro": "Vértice no **meio** entre foco e diretriz; **p** é metade da distância; a parábola **abre para o lado do foco**, se afastando da diretriz.",
+      "jeitos": {
+        "visual": "Desenhe a linha vertical x = 5 e o ponto (1, 3) à esquerda dela, a 4 de distância. O vértice, a meio caminho, fica em (3, 3). A parábola nasce nele e abre para a esquerda, envolvendo o foco e se afastando da diretriz. O foco fica dentro da curva, e a diretriz fica atrás, nas costas dela.",
+        "receita": [
+          "Distância do foco à diretriz: 5 − 1 = 4. Vértice no meio: x = (1 + 5)/2 = 3, então V = (3, 3).",
+          "p é a distância do vértice ao foco: 3 − 1 = 2, e 4p = 8.",
+          "O foco está à esquerda da diretriz, então a parábola abre para a esquerda: (y − 3)² = −4p(x − 3).",
+          "Substitua: (y − 3)² = −8(x − 3).",
+          "Isole o x: x − 3 = −(1/8)(y − 3)²."
+        ],
+        "cotidiano": "É como uma luz de lanterna que sai da lâmpada (o foco) e se espalha para longe de uma parede (a diretriz). A parede está do lado direito, em x = 5, e a lâmpada está do lado esquerdo. A curva do refletor abre para longe da parede, no sentido da lâmpada, e é por isso que o sinal sai negativo.",
+        "trabalho": "Pense em dois pontos de conferência que precisam ficar à mesma distância de um terceiro, como duas contas espelhadas. A definição da parábola faz isso: cada ponto tem a mesma distância ao foco e à diretriz. Para achar o ponto de equilíbrio, tire a média, como numa conta de ponto médio entre dois saldos. O sinal depende de qual lado está o foco.",
+        "conversa": [
+          {"quem": "Você", "fala": "A diretriz é x = 5. Isso é horizontal ou vertical?"},
+          {"quem": "Monitor", "fala": "É uma reta vertical. Então qual é o eixo de simetria da parábola?"},
+          {"quem": "Você", "fala": "Horizontal, passando pelo foco, y = 3. O quadrado fica no y."},
+          {"quem": "Monitor", "fala": "Qual o vértice e quanto vale p?"},
+          {"quem": "Você", "fala": "V = (3, 3) e p = 2, então 4p = 8."},
+          {"quem": "Monitor", "fala": "O foco está à esquerda da diretriz. Qual o sinal?"}
+        ],
+        "erro": "Os erros mais comuns são três. Pôr o quadrado no x, esquecendo que a diretriz vertical pede eixo horizontal. Pôr o vértice no foco ou na diretriz, e não no meio. E errar o sinal: o foco à esquerda da diretriz pede abertura para a esquerda, com o sinal de menos.",
+        "confira": "Teste um ponto. Com x = 1, a equação dá x − 3 = −2, então (y − 3)² = 16, y = 7 ou y = −1. O ponto (1, 7) está a 4 do foco (1, 3) e a 5 − 1 = 4 da diretriz x = 5. As duas distâncias são iguais: o ponto pertence à parábola.",
+        "atalho": "Calcule só o vértice e o p: V = (3, 3) e 4p = 8, fator 1/8. A diretriz vertical pede o quadrado no y, e o foco à esquerda da diretriz pede o sinal de menos. Só uma alternativa tem x − 3 do lado esquerdo e −(1/8)(y − 3)² do direito."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q2-09",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 7,
+      "tema": "Hipérbole a partir do centro, vértice e distância focal",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q2 · Q09",
+      "enunciado": "Determinar a hipérbole cujo centro é C = (−4, 3), um dos vértices do eixo real é D = (−4, 2) e a distância focal é 4.",
+      "alternativas": [
+        {"t": "x² − 3y² + 8x + 18y − 8 = 0", "certa": true},
+        {"t": "−3x² + y² − 24x − 6y − 36 = 0", "certa": false, "erro": "O centro (−4, 3) está certo, mas a hipérbole está deitada: seu eixo real é horizontal, com vértices (−5, 3) e (−3, 3). O vértice D = (−4, 2) fica abaixo do centro, então o eixo real é vertical."},
+        {"t": "x² − 3y² + 10x + 18y + 1 = 0", "certa": false, "erro": "O termo +10x põe o centro em (−5, 3), e não em (−4, 3). O eixo real é vertical, como deve ser, mas o centro errado muda a equação toda."},
+        {"t": "x² − 3y² + 8x + 24y − 29 = 0", "certa": false, "erro": "O termo +24y põe o centro em (−4, 4), e não em (−4, 3). A forma, em pé, está certa, mas o vértice sairia em (−4, 3) e (−4, 5), não em D."},
+        {"t": "x² − 3y² + 10x + 24y − 20 = 0", "certa": false, "erro": "Aqui o centro é (−5, 4): os dois termos lineares estão errados. A forma, em pé, está certa, mas o centro foi deslocado nos dois eixos."}
+      ],
+      "dica": "A distância do centro ao vértice é a. A distância focal é 2c. Use b² = c² − a². O vértice abaixo do centro diz que o eixo real é vertical.",
+      "resposta": "x² − 3y² + 8x + 18y − 8 = 0. De C a D, a = 1, e o eixo real é vertical. Distância focal 4 = 2c, então c = 2 e b² = c² − a² = 4 − 1 = 3. Fica (y − 3)²/1 − (x + 4)²/3 = 1. Multiplicando por 3 e desenvolvendo: x² − 3y² + 8x + 18y − 8 = 0.",
+      "ouro": "Na hipérbole, **c² = a² + b²** e a distância focal é **2c**. O sinal positivo vai na variável do eixo que contém o vértice.",
+      "jeitos": {
+        "visual": "Marque o centro em (−4, 3) e o vértice D logo abaixo, em (−4, 2). A hipérbole é em pé: um ramo para cima, com o bico em (−4, 4), e outro para baixo, com o bico em (−4, 2). Os focos ficam em (−4, 5) e (−4, 1), a 2 do centro, mais longe que os bicos. Os ramos se abrem para cima e para baixo.",
+        "receita": [
+          "De C = (−4, 3) a D = (−4, 2): a = 1. O x não muda, então o eixo real é vertical.",
+          "Distância focal 4 é 2c, então c = 2.",
+          "Calcule b² = c² − a² = 4 − 1 = 3.",
+          "Escreva (y − 3)²/1 − (x + 4)²/3 = 1 e multiplique por 3: 3(y − 3)² − (x + 4)² = 3.",
+          "Desenvolva: 3y² − 18y + 27 − x² − 8x − 16 − 3 = 0, e multiplicando por −1: x² − 3y² + 8x + 18y − 8 = 0."
+        ],
+        "cotidiano": "Pense em duas rampas de garagem, uma que sobe e outra que desce, saindo do mesmo andar. O centro é o andar de partida, e o vértice é o primeiro degrau. A distância focal diz onde ficam os pontos de controle, mais longe que o primeiro degrau. Os dados dão altura e abertura, e a rampa fica determinada.",
+        "trabalho": "É montar um cadastro com os campos obrigatórios e calcular os derivados. Do centro e do vértice sai a; da distância focal sai c; e o b² é uma coluna calculada. Como em SQL, o campo derivado depende dos outros, e usar a fórmula errada, como a² − c² em vez de c² − a², dá um número negativo, que o próprio dado denuncia.",
+        "conversa": [
+          {"quem": "Você", "fala": "O vértice está abaixo do centro. Isso muda a orientação?"},
+          {"quem": "Monitor", "fala": "Sim. O x é igual nos dois pontos. Qual é o eixo real?"},
+          {"quem": "Você", "fala": "O vertical. O y² leva o sinal positivo e a = 1."},
+          {"quem": "Monitor", "fala": "E a distância focal 4?"},
+          {"quem": "Você", "fala": "É 2c, então c = 2. E b² = c² − a² = 3."},
+          {"quem": "Monitor", "fala": "Monte (y − 3)²/1 − (x + 4)²/3 = 1 e desenvolva depois de multiplicar por 3."}
+        ],
+        "erro": "O primeiro erro é deitar a hipérbole, pondo o sinal positivo no x. O segundo é usar a² + b² = c² ao contrário e achar b² = 4 + 1 = 5. O terceiro é errar o centro, como (−5, 3) ou (−4, 4), por fazer a metade do coeficiente com o sinal trocado. Cada um leva a uma das alternativas erradas.",
+        "confira": "Teste o vértice D = (−4, 2) na equação: 16 − 12 − 32 + 36 − 8 = 0. Teste também o outro vértice, (−4, 4): 16 − 48 − 32 + 72 − 8 = 0. Os dois fecham em zero, e o ponto médio deles, (−4, 3), é o centro dado. A distância entre eles é 2 = 2a.",
+        "atalho": "Olhe antes da conta: o termo em x é 8x, que vem de 2 · 4, com o centro x = −4. O termo em y é −18y dentro de 3(y − 3)², vindo de 3 · 2 · 3, com centro y = 3. Duas alternativas com 8x têm 18y e 24y, e só 18y bate com o centro (−4, 3), na forma em pé."
+      }
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-av3-t1-q5-01",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Soma de quadrados igual a zero",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q5 · Q01",
+      "enunciado": "Verdadeiro ou falso? Considerando a equação Ax² + By² + Cz² + Dxy + Exz + Fyz + Gx + Hy + Iz + J = 0, com A = 1, B = 1, C = 1 e D = E = F = G = H = I = J = 0, temos o ponto (0, 0, 0).",
+      "alternativas": [
+        {"t": "Falso: com A = B = C = 1 sai uma esfera de raio 1.", "certa": false, "erro": "Raio 1 pediria J = −1, que dá x² + y² + z² − 1 = 0. Aqui J vale 0, então o lado direito é 0 e o raio é 0."},
+        {"t": "Verdadeiro: sobra x² + y² + z² = 0, e três quadrados só somam 0 quando x, y e z valem 0.", "certa": true},
+        {"t": "Falso: x² + y² + z² = 0 não tem solução, então o conjunto é vazio.", "certa": false, "erro": "A origem resolve: 0 + 0 + 0 = 0. O vazio aparece com J positivo. Com J = 5, por exemplo, a soma teria de valer −5, e isso nenhum ponto consegue."},
+        {"t": "Verdadeiro: como D, E, F, G, H, I e J valem 0, qualquer ponto (x, y, z) serve.", "certa": false, "erro": "O veredito está certo, mas o motivo não. A, B e C continuam valendo 1. O ponto (1, 0, 0) dá 1, e não 0. Só a origem zera a soma."},
+        {"t": "Falso: três quadrados com coeficiente 1 formam uma circunferência.", "certa": false, "erro": "Circunferência é curva de um plano, com duas letras. Aqui são três letras e o lado direito é 0, o que dá raio 0: um ponto."}
+      ],
+      "dica": "Risque os coeficientes que valem 0 e escreva o que sobra. Depois lembre: quadrado nunca é negativo.",
+      "resposta": "Verdadeiro. Sobra x² + y² + z² = 0. Como x², y² e z² nunca são negativos, a soma só chega a 0 se cada parcela for 0. Então x = y = z = 0, e o único ponto é (0, 0, 0).",
+      "ouro": "Soma de quadrados igual a **zero** obriga cada quadrado a ser zero: o gráfico é só a **origem**.",
+      "jeitos": {
+        "visual": "Pense num balão que vai murchando. A esfera x² + y² + z² = r² tem raio r. Aqui o lado direito é 0, então r = 0: o balão encolheu até virar um ponto, a origem. Nenhum outro ponto escapa, porque cada quadrado vale 0 ou mais. Para a soma fechar em 0, as três parcelas precisam ser 0 ao mesmo tempo.",
+        "receita": [
+          "Risque os coeficientes que valem 0: sobram Ax², By² e Cz².",
+          "Troque A, B e C por 1: x² + y² + z² = 0.",
+          "Lembre que x² ≥ 0, y² ≥ 0 e z² ≥ 0.",
+          "Três números que não são negativos só somam 0 se cada um for 0.",
+          "Então x = y = z = 0. O único ponto é (0, 0, 0): Verdadeiro."
+        ],
+        "cotidiano": "É como uma conta em que só entram depósitos, sem nenhuma retirada. Se o saldo final é zero, nenhum depósito foi feito. Cada quadrado é um depósito que nunca fica negativo. Para a soma dar zero, todos eles têm de ser zero. Não há retirada para compensar.",
+        "trabalho": "Na conciliação, some as diferenças de três contas, banco, caixa e cartão, sempre sem sinal. Se o total dá zero, as três fecharam, uma a uma, porque nenhuma diferença negativa compensa outra. Com x², y² e z² é igual: nenhum fica abaixo de 0, então soma zero obriga os três a zerar. Na planilha, é um SOMA de células sem sinal negativo.",
+        "conversa": [
+          {"quem": "Você", "fala": "A equação x² + y² + z² = 0 parece uma esfera. Qual é o raio?"},
+          {"quem": "Monitor", "fala": "Compare com x² + y² + z² = r². O que está no lugar do r²?"},
+          {"quem": "Você", "fala": "O 0. Então o raio é 0."},
+          {"quem": "Monitor", "fala": "E uma esfera de raio 0 tem quantos pontos?"},
+          {"quem": "Você", "fala": "Um só, o centro, que é a origem."},
+          {"quem": "Monitor", "fala": "Então (0, 0, 0) é o ponto. Verdadeiro."}
+        ],
+        "erro": "Há dois tropeços. O primeiro é ver três quadrados com coeficiente 1 e pensar em esfera de raio 1; o raio depende do número do outro lado, e aqui é 0. O segundo é achar que J = 0 libera qualquer ponto. O que sobra é a soma dos três quadrados, e ela só zera na origem.",
+        "confira": "Teste pontos. (0, 0, 0) dá 0 + 0 + 0 = 0. (1, 0, 0) dá 1. (0, 0, 1) dá 1. (1, 1, 1) dá 3. Só a origem zera. Compare com os vizinhos: se J fosse −1, a equação daria a esfera de raio 1, e com J = 5 a soma teria de ser −5, o que nenhum ponto alcança.",
+        "atalho": "Só quadrados positivos e lado direito zero: um ponto, a origem. Lado direito positivo: esfera ou elipsoide. Lado direito negativo: conjunto vazio. Basta olhar o sinal do que sobra depois de passar J para o outro lado. Aqui J = 0 e o resultado é um ponto."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q5-02",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Corte do paraboloide hiperbólico",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q5 · Q02",
+      "enunciado": "Fazendo a interseção do Paraboloide Hiperbólico x = y²/4 − z²/9 com o plano z = 3, obtemos:",
+      "alternativas": [
+        {"t": "Retas concorrentes de equação X = (0, 0, 0) + t(0, 1, ±3/2)", "certa": false, "erro": "Essas retas saem do plano x = 0: y²/4 − z²/9 = 0 dá z = ±(3/2)y. Com z = 3 o corte é outro."},
+        {"t": "Uma parábola de equação x − 1 = −z²/9", "certa": false, "erro": "Essa parábola é o corte do plano y = 2, em que y²/4 vale 1. Aqui o plano fixa z, não y."},
+        {"t": "Uma hipérbole de equação y²/8 − z²/18 = 1", "certa": false, "erro": "Essa hipérbole é o corte do plano x = 2: y²/4 − z²/9 = 2, e dividir por 2 dá y²/8 − z²/18 = 1. Aqui o plano não fixa x."},
+        {"t": "Uma hipérbole de equação −y²/8 + z²/18 = 1", "certa": false, "erro": "Essa hipérbole é o corte do plano x = −2: y²/4 − z²/9 = −2, e dividir por −2 dá −y²/8 + z²/18 = 1. O plano dado é z = 3."},
+        {"t": "Uma parábola de equação x + 1 = y²/4", "certa": true}
+      ],
+      "dica": "Troque z por 3 na equação e arrume o que sobra. Só y fica elevado ao quadrado.",
+      "resposta": "Uma parábola x + 1 = y²/4. Com z = 3, o termo z²/9 vale 9/9 = 1, então x = y²/4 − 1, ou seja, x + 1 = y²/4. É uma parábola de vértice (−1, 0, 3), aberta para o lado positivo do eixo x.",
+      "ouro": "Ao travar uma letra **elevada ao quadrado** no paraboloide hiperbólico, sobra uma **parábola**. Hipérbole só aparece ao travar a letra de primeira potência.",
+      "jeitos": {
+        "visual": "A sela abre para dois lados do eixo x: sobe de um lado e desce do outro. O plano z = 3 corta de lado e trava o z. O termo z²/9 vira o número 1, um desconto fixo. Sobra só o y variando: uma curva em U com a ponta em x = −1, aberta para o lado positivo de x.",
+        "receita": [
+          "Troque z por 3: x = y²/4 − 3²/9.",
+          "Calcule 3²/9 = 9/9 = 1, então x = y²/4 − 1.",
+          "Passe o 1 para o outro lado: x + 1 = y²/4.",
+          "Só y está ao quadrado e x está na primeira potência: é uma parábola.",
+          "Vértice em x = −1, y = 0, e a curva abre para o lado positivo de x."
+        ],
+        "cotidiano": "Pense numa conta de preço com uma taxa. O preço é a quantidade ao quadrado dividida por 4, menos uma taxa que depende de outra variável. Quando você trava essa outra variável em 3, a taxa vira um valor fixo, 1. A regra fica simples: preço igual ao quadrado menos 1.",
+        "trabalho": "Cortar com z = 3 é como filtrar uma tabela com WHERE z = 3. Uma coluna deixa de variar e vira constante. A fórmula tinha três colunas livres. Depois do filtro sobram x e y, e a parcela z²/9 se transforma no número 1. É o mesmo hábito de fixar o filtro antes de olhar o resultado.",
+        "conversa": [
+          {"quem": "Você", "fala": "O enunciado manda cortar com z = 3. O que eu faço com o z da equação?"},
+          {"quem": "Monitor", "fala": "Troque z por 3. Quanto vale z²/9?"},
+          {"quem": "Você", "fala": "9 dividido por 9, que é 1."},
+          {"quem": "Monitor", "fala": "Então como fica a equação?"},
+          {"quem": "Você", "fala": "x = y²/4 − 1, ou x + 1 = y²/4."},
+          {"quem": "Monitor", "fala": "Um quadrado e uma primeira potência: parábola. É a alternativa certa."}
+        ],
+        "erro": "Cada alternativa errada é a resposta de outro plano. A com x = 0, a B com y = 2, a C com x = 2 e a D com x = −2. Quem lê o plano com pressa cai numa delas. Antes de escolher, leia qual letra está sendo travada e troque só essa.",
+        "confira": "Pegue um ponto da parábola e teste na superfície. Com y = 4: x + 1 = 16/4 = 4, então x = 3. O ponto (3, 4, 3) na superfície original dá 16/4 − 9/9 = 4 − 1 = 3. Bateu. O vértice (−1, 0, 3) também confere: 0 − 1 = −1.",
+        "atalho": "Regra de bolso para esta sela: travou y ou z, a letra que fica elevada ao quadrado produz uma parábola. Travou x, produz uma hipérbole, ou duas retas se x = 0. Aqui o plano é z = 3, então a resposta é parábola. Só resta escolher qual, e a conta curta decide."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q5-03",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Superfície com cortes só em elipses e pontos",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q5 · Q03",
+      "enunciado": "Qual das superfícies a seguir apresenta como interseções com planos paralelos aos eixos coordenados apenas elipses e pontos?",
+      "alternativas": [
+        {"t": "Elipsoide", "certa": true},
+        {"t": "Hiperboloide de 2 folhas", "certa": false, "erro": "Em −x² − y² + z² = 1, o plano x = 0 dá z² − y² = 1, que é uma hipérbole. Basta um corte aberto para a resposta cair."},
+        {"t": "Paraboloide Hiperbólico", "certa": false, "erro": "Em y = x² − z², o plano x = 0 dá y = −z², uma parábola, e o plano y = 1 dá x² − z² = 1, uma hipérbole. Nenhuma das duas é elipse."},
+        {"t": "Hiperboloide de 1 folha", "certa": false, "erro": "Em x² + y² − z² = 1, os cortes z = k dão círculos, mas o plano x = 0 dá y² − z² = 1, uma hipérbole. A pergunta pede todos os planos."},
+        {"t": "Paraboloide Elíptico", "certa": false, "erro": "Em y = x² + z², os cortes y = k dão elipses, mas o plano x = 0 dá y = z², uma parábola. Basta um corte assim para ele sair."}
+      ],
+      "dica": "Procure a superfície em que nenhum corte dá curva aberta, nem parábola nem hipérbole.",
+      "resposta": "Elipsoide. Em x²/9 + y²/4 + z² = 1, o plano x = 0 dá elipse, o plano x = 3 dá um ponto e o plano x = 4 dá vazio. Nunca surge parábola nem hipérbole. As outras quatro têm algum corte aberto.",
+      "ouro": "O elipsoide é a **única** das cinco em que **nenhum corte escapa para o infinito**: só elipse, ponto ou vazio.",
+      "jeitos": {
+        "visual": "Pense num ovo. Qualquer fatia de ovo é uma elipse, e a fatia encolhe até virar um ponto na ponta. Depois da ponta não há nada. As outras superfícies têm partes que se abrem sem parar, como tigela, sela ou tubo com cintura. Um corte nessas partes dá curva aberta.",
+        "receita": [
+          "Liste o que cada superfície pode dar: parábola ou hipérbole entre os cortes.",
+          "Paraboloides têm parábola num corte. Hiperboloides têm hipérbole em algum corte.",
+          "Risque os dois paraboloides e os dois hiperboloides.",
+          "Sobra o elipsoide.",
+          "Teste: em x²/9 + y²/4 + z² = 1, x = 0 dá elipse, x = 3 dá ponto, x = 4 dá vazio."
+        ],
+        "cotidiano": "Uma laranja cortada em qualquer direção mostra um disco achatado, e na pontinha mostra só um ponto. Uma sela de cavalo ou uma tigela com abas não faz isso: alguma fatia mostra uma curva que não fecha. Procure o objeto cujas fatias sempre fecham.",
+        "trabalho": "É a técnica de eliminação, como o NOT IN do SQL. Cada superfície errada tem um corte que a denuncia: parábola ou hipérbole. Você filtra as quatro e fica com uma linha. Na auditoria é igual: o item que não aparece em nenhuma lista de exceção é o que passa.",
+        "conversa": [
+          {"quem": "Você", "fala": "O hiperboloide de 1 folha dá círculo quando corto na horizontal. Serve?"},
+          {"quem": "Monitor", "fala": "A pergunta pede todos os planos paralelos aos eixos. Corte x = 0."},
+          {"quem": "Você", "fala": "Dá y² − z² = 1, uma hipérbole. Então ele sai."},
+          {"quem": "Monitor", "fala": "E o paraboloide elíptico?"},
+          {"quem": "Você", "fala": "Corte x = 0 e dá parábola. Também sai."},
+          {"quem": "Monitor", "fala": "Sobra o elipsoide, e nele nenhum corte é aberto."}
+        ],
+        "erro": "O erro comum é testar um plano só. O hiperboloide de 1 folha e o paraboloide elíptico dão elipse ou círculo num corte e parecem servir. A palavra que decide é a que pede os planos paralelos a todos os eixos: um corte aberto já elimina a superfície.",
+        "confira": "Teste pelo número. Elipsoide x²/9 + y²/4 + z² = 1 em x = 0: y²/4 + z² = 1, elipse. Em x = 3: y²/4 + z² = 0, ponto. Em x = 4: soma igual a −7/9, vazio. Já x² + y² − z² = 1 em x = 0, com y = 5/4 e z = 3/4, dá 25/16 − 9/16 = 1: hipérbole.",
+        "atalho": "Conte sinais. Se todos os quadrados são positivos e o resultado é 1, é elipsoide: nenhum sinal de menos para abrir a curva. Sinal de menos abre hipérbole. Letra de primeira potência abre parábola. Aqui, só uma alternativa não tem nem uma coisa nem outra."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q5-04",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Gráfico do paraboloide elíptico",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q5 · Q04",
+      "enunciado": "O gráfico da equação y = x²/a² + z²/c² é: (No Moodle as opções eram figuras 3D, com o eixo x em vermelho, o y em verde e o z em azul. Aqui elas estão descritas em palavras.)",
+      "alternativas": [
+        {"t": "Uma tigela abrindo para o lado positivo do eixo x", "certa": false, "erro": "Abrir para o lado positivo de x pediria x = y²/b² + z²/c². A letra sozinha no lado esquerdo diz para onde a tigela abre, e aqui ela é y."},
+        {"t": "Uma tigela abrindo para o lado negativo do eixo y", "certa": false, "erro": "Para abrir no lado negativo de y a equação precisaria de um sinal de menos: y = −x²/a² − z²/c². Aqui os dois termos são positivos, então y nunca fica negativo."},
+        {"t": "Uma tigela abrindo para o lado positivo do eixo y", "certa": true},
+        {"t": "Uma tigela em pé, abrindo para cima, no eixo z", "certa": false, "erro": "Essa é a imagem mais comum, mas ela vem de z = x²/a² + y²/b². Na equação dada a letra sozinha é y, e não z."},
+        {"t": "Uma sela, com uma curva subindo e a outra descendo", "certa": false, "erro": "A sela exige um sinal de menos entre os dois termos, como em y = x²/a² − z²/c². Aqui os dois termos têm sinal de mais."}
+      ],
+      "dica": "Olhe a letra que está sozinha no lado esquerdo. Ela dá o eixo da tigela. Depois veja o sinal dos termos do lado direito.",
+      "resposta": "Uma tigela abrindo para o lado positivo do eixo y. A letra sozinha é y, os dois termos do outro lado são positivos, então y nunca fica negativo. É o paraboloide elíptico com a ponta na origem.",
+      "ouro": "A letra **sozinha** é o eixo do paraboloide. Termos positivos: abre para o lado **positivo** dela.",
+      "jeitos": {
+        "visual": "A tigela tem a ponta embaixo na origem e vai se alargando. O eixo dela é a letra sozinha, y. Como x²/a² e z²/c² nunca são negativos, y só assume valores de 0 para cima. Então a tigela fica toda no lado positivo de y, no eixo verde, aberta para longe da origem.",
+        "receita": [
+          "Ache a letra que está sozinha: y.",
+          "Veja o sinal dos termos do outro lado: os dois são positivos.",
+          "Dois sinais iguais: paraboloide elíptico, uma tigela.",
+          "Termos positivos significam y ≥ 0: a tigela abre para o lado positivo do eixo y.",
+          "Escolha a figura com a ponta na origem e a boca virada para o lado positivo do eixo verde."
+        ],
+        "cotidiano": "Uma tigela de sopa só enche para cima. A ponta fica embaixo e a boca, em cima. Aqui o chão da tigela é a origem e o eixo y é a direção de encher. Você pode deitar a tigela no mapa dos eixos, mas ela sempre abre para o lado em que a letra sozinha cresce.",
+        "trabalho": "É como ler o cabeçalho de uma tabela dinâmica. A letra sozinha é o campo de valores, a medida. As outras duas são as dimensões que a explicam. Se todas as dimensões entram somando quadrados, a medida só cresce, nunca fica negativa. O sinal de menos numa dimensão viraria uma sela.",
+        "conversa": [
+          {"quem": "Você", "fala": "Qual letra manda no sentido da tigela?"},
+          {"quem": "Monitor", "fala": "A que está sozinha no lado esquerdo. Aqui, qual é?"},
+          {"quem": "Você", "fala": "O y."},
+          {"quem": "Monitor", "fala": "E os termos x²/a² e z²/c² podem ser negativos?"},
+          {"quem": "Você", "fala": "Não, quadrado é sempre positivo. Então y fica de 0 para cima."},
+          {"quem": "Monitor", "fala": "Por isso a tigela abre para o lado positivo do eixo y."}
+        ],
+        "erro": "A armadilha é escolher a tigela em pé, a mais familiar, abrindo para cima no eixo z. Mas o eixo é dado pela letra sozinha. Outra é trocar x por y e deitar a tigela no eixo errado. O terceiro erro é ignorar o sinal: um menos nos termos viraria sela ou abriria para o lado negativo.",
+        "confira": "Teste números. Com x = 2, z = 3, a = 2 e c = 3: y = 4/4 + 9/9 = 2. Positivo. Com x = 0 e z = 0, y = 0, a ponta na origem. Não existe ponto com y negativo, porque a soma de dois quadrados não é negativa. Isso confirma que a tigela abre só para o lado positivo.",
+        "atalho": "Duas perguntas resolvem. Primeira: qual letra está sozinha? Essa é o eixo. Segunda: os termos do outro lado têm o mesmo sinal? Se sim, é tigela; se não, é sela. Mesmo sinal de mais: abre para o lado positivo. Sinal de menos nos dois: abre para o lado negativo."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q5-05",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Identificar paraboloide elíptico pelos coeficientes",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q5 · Q05",
+      "enunciado": "Verdadeiro ou falso? Considerando a equação Ax² + By² + Cz² + Dxy + Exz + Fyz + Gx + Hy + Iz + J = 0, com A = 4, B = 9, I = −36 e C = D = E = F = G = H = J = 0, temos um paraboloide elíptico.",
+      "alternativas": [
+        {"t": "Falso: o termo linear Iz transforma a superfície em paraboloide hiperbólico.", "certa": false, "erro": "O termo linear escolhe o paraboloide, mas o tipo depende dos sinais de A e B. Aqui A = 4 e B = 9 têm o mesmo sinal, então é elíptico. Hiperbólico exigiria sinais diferentes."},
+        {"t": "Falso: como aparecem x² e y² com sinais iguais, o resultado é um elipsoide.", "certa": false, "erro": "Elipsoide teria os três quadrados, x², y² e z², e um número no lado direito. Aqui C = 0 e há o termo Iz, de primeira potência. Isso é paraboloide."},
+        {"t": "Verdadeiro: sempre que C = 0 e I ≠ 0 a superfície é um paraboloide elíptico.", "certa": false, "erro": "O veredito está certo, mas a regra não. Com C = 0 e I ≠ 0 sai um paraboloide, e o tipo depende dos sinais de A e B. Com A = 4 e B = −9 seria hiperbólico."},
+        {"t": "Verdadeiro: 4x² + 9y² − 36z = 0 vira z = x²/9 + y²/4, com dois quadrados de mesmo sinal.", "certa": true},
+        {"t": "Falso: com I = −36 a tigela abriria para baixo, no lado negativo de z.", "certa": false, "erro": "O sinal de I decide só em que lado passa o termo. Aqui 4x² + 9y² = 36z dá z = x²/9 + y²/4, que nunca é negativo. A tigela abre para cima. E mesmo abrindo para baixo seria elíptico."}
+      ],
+      "dica": "Risque os zeros e escreva 4x² + 9y² − 36z = 0. Isole z e olhe os sinais dos dois quadrados.",
+      "resposta": "Verdadeiro. Com os zeros riscados, 4x² + 9y² − 36z = 0, ou seja, z = x²/9 + y²/4. Dois quadrados de mesmo sinal e z de primeira potência: paraboloide elíptico, com a tigela abrindo para o lado positivo de z.",
+      "ouro": "Dois quadrados de **mesmo sinal** e uma letra de **primeira potência**: paraboloide **elíptico**. Sinais diferentes: hiperbólico.",
+      "jeitos": {
+        "visual": "Risque os zeros e veja o que sobra: x² e y² com sinal de mais e um z sem quadrado. É a tigela com a ponta na origem. As larguras saem dos denominadores, 9 em x e 4 em y, então a boca é uma elipse esticada no sentido de x. A tigela abre para o lado positivo do eixo z.",
+        "receita": [
+          "Risque o que vale 0: sobram 4x², 9y² e −36z.",
+          "Escreva 4x² + 9y² − 36z = 0.",
+          "Isole z: 36z = 4x² + 9y², então z = x²/9 + y²/4.",
+          "Olhe os quadrados: x² e y² têm o mesmo sinal, e z está na primeira potência.",
+          "Mesmo sinal significa paraboloide elíptico: Verdadeiro."
+        ],
+        "cotidiano": "Uma antena parabólica de prato redondo é um paraboloide de revolução, parente deste. O prato recebe sinal em um lado só e tem o fundo na ponta. Aqui o prato é um pouco achatado, porque os dois denominadores, 9 e 4, são diferentes. O formato continua o mesmo: uma tigela.",
+        "trabalho": "É como classificar um lançamento pelo código da conta. Com coeficientes zerados, o código se resume a três campos: A, B e I. Os dois primeiros com o mesmo sinal e o terceiro de primeira potência formam a mesma classe, a do paraboloide elíptico. Mudar o sinal de B seria trocar de conta, para a sela.",
+        "conversa": [
+          {"quem": "Você", "fala": "Vários coeficientes são zero. Escrevo a equação inteira?"},
+          {"quem": "Monitor", "fala": "Escreva só o que sobra: A, B e I."},
+          {"quem": "Você", "fala": "4x² + 9y² − 36z = 0."},
+          {"quem": "Monitor", "fala": "Isole z e diga os sinais dos quadrados."},
+          {"quem": "Você", "fala": "z = x²/9 + y²/4. Os dois são positivos."},
+          {"quem": "Monitor", "fala": "Então é paraboloide elíptico. Verdadeiro."}
+        ],
+        "erro": "Quem vê o sinal de menos em −36 pensa em sela ou em tigela para baixo. Esse menos é do termo linear e some quando você isola z. O que decide o tipo é o sinal dos dois quadrados. Outro deslize é chamar de elipsoide por causa de x² e y², esquecendo que z não está ao quadrado.",
+        "confira": "Teste um ponto. Com x = 3 e y = 2: z = 9/9 + 4/4 = 2. Na equação original: 4·9 + 9·4 − 36·2 = 36 + 36 − 72 = 0. Bateu. Comparação útil: se B fosse −9, ficaria z = x²/9 − y²/4, que é uma sela, o paraboloide hiperbólico.",
+        "atalho": "Reconheça a família pelo que está faltando. Falta um quadrado e sobra uma letra de primeira potência: é paraboloide. Depois olhe só os sinais de A e B. Iguais: elíptico. Diferentes: hiperbólico. Aqui A = 4 e B = 9, ambos positivos. Três segundos de conta."
+      }
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l13q1g",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Identificar a superfície x = z² + y²",
+      "origem": "Lista 13 · Q1g",
+      "enunciado": "Identifique a superfície x = z² + y² e escreva-a na forma reduzida.",
+      "alternativas": [
+        {"t": "Paraboloide elíptico: z = x² + y²", "certa": false, "erro": "O eixo é a letra de expoente 1, e na equação dada ela é o x. Você trocou x por z. Aqui, z e y estão ao quadrado e x está sozinho."},
+        {"t": "Paraboloide hiperbólico: x = z² − y²", "certa": false, "erro": "Na equação, z² e y² têm o mesmo sinal, os dois positivos. Hiperbólico exige sinais opostos. Sinais iguais dão paraboloide elíptico."},
+        {"t": "Paraboloide elíptico: x = z² + y², abrindo para o lado positivo do eixo x", "certa": true},
+        {"t": "Cone circular: x² = y² + z²", "certa": false, "erro": "O x tem expoente 1, e não 2. Cone tem os três termos ao quadrado. Com uma letra sem quadrado, a superfície é um paraboloide."},
+        {"t": "Paraboloide elíptico: x = −z² − y², abrindo para o lado negativo do eixo x", "certa": false, "erro": "Na equação os quadrados são positivos. O sinal de menos que você escreveu faria a superfície abrir para o lado negativo, e não é o caso."}
+      ],
+      "dica": "A letra de expoente 1 é o eixo. Compare os sinais dos dois quadrados.",
+      "resposta": "O x tem expoente 1: eixo x. Os dois quadrados são positivos: paraboloide elíptico, abrindo para o lado positivo de x. A forma reduzida é a própria equação: x = z² + y².",
+      "jeitos": {
+        "visual": "Uma tigela deitada com a boca virada para o lado positivo do eixo x. O x é a letra de expoente 1, então é o eixo. Os dois quadrados são positivos e por isso o x nunca fica negativo. Em x = 4, o corte é a circunferência y² + z² = 4, de raio 2. Quanto maior o x, maior a circunferência.",
+        "receita": [
+          "Ache a letra de expoente 1: x, o eixo.",
+          "Sinais dos quadrados: +z² e +y², iguais.",
+          "Sinais iguais: paraboloide elíptico.",
+          "Sinal positivo: abre para o lado positivo de x.",
+          "Forma reduzida: x = z² + y²."
+        ],
+        "cotidiano": "Um funil de cozinha deitado: o bico fica no vértice, na origem, e a boca vai se alargando para o lado positivo de x. O funil é redondo porque os dois quadrados têm o mesmo peso. Se um deles pesasse o dobro, o funil ficaria oval.",
+        "trabalho": "O x funciona como um total de custo e z² e y² como duas parcelas quadráticas de mesmo peso. Em planilha, `=B1^2+C1^2`. Pesos iguais deixam a seção circular, e pesos diferentes deixariam oval. Pesos de sinais opostos dariam sela. A regra que decide o nome é só olhar os sinais.",
+        "conversa": [
+          {"quem": "Você", "fala": "Tem x de um lado e z² + y² do outro. Isso é cone?"},
+          {"quem": "Monitor", "fala": "Cone tem os três quadrados. Quantas letras estão ao quadrado?"},
+          {"quem": "Você", "fala": "Duas. O x está sozinho."},
+          {"quem": "Monitor", "fala": "Então é paraboloide, com eixo x. E os sinais?"},
+          {"quem": "Você", "fala": "Os dois positivos: elíptico."},
+          {"quem": "Monitor", "fala": "Abrindo para o lado positivo de x."}
+        ],
+        "erro": "Os erros: dizer que o eixo é z por ser a primeira letra da equação; chamar de hiperbólico; confundir com cone; ou errar o sentido, dizendo que abre para o lado negativo de x. A soma de quadrados é positiva, então o x só assume valores zero ou positivos.",
+        "confira": "O ponto (1, 1, 0) dá 0 + 1 = 1, e está na superfície. O ponto (4, 0, 2) dá 4 + 0 = 4, também. O ponto (−1, 0, 0) tem x = −1, mas z² + y² = 0, e −1 ≠ 0, então não está: a superfície não existe para x negativo.",
+        "atalho": "Letra isolada: x, o eixo. Dois quadrados positivos: elíptico. A soma é positiva, então abre para o lado positivo. A alternativa com z isolado tem o eixo errado, a com menos no meio é hiperbólica, a com x² é cone, e a com sinais negativos abre para o outro lado."
+      }
+    },
+    {
+      "id": "ga-s6-l13q2a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Corte do paraboloide elíptico por x = 2",
+      "origem": "Lista 13 · Q2a",
+      "enunciado": "Seja S o paraboloide elíptico y = x²/16 + z²/9. Determine, caso exista, a interseção de S com o plano x = 2.",
+      "alternativas": [
+        {"t": "Parábola: y = z²/9 + 1/4", "certa": true},
+        {"t": "Parábola: y = z²/9 + 1/8", "certa": false, "erro": "Você esqueceu de elevar o 2 ao quadrado. A parcela é 2²/16 = 4/16 = 1/4, e não 2/16 = 1/8."},
+        {"t": "Parábola: y = z²/9 + 4", "certa": false, "erro": "O 2² = 4 está certo, mas faltou dividir por 16. A parcela x²/16 com x = 2 vale 4/16 = 1/4."},
+        {"t": "Elipse: x²/16 + z²/9 = 1", "certa": false, "erro": "As elipses de S vêm de planos y = constante positiva. Aqui o plano fixa x, e o que sobra é uma letra ao quadrado (z) e outra sozinha (y): uma parábola."},
+        {"t": "Não há interseção", "certa": false, "erro": "O plano x = 2 corta a tigela: para qualquer z, existe um y. A ausência de interseção acontece em y = −1, que fica abaixo do fundo, e não em x = 2."}
+      ],
+      "dica": "Troque x por 2 na equação de S e veja qual letra fica ao quadrado.",
+      "resposta": "Com x = 2: y = 2²/16 + z²/9 = z²/9 + 1/4. É uma parábola no plano x = 2, com vértice em (2, 1/4, 0).",
+      "jeitos": {
+        "visual": "Cortar a tigela com uma faca vertical, paralela ao eixo dela, deixa a borda em forma de U: uma parábola. O plano x = 2 é a faca. Ela passa a 2 do eixo, então o fundo do U não está mais na base da tigela: sobe para y = 1/4. Os braços do U vêm do termo z²/9.",
+        "receita": [
+          "Substitua x = 2 na equação de S.",
+          "O termo x²/16 vira 2²/16 = 4/16 = 1/4.",
+          "Fica y = z²/9 + 1/4.",
+          "Uma letra ao quadrado e a outra sozinha: parábola.",
+          "O vértice está em z = 0, y = 1/4."
+        ],
+        "cotidiano": "Uma tigela de sopa cortada ao meio com uma faca vertical mostra o perfil em U. Se a faca passa fora do centro, o perfil também é um U, mas com o fundo mais alto. É isso que o +1/4 mostra: a faca está a 2 do eixo e o fundo do corte fica em y = 1/4, e não em zero.",
+        "trabalho": "Fixar uma variável é como filtrar uma tabela: `WHERE x = 2`. A coluna x vira constante e a fórmula passa a depender só de z. O termo x²/16 deixa de ser variável e vira um deslocamento fixo de 1/4, como uma tarifa mínima somada a um custo que cresce com z². A forma da curva vem do z².",
+        "conversa": [
+          {"quem": "Você", "fala": "Troquei x por 2 e fiquei com 2/16. Está certo?"},
+          {"quem": "Monitor", "fala": "O x está ao quadrado. O que acontece com o 2?"},
+          {"quem": "Você", "fala": "Vira 4. Então 4/16 = 1/4."},
+          {"quem": "Monitor", "fala": "Escreva a equação toda."},
+          {"quem": "Você", "fala": "y = z²/9 + 1/4."},
+          {"quem": "Monitor", "fala": "Uma letra ao quadrado e a outra sozinha: parábola."}
+        ],
+        "erro": "Os erros: esquecer de elevar o 2 ao quadrado e ficar com 2/16 = 1/8; esquecer de dividir 4 por 16 e ficar com +4; achar que sai elipse, porque S é elíptico, quando as elipses vêm de planos y = constante; e dizer que não há interseção, o que só vale para y = −1.",
+        "confira": "Escolha z = 3: y = 9/9 + 1/4 = 5/4. O ponto (2, 5/4, 3) está em S? A equação dá 4/16 + 9/9 = 1/4 + 1 = 5/4. Sim. Escolha z = 0: y = 1/4, o ponto (2, 1/4, 0), e S dá 4/16 + 0 = 1/4. Também.",
+        "atalho": "Plano com x fixo em S elíptico dá parábola, sempre. Falta só a conta de 2²/16: 4/16 = 1/4. A alternativa com 1/8 esqueceu o quadrado, a com +4 esqueceu a divisão, a da elipse trocou o tipo de plano, e a de não existe trocou o plano."
+      }
+    },
+    {
+      "id": "ga-s6-l13q2b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Corte do paraboloide elíptico por y = −1",
+      "origem": "Lista 13 · Q2b",
+      "enunciado": "Seja S o paraboloide elíptico y = x²/16 + z²/9. Determine, caso exista, a interseção de S com o plano y = −1.",
+      "alternativas": [
+        {"t": "Elipse: x²/16 + z²/9 = 1", "certa": false, "erro": "Você trocou −1 por 1. Em y = −1, a equação fica −1 = x²/16 + z²/9, e o lado direito é soma de quadrados, que nunca é negativa."},
+        {"t": "O ponto (0, −1, 0)", "certa": false, "erro": "O ponto único aparece em y = 0, o vértice (0, 0, 0). Em y = −1, o lado direito x²/16 + z²/9 teria de valer −1, e isso não ocorre para nenhum x e z."},
+        {"t": "Hipérbole: x²/16 − z²/9 = −1", "certa": false, "erro": "Em S, os dois quadrados são positivos. Hipérbole exige sinais opostos, como no paraboloide hiperbólico. Aqui, o plano y = −1 não toca S."},
+        {"t": "Não há interseção", "certa": true},
+        {"t": "Circunferência de raio 1: x² + z² = 1", "certa": false, "erro": "Os denominadores 16 e 9 são diferentes. Mesmo em y = 1 sairia uma elipse, e não circunferência. Em y = −1, nem isso: o plano passa abaixo da tigela."}
+      ],
+      "dica": "Troque y por −1 e olhe o sinal do lado direito: ele é soma de quadrados.",
+      "resposta": "Com y = −1: −1 = x²/16 + z²/9. O lado direito é soma de quadrados divididos por números positivos, sempre maior ou igual a 0, e nunca vale −1. Não há interseção: a tigela só existe para y ≥ 0.",
+      "jeitos": {
+        "visual": "A tigela repousa sobre y = 0 e só sobe, com y ≥ 0. O plano y = −1 passa abaixo do fundo da tigela, no vazio. Como a faca não encosta na tigela, o corte é vazio. Em y = 0 há só o fundo, um ponto, e em y > 0 há elipses cada vez maiores.",
+        "receita": [
+          "Substitua y = −1: −1 = x²/16 + z²/9.",
+          "O lado direito é soma de dois quadrados divididos por positivos, então é maior ou igual a 0.",
+          "Nenhum x e z fazem o lado direito virar −1.",
+          "Sem solução: não há interseção."
+        ],
+        "cotidiano": "Uma tigela sobre a mesa e uma faca passando por baixo do tampo. A faca não encosta na tigela. Mesmo que você a mova para os lados, não encontra a louça. O plano y = −1 é essa faca, abaixo do menor valor que a tigela atinge, que é y = 0.",
+        "trabalho": "É uma busca que volta vazia: `SELECT * FROM pontos WHERE y = -1 AND y = x^2/16 + z^2/9`. A segunda condição nunca é negativa, então a consulta não devolve linhas. Em auditoria, conferir se o resultado esperado é possível, antes de procurar, evita horas atrás de um lançamento que não pode existir.",
+        "conversa": [
+          {"quem": "Você", "fala": "Saiu −1 = x²/16 + z²/9. Resolvo para x?"},
+          {"quem": "Monitor", "fala": "Antes, olhe o lado direito. Que sinal ele pode ter?"},
+          {"quem": "Você", "fala": "Quadrados divididos por positivos: nunca negativo."},
+          {"quem": "Monitor", "fala": "E o lado esquerdo?"},
+          {"quem": "Você", "fala": "−1."},
+          {"quem": "Monitor", "fala": "Então não há solução: não há interseção."}
+        ],
+        "erro": "Os erros: trocar −1 por 1 e escrever elipse; dizer que há um ponto, que só existe em y = 0; inventar uma hipérbole, que não existe num paraboloide elíptico; e confundir com circunferência, quando os denominadores são diferentes. Antes de calcular, veja se o lado direito pode ser negativo.",
+        "confira": "Teste y = 0: x²/16 + z²/9 = 0, só o ponto (0, 0, 0). Teste y = 1: x²/16 + z²/9 = 1, uma elipse. Teste y = −1: o lado direito não pode ser −1. A sequência mostra a tigela só do lado y ≥ 0.",
+        "atalho": "Paraboloide elíptico y = soma de quadrados nunca tem y negativo. Pedir a interseção com y = −1 é pedir um corte abaixo do fundo, e o resultado é vazio. Quem desenhou elipse, ponto, hipérbole ou circunferência ignorou o sinal."
+      }
+    },
+    {
+      "id": "ga-s6-l13q2c",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Corte do paraboloide elíptico por z = −2",
+      "origem": "Lista 13 · Q2c",
+      "enunciado": "Seja S o paraboloide elíptico y = x²/16 + z²/9. Determine, caso exista, a interseção de S com o plano z = −2.",
+      "alternativas": [
+        {"t": "Parábola: y = x²/16 + 2/9", "certa": false, "erro": "Você esqueceu de elevar o −2 ao quadrado. A parcela é (−2)²/9 = 4/9, e não 2/9."},
+        {"t": "Parábola: y = x²/16 + 4/9", "certa": true},
+        {"t": "Parábola: y = x²/16 − 4/9", "certa": false, "erro": "O quadrado de −2 é +4, e o sinal de menos some. Como z²/9 é somado em S, a parcela é +4/9, e não −4/9."},
+        {"t": "Parábola: y = x²/16 + 4", "certa": false, "erro": "O (−2)² = 4 está certo, mas faltou dividir por 9. A parcela z²/9 com z = −2 vale 4/9."},
+        {"t": "Parábola: y = z²/9 + 1/4", "certa": false, "erro": "Essa é a interseção com o plano x = 2. Aqui o plano é z = −2, então é o z que vira número, e a variável que sobra é x."}
+      ],
+      "dica": "Troque z por −2. O quadrado de um número negativo é positivo.",
+      "resposta": "Com z = −2: y = x²/16 + (−2)²/9 = x²/16 + 4/9. É uma parábola no plano z = −2, com vértice em (0, 4/9, −2).",
+      "jeitos": {
+        "visual": "A faca vertical agora passa pelo outro lado da tigela, no plano z = −2. O corte também é um U. Como o z entra ao quadrado, ficar do lado negativo ou do positivo dá o mesmo corte, e as duas faces da tigela se espelham. O fundo do U sobe para y = 4/9, e o U é mais aberto em x porque o denominador é 16.",
+        "receita": [
+          "Substitua z = −2 na equação de S.",
+          "(−2)² = 4: o sinal de menos some ao elevar ao quadrado.",
+          "O termo z²/9 vira 4/9.",
+          "Fica y = x²/16 + 4/9, uma parábola."
+        ],
+        "cotidiano": "Cortar a tigela de frente para trás, em vez de da esquerda para a direita. O perfil que aparece é outro U, mais estreito ou mais aberto conforme o corte. Aqui o U é aberto no x, pois o denominador é 16, e o fundo está elevado em 4/9.",
+        "trabalho": "Filtrar `WHERE z = -2` deixa só duas colunas. O termo de z vira o número 4/9, e o resultado é o mesmo para z = 2 ou z = −2, como um relatório que ignora o sinal por trabalhar com valores ao quadrado. É assim que as duas faces simétricas da tigela se espelham.",
+        "conversa": [
+          {"quem": "Você", "fala": "Se z = −2, o termo fica −4/9?"},
+          {"quem": "Monitor", "fala": "O z está ao quadrado. Calcule (−2)²."},
+          {"quem": "Você", "fala": "4."},
+          {"quem": "Monitor", "fala": "E com o 9 embaixo?"},
+          {"quem": "Você", "fala": "4/9. Então y = x²/16 + 4/9."},
+          {"quem": "Monitor", "fala": "Parábola no plano z = −2."}
+        ],
+        "erro": "Os erros: deixar o −2 sem elevar ao quadrado (2/9) ou com o sinal negativo (−4/9); esquecer de dividir por 9 e ficar com 4; e misturar com o corte x = 2, dando y = z²/9 + 1/4. O quadrado de qualquer número real é positivo.",
+        "confira": "Os pontos (0, 4/9, −2) e (0, 4/9, 2) estão os dois em S: 0 + 4/9 = 4/9. O ponto (4, 13/9, −2) também: 16/16 + 4/9 = 13/9. A simetria entre z = 2 e z = −2 confirma que o sinal não importa.",
+        "atalho": "Plano z = constante em S elíptico dá parábola com y = x²/16 + (valor)²/9. Só calcular 4/9. Descarte 2/9 (sem quadrado), −4/9 (sinal) e 4 (sem dividir). A de 1/4 é a do plano x = 2."
+      }
+    },
+    {
+      "id": "ga-s6-l13q3a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Corte do paraboloide hiperbólico por x = 2",
+      "origem": "Lista 13 · Q3a",
+      "enunciado": "Seja S o paraboloide hiperbólico y = x²/16 − z²/8. Determine, caso exista, a interseção de S com o plano x = 2.",
+      "alternativas": [
+        {"t": "Parábola: y = −z²/8 + 1/8", "certa": false, "erro": "Você esqueceu de elevar o 2 ao quadrado. A parcela é 2²/16 = 4/16 = 1/4, e não 2/16 = 1/8."},
+        {"t": "Parábola: y = z²/8 + 1/4", "certa": false, "erro": "Você perdeu o menos do z²/8. Em S, o termo é −z²/8, e a parábola abre para baixo. Com +z²/8, ela abriria para cima."},
+        {"t": "Hipérbole: z²/8 − x²/16 = 1", "certa": false, "erro": "Essa hipérbole é a do plano y = −1. Em x = 2, o x vira número, e sobra uma parábola em y e z."},
+        {"t": "Parábola: y = −z²/8 + 4", "certa": false, "erro": "O 2² = 4 está certo, mas faltou dividir por 16. A parcela x²/16 com x = 2 vale 4/16 = 1/4."},
+        {"t": "Parábola: y = −z²/8 + 1/4", "certa": true}
+      ],
+      "dica": "Troque x por 2. Fique atento ao sinal do z²/8, que não muda.",
+      "resposta": "Com x = 2: y = 4/16 − z²/8 = −z²/8 + 1/4. É uma parábola abrindo para baixo, no plano x = 2, com vértice em (2, 1/4, 0).",
+      "jeitos": {
+        "visual": "O paraboloide hiperbólico é a sela. Cortar a sela com uma faca vertical na direção do eixo z mostra um arco de cabeça para baixo, por causa do sinal de menos em −z²/8. O plano x = 2 desloca o topo desse arco para y = 1/4. A mesma sela, cortada na direção do x, mostraria um U normal.",
+        "receita": [
+          "Substitua x = 2: x²/16 = 4/16 = 1/4.",
+          "Fica y = 1/4 − z²/8.",
+          "Reordene: y = −z²/8 + 1/4.",
+          "Uma letra ao quadrado e a outra sozinha: parábola.",
+          "O menos diz que a parábola abre para baixo."
+        ],
+        "cotidiano": "Uma sela de cavalo tem dois perfis: num sentido a curva sobe como um U, no outro desce como um arco. O corte x = 2 pega o perfil que desce, e o topo do arco fica elevado em 1/4. O formato que você vê depende de para onde aponta a faca.",
+        "trabalho": "Filtrar `WHERE x = 2` troca a coluna x por um número, 1/4, que é uma constante. O que sobra é uma fórmula de uma variável, y = 1/4 − z²/8, com sinal negativo no termo variável: um ganho fixo de 1/4 menos um custo que cresce com o quadrado de z. O máximo é 1/4, em z = 0.",
+        "conversa": [
+          {"quem": "Você", "fala": "No paraboloide hiperbólico, o corte também dá parábola?"},
+          {"quem": "Monitor", "fala": "Com x ou z fixo, sim. Com y fixo, dá hipérbole. Substitua x = 2."},
+          {"quem": "Você", "fala": "4/16 = 1/4, então y = 1/4 − z²/8."},
+          {"quem": "Monitor", "fala": "E o sinal do z²?"},
+          {"quem": "Você", "fala": "Negativo: abre para baixo."},
+          {"quem": "Monitor", "fala": "Certo."}
+        ],
+        "erro": "Os erros: esquecer de elevar o 2 ao quadrado (2/16 = 1/8); esquecer de dividir 4 por 16 (+4); perder o menos do z² e ficar com parábola para cima; e usar a hipérbole, que pertence ao plano y = constante negativa.",
+        "confira": "Com z = 2: y = 1/4 − 4/8 = −1/4. Em S: 4/16 − 4/8 = 1/4 − 1/2 = −1/4. Bateu. Com z = 0: y = 1/4, e S dá 4/16 = 1/4. Com z = √2: y = 1/4 − 2/8 = 0, e S dá 4/16 − 2/8 = 0.",
+        "atalho": "Plano x = constante em S hiperbólico dá parábola. O sinal vem do termo que sobrou: −z²/8, para baixo. O deslocamento é 2²/16 = 1/4. A alternativa com 1/8 esqueceu o quadrado, a com +4 esqueceu a divisão, a com +z²/8 perdeu o sinal, e a hipérbole é do corte y = −1."
+      }
+    },
+    {
+      "id": "ga-s6-l13q3b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Corte do paraboloide hiperbólico por y = −1",
+      "origem": "Lista 13 · Q3b",
+      "enunciado": "Seja S o paraboloide hiperbólico y = x²/16 − z²/8. Determine, caso exista, a interseção de S com o plano y = −1.",
+      "alternativas": [
+        {"t": "Hipérbole: x²/16 − z²/8 = 1", "certa": false, "erro": "Essa é a interseção com y = 1. Com y = −1, a equação é −1 = x²/16 − z²/8, e multiplicando por −1 o termo positivo passa a ser o z²: z²/8 − x²/16 = 1."},
+        {"t": "Elipse: x²/16 + z²/8 = 1", "certa": false, "erro": "Em S, os quadrados têm sinais opostos. Elipse só aparece quando os dois quadrados são positivos, como no paraboloide elíptico. Aqui o corte horizontal é uma hipérbole."},
+        {"t": "Hipérbole: z²/8 − x²/16 = 1", "certa": true},
+        {"t": "Não há interseção", "certa": false, "erro": "Não haver interseção em y = −1 é próprio do paraboloide elíptico. No hiperbólico, o termo negativo −z²/8 permite que y fique negativo, e o plano corta a sela."},
+        {"t": "Duas retas que se cruzam: z² = x²/2", "certa": false, "erro": "Duas retas aparecem em y = 0, onde x²/16 = z²/8. Em y = −1, o lado direito sai de zero e as retas se abrem em uma hipérbole."}
+      ],
+      "dica": "Troque y por −1 e multiplique os dois lados por −1 para o 1 ficar positivo. Depois ponha o termo positivo primeiro.",
+      "resposta": "Com y = −1: −1 = x²/16 − z²/8. Multiplicando por −1: 1 = z²/8 − x²/16. Hipérbole z²/8 − x²/16 = 1, no plano y = −1, com vértices em (0, −1, ±2√2).",
+      "jeitos": {
+        "visual": "O eixo da sela é o y, e y = −1 é uma altura constante. O corte horizontal de uma sela é sempre uma hipérbole. Em y = −1, os ramos abrem na direção de z, porque o z² ficou positivo. Em y = 1, os ramos abriam na direção de x. Em y = 0, as duas hipérboles se encontram e viram duas retas.",
+        "receita": [
+          "Substitua y = −1: −1 = x²/16 − z²/8.",
+          "Multiplique os dois lados por −1: 1 = −x²/16 + z²/8.",
+          "Reordene com o termo positivo primeiro: z²/8 − x²/16 = 1.",
+          "Um mais e um menos com = 1: hipérbole.",
+          "O eixo real é o da letra positiva: z."
+        ],
+        "cotidiano": "Cortar uma sela na horizontal mostra duas curvas abertas, como parênteses virados um para o outro. Numa altura positiva, os parênteses ficam de frente na direção de x. Numa altura negativa, ficam de frente na direção de z. É o jeito de saber em que altura você cortou.",
+        "trabalho": "Multiplicar por −1 é inverter o sinal de uma coluna inteira para pôr o valor positivo à esquerda. Aqui serve para o 1 ficar positivo, que é a forma padrão. Quem esquece escreve a hipérbole com os termos trocados, e a conta parece certa, mas a curva abre para o lado errado. Confira com um ponto: o vértice (0, −1, 2√2) tem de zerar a equação.",
+        "conversa": [
+          {"quem": "Você", "fala": "Fiz y = −1 e saiu −1 = x²/16 − z²/8. Já é a hipérbole?"},
+          {"quem": "Monitor", "fala": "Para a forma padrão, o lado direito tem de ser +1. O que você faz?"},
+          {"quem": "Você", "fala": "Multiplico por −1: 1 = −x²/16 + z²/8."},
+          {"quem": "Monitor", "fala": "Escreva com o termo positivo primeiro."},
+          {"quem": "Você", "fala": "z²/8 − x²/16 = 1."},
+          {"quem": "Monitor", "fala": "Hipérbole, com o eixo na direção de z."}
+        ],
+        "erro": "O erro clássico é deixar x²/16 − z²/8 = 1, que é o corte y = 1, com os ramos para o lado errado. Outros: dizer que não há interseção, o que é do elíptico; dizer elipse por ignorar o menos; ou dizer duas retas, que só acontecem em y = 0.",
+        "confira": "O vértice (0, −1, 2√2): z² = 8, e S dá 0 − 8/8 = −1, igual a y = −1. O ponto (4, −1, 4): 16/16 − 16/8 = 1 − 2 = −1, também está em S. Os dois pontos satisfazem z²/8 − x²/16 = 1: 8/8 − 0 = 1 e 16/8 − 16/16 = 1.",
+        "atalho": "Em y negativo, na sela y = x²/16 − z²/8, o termo positivo passa a ser o z². Basta virar o sinal da equação inteira. A com x² positivo e = 1 é a do plano y = 1. Descarte a elipse (sinais opostos), o vazio (do elíptico) e as duas retas (só em y = 0)."
+      }
+    }
+  ]
+}

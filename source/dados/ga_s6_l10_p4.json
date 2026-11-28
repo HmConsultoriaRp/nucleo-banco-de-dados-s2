@@ -1,0 +1,495 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l10q8",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 7,
+      "tema": "Lugar geométrico: distância ao eixo y igual ao dobro da distância ao foco",
+      "origem": "Lista 10 · Q8",
+      "enunciado": "Determine a equação e identifique a trajetória de um ponto que se move de modo que sua distância ao eixo y é sempre igual a duas vezes sua distância ao ponto F = (3, −4).",
+      "alternativas": [
+        {
+          "t": "(x − 4)²/4 + (y + 4)²/3 = 1, uma elipse",
+          "certa": true
+        },
+        {
+          "t": "(x − 4)²/4 − (y + 4)²/3 = 1, uma hipérbole",
+          "certa": false,
+          "erro": "Ao passar os termos fica 3(x − 4)² + 4(y + 4)² = 12, com os dois sinais iguais, sem menos. Além disso a distância ao foco é a metade da distância à reta (razão 1/2, menor que 1), e isso dá elipse."
+        },
+        {
+          "t": "(x + 4)²/4 + (y − 4)²/3 = 1, uma elipse",
+          "certa": false,
+          "erro": "A curva é elipse, mas o centro saiu com os sinais trocados. Com (x − 4) e (y + 4), o centro é (4, −4)."
+        },
+        {
+          "t": "(x − 4)²/3 + (y + 4)²/4 = 1, uma elipse",
+          "certa": false,
+          "erro": "Você trocou os denominadores. De 3(x − 4)² + 4(y + 4)² = 12, dividindo por 12, o x² fica com 12/3 = 4 e o y² com 12/4 = 3."
+        },
+        {
+          "t": "(x − 6)²/18 + (y + 4)²/9 = 1, uma elipse",
+          "certa": false,
+          "erro": "Você usou 2 no lugar de 4 ao elevar ao quadrado. De |x| = 2d vem x² = 4d², não 2d²."
+        }
+      ],
+      "dica": "Escreva |x| = 2 · distância a F, eleve os dois lados ao quadrado e complete os quadrados.",
+      "resposta": "x² = 4[(x − 3)² + (y + 4)²] leva a 3(x − 4)² + 4(y + 4)² = 12, ou (x − 4)²/4 + (y + 4)²/3 = 1.",
+      "jeitos": {
+        "visual": "O ponto P = (x, y) fica sempre mais perto do foco F = (3, −4) do que da reta x = 0: a distância ao foco é a metade. Essa razão de 1/2, menor que 1, dá uma elipse. O foco está dentro da oval, e o eixo y funciona como a reta guia (diretriz) do lado de fora. A oval é centrada em (4, −4) e é mais larga que alta.",
+        "receita": [
+          "Escreva as distâncias. Ao eixo y: |x|. Ao ponto F: √((x − 3)² + (y + 4)²).",
+          "A condição é |x| = 2√((x − 3)² + (y + 4)²). Eleve ao quadrado: x² = 4[(x − 3)² + (y + 4)²].",
+          "Expanda: x² = 4x² − 24x + 36 + 4(y + 4)². Passe tudo para um lado: 3x² − 24x + 36 + 4(y + 4)² = 0.",
+          "Complete: 3x² − 24x = 3(x − 4)² − 48. Fica 3(x − 4)² + 4(y + 4)² = 12.",
+          "Divida por 12: (x − 4)²/4 + (y + 4)²/3 = 1. Mesmo sinal nos dois termos: elipse, centro (4, −4)."
+        ],
+        "cotidiano": "Imagine um poste (o foco) e uma parede reta (o eixo y). Um cachorro anda de modo que, a cada passo, a distância à parede é o dobro da distância ao poste. Ele fica sempre mais perto do poste e desenha uma oval em volta dele. Por isso a razão 1/2 entre foco e reta faz uma elipse e não uma hipérbole.",
+        "trabalho": "A regra 'dobro da distância' é uma razão fixa, como um índice de cobertura entre dois controles. Quando a razão entre distância ao foco e à reta é menor que 1, a curva é elipse; igual a 1, parábola; maior que 1, hipérbole. É uma classificação por faixa: aqui 1/2 cai na faixa da elipse, e essa é uma checagem antes de qualquer conta.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Distância ao eixo y é x, certo? Então x = 2 vezes a distância ao ponto."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "É |x|, o valor absoluto. Eleve ao quadrado dos dois lados para sumir a raiz e o módulo."
+          },
+          {
+            "quem": "Você",
+            "fala": "x² = 4[(x − 3)² + (y + 4)²]. Expando e junto: 3x² − 24x + 36 + 4(y + 4)² = 0."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Complete o quadrado do x."
+          },
+          {
+            "quem": "Você",
+            "fala": "3(x − 4)² − 48 + 36 + 4(y + 4)² = 0, então 3(x − 4)² + 4(y + 4)² = 12."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Divida por 12 e classifique."
+          },
+          {
+            "quem": "Você",
+            "fala": "(x − 4)²/4 + (y + 4)²/3 = 1. Os sinais são iguais: é elipse."
+          }
+        ],
+        "erro": "O erro de álgebra mais comum é escrever x = 4[...] sem quadrar os dois lados: o 2 vira 4 só ao elevar ao quadrado. Outro é esquecer o −48 ao completar 3x² − 24x. E o terceiro é ler o centro com os sinais dos parênteses: (x − 4) e (y + 4) dão o centro (4, −4).",
+        "confira": "Teste o vértice (6, −4): distância ao eixo y é 6, distância a F é 3, e 6 = 2 · 3. Teste (2, −4): 2 e 1, 2 = 2 · 1. Teste (4, −4 + √3): distância ao eixo é 4, distância a F é √(1 + 3) = 2, e 4 = 2 · 2. Os três pontos estão na curva.",
+        "atalho": "Para saber o tipo sem a conta toda, olhe a razão: distância ao foco dividida pela distância à reta é 1/2, menor que 1, então elipse. Depois só confirme o sinal: depois de expandir, os coeficientes de x² e y² (3 e 4) têm o mesmo sinal."
+      }
+    },
+    {
+      "id": "ga-s6-l10q9",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 7,
+      "tema": "Lugar geométrico: distância ao foco igual ao dobro da distância à reta",
+      "origem": "Lista 10 · Q9",
+      "enunciado": "Determine a equação e identifique a trajetória de um ponto que se move de modo que sua distância ao ponto F = (5, 0) é sempre igual a duas vezes sua distância à reta x = 2.",
+      "alternativas": [
+        {
+          "t": "(x − 1)²/4 + y²/12 = 1, uma elipse",
+          "certa": false,
+          "erro": "Na expansão sobra 3x² − y², com sinais diferentes: 3(x − 1)² − y² = 12. O y² é negativo, e a distância ao foco ser o dobro (razão 2, maior que 1) dá hipérbole."
+        },
+        {
+          "t": "(x + 1)²/4 − y²/12 = 1, uma hipérbole",
+          "certa": false,
+          "erro": "O centro saiu com o sinal trocado. De 3(x − 1)² − y² = 12, o centro é (1, 0)."
+        },
+        {
+          "t": "(x − 1)²/12 − y²/4 = 1, uma hipérbole",
+          "certa": false,
+          "erro": "Você trocou os denominadores. Dividindo 3(x − 1)² − y² = 12 por 12, o x² fica com 12/3 = 4 e o y² com 12."
+        },
+        {
+          "t": "(x − 1)²/4 − y²/12 = 1, uma hipérbole",
+          "certa": true
+        },
+        {
+          "t": "(x + 1)²/18 − y²/18 = 1, uma hipérbole",
+          "certa": false,
+          "erro": "Você usou 2 no lugar de 4 ao elevar ao quadrado. De d(F) = 2 · d(reta) vem d(F)² = 4 · d(reta)², e não 2 · d(reta)²."
+        }
+      ],
+      "dica": "Eleve ao quadrado: (x − 5)² + y² = 4(x − 2)². Depois junte os termos e complete o quadrado do x.",
+      "resposta": "(x − 5)² + y² = 4(x − 2)² leva a 3(x − 1)² − y² = 12, ou (x − 1)²/4 − y²/12 = 1.",
+      "jeitos": {
+        "visual": "Aqui o ponto fica mais longe do foco (5, 0) do que da reta x = 2: a distância ao foco é o dobro. Razão 2, maior que 1, dá uma hipérbole. O ramo da direita passa pelo vértice (3, 0), com distâncias 2 e 1, e o da esquerda pelo vértice (−1, 0). O centro é (1, 0), e os ramos abrem para os lados.",
+        "receita": [
+          "Distância ao foco: √((x − 5)² + y²). Distância à reta x = 2: |x − 2|.",
+          "Condição: √((x − 5)² + y²) = 2|x − 2|. Eleve ao quadrado: (x − 5)² + y² = 4(x − 2)².",
+          "Expanda: x² − 10x + 25 + y² = 4x² − 16x + 16. Junte: 0 = 3x² − 6x − 9 − y².",
+          "Complete: 3x² − 6x = 3(x − 1)² − 3. Fica 3(x − 1)² − y² = 12.",
+          "Divida por 12: (x − 1)²/4 − y²/12 = 1. Sinais diferentes: hipérbole, centro (1, 0)."
+        ],
+        "cotidiano": "Pense numa cerca (a reta x = 2) e uma lanterna (o foco). Quando a lanterna está sempre mais longe do ponto que a cerca, o ponto vai se afastando dos dois lados e os ramos se abrem. O caminho desse ponto não fecha, ele se divide em dois ramos. A razão 2 manda: acima de 1, hipérbole.",
+        "trabalho": "O 2 é uma razão, e aqui ela fica acima de 1, a faixa da hipérbole. Em planilha, `=2` na célula da razão e `=SE(B1<1;\"elipse\";SE(B1=1;\"parábola\";\"hipérbole\"))` classifica na hora. Confira ainda o sinal depois de expandir, porque o 3x² e o −y² têm sinais diferentes, e isso fecha a classificação sem ambiguidade.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A distância ao foco é o dobro da distância à reta. Escrevo √((x − 5)² + y²) = 2(x − 2)?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Use o módulo, |x − 2|, e eleve ao quadrado dos dois lados. O 2 vira quanto?"
+          },
+          {
+            "quem": "Você",
+            "fala": "4. Fica (x − 5)² + y² = 4(x − 2)²."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Expanda e junte tudo do mesmo lado."
+          },
+          {
+            "quem": "Você",
+            "fala": "0 = 3x² − 6x − 9 − y². Completo: 3(x − 1)² − 3 − 9 − y² = 0, então 3(x − 1)² − y² = 12."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Divida por 12 e classifique."
+          },
+          {
+            "quem": "Você",
+            "fala": "(x − 1)²/4 − y²/12 = 1. Sinal de menos: hipérbole."
+          }
+        ],
+        "erro": "Aqui o erro típico é tratar o 2 como se ele não precisasse ser elevado ao quadrado, ficando 2(x − 2)² no lugar de 4(x − 2)². Isso leva a (x + 1)² − y² = 18 e a uma hipérbole errada. Outro erro é esquecer o sinal do y² depois de passar os termos: ele fica negativo.",
+        "confira": "Teste o vértice (3, 0): distância a F é 2, à reta x = 2 é 1, e 2 = 2 · 1. Teste o vértice (−1, 0): distância a F é 6, à reta é 3, e 6 = 2 · 3. Os dois vértices estão na curva e batem com o centro (1, 0) e a = 2.",
+        "atalho": "A razão fixa já diz o tipo: 2 é maior que 1, então hipérbole. Em seguida, o centro vem do coeficiente de x: −6/(2 · 3) = −1, então h = 1. O 3 e o −1 dos coeficientes de x² e y², com sinais opostos, confirmam hipérbole sem precisar de mais nada."
+      }
+    },
+    {
+      "id": "ga-s6-l10q10a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 2,
+      "tema": "Parábola com vértice na origem e foco dado",
+      "origem": "Lista 10 · Q10a",
+      "enunciado": "Escreva a equação reduzida da parábola com vértice na origem e foco (3, 0).",
+      "alternativas": [
+        {
+          "t": "y = x²/12",
+          "certa": false,
+          "erro": "Essa parábola abre para cima ou para baixo (foco no eixo y). Como o foco está no eixo x, ela abre para o lado e a equação é y² = 4px."
+        },
+        {
+          "t": "x = −y²/12",
+          "certa": false,
+          "erro": "O foco (3, 0) fica à direita da origem, então a parábola abre para a direita e p é positivo. O sinal de menos faria abrir para a esquerda."
+        },
+        {
+          "t": "x = y²/12",
+          "certa": true
+        },
+        {
+          "t": "x = y²/3",
+          "certa": false,
+          "erro": "Você tomou 4p = 3 no lugar de p = 3. A equação é y² = 4px = 12x, e x = y²/12."
+        },
+        {
+          "t": "x = y²/6",
+          "certa": false,
+          "erro": "Você usou 2p no lugar de 4p. A equação é y² = 4 · 3 · x = 12x."
+        }
+      ],
+      "dica": "O foco no eixo x manda a parábola abrir para o lado: y² = 4px, com p igual à distância do vértice ao foco.",
+      "resposta": "p = 3, y² = 4 · 3 · x = 12x, ou x = y²/12.",
+      "jeitos": {
+        "visual": "O vértice está na origem e o foco em (3, 0), à direita. Então a parábola é uma taça deitada, aberta para a direita, abraçando o foco. A diretriz é a reta x = −3, simétrica ao foco em relação ao vértice. Cada ponto da curva está à mesma distância do foco e da reta x = −3.",
+        "receita": [
+          "Foco em (3, 0), no eixo x: a parábola abre para o lado, y² = 4px.",
+          "A distância do vértice ao foco é p = 3.",
+          "Substitua: y² = 4 · 3 · x = 12x.",
+          "Isole o x: x = y²/12."
+        ],
+        "cotidiano": "Pense numa antena parabólica deitada: o receptor (o foco) está 3 unidades na frente do fundo (o vértice). O prato abre para a frente, na direção do foco. Um prato mais fundo tem foco mais perto do fundo, e um prato mais raso tem o foco mais longe. O número 12 mede a abertura da boca do prato.",
+        "trabalho": "Imagine duas linhas de uma tabela: vértice na origem, foco em x = 3. O parâmetro p é a diferença entre as duas linhas. Na planilha, `=4*3` dá 12, e a equação sai y² = 12x. Esse 4p é um fator de escala, e mudar o foco muda só esse número, sem alterar a forma.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O foco é (3, 0). Então p = 3?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. O foco está no eixo x. A parábola abre para cima ou para o lado?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Para o lado, e para a direita, porque 3 é positivo."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual é a forma da equação?"
+          },
+          {
+            "quem": "Você",
+            "fala": "y² = 4px = 12x."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isole o x se quiser a forma do gabarito."
+          },
+          {
+            "quem": "Você",
+            "fala": "x = y²/12."
+          }
+        ],
+        "erro": "O deslize mais comum é escrever y = x²/12, que é a mesma conta com os eixos trocados, por hábito da parábola em pé. Outro erro é tomar 4p = 3, esquecendo que o 3 é o p, e não 4p. E o terceiro é usar 2p em vez de 4p.",
+        "confira": "Teste o ponto (3, 6) em x = y²/12: 36/12 = 3, confere. Teste a definição: a distância de (3, 6) ao foco (3, 0) é 6, e à diretriz x = −3 é 3 + 3 = 6. Iguais. A curva passa pelo vértice (0, 0) também.",
+        "atalho": "Fórmula pronta: parábola com vértice na origem e foco (p, 0) é x = y²/(4p). Com p = 3: y²/12. Foco (0, p) daria y = x²/(4p). Escolha o eixo olhando em qual coordenada o foco é diferente de zero."
+      }
+    },
+    {
+      "id": "ga-s6-l10q10b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 2,
+      "tema": "Parábola com vértice na origem e diretriz dada",
+      "origem": "Lista 10 · Q10b",
+      "enunciado": "Escreva a equação reduzida da parábola com vértice na origem e diretriz y = 4.",
+      "alternativas": [
+        {
+          "t": "y = x²/16",
+          "certa": false,
+          "erro": "A diretriz y = 4 fica acima do vértice, então o foco está abaixo (0, −4) e a parábola abre para baixo. O sinal de y precisa ser negativo."
+        },
+        {
+          "t": "y = −x²/4",
+          "certa": false,
+          "erro": "Você tomou 4 como 4p. O 4 da diretriz é o p (em módulo), então 4p = 16 e a equação é y = −x²/16."
+        },
+        {
+          "t": "x = −y²/16",
+          "certa": false,
+          "erro": "Diretriz horizontal (y = 4) quer dizer eixo de simetria vertical, então a equação tem x² e não y²."
+        },
+        {
+          "t": "y = −x²/8",
+          "certa": false,
+          "erro": "Você usou 2p no lugar de 4p. A equação é x² = 4py = −16y."
+        },
+        {
+          "t": "y = −x²/16",
+          "certa": true
+        }
+      ],
+      "dica": "O vértice fica no meio entre o foco e a diretriz. Diretriz em y = 4 põe o foco em (0, −4).",
+      "resposta": "p = −4, x² = 4py = −16y, ou y = −x²/16.",
+      "jeitos": {
+        "visual": "A diretriz y = 4 é uma linha horizontal acima da origem. O vértice fica na origem, a 4 de distância da diretriz, e o foco fica a 4 do outro lado do vértice, em (0, −4). A parábola é uma taça de cabeça para baixo, aberta para baixo, abraçando o foco e se afastando da diretriz.",
+        "receita": [
+          "A diretriz é y = 4, uma reta horizontal, então o eixo de simetria é vertical: x² = 4py.",
+          "O vértice (0, 0) está a 4 da diretriz. O foco fica do outro lado: (0, −4), então p = −4.",
+          "Substitua: x² = 4 · (−4) · y = −16y.",
+          "Isole o y: y = −x²/16."
+        ],
+        "cotidiano": "Imagine uma parede horizontal em cima (a diretriz) e uma lâmpada embaixo (o foco), cada uma a 4 do ponto central. A curva é o conjunto dos pontos que ficam à mesma distância da lâmpada e da parede. Como a lâmpada está embaixo, a curva se enrola em volta dela, abrindo para baixo.",
+        "trabalho": "A diretriz em y = 4 e o foco em y = −4 são os dois 'saldos' de uma conta espelhada: o vértice é o ponto de equilíbrio, com +4 de um lado e −4 do outro. O parâmetro p guarda o sinal: p = −4. Ele entra na equação como 4p = −16. Se você perde o sinal, perde o sentido da abertura.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A diretriz é y = 4. Então p = 4?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O p mede a distância do vértice à diretriz, e o foco fica do outro lado dela. Onde está o foco?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Em (0, −4), abaixo do vértice. Então p = −4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual a forma da equação para eixo vertical?"
+          },
+          {
+            "quem": "Você",
+            "fala": "x² = 4py = 4 · (−4) · y = −16y."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E isolando o y?"
+          },
+          {
+            "quem": "Você",
+            "fala": "y = −x²/16."
+          }
+        ],
+        "erro": "O erro mais comum é esquecer o sinal: diretriz acima do vértice quer dizer parábola aberta para baixo. Outro é pegar 4 como 4p, e escrever y = −x²/4. E o terceiro é escolher o eixo errado: diretriz horizontal pede x² no lado esquerdo.",
+        "confira": "Teste o ponto (8, −4): em y = −x²/16, −64/16 = −4, confere. Teste a definição: a distância de (8, −4) ao foco (0, −4) é 8, e à diretriz y = 4 é 4 − (−4) = 8. Iguais.",
+        "atalho": "Fórmula: diretriz y = −p dá x² = 4py. Aqui y = 4 = −p, então p = −4. Depois 4p = −16. Basta lembrar que a diretriz e o foco têm sinais opostos em relação ao vértice na origem."
+      }
+    },
+    {
+      "id": "ga-s6-l10q10c",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 4,
+      "tema": "Parábola com vértice na origem e um ponto dado",
+      "origem": "Lista 10 · Q10c",
+      "enunciado": "Escreva a equação reduzida da parábola com vértice na origem, eixo de simetria x e que passa pelo ponto (−2, 4).",
+      "alternativas": [
+        {
+          "t": "x = y²/8",
+          "certa": false,
+          "erro": "O ponto (−2, 4) tem x negativo, então a parábola abre para a esquerda e o sinal precisa ser negativo. Com x = y²/8, o x nunca fica negativo."
+        },
+        {
+          "t": "x = −y²/8",
+          "certa": true
+        },
+        {
+          "t": "y = x²",
+          "certa": false,
+          "erro": "Essa é a parábola com eixo de simetria y. O enunciado pede o eixo x, em que a equação é x = ay²."
+        },
+        {
+          "t": "x = −y²/2",
+          "certa": false,
+          "erro": "Você usou y² = 4, ou seja, y = 2, no lugar do y = 4 do ponto. Com y = 4 e x = −2: a = −2/16 = −1/8."
+        },
+        {
+          "t": "x = −y²/32",
+          "certa": false,
+          "erro": "Você tomou 4p = −8 como p e escreveu y² = 4 · (−8) · x = −32x. O certo é y² = −8x, ou x = −y²/8."
+        }
+      ],
+      "dica": "Eixo de simetria x quer dizer x = a·y². Substitua o ponto (−2, 4) para achar o a.",
+      "resposta": "−2 = a · 16 dá a = −1/8. Então x = −y²/8 (ou y² = −8x).",
+      "jeitos": {
+        "visual": "O eixo x é o eixo de simetria, então a parábola é uma taça deitada, aberta para a esquerda ou para a direita. O ponto (−2, 4) está à esquerda da origem, e a parábola abre para a esquerda, passando por ele. O vértice na origem e o foco em (−2, 0), a 2 do vértice, dentro da taça.",
+        "receita": [
+          "Eixo de simetria x, vértice na origem: x = a·y², ou y² = 4px.",
+          "Substitua o ponto (−2, 4): 16 = 4p · (−2), então 4p = −8.",
+          "Equação: y² = −8x, ou x = −y²/8.",
+          "Confira o sentido: x negativo, abre para a esquerda; o foco é (p, 0) = (−2, 0)."
+        ],
+        "cotidiano": "O ponto é uma pista de GPS, e a regra da parábola é uma receita com um único ingrediente, o a. O ponto (−2, 4) diz quanto de x cabe para um y de 4: −2 com y² = 16 dá a = −2/16 = −1/8. Uma receita com um ingrediente só se descobre com um único dado, e é por isso que um ponto basta.",
+        "trabalho": "A conta é uma regra de três: se y² = 16 corresponde a x = −2, então y² = 1 corresponde a x = −2/16 = −1/8. Numa planilha, `=-2/16` dá −0,125. A equação sai x = −0,125y², que é o mesmo que −y²/8. Calibrar uma razão com um dado conhecido é rotina em análise de margens.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O eixo de simetria é o x. Então a equação é y = ax²?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Com o eixo de simetria x, a curva abre para o lado: x = ay². Escreva e substitua o ponto."
+          },
+          {
+            "quem": "Você",
+            "fala": "O y do ponto é 4, então −2 = a · 16."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Resolva."
+          },
+          {
+            "quem": "Você",
+            "fala": "a = −2/16 = −1/8. Então x = −y²/8."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O sinal faz sentido?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O ponto tem x negativo, então abre para a esquerda: a negativo."
+          }
+        ],
+        "erro": "Aqui há dois deslizes. O primeiro é trocar o eixo: escrever y = ax² e achar y = x², que também passa pelo ponto (−2, 4), mas tem eixo y. O segundo é errar o quadrado: usar y² = 4 em vez de 16. E o terceiro é confundir 4p com p.",
+        "confira": "Teste (−2, 4) em x = −y²/8: −16/8 = −2, confere. Teste o foco: com y² = −8x, 4p = −8, p = −2, foco (−2, 0). A distância de (−2, 4) ao foco é √(0 + 16) = 4, e à diretriz x = 2 é |−2 − 2| = 4. Iguais.",
+        "atalho": "Pelo sinal: o ponto tem x negativo, então o coeficiente é negativo. Pelo valor: a = x/y² = −2/16. Se o resultado dá −1/8, o gabarito x = −y²/8 aparece em uma linha. Se der 1/8, falta um sinal."
+      }
+    },
+    {
+      "id": "ga-s6-l10q11a",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Parábola: completar quadrados (abre para a esquerda)",
+      "origem": "Lista 10 · Q11a",
+      "enunciado": "Para a parábola y² + 12x − 4y − 8 = 0, determine a equação reduzida, o foco, a diretriz e o vértice. Qual conjunto está certo?",
+      "alternativas": [
+        {
+          "t": "(x − 1) = −(1/12)(y − 2)²; foco (4, 2); diretriz x = −2; vértice (1, 2)",
+          "certa": false,
+          "erro": "Foco e diretriz trocados. A parábola abre para a esquerda, e o foco fica do lado da abertura, em x = 1 − 3 = −2. A diretriz fica do lado oposto, em x = 4."
+        },
+        {
+          "t": "(x + 1) = −(1/12)(y + 2)²; foco (−4, −2); diretriz x = 2; vértice (−1, −2)",
+          "certa": false,
+          "erro": "Você leu o vértice com os sinais trocados. De (y − 2)² e (x − 1), o vértice é (1, 2)."
+        },
+        {
+          "t": "(x − 1) = −(1/24)(y − 2)²; foco (−5, 2); diretriz x = 7; vértice (1, 2)",
+          "certa": false,
+          "erro": "Você usou 2p no lugar de 4p: de (y − 2)² = −12(x − 1) vem 4p = −12, p = −3, e o 1/12 é 1/(4p)."
+        },
+        {
+          "t": "(x − 1) = −(1/12)(y − 2)²; foco (−2, 2); diretriz x = 4; vértice (1, 2)",
+          "certa": true
+        },
+        {
+          "t": "(y − 2) = −(1/12)(x − 1)²; foco (1, −1); diretriz y = 5; vértice (1, 2)",
+          "certa": false,
+          "erro": "Você trocou o eixo. O quadrado está no y, então a parábola abre para o lado, e o foco muda o x, não o y."
+        }
+      ],
+      "dica": "O quadrado está no y: complete o quadrado do y e deixe x em evidência no outro lado.",
+      "resposta": "(y − 2)² = −12(x − 1): vértice (1, 2), p = −3, foco (−2, 2), diretriz x = 4.",
+      "jeitos": {
+        "visual": "O quadrado está no y, então a parábola abre para o lado. O vértice é (1, 2). Ao isolar, sobra (y − 2)² = −12(x − 1): o sinal de menos faz a parábola abrir para a esquerda. O foco fica a 3 do vértice, em (−2, 2), e a diretriz é a reta vertical x = 4, a 3 do outro lado.",
+        "receita": [
+          "Isole os termos de y: y² − 4y = −12x + 8.",
+          "Complete o quadrado: y² − 4y + 4 = −12x + 12, ou (y − 2)² = −12(x − 1).",
+          "Compare com (y − k)² = 4p(x − h): vértice (1, 2) e 4p = −12, então p = −3.",
+          "Foco: (h + p, k) = (−2, 2). Diretriz: x = h − p = 4.",
+          "Isolando o x: (x − 1) = −(1/12)(y − 2)²."
+        ],
+        "cotidiano": "Pense numa taça deitada com o fundo no vértice (1, 2). O sinal de menos diz que ela abre para a esquerda, em direção a números menores de x. O foco está dentro da taça, no lado da abertura, e a diretriz é a parede de fora, do lado oposto. Cada ponto da curva está à mesma distância das duas.",
+        "trabalho": "Completar quadrado é um ajuste contábil: você soma o mesmo valor aos dois lados para a conta continuar fechando. Aqui, 4 de cada lado: y² − 4y + 4 = −12x + 8 + 4. Se você soma só de um lado, a conta fica desbalanceada e o vértice sai errado. O 12 no fim é o 8 + 4, fechado na conferência.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Tenho y² + 12x − 4y − 8 = 0. Isolo o y² primeiro?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Deixe os termos de y de um lado e o resto do outro: y² − 4y = −12x + 8."
+          },
+          {
+            "quem": "Você",
+            "fala": "Completo: y² − 4y + 4 = −12x + 12. Então (y − 2)² = −12(x − 1)."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual é o vértice e quanto vale o p?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Vértice (1, 2). 4p = −12, então p = −3."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Foco e diretriz?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Foco (1 − 3, 2) = (−2, 2). Diretriz x = 1 + 3 = 4."
+          }
+        ],
+        "erro": "O erro mais comum é trocar foco e diretriz: com p = −3 o foco vai para a esquerda do vértice e a diretriz para a direita. Outro é esquecer de somar 4 também do outro lado ao completar o quadrado. E um terceiro é ler o vértice com os sinais que aparecem nos parênteses.",
+        "confira": "Teste o vértice (1, 2) na equação original: 4 + 12 − 8 − 8 = 0, confere. Teste um ponto da curva, (−2, 8): (y − 2)² = 36 e −12(x − 1) = 36, bate. Teste a definição: distância a F (−2, 2) é 6, e à diretriz x = 4 é 6. Iguais.",
+        "atalho": "A conta direta: o termo de x tem coeficiente 12, então 4p = −12 e p = −3 (sinal oposto ao do 12x quando o quadrado está do outro lado). O vértice vem de completar só o y: −4/2 = −2, y = 2; depois x = 1 sai de zerar o lado direito, 12 − 12x = 0."
+      }
+    }
+  ]
+}

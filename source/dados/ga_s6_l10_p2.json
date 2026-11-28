@@ -1,0 +1,497 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l10q3b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Hipérbole na forma canônica: eixo real vertical",
+      "origem": "Lista 10 · Q3b",
+      "enunciado": "Para a hipérbole 9x² − 4y² + 36 = 0, encontre a equação canônica, o centro, os vértices (reais e imaginários), os focos e as assíntotas. Qual conjunto está certo?",
+      "alternativas": [
+        {
+          "t": "−x²/4 + y²/9 = 1; centro (0, 0); vértices reais (0, ±3); vértices imaginários (±2, 0); focos (±√13, 0); assíntotas y = ±(3/2)x",
+          "certa": false,
+          "erro": "Os focos ficam sobre o eixo real. O termo positivo é o y², então o eixo real é o y e os focos estão em (0, ±√13)."
+        },
+        {
+          "t": "−x²/4 + y²/9 = 1; centro (0, 0); vértices reais (0, ±3); vértices imaginários (±2, 0); focos (0, ±√13); assíntotas y = ±(2/3)x",
+          "certa": false,
+          "erro": "Com o eixo real vertical, a inclinação é a/b = 3/2. Inverter dá 2/3, que seria o caso do eixo horizontal."
+        },
+        {
+          "t": "−x²/4 + y²/9 = 1; centro (0, 0); vértices reais (0, ±3); vértices imaginários (±2, 0); focos (0, ±√13); assíntotas y = ±(3/2)x",
+          "certa": true
+        },
+        {
+          "t": "−x²/9 + y²/4 = 1; centro (0, 0); vértices reais (0, ±2); vértices imaginários (±3, 0); focos (0, ±√13); assíntotas y = ±(2/3)x",
+          "certa": false,
+          "erro": "Você pôs o 9 no x². De −9x² + 4y² = 36, dividindo por 36, o termo −9x²/36 vira −x²/4 e o 4y²/36 vira y²/9."
+        },
+        {
+          "t": "−x²/4 + y²/9 = 1; centro (0, 0); vértices reais (0, ±3); vértices imaginários (±2, 0); focos (0, ±√5); assíntotas y = ±(3/2)x",
+          "certa": false,
+          "erro": "Você fez c² = 9 − 4 = 5, conta de elipse. Na hipérbole c² = a² + b² = 9 + 4 = 13."
+        }
+      ],
+      "dica": "O 36 está do lado errado: passe para a direita (vira −36), troque os sinais e só então divida.",
+      "resposta": "−x²/4 + y²/9 = 1; centro (0, 0); reais (0, ±3); imaginários (±2, 0); focos (0, ±√13); assíntotas y = ±(3/2)x.",
+      "jeitos": {
+        "visual": "Com x² negativo e y² positivo, os ramos abrem para cima e para baixo, passando por (0, 3) e (0, −3). A caixa de apoio tem meia-largura 2 e meia-altura 3. As diagonais da caixa, de inclinação 3/2, são as assíntotas. Os focos ficam sobre o eixo y, em y = ±√13 ≈ ±3,61, logo acima dos vértices.",
+        "receita": [
+          "Passe o 36 para a direita: 9x² − 4y² = −36. Multiplique por −1: −9x² + 4y² = 36.",
+          "Divida por 36: −x²/4 + y²/9 = 1. O termo positivo é y²: eixo real vertical, centro (0, 0).",
+          "a² = 9 (a = 3) e b² = 4 (b = 2). Vértices reais (0, ±3) e imaginários (±2, 0).",
+          "Focos: c² = a² + b² = 13, então (0, ±√13).",
+          "Assíntotas: com o eixo real vertical, y = ±(a/b)x = ±(3/2)x."
+        ],
+        "cotidiano": "Pense num prédio visto de lado: o eixo real é a linha dos andares, e os ramos sobem e descem. A caixa de apoio é a planta do terreno, com 4 de largura e 6 de altura. Quanto mais alta a caixa em relação à largura, mais íngremes ficam as paredes das assíntotas: 3 de subida para cada 2 de lado.",
+        "trabalho": "O sinal de mais na constante, 9x² − 4y² + 36 = 0, engana como um lançamento com sinal trocado numa conciliação. Ao passar para o outro lado ele vira −36, e só depois dá para dividir. Numa planilha, `=9/36` dá 0,25, o 1/4 do x², e `=4/36` dá o 1/9 do y². Conferir o sinal antes é como conferir débito e crédito.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O 36 está positivo. Já divido por 36?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Antes passe o 36 para o outro lado. O que fica?"
+          },
+          {
+            "quem": "Você",
+            "fala": "9x² − 4y² = −36. Multiplico por −1: −9x² + 4y² = 36."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Agora divida por 36."
+          },
+          {
+            "quem": "Você",
+            "fala": "−x²/4 + y²/9 = 1. O y é positivo, então o eixo real é vertical."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E os focos?"
+          },
+          {
+            "quem": "Você",
+            "fala": "c² = 9 + 4 = 13, então (0, ±√13). A inclinação é a/b = 3/2."
+          }
+        ],
+        "erro": "O erro de maior risco é dividir por 36 sem passar o 36 para o outro lado: os sinais saem invertidos e a curva troca de eixo. Outro é pôr os focos no eixo x por hábito, quando o eixo real é o y. E a inclinação no eixo vertical é a sobre b, e não b sobre a.",
+        "confira": "Teste o vértice (0, 3): 9 · 0 − 4 · 9 + 36 = 0, confere. Teste um ponto da curva, (2, √18): 9 · 4 − 4 · 18 + 36 = 36 − 72 + 36 = 0, confere. Teste os focos: a² + b² = 9 + 4 = 13, e (√13)² = 13.",
+        "atalho": "O termo positivo diz o eixo. A equação normalizada traz 4 e 9, e os semieixos são as raízes, 2 e 3. Para o foco, some os dois: 4 + 9 = 13, sem tirar raiz até o fim. A inclinação do eixo vertical é maior que 1 quando a > b, e aqui 3/2 = 1,5 confirma."
+      }
+    },
+    {
+      "id": "ga-s6-l10q3c",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 8,
+      "tema": "Hipérbole na forma canônica: completar quadrados",
+      "origem": "Lista 10 · Q3c",
+      "enunciado": "Para a hipérbole 9x² − 4y² − 18x − 24y − 63 = 0, encontre a equação canônica, o centro, os vértices (reais e imaginários), os focos e as assíntotas. Qual conjunto está certo?",
+      "alternativas": [
+        {
+          "t": "(x − 1)²/4 − (y + 3)²/9 = 1; centro (−1, 3); vértices reais (1, 3) e (−3, 3); vértices imaginários (−1, 6) e (−1, 0); focos (−1 ± √13, 3); assíntotas y = 3 ± (3/2)(x + 1)",
+          "certa": false,
+          "erro": "Você leu o centro com os sinais que aparecem nos números. Com (x − 1) e (y + 3), o centro é h = 1 e k = −3."
+        },
+        {
+          "t": "(x − 1)²/4 − (y + 3)²/9 = 1; centro (1, −3); vértices reais (3, −3) e (−1, −3); vértices imaginários (1, 0) e (1, −6); focos (1 ± √13, −3); assíntotas y = −3 ± (3/2)(x − 1)",
+          "certa": true
+        },
+        {
+          "t": "(x − 1)²/4 − (y + 3)²/9 = 1; centro (1, −3); vértices reais (3, −3) e (−1, −3); vértices imaginários (1, 0) e (1, −6); focos (1 ± √5, −3); assíntotas y = −3 ± (3/2)(x − 1)",
+          "certa": false,
+          "erro": "Você fez c² = b² − a² = 9 − 4 = 5. Na hipérbole c² = a² + b² = 13."
+        },
+        {
+          "t": "(x − 1)²/4 − (y + 3)²/9 = 1; centro (1, −3); vértices reais (3, −3) e (−1, −3); vértices imaginários (1, 0) e (1, −6); focos (1 ± √13, −3); assíntotas y = −3 ± (2/3)(x − 1)",
+          "certa": false,
+          "erro": "A inclinação é b/a = 3/2 no eixo horizontal. Você usou a/b = 2/3."
+        },
+        {
+          "t": "(x − 1)²/4 − (y + 3)²/9 = 1; centro (1, −3); vértices reais (1, 0) e (1, −6); vértices imaginários (3, −3) e (−1, −3); focos (1 ± √13, −3); assíntotas y = −3 ± (3/2)(x − 1)",
+          "certa": false,
+          "erro": "Você trocou os vértices. O termo positivo é o (x − 1)², então o eixo real é horizontal e os reais são (1 ± 2, −3)."
+        }
+      ],
+      "dica": "Agrupe os x e os y, complete os quadrados nos dois e compense do lado direito. Depois divida para ter 1.",
+      "resposta": "(x − 1)²/4 − (y + 3)²/9 = 1; centro (1, −3); reais (3, −3) e (−1, −3); imaginários (1, 0) e (1, −6); focos (1 ± √13, −3); assíntotas y = −3 ± (3/2)(x − 1).",
+      "jeitos": {
+        "visual": "O centro (1, −3) ficou deslocado da origem. Os ramos abrem para a direita e para a esquerda, e passam pelos vértices (3, −3) e (−1, −3), a 2 do centro. A caixa tem meia-largura 2 e meia-altura 3, com cantos em (3, 0) e (−1, −6), e as diagonais são as assíntotas. Os focos, a √13 ≈ 3,61 do centro, ficam depois dos vértices.",
+        "receita": [
+          "Agrupe: 9(x² − 2x) − 4(y² + 6y) = 63. Fatorar o 9 e o 4 deixa x² e y² com coeficiente 1.",
+          "Complete: x² − 2x = (x − 1)² − 1 e y² + 6y = (y + 3)² − 9. Então 9(x − 1)² − 9 − 4(y + 3)² + 36 = 63.",
+          "Junte as constantes: 9(x − 1)² − 4(y + 3)² = 63 + 9 − 36 = 36.",
+          "Divida por 36: (x − 1)²/4 − (y + 3)²/9 = 1. Centro (1, −3), a = 2, b = 3.",
+          "Vértices reais (1 ± 2, −3), imaginários (1, −3 ± 3), c² = 13, focos (1 ± √13, −3), assíntotas y + 3 = ±(3/2)(x − 1)."
+        ],
+        "cotidiano": "Completar quadrados é arrumar uma gaveta bagunçada: os termos de x em uma pilha, os de y em outra, cada pilha vira um bloco único, (x − 1)² e (y + 3)². O que sobra, as constantes, vai para o outro lado. Depois que a gaveta está arrumada, o centro aparece de cara: é o que zera cada bloco, x = 1 e y = −3.",
+        "trabalho": "Para conferir a conta mais longa da prova, monte uma planilha de duas colunas: valor do termo antes e depois de completar o quadrado. Como numa conciliação, a soma tem de bater: o que você soma em um lado (−9 e +36) tem de aparecer do outro. O 63 vira 63 + 9 − 36 = 36, e o total fecha no divisor certo.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Tenho 9x² − 4y² − 18x − 24y = 63. Como começo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Agrupe x com x e y com y, e fatore 9 e −4 para sobrar x² e y² com coeficiente 1."
+          },
+          {
+            "quem": "Você",
+            "fala": "9(x² − 2x) − 4(y² + 6y) = 63. Completo: (x − 1)² − 1 e (y + 3)² − 9."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Ao abrir os parênteses, o −1 é multiplicado por 9 e o −9 por −4. O que isso soma ao lado direito?"
+          },
+          {
+            "quem": "Você",
+            "fala": "9(x − 1)² − 9 − 4(y + 3)² + 36 = 63. Passo as constantes: 63 + 9 − 36 = 36."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Divida por 36."
+          },
+          {
+            "quem": "Você",
+            "fala": "(x − 1)²/4 − (y + 3)²/9 = 1. Centro (1, −3)."
+          }
+        ],
+        "erro": "O erro mais caro é esquecer que o 9 e o −4 multiplicam as constantes que saem do quadrado: ao completar, o −1 vira −9, e o −9 vira +36. Outro erro é ler o centro com os sinais que estão nos parênteses, (−1, 3), em vez de os valores que zeram cada bloco, (1, −3).",
+        "confira": "Teste o vértice real (3, −3) na equação original: 9 · 9 − 4 · 9 − 18 · 3 − 24 · (−3) − 63 = 81 − 36 − 54 + 72 − 63 = 0, confere. Teste o imaginário (1, 0): 9 − 0 − 18 − 0 − 63 = −72, não é zero, como esperado: ele não pertence à curva. Teste c² = 4 + 9 = 13.",
+        "atalho": "Para o centro, sem completar quadrados: o coeficiente de x é −18, e −18/(2 · 9) = −1, então h = 1 com sinal trocado. Para y: −24/(2 · (−4)) = 3, então k = −3. Em seguida o lado direito vem de substituir o centro: 9 · 1 − 4 · 9 − 18 − 24 · (−3) − 63 = −36, e a equação fica 9(x − 1)² − 4(y + 3)² = 36."
+      }
+    },
+    {
+      "id": "ga-s6-l10q3d",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 8,
+      "tema": "Hipérbole na forma canônica: eixo vertical e centro deslocado",
+      "origem": "Lista 10 · Q3d",
+      "enunciado": "Para a hipérbole −x² + 4y² + 4x + 8y − 4 = 0, encontre a equação canônica, o centro, os vértices (reais e imaginários), os focos e as assíntotas. Qual conjunto está certo?",
+      "alternativas": [
+        {
+          "t": "−(x − 2)²/4 + (y + 1)²/1 = 1; centro (2, −1); vértices reais (2, 0) e (2, −2); vértices imaginários (0, −1) e (4, −1); focos (2, −1 ± √5); assíntotas y = −1 ± (1/2)(x − 2)",
+          "certa": true
+        },
+        {
+          "t": "−(x + 2)²/4 + (y − 1)²/1 = 1; centro (−2, 1); vértices reais (−2, 2) e (−2, 0); vértices imaginários (−4, 1) e (0, 1); focos (−2, 1 ± √5); assíntotas y = 1 ± (1/2)(x + 2)",
+          "certa": false,
+          "erro": "Você inverteu os sinais do centro. Com (x − 2) e (y + 1), h = 2 e k = −1, e o centro é (2, −1)."
+        },
+        {
+          "t": "−(x − 2)²/4 + (y + 1)²/1 = 1; centro (2, −1); vértices reais (2, 0) e (2, −2); vértices imaginários (0, −1) e (4, −1); focos (2 ± √5, −1); assíntotas y = −1 ± (1/2)(x − 2)",
+          "certa": false,
+          "erro": "Os focos ficam sobre o eixo real. O termo positivo é (y + 1)², então o eixo real é vertical e os focos são (2, −1 ± √5)."
+        },
+        {
+          "t": "−(x − 2)²/4 + (y + 1)²/1 = 1; centro (2, −1); vértices reais (2, 0) e (2, −2); vértices imaginários (0, −1) e (4, −1); focos (2, −1 ± √5); assíntotas y = −1 ± 2(x − 2)",
+          "certa": false,
+          "erro": "No eixo vertical a inclinação é a/b = 1/2. Você usou b/a = 2."
+        },
+        {
+          "t": "−(x − 2)²/8 + (y + 1)²/2 = 1; centro (2, −1); vértices reais (2, −1 ± √2); vértices imaginários (2 ± √8, −1); focos (2, −1 ± √10); assíntotas y = −1 ± (1/2)(x − 2)",
+          "certa": false,
+          "erro": "Você esqueceu o +4 que sai de −(x² − 4x) = −(x − 2)² + 4. Sem ele, o lado direito ficou 8 em vez de 4."
+        }
+      ],
+      "dica": "Comece pelo −x² + 4x: fatore o −1, complete o quadrado e lembre que o sinal de fora multiplica a constante.",
+      "resposta": "−(x − 2)²/4 + (y + 1)²/1 = 1; centro (2, −1); reais (2, 0) e (2, −2); imaginários (0, −1) e (4, −1); focos (2, −1 ± √5); assíntotas y = −1 ± (1/2)(x − 2).",
+      "jeitos": {
+        "visual": "O centro (2, −1) fica um pouco abaixo e à direita da origem. O termo positivo é o do y, então os ramos abrem para cima e para baixo, saindo dos vértices (2, 0) e (2, −2), a 1 do centro. A caixa tem meia-largura 2 e meia-altura 1, e as diagonais, de inclinação 1/2, são as assíntotas. Os focos ficam em (2, −1 ± 2,24).",
+        "receita": [
+          "Agrupe: −(x² − 4x) + 4(y² + 2y) = 4. O −1 e o 4 são os coeficientes de fora.",
+          "Complete: x² − 4x = (x − 2)² − 4 e y² + 2y = (y + 1)² − 1. Então −(x − 2)² + 4 + 4(y + 1)² − 4 = 4.",
+          "As constantes se cancelam: −(x − 2)² + 4(y + 1)² = 4.",
+          "Divida por 4: −(x − 2)²/4 + (y + 1)²/1 = 1. Centro (2, −1), a = 1 (eixo vertical), b = 2.",
+          "Vértices reais (2, −1 ± 1), imaginários (2 ± 2, −1), c² = 1 + 4 = 5, focos (2, −1 ± √5), assíntotas y + 1 = ±(1/2)(x − 2)."
+        ],
+        "cotidiano": "Imagine uma tela de projeção que desliza sobre um trilho: o centro (2, −1) é onde a tela está parada agora. Cada quadrado completo é um deslocamento. O sinal de menos na frente do x² vira a tela de cabeça para baixo, e é ele que decide qual termo é positivo e para onde os ramos abrem.",
+        "trabalho": "O sinal de menos na frente do x² funciona como um lançamento de estorno: ele muda tudo que está dentro do parêntese. Ao fatorar −(x² − 4x), o estorno multiplica a constante que sai, e o −4 vira +4. Numa conciliação, esquecer o estorno desequilibra a soma. Aqui, esquecê-lo leva a 8 em vez de 4.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Fatorei −(x² − 4x). Completo o quadrado: (x − 2)² − 4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o −1 de fora? Ele multiplica o −4."
+          },
+          {
+            "quem": "Você",
+            "fala": "Então −(x − 2)² + 4. Fica −(x − 2)² + 4 + 4(y + 1)² − 4 = 4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O que acontece com as constantes?"
+          },
+          {
+            "quem": "Você",
+            "fala": "+4 e −4 se cancelam. Fica −(x − 2)² + 4(y + 1)² = 4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Divida por 4 e leia a, b e o eixo."
+          },
+          {
+            "quem": "Você",
+            "fala": "−(x − 2)²/4 + (y + 1)²/1 = 1. Eixo vertical, a = 1, b = 2."
+          }
+        ],
+        "erro": "O tropeço está em −x² + 4x: muita gente fatora o −1 só para o x² e deixa o 4x sem alterar, e completa o quadrado com o sinal errado. O outro é esquecer que o −1 de fora multiplica a constante: é o que leva ao 8 no lado direito. Por fim, ler o centro com sinal trocado.",
+        "confira": "Teste o vértice real (2, 0) na equação original: −4 + 0 + 8 + 0 − 4 = 0, confere. Teste o vértice (2, −2): −4 + 16 + 8 − 16 − 4 = 0, confere. Teste o foco: c² = a² + b² = 1 + 4 = 5. O imaginário (0, −1): 0 + 4 + 0 − 8 − 4 = −8, fora da curva, como esperado.",
+        "atalho": "Atalho para o centro: h = −(coeficiente de x)/(2 · coeficiente de x²) = −4/(2 · (−1)) = 2 e k = −8/(2 · 4) = −1. Depois que o centro está certo, o lado direito sai por substituição. E assíntotas: troque o lado direito por 0, ou seja, (y + 1)² = (x − 2)²/4, e extraia a raiz."
+      }
+    },
+    {
+      "id": "ga-s6-l10q4",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Achar p e q passando por dois pontos",
+      "origem": "Lista 10 · Q4",
+      "enunciado": "A equação de uma hipérbole é −x²/p² + y²/q² = 1. Sabendo que ela passa pelos pontos (1, √45/2) e (1/2, √153/4), determine p e q.",
+      "alternativas": [
+        {
+          "t": "p = 3 e q = 2",
+          "certa": false,
+          "erro": "Você trocou os dois. Quando substitui o primeiro ponto, 1/p² = 1/4 e 1/q² = 1/9, então p = 2 e q = 3."
+        },
+        {
+          "t": "p = 4 e q = 9",
+          "certa": false,
+          "erro": "Você achou p² = 4 e q² = 9 e parou. A pergunta é p e q, e eles são as raízes: p = 2 e q = 3."
+        },
+        {
+          "t": "p = 2 e q = 9",
+          "certa": false,
+          "erro": "O p está certo, mas você parou no q² = 9 e esqueceu de tirar a raiz do q."
+        },
+        {
+          "t": "p = 2 e q = 3",
+          "certa": true
+        },
+        {
+          "t": "p = 4 e q = 3",
+          "certa": false,
+          "erro": "O q está certo, mas você parou no p² = 4 e esqueceu de tirar a raiz do p."
+        }
+      ],
+      "dica": "Troque 1/p² e 1/q² por duas letras novas, u e v, e vire um sistema 2 × 2 de primeiro grau.",
+      "resposta": "u = 1/p² = 1/4 e v = 1/q² = 1/9, então p = 2 e q = 3.",
+      "jeitos": {
+        "visual": "A curva abre para cima e para baixo, com dois ramos, e os dois pontos estão no ramo de cima, porque o y é positivo nos dois. O primeiro ponto está em x = 1 e o segundo, mais perto do eixo, em x = 1/2. Cada ponto dá uma equação, e duas equações bastam para achar os dois números desconhecidos.",
+        "receita": [
+          "Chame u = 1/p² e v = 1/q². A equação vira −u·x² + v·y² = 1, de primeiro grau em u e v.",
+          "Ponto (1, √45/2): x² = 1 e y² = 45/4. Então −u + (45/4)v = 1.",
+          "Ponto (1/2, √153/4): x² = 1/4 e y² = 153/16. Então −u/4 + (153/16)v = 1. Multiplique por 4: −u + (153/4)v = 4.",
+          "Subtraia as duas: (153/4 − 45/4)v = 4 − 1, ou 27v = 3, então v = 1/9. Daí u = (45/4)(1/9) − 1 = 1/4.",
+          "Então p² = 4 e q² = 9: p = 2 e q = 3, ambos positivos."
+        ],
+        "cotidiano": "Pense em duas pistas para achar um endereço: cada ponto dá uma pista, um número e uma rua, e só com as duas o endereço fica único. O 1/p² e o 1/q² são as duas incógnitas. Com uma pista só haveria muitas hipérboles passando pelo ponto, com as duas, exatamente uma.",
+        "trabalho": "É um sistema de duas equações e duas incógnitas, como achar preço e quantidade quando se tem dois lançamentos totais diferentes. Numa planilha, a solução é uma subtração: multiplique a segunda linha por 4, subtraia da primeira e a coluna de u desaparece. Sobra 27v = 3, e v = 1/9 sai de uma divisão.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Se substituo os pontos, fico com p² e q² nos denominadores. Como resolvo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Troque 1/p² por u e 1/q² por v. O sistema fica de primeiro grau."
+          },
+          {
+            "quem": "Você",
+            "fala": "Primeiro ponto: −u + (45/4)v = 1. Segundo: −u/4 + (153/16)v = 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Multiplique a segunda por 4 e subtraia da primeira. O u some."
+          },
+          {
+            "quem": "Você",
+            "fala": "Sobra 27v = 3, então v = 1/9, q² = 9. E u = 1/4, p² = 4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A pergunta pede p e q, não p² e q²."
+          },
+          {
+            "quem": "Você",
+            "fala": "p = 2 e q = 3."
+          }
+        ],
+        "erro": "O erro mais frequente é parar em p² = 4 e q² = 9. A equação trazia p² e q², e a pergunta pede p e q. Outro erro é trocar o papel: pôr o x² embaixo de q². E há quem erre a conta de (1/2)², que é 1/4, ou de (√45/2)², que é 45/4.",
+        "confira": "Substitua p = 2 e q = 3 nos dois pontos. Ponto 1: −1/4 + (45/4)/9 = −1/4 + 5/4 = 1, confere. Ponto 2: −(1/4)/4 + (153/16)/9 = −1/16 + 17/16 = 1, confere. Os dois pontos estão na curva.",
+        "atalho": "Dá para eliminar u sem frações: multiplique a primeira equação por 4 e a segunda por 16, e subtraia. Os números ficam inteiros. Também ajuda notar que 45/4 = 11,25 e 153/16 = 9,5625 são as ordens de grandeza de y²: a curva cruza o eixo y em y = ±q = ±3, então y² maior que 9 faz sentido."
+      }
+    },
+    {
+      "id": "ga-s6-l10q5",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Hipérbole com assíntotas e vértices",
+      "origem": "Lista 10 · Q5",
+      "enunciado": "Determine a equação reduzida da hipérbole com assíntotas 3y = ±2x e vértices (±9, 0).",
+      "alternativas": [
+        {
+          "t": "x²/81 − y²/182,25 = 1",
+          "certa": false,
+          "erro": "Você usou a inclinação ao contrário: b/a = 3/2 em vez de 2/3. Isolando, y = ±(2/3)x, então b/a = 2/3, e b = 6."
+        },
+        {
+          "t": "y²/81 − x²/36 = 1",
+          "certa": false,
+          "erro": "Os vértices (±9, 0) estão no eixo x. Aqui o eixo real ficou no y, e os vértices seriam (0, ±9)."
+        },
+        {
+          "t": "x²/81 − y²/36 = 1",
+          "certa": true
+        },
+        {
+          "t": "x²/81 − y²/4 = 1",
+          "certa": false,
+          "erro": "Você pegou o 2 de '2x' como b. A inclinação é 2/3 = b/a, e com a = 9 o b é 6, não 2."
+        },
+        {
+          "t": "x²/81 + y²/36 = 1",
+          "certa": false,
+          "erro": "Sinal de mais é elipse. A curva com assíntotas é a hipérbole, com um sinal de menos entre os termos."
+        }
+      ],
+      "dica": "Isole o y nas assíntotas: a inclinação é b/a, e o vértice dá o a.",
+      "resposta": "a = 9 e b/a = 2/3, então b = 6 e a equação é x²/81 − y²/36 = 1.",
+      "jeitos": {
+        "visual": "Os vértices (±9, 0) estão sobre o eixo x, então os ramos abrem para a direita e para a esquerda. As assíntotas passam pela origem com inclinação 2/3: andando 9 para o lado, sobe 6. A caixa de apoio tem meia-largura 9 e meia-altura 6, e as diagonais da caixa são as assíntotas. Os ramos partem de (±9, 0) e se aproximam delas.",
+        "receita": [
+          "Os vértices (±9, 0) dão a = 9, a² = 81, e mostram que o eixo real é o x: x²/a² − y²/b² = 1.",
+          "Isole o y nas assíntotas: 3y = ±2x vira y = ±(2/3)x.",
+          "No eixo horizontal, a inclinação das assíntotas é b/a, então b/9 = 2/3.",
+          "Resolva: b = 6 e b² = 36.",
+          "Escreva: x²/81 − y²/36 = 1."
+        ],
+        "cotidiano": "As assíntotas são as paredes de um funil invisível: a curva se aproxima delas, mas nunca as toca. A inclinação 2/3 é uma rampa: a cada 3 metros para o lado, sobe 2. Subindo 9 para o lado, a rampa chega a 6 de altura. Esse 6 é o b, e ele é o que a equação precisa do y².",
+        "trabalho": "A inclinação 2/3 é uma razão, como a margem ou a taxa de câmbio: pronta para ser multiplicada por qualquer base. Numa planilha, `=9*2/3` dá 6. Uma razão só vale se você souber qual é o numerador e qual é o denominador. Aqui b é o numerador e a é o denominador, e trocar isso dá 13,5.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "As assíntotas são 3y = ±2x. A inclinação é 2 ou 3?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isole o y primeiro. O que fica?"
+          },
+          {
+            "quem": "Você",
+            "fala": "y = ±(2/3)x. A inclinação é 2/3."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Para eixo real horizontal, essa inclinação é b/a. O que o vértice dá?"
+          },
+          {
+            "quem": "Você",
+            "fala": "a = 9. Então b = 9 · 2/3 = 6."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Agora a equação."
+          },
+          {
+            "quem": "Você",
+            "fala": "x²/81 − y²/36 = 1."
+          }
+        ],
+        "erro": "O erro clássico é usar 3 e 2 direto como a e b, ou como b/a ao contrário. Se a inclinação é 2/3 e você escreve b/a = 3/2, chega a b = 13,5 e b² = 182,25. Outro erro é esquecer que os vértices (±9, 0) já definem o eixo horizontal, e pôr o termo positivo no y.",
+        "confira": "Teste a assíntota com a equação: troque o 1 por 0, x²/81 − y²/36 = 0, e fatore: y = ±(6/9)x = ±(2/3)x, igual a 3y = ±2x. Teste o vértice (9, 0): 81/81 − 0 = 1, confere.",
+        "atalho": "A relação mais curta: b = a · inclinação = 9 · (2/3) = 6. Não precisa de c. O vértice já diz o a e a assíntota diz a razão. Se a conta do b passar de a, desconfie: com inclinação menor que 1, o b é menor que a, e aqui 6 < 9 confere."
+      }
+    },
+    {
+      "id": "ga-s6-l10q6a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Equação com parâmetro k: circunferência",
+      "origem": "Lista 10 · Q6a",
+      "enunciado": "A equação x²/(k − 3) + y²/(2k − 10) = 1 pode ser a de uma elipse, uma circunferência ou uma hipérbole no plano xy. Para que valor de k ela é uma circunferência?",
+      "alternativas": [
+        {
+          "t": "k = 13/3",
+          "certa": false,
+          "erro": "Você igualou k − 3 a −(2k − 10). Para ser circunferência os dois denominadores têm de ser iguais e positivos, sem sinal trocado: k − 3 = 2k − 10."
+        },
+        {
+          "t": "k = 5",
+          "certa": false,
+          "erro": "Com k = 5 o denominador 2k − 10 vira 0, e a equação nem existe."
+        },
+        {
+          "t": "k = 3",
+          "certa": false,
+          "erro": "Com k = 3 o denominador k − 3 vira 0, e a equação nem existe."
+        },
+        {
+          "t": "k = 13",
+          "certa": false,
+          "erro": "Você errou o sinal ao passar o 3: de k − 3 = 2k − 10 sai −k = −7, e k = 7. Fazer −10 − 3 leva a 13, que não iguala os denominadores (10 e 16)."
+        },
+        {
+          "t": "k = 7",
+          "certa": true
+        }
+      ],
+      "dica": "Circunferência é elipse com os dois semieixos iguais: os dois denominadores têm de ser iguais, e positivos.",
+      "resposta": "k − 3 = 2k − 10 dá k = 7, com os dois denominadores iguais a 4.",
+      "jeitos": {
+        "visual": "Pense na elipse como um círculo esticado. Ela tem dois denominadores, um para cada direção: se são diferentes, o círculo é esticado numa direção. Para voltar ao círculo, os dois denominadores têm de ser iguais. Com k = 7 sai x²/4 + y²/4 = 1, um círculo de raio 2 centrado na origem.",
+        "receita": [
+          "Circunferência: os dois denominadores são iguais, k − 3 = 2k − 10.",
+          "Passe os k para um lado e os números para o outro: −3 + 10 = 2k − k, então k = 7.",
+          "Confira o sinal: com k = 7, k − 3 = 4 e 2k − 10 = 4. Os dois são positivos.",
+          "Resultado: x²/4 + y²/4 = 1, uma circunferência de raio 2."
+        ],
+        "cotidiano": "Imagine um elástico em volta de duas travas. Se as travas ficam no mesmo ponto, o elástico forma um círculo. Se se afastam, vira uma elipse. Os denominadores fazem o papel da distância entre as travas: iguais, dão círculo. E precisam ser positivos, porque raio ao quadrado não pode ser negativo.",
+        "trabalho": "Igualar dois denominadores é uma conciliação de duas colunas: elas só 'batem' para um valor de k. Numa planilha, calcule `=k-3` e `=2*k-10` para k = 7 e confira que dão 4 e 4. A checagem do sinal é parte da conciliação: duas colunas iguais a −4 também bateriam, mas não seriam uma circunferência.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Para ser circunferência, basta que x² e y² tenham o mesmo coeficiente. Igualo k − 3 e 2k − 10?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Resolva."
+          },
+          {
+            "quem": "Você",
+            "fala": "k − 3 = 2k − 10, então 7 = k."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Falta conferir se os denominadores são positivos. Quanto valem com k = 7?"
+          },
+          {
+            "quem": "Você",
+            "fala": "k − 3 = 4 e 2k − 10 = 4. Os dois são 4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a equação final?"
+          },
+          {
+            "quem": "Você",
+            "fala": "x²/4 + y²/4 = 1, uma circunferência de raio 2."
+          }
+        ],
+        "erro": "A armadilha é resolver k − 3 = 2k − 10 e não conferir o sinal dos denominadores. Aqui o sinal está bem, mas em outras questões iguais um valor de k pode dar dois denominadores iguais e negativos, e aí a equação não tem pontos. Outro erro é erro de álgebra ao passar o −10, trocando o sinal.",
+        "confira": "Substitua k = 7: x²/(7 − 3) + y²/(14 − 10) = x²/4 + y²/4 = 1. Multiplique por 4: x² + y² = 4. É a circunferência de raio 2. Teste o ponto (2, 0): 4 = 4, e o ponto (0, 2) também.",
+        "atalho": "Atalho: iguale e resolva uma equação de primeiro grau, depois confira só o sinal de um dos denominadores. Os valores k = 3 e k = 5, que anulam os denominadores, nunca podem ser resposta de nenhum item desta questão."
+      }
+    }
+  ]
+}

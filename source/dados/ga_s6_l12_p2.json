@@ -1,0 +1,396 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l12q1g",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Hiperboloide de duas folhas",
+      "origem": "Lista 12 · Q1g",
+      "enunciado": "Identifique a superfície 4x² − y² + 2z² + 4 = 0 e escreva na forma reduzida.",
+      "alternativas": [
+        {
+          "t": "Hiperboloide de uma folha: x²/1 − y²/4 + z²/2 = 1",
+          "certa": false,
+          "erro": "Você passou o 4 para a direita sem trocar o sinal e ficou com +4 em vez de −4. Na equação, 4x² − y² + 2z² = −4, e o lado direito negativo obriga a multiplicar tudo por −1."
+        },
+        {
+          "t": "Hiperboloide de duas folhas: −x²/1 + y²/4 − z²/1 = 1",
+          "certa": false,
+          "erro": "O z² tem coeficiente 2, e o denominador vem de 4/2 = 2, não 1. Dividir por −4 dá −2z²/4 = −z²/2."
+        },
+        {
+          "t": "Elipsoide: x² + y²/4 + z²/2 = 1",
+          "certa": false,
+          "erro": "Os sinais de menos não podem ser ignorados. Com o lado direito negativo, a equação não tem nem solução como elipsoide."
+        },
+        {
+          "t": "Hiperboloide de duas folhas, eixo x: −x² + y²/4 − z²/2 = 1",
+          "certa": false,
+          "erro": "A forma está certa, mas o eixo não. O eixo é a letra de sinal diferente dos outros, aquela única com mais, y."
+        },
+        {
+          "t": "Hiperboloide de duas folhas: −x²/1 + y²/4 − z²/2 = 1, com eixo no eixo y",
+          "certa": true
+        }
+      ],
+      "dica": "Passe o +4 para a direita (vira −4) e divida por −4. Isso troca todos os sinais.",
+      "resposta": "Hiperboloide de duas folhas, eixo y, vértices (0, ±2, 0): −x² + y²/4 − z²/2 = 1.",
+      "jeitos": {
+        "visual": "Duas tigelas viradas uma para a outra ao longo do eixo y: uma começa em y = 2 e abre para a direita, a outra começa em y = −2 e abre para a esquerda. Entre y = −2 e y = 2 não há superfície. Os vértices são (0, 2, 0) e (0, −2, 0).",
+        "receita": [
+          "Passe o +4 para a direita: 4x² − y² + 2z² = −4.",
+          "O lado direito ficou negativo. Divida tudo por −4: −x² + y²/4 − z²/2 = 1.",
+          "Escreva os denominadores: −x²/1 + y²/4 − z²/2 = 1.",
+          "Conte os sinais de menos: dois (em x² e z²).",
+          "Dois menos com = 1: duas folhas. O eixo é a letra do mais, y, e os vértices vêm de y² = 4."
+        ],
+        "cotidiano": "Dois funis virados um para o outro, separados por um espaço de 4 unidades. Cada funil cobre só um lado do espaço. Quem está na região do meio não encosta em nenhuma superfície. Aqui os funis ficam ao longo do eixo y, e o aperto de cada um está em y = 2 e y = −2.",
+        "trabalho": "Dividir por um número negativo é como inverter o sinal de um saldo para ler tudo como entrada. A conta toda troca de lado: onde era mais vira menos, e o −4 vira +1. Cada sinal conta, como conferir débito e crédito de um lançamento antes de fechar o razão.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O lado direito deu −4. Posso dividir por 4?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Pode, mas ficaria −1 no lado direito. Divida por −4 para chegar a +1."
+          },
+          {
+            "quem": "Você",
+            "fala": "Então todos os sinais mudam?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Sim: 4x² vira −x², −y² vira +y²/4 e 2z² vira −z²/2."
+          },
+          {
+            "quem": "Você",
+            "fala": "Dois menos. E o eixo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A letra do mais, y. As folhas se abrem ao longo de y, com vértices em y = ±2."
+          }
+        ],
+        "erro": "Há dois deslizes. Um é esquecer de trocar o sinal ao passar o 4 e acabar em uma folha. O outro é dividir por 4 e deixar o lado direito em −1, que não é forma reduzida. A forma reduzida sempre pede = +1.",
+        "confira": "Teste o vértice (0, 2, 0): 4 · 0 − 4 + 0 + 4 = 0, ou seja, o ponto está na superfície. Teste (0, 0, 0): 0 − 0 + 0 + 4 = 4, diferente de 0, então a origem fica fora, no vazio entre as folhas.",
+        "atalho": "Regra: se o lado direito sai negativo, multiplique tudo por −1 (ou divida pelo número negativo). Aqui dá dois menos em x² e z², um mais em y². Com = 1, são duas folhas com eixo y. A origem fica fora da superfície."
+      }
+    },
+    {
+      "id": "ga-s6-l12q2a",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 3,
+      "tema": "Esboço do elipsoide",
+      "origem": "Lista 12 · Q2a",
+      "enunciado": "Esboce a superfície x²/9 + y²/4 + z² = 1. Qual descrição do esboço está correta?",
+      "alternativas": [
+        {
+          "t": "Elipsoide centrado na origem, que corta os eixos em (±3, 0, 0), (0, ±2, 0) e (0, 0, ±1); é mais comprido no eixo x e mais curto no eixo z",
+          "certa": true
+        },
+        {
+          "t": "Elipsoide com pontas em (±9, 0, 0), (0, ±4, 0) e (0, 0, ±1)",
+          "certa": false,
+          "erro": "Você usou os denominadores como se fossem os semieixos. Eles são os semieixos ao quadrado: as pontas ficam em ±3 e ±2."
+        },
+        {
+          "t": "Elipsoide com pontas em (±1, 0, 0), (0, ±2, 0) e (0, 0, ±3)",
+          "certa": false,
+          "erro": "Os eixos x e z estão trocados. O denominador 9 é o de x, então a ponta longa é (±3, 0, 0), e z² sem denominador tem ponta em ±1."
+        },
+        {
+          "t": "Cilindro elíptico ao longo do eixo z, porque z² não tem denominador",
+          "certa": false,
+          "erro": "z² sem denominador é z²/1. A equação tem as três letras, então a superfície é fechada; cilindro só aparece quando falta uma letra."
+        },
+        {
+          "t": "Hiperboloide de uma folha, com cintura elíptica em z = 0",
+          "certa": false,
+          "erro": "Não há sinal de menos na equação. Sem menos e com = 1, a superfície é um elipsoide fechado, sem tubo e sem folhas."
+        }
+      ],
+      "dica": "Ache os três semieixos tirando a raiz de cada denominador: 9, 4 e 1.",
+      "resposta": "Elipsoide com semieixos 3 (em x), 2 (em y) e 1 (em z). Cortes: em z = 0, elipse x²/9 + y²/4 = 1; em x = 0, elipse y²/4 + z² = 1; em y = 0, elipse x²/9 + z² = 1.",
+      "jeitos": {
+        "visual": "Uma bola de futebol americano achatada. Do centro até a ponta no eixo x são 3 unidades, no eixo y 2 e no eixo z 1. O desenho é uma casca fechada em volta da origem, sem buracos nem abas, e a ponta mais longa fica sobre o eixo x.",
+        "receita": [
+          "Confira os sinais: três mais e = 1. Elipsoide.",
+          "Escreva os denominadores: 9, 4 e 1 (z² é z²/1).",
+          "Tire a raiz: semieixos 3 em x, 2 em y e 1 em z.",
+          "Marque os 6 pontos nos eixos: (±3, 0, 0), (0, ±2, 0), (0, 0, ±1).",
+          "Ligue com elipses nos planos coordenados e feche a casca. Descreva: o eixo maior é o x."
+        ],
+        "cotidiano": "Pense numa laranja amassada: três medidas diferentes, largura, altura e profundidade. Você mede de ponta a ponta e divide por dois para ter cada semieixo. Aqui, as três medidas de ponta a ponta são 6, 4 e 2. O desenho é essa casca, com os seis pontos marcados nos eixos.",
+        "trabalho": "Esboçar é preencher uma ficha técnica: centro (0, 0, 0), semieixos 3, 2, 1, tipo elipsoide, eixo maior x. É o mesmo que conferir se uma planilha tem os campos obrigatórios antes de conferir os números. Uma descrição incompleta, sem centro ou sem eixo, vale pouco.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Como desenho uma superfície em 3D no papel?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Marque os pontos onde ela corta os eixos. Quais são os denominadores?"
+          },
+          {
+            "quem": "Você",
+            "fala": "9, 4 e 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Tire a raiz de cada um. Quanto dá?"
+          },
+          {
+            "quem": "Você",
+            "fala": "3, 2 e 1. Então corta x em ±3, y em ±2 e z em ±1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Ligue com elipses e diga qual é o eixo maior: o x."
+          }
+        ],
+        "erro": "O deslize clássico é marcar os denominadores como pontas, pondo (±9, 0, 0). Outro é achar que z² sem denominador some, virando cilindro. Sempre que as três letras aparecem com mais e = 1, o resultado é uma casca fechada.",
+        "confira": "Substitua as pontas. (3, 0, 0): 9/9 = 1. (0, 2, 0): 4/4 = 1. (0, 0, 1): 1. Os três pontos satisfazem a equação. Substitua também (9, 0, 0): 81/9 = 9, diferente de 1, então o ponto não está na superfície.",
+        "atalho": "Esboço de elipsoide é uma lista de 6 pontos: ±a, ±b e ±c, em que cada um é a raiz do denominador da letra. Se a opção traz ±9 ou ±4, está usando o denominador cru. Se traz tubo ou folhas, não há menos na equação."
+      }
+    },
+    {
+      "id": "ga-s6-l12q2b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Esboço do hiperboloide de uma folha",
+      "origem": "Lista 12 · Q2b",
+      "enunciado": "Esboce a superfície x²/4 − y²/9 + z² = 1. Qual descrição do esboço está correta?",
+      "alternativas": [
+        {
+          "t": "Hiperboloide de uma folha com eixo no eixo x; a cintura em x = 0 é a elipse −y²/9 + z² = 1",
+          "certa": false,
+          "erro": "O eixo é a letra do sinal de menos, y, e não o x. Em x = 0 sai uma hipérbole, não uma cintura."
+        },
+        {
+          "t": "Hiperboloide de duas folhas com vértices (0, ±3, 0)",
+          "certa": false,
+          "erro": "Duas folhas pedem dois sinais de menos. Aqui há um só, e em y = 0 existe a elipse x²/4 + z² = 1: a superfície passa pela origem do corte, sem vazio."
+        },
+        {
+          "t": "Hiperboloide de uma folha com eixo y e cintura circular de raio 2",
+          "certa": false,
+          "erro": "A cintura x²/4 + z² = 1 tem denominadores 4 e 1, que são diferentes: é elipse, com semieixos 2 e 1, e não circunferência."
+        },
+        {
+          "t": "Hiperboloide de uma folha com eixo no eixo y; a cintura em y = 0 é a elipse x²/4 + z² = 1 (pontas em x = ±2 e z = ±1), e o tubo se abre para y positivo e negativo",
+          "certa": true
+        },
+        {
+          "t": "Elipsoide com pontas em (±2, 0, 0), (0, ±3, 0) e (0, 0, ±1)",
+          "certa": false,
+          "erro": "Você ignorou o sinal de menos de y². Com ele, a superfície não fecha: o tubo cresce sem limite em y."
+        }
+      ],
+      "dica": "Ache a letra com sinal diferente: ela é o eixo. A cintura aparece zerando essa letra.",
+      "resposta": "Hiperboloide de uma folha, eixo y. Cintura em y = 0: elipse x²/4 + z² = 1. Para y = ±3, o corte é x²/4 + z² = 2, uma elipse maior.",
+      "jeitos": {
+        "visual": "Um copo de vidro com a cintura apertada, deitado de lado e apontando ao longo do eixo y. Na cintura (y = 0), a seção é uma elipse com semieixos 2 em x e 1 em z. Afastando-se da cintura, em y positivo ou negativo, a elipse aumenta, formando as duas bocas do tubo.",
+        "receita": [
+          "Conte os sinais de menos: um só (em y²).",
+          "Com = 1, um menos significa hiperboloide de uma folha.",
+          "O eixo é a letra do menos: y.",
+          "Zere y para achar a cintura: x²/4 + z² = 1, elipse com semieixos 2 e 1.",
+          "Descreva: tubo com eixo y, cintura elíptica em y = 0, que se alarga em y positivo e negativo."
+        ],
+        "cotidiano": "Uma ampulheta fica fina no meio e larga nas pontas, mas aqui o tubo é contínuo e vazado. O mais parecido é um pilar de ponte com cintura. O tubo deste esboço corre ao longo do eixo y e a seção em cada altura é uma elipse mais comprida em x.",
+        "trabalho": "Descrever um esboço é preencher uma matriz de campos: tipo, eixo, seção na cintura e vértices ou pontas. Conferir se os campos estão consistentes entre si é rotina de auditoria. Se o tipo diz uma folha e o eixo diz x, a ficha não fecha com a equação.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Qual é o eixo, se há mais e menos juntos?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O eixo é a letra do sinal diferente. Qual letra tem menos aqui?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O y."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Ótimo. E a cintura aparece onde?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Em y = 0, onde x²/4 + z² = 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Elipse com semieixos 2 e 1. O tubo cresce para os dois lados de y."
+          }
+        ],
+        "erro": "É comum chamar de duas folhas por haver um menos, ou de elipsoide por esquecer o menos. Outro tropeço é achar que a cintura é circular: os denominadores 4 e 1 são diferentes, então é elipse. Confira sempre pelo número de menos.",
+        "confira": "Corte em y = 0: x²/4 + z² = 1, elipse real. Corte em y = 3: x²/4 + z² = 1 + 1 = 2, uma elipse maior. Corte em x = 0: −y²/9 + z² = 1, uma hipérbole. Cintura real e hipérboles nos outros cortes confirmam uma folha.",
+        "atalho": "Um menos e = 1: tubo. O menos está em y, então o eixo é y. A cintura é a seção com y = 0: x²/4 + z² = 1. Se a opção diz eixo x, elipsoide ou duas folhas, ela contradiz a conta dos sinais."
+      }
+    },
+    {
+      "id": "ga-s6-l12q2c",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Esboço do hiperboloide de duas folhas",
+      "origem": "Lista 12 · Q2c",
+      "enunciado": "Esboce a superfície x²/16 − y²/9 − z²/4 = 1. Qual descrição do esboço está correta?",
+      "alternativas": [
+        {
+          "t": "Hiperboloide de uma folha com eixo no eixo x, em forma de tubo",
+          "certa": false,
+          "erro": "Há dois sinais de menos (y² e z²). Um tubo contínuo exigiria um só. Dois menos com = 1 dão duas folhas."
+        },
+        {
+          "t": "Hiperboloide de duas folhas com eixo no eixo x e vértices (±4, 0, 0): duas tigelas separadas, uma para x ≥ 4 e outra para x ≤ −4, sem superfície entre elas",
+          "certa": true
+        },
+        {
+          "t": "Hiperboloide de duas folhas com eixo no eixo y e vértices (0, ±3, 0)",
+          "certa": false,
+          "erro": "O eixo é a letra de sinal diferente, aquela única com mais: x. Em y = 0 a equação x²/16 − z²/4 = 1 tem solução, mas em x = 0 não sobra nada."
+        },
+        {
+          "t": "Hiperboloide de duas folhas com vértices (±16, 0, 0)",
+          "certa": false,
+          "erro": "Você usou o denominador 16 como se fosse o vértice. O vértice é a raiz: x² = 16 dá x = ±4."
+        },
+        {
+          "t": "Duas folhas que se encontram na origem, como um cone duplo",
+          "certa": false,
+          "erro": "As folhas começam em x = ±4, com um vazio de 8 unidades entre elas. Folhas que se encontram na origem descrevem um cone, que exigiria = 0."
+        }
+      ],
+      "dica": "Veja quantos menos existem. Dois menos com = 1 é duas folhas. O vértice vem do termo positivo.",
+      "resposta": "Hiperboloide de duas folhas, eixo x, vértices (±4, 0, 0). Cortes x = k só existem para |k| ≥ 4, e são elipses y²/9 + z²/4 = k²/16 − 1.",
+      "jeitos": {
+        "visual": "Duas tigelas de metal viradas de costas uma para a outra e abrindo para fora, ao longo do eixo x. A da direita parte do ponto (4, 0, 0) e se alarga para a direita. A da esquerda parte de (−4, 0, 0) e se alarga para a esquerda. Entre as duas, de x = −4 a x = 4, não há nada.",
+        "receita": [
+          "Conte os sinais de menos: dois (y² e z²).",
+          "Com = 1, dois menos significam duas folhas.",
+          "O eixo é a letra de sinal diferente (mais): x.",
+          "Ache os vértices zerando as outras letras: x²/16 = 1, então x = ±4.",
+          "Descreva: duas tigelas separadas, uma em x ≥ 4 e outra em x ≤ −4, abrindo para fora."
+        ],
+        "cotidiano": "Pense em duas barracas de lona montadas de costas, uma em cada lado do pátio. Cada uma começa num poste (os vértices) e se abre para longe do centro. No pátio entre as duas não há lona. O eixo que liga os postes é o x, e a distância entre eles é 8.",
+        "trabalho": "Duas folhas lembram duas faixas de saldo separadas por um vão sem registro. Na planilha, para |x| < 4 nenhuma linha existe; só aparecem linhas para |x| ≥ 4. Quando você fatia a superfície em cortes x = k, os cortes com |k| < 4 voltam vazios, e isso entrega o tipo da superfície.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Por que não é um tubo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Conte os menos. Quantos há?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Dois: y² e z²."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Dois menos e = 1 significa duas folhas. E onde ficam os vértices?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Zerando y e z: x²/16 = 1, então x = ±4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Certo. Cada folha começa em um vértice e abre para fora, ao longo do eixo x."
+          }
+        ],
+        "erro": "O erro comum é tirar o 16 como vértice, em vez de √16 = 4. Outro é achar que o eixo é y por causa do 9. O eixo é a letra do mais. E ainda há quem desenhe o cone duplo, que só aparece com = 0.",
+        "confira": "Em x = 0: −y²/9 − z²/4 = 1, que não tem solução. Em x = 4: y²/9 + z²/4 = 0, só o vértice. Em x = 8: y²/9 + z²/4 = 3, uma elipse. Existem pontos só para |x| ≥ 4. Isso é duas folhas, com vazio no meio.",
+        "atalho": "Dois menos e = 1: duas folhas. O vértice é a raiz do denominador do termo positivo, 4, e o eixo é essa letra, x. Opção com eixo y, cone ou vértice 16 conflita com um dos três fatos."
+      }
+    },
+    {
+      "id": "ga-s6-l12q3",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Elipsoide a partir de um corte e um ponto",
+      "origem": "Lista 12 · Q3",
+      "enunciado": "A interseção de um elipsoide com o plano z = 0 é a elipse x² + y²/4 = 1. Sabendo que o elipsoide contém o ponto (0, 1, √6), dê a sua equação reduzida.",
+      "alternativas": [
+        {
+          "t": "x² + y²/4 + z²/6 = 1",
+          "certa": false,
+          "erro": "Você usou só z² = 6 e esqueceu o termo y²/4 do ponto. Com (0, 1, √6), 1/4 + 6/c² = 1 e c² = 8, não 6."
+        },
+        {
+          "t": "x² + y²/4 + z²/√6 = 1",
+          "certa": false,
+          "erro": "O ponto traz z = √6, mas o denominador é c², não z. O c² sai de 1/4 + 6/c² = 1."
+        },
+        {
+          "t": "x² + y²/4 + z²/8 = 1",
+          "certa": true
+        },
+        {
+          "t": "x² + y²/4 + z²/(9/2) = 1",
+          "certa": false,
+          "erro": "Você multiplicou 6 por 3/4 em vez de dividir. De 6/c² = 3/4 sai c² = 6 ÷ 3/4 = 8."
+        },
+        {
+          "t": "x² + y²/4 + z²/64 = 1",
+          "certa": false,
+          "erro": "O denominador é c², que já vale 8. O 8 não é o semieixo, é o quadrado dele, então não deve ser elevado ao quadrado outra vez."
+        }
+      ],
+      "dica": "O corte z = 0 dá os denominadores de x e y. Para o denominador de z, substitua o ponto na equação.",
+      "resposta": "x² + y²/4 + z²/c² = 1. Em (0, 1, √6): 1/4 + 6/c² = 1, então 6/c² = 3/4 e c² = 8. Equação: x² + y²/4 + z²/8 = 1.",
+      "jeitos": {
+        "visual": "O corte z = 0 é a elipse do equador, que fixa a largura em x (semieixo 1) e em y (semieixo 2). Falta só descobrir a altura. O ponto (0, 1, √6) está acima do equador, sobre a casca: ele diz até onde o elipsoide sobe, com semieixo z de √8 ≈ 2,83.",
+        "receita": [
+          "Escreva a forma geral: x²/a² + y²/b² + z²/c² = 1.",
+          "O corte z = 0 dá x² + y²/4 = 1. Então a² = 1 e b² = 4.",
+          "Substitua o ponto (0, 1, √6): 0 + 1/4 + 6/c² = 1.",
+          "Isole: 6/c² = 3/4, então c² = 6 ÷ 3/4 = 8.",
+          "Equação reduzida: x² + y²/4 + z²/8 = 1."
+        ],
+        "cotidiano": "Imagine que você conhece o contorno da base de uma tenda, a elipse x² + y²/4 = 1. Para saber a altura, mede a que distância do chão está um ponto da lona. Sabendo esse ponto, a conta diz quanto a tenda sobe no centro. O ponto é o dado que faltava para fechar a altura.",
+        "trabalho": "É um problema de preencher a coluna que falta. As duas primeiras colunas vêm do relatório base, z = 0. A terceira vem de um lançamento de teste, o ponto. Substituir o ponto na equação é a conferência: o valor tem de bater 1. Se não bater, o parâmetro foi calculado errado.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Como acho o denominador de z?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O corte z = 0 não ajuda para isso. Use o ponto: substitua em x²/1 + y²/4 + z²/c² = 1."
+          },
+          {
+            "quem": "Você",
+            "fala": "Dá 0 + 1/4 + 6/c² = 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então 6/c² = 3/4. O que isso dá para c²?"
+          },
+          {
+            "quem": "Você",
+            "fala": "c² = 6 · 4/3 = 8."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Equação x² + y²/4 + z²/8 = 1. Teste: 1/4 + 6/8 = 1."
+          }
+        ],
+        "erro": "Alguns esquecem o termo y²/4 do ponto e fazem 6/c² = 1, caindo em 6. Outros multiplicam 6 por 3/4. A regra é isolar 6/c² = 3/4 e depois inverter com cuidado. Teste sempre o ponto na equação final.",
+        "confira": "Substitua o ponto (0, 1, √6) na resposta: 0 + 1/4 + 6/8 = 1/4 + 3/4 = 1. Substitua o corte z = 0: x² + y²/4 = 1, igual ao dado. As duas informações do enunciado batem com x² + y²/4 + z²/8 = 1.",
+        "atalho": "Teste rápido em cada opção: ponha o ponto. Com c² = 8, 6/8 = 3/4, e somando 1/4 dá 1. Com c² = 6 daria 1 + 1/4 = 5/4, passando de 1. Só a opção com z²/8 passa."
+      }
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l14q1a",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Identificar a superfície: x² + y² = 25",
+      "origem": "Lista 14 · Q1a",
+      "enunciado": "Identifique a superfície x² + y² − 25 = 0 e escreva-a na forma reduzida.",
+      "alternativas": [
+        {"t": "Esfera: x² + y² + z² = 25", "certa": false, "erro": "Você inventou um z² que não está na equação. Sem a letra z, a equação não limita a altura: o resultado é um tubo infinito, não uma bola."},
+        {"t": "Circunferência de raio 5, no plano xy", "certa": false, "erro": "A circunferência é a curva plana. Como o enunciado pede a superfície em três eixos e a letra z não aparece, z corre livre e a curva vira um tubo."},
+        {"t": "Cilindro elíptico: x² + y² = 25", "certa": true},
+        {"t": "Cilindro hiperbólico: x² − y² = 25", "certa": false, "erro": "O sinal entre x² e y² é de soma, não de subtração. Dois quadrados somados dão elipse (aqui, circunferência), nunca hipérbole."},
+        {"t": "Paraboloide elíptico: z = x² + y² − 25", "certa": false, "erro": "Você criou um z no lado direito. Na equação original, z não existe: não há tigela, só um tubo."}
+      ],
+      "dica": "Falta uma letra na equação. A curva que aparece corre ao longo dessa letra e forma um cilindro.",
+      "resposta": "Cilindro elíptico (caso circular), de eixo z: x² + y² = 25, com raio 5.",
+      "jeitos": {
+        "visual": "Imagine uma lata de tinta sem fundo nem tampa e muito comprida. O chão é a circunferência x² + y² = 25, de raio 5. Como z não aparece, a mesma circunferência se repete em toda altura, para cima e para baixo. A superfície é esse tubo. Para o professor, a circunferência é um caso particular de elipse, por isso o nome é cilindro elíptico.",
+        "receita": [
+          "Veja quais letras aparecem: só x e y. A letra que falta é z.",
+          "Leve o 25 para o outro lado: x² + y² = 25. Já está na forma reduzida.",
+          "Duas letras ao quadrado, com sinal de soma, formam uma elipse. Aqui os dois lados valem o mesmo, e a elipse vira circunferência de raio 5.",
+          "Como z não aparece, a curva corre ao longo de z.",
+          "Nomeie: cilindro elíptico, de eixo z."
+        ],
+        "cotidiano": "Pense num cano de PVC de raio 5 cm, em pé, com altura que você escolhe. Cortar o cano com uma serra na horizontal sempre mostra o mesmo círculo, não importa a altura do corte. A equação descreve o cano inteiro porque ela não faz nenhuma exigência sobre a altura z.",
+        "trabalho": "Pense numa tabela com colunas x, y e z, onde só x e y entram na regra de validação. A coluna z aceita qualquer valor, e por isso as linhas válidas se repetem para todo z. É o que acontece aqui: a regra x² + y² = 25 filtra os pares (x, y) e deixa o z solto.",
+        "conversa": [
+          {"quem": "Você", "fala": "Tem x² + y² = 25. Isso é uma circunferência, certo?"},
+          {"quem": "Monitor", "fala": "No plano, sim. A pergunta pede a superfície em três eixos. Que letra não aparece?"},
+          {"quem": "Você", "fala": "A letra z."},
+          {"quem": "Monitor", "fala": "Então z é livre. A circunferência se repete em todas as alturas. O que você tem?"},
+          {"quem": "Você", "fala": "Um tubo. Cilindro elíptico, que no caso é circular."}
+        ],
+        "erro": "O erro mais comum é responder circunferência. Ela é a curva do plano z = 0, mas a pergunta é sobre a superfície. Outro tropeço é acrescentar um z² e falar em esfera. Se o enunciado não traz a letra, não invente: letra ausente quer dizer cilindro.",
+        "confira": "Teste dois pontos. O ponto (5, 0, 0) dá 25 + 0 = 25, serve. O ponto (5, 0, 100) também dá 25, serve. Se mudar o z não muda o resultado, a superfície é um cilindro paralelo ao eixo z. Bateu.",
+        "atalho": "Regra de bolso: conte as letras. Duas letras ao quadrado somadas e um número positivo do outro lado dão cilindro elíptico, e o eixo é a terceira letra. Só um sinal de menos entre os quadrados mudaria a resposta para hiperbólico."
+      }
+    },
+    {
+      "id": "ga-s6-l14q1b",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Identificar a superfície: y² − 4x = 0",
+      "origem": "Lista 14 · Q1b",
+      "enunciado": "Identifique a superfície y² − 4x = 0 e escreva-a na forma reduzida.",
+      "alternativas": [
+        {"t": "Cilindro parabólico: x = y²/4", "certa": true},
+        {"t": "Cilindro parabólico: y = x²/4", "certa": false, "erro": "Você trocou as letras. O quadrado está em y, então é y que entra elevado e x que sai como resultado: x = y²/4."},
+        {"t": "Paraboloide elíptico: x = y²/4 + z²", "certa": false, "erro": "Você colocou um z² que não existe na equação. Sem z, não há tigela: a parábola só corre ao longo de z."},
+        {"t": "Parábola no plano xy: x = y²/4", "certa": false, "erro": "A parábola é a curva do plano z = 0. A pergunta é sobre a superfície, e como z não aparece, ela se estende ao longo do eixo z."},
+        {"t": "Cilindro parabólico: x = 4y²", "certa": false, "erro": "Ao isolar x, você multiplicou por 4 em vez de dividir. De y² = 4x sai x = y²/4."}
+      ],
+      "dica": "Isole x passando o 4x para o outro lado e dividindo por 4. Veja qual letra não aparece.",
+      "resposta": "Cilindro parabólico, de eixo z: x = y²/4.",
+      "jeitos": {
+        "visual": "Desenhe no papel a parábola x = y²/4: ela abre para o lado positivo de x, como uma concha deitada. Agora imagine essa concha esticada para cima e para baixo, ao longo de z, como uma calha longa e curva. Essa calha é a superfície. A letra z, que não aparece, é a direção em que a curva corre.",
+        "receita": [
+          "Passe o termo com x para o outro lado: y² = 4x.",
+          "Divida por 4 para isolar x: x = y²/4.",
+          "Uma letra ao quadrado (y) e outra no grau 1 (x) formam uma parábola.",
+          "A letra z não aparece, então a curva corre ao longo de z.",
+          "Nomeie: cilindro parabólico, de eixo z."
+        ],
+        "cotidiano": "Pense numa calha de chuva com seção em forma de curva aberta, daquelas compridas de telhado. Em qualquer ponto ao longo do comprimento, o perfil é o mesmo. Aqui o perfil é a parábola x = y²/4 e o comprimento da calha é o eixo z, onde nada muda.",
+        "trabalho": "Num relatório com custo x e quantidade y, a regra x = y²/4 faz o custo crescer com o quadrado da quantidade. Uma terceira coluna z, sem regra nenhuma, aceita qualquer valor. A superfície é o conjunto de todas essas linhas, a mesma curva repetida para cada z.",
+        "conversa": [
+          {"quem": "Você", "fala": "Tem y² e tem x. Parece uma parábola. Então é parábola?"},
+          {"quem": "Monitor", "fala": "O plano seria parábola. A pergunta pede a superfície. A letra z aparece?"},
+          {"quem": "Você", "fala": "Não aparece."},
+          {"quem": "Monitor", "fala": "Então z corre solto. Isole x e diga o nome."},
+          {"quem": "Você", "fala": "x = y²/4, cilindro parabólico."}
+        ],
+        "erro": "O deslize mais comum é isolar errado e escrever x = 4y². A conta é y² = 4x, então se divide por 4. Outro erro é trocar as letras e escrever y = x²/4, que seria uma parábola abrindo para outro lado. Confira qual letra aparece ao quadrado.",
+        "confira": "Escolha y = 2. Pela fórmula, x = 4/4 = 1. Volte na equação original: 2² − 4·1 = 4 − 4 = 0. Serve. Agora troque o z por qualquer valor, como 7: o ponto (1, 2, 7) também serve. A parábola se repete ao longo de z. Bateu.",
+        "atalho": "Quando só uma letra está ao quadrado e outra aparece no grau 1, a base é uma parábola. Se a terceira letra sumiu, é cilindro parabólico. Se aparecesse também ao quadrado, com a outra no grau 1, seria paraboloide, uma tigela."
+      }
+    },
+    {
+      "id": "ga-s6-l14q1c",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 3,
+      "tema": "Identificar a superfície: 4x² + 9y² = 36",
+      "origem": "Lista 14 · Q1c",
+      "enunciado": "Identifique a superfície 4x² + 9y² − 36 = 0 e escreva-a na forma reduzida.",
+      "alternativas": [
+        {"t": "Cilindro elíptico: x²/4 + y²/9 = 1", "certa": false, "erro": "Você usou os coeficientes 4 e 9 como denominadores. Para chegar ao 1, divide-se tudo por 36: 4x²/36 = x²/9 e 9y²/36 = y²/4."},
+        {"t": "Elipse no plano xy: x²/9 + y²/4 = 1", "certa": false, "erro": "A conta de dividir por 36 está certa, mas a elipse é só a curva do plano z = 0. Como z não aparece, a superfície é o cilindro."},
+        {"t": "Elipsoide: x²/9 + y²/4 + z² = 1", "certa": false, "erro": "Você acrescentou um z² que não existe. Sem z, a elipse não se fecha em cima nem embaixo: vira um tubo."},
+        {"t": "Cilindro hiperbólico: x²/9 − y²/4 = 1", "certa": false, "erro": "Os dois termos têm sinal de soma. Elipse é soma de quadrados; hipérbole exige um sinal de menos."},
+        {"t": "Cilindro elíptico: x²/9 + y²/4 = 1", "certa": true}
+      ],
+      "dica": "Para chegar ao 1 do lado direito, divida a equação inteira por 36. Depois veja qual letra não aparece.",
+      "resposta": "Cilindro elíptico, de eixo z: x²/9 + y²/4 = 1.",
+      "jeitos": {
+        "visual": "A base é uma elipse deitada: vai de −3 a 3 no eixo x e de −2 a 2 no eixo y, mais larga que alta. Como z não aparece, essa elipse sobe e desce sem mudar, formando um tubo oval, como um cano achatado. Cada corte horizontal repete a mesma elipse.",
+        "receita": [
+          "Passe o número para o outro lado: 4x² + 9y² = 36.",
+          "Divida tudo por 36 para o lado direito virar 1: 4x²/36 + 9y²/36 = 1.",
+          "Simplifique: x²/9 + y²/4 = 1. Os denominadores são a² = 9 e b² = 4, logo a = 3 e b = 2.",
+          "Dois quadrados somados são uma elipse. A letra z falta, então z é livre.",
+          "Nomeie: cilindro elíptico, de eixo z."
+        ],
+        "cotidiano": "Um duto de ar-condicionado oval, daqueles achatados, tem a seção sempre igual ao longo do comprimento. O corte em qualquer ponto é a elipse. O duto inteiro é o cilindro elíptico, e o comprimento é o eixo z, que nunca aparece na regra.",
+        "trabalho": "Dividir por 36 é como normalizar uma coluna para que o total seja 1. Cada termo vira uma participação: x² pesa 1/9 por unidade e y² pesa 1/4. A forma reduzida deixa os semieixos 3 e 2 à vista, do mesmo jeito que um índice deixa as proporções visíveis.",
+        "conversa": [
+          {"quem": "Você", "fala": "Posso escrever x²/4 + y²/9 = 1, usando o 4 e o 9 que já estão lá?"},
+          {"quem": "Monitor", "fala": "Teste o ponto x = 3, y = 0. Na equação original: 4·9 = 36, serve. E na sua?"},
+          {"quem": "Você", "fala": "9/4 dá 2,25. Não é 1."},
+          {"quem": "Monitor", "fala": "Então o certo é dividir tudo por 36. Quanto fica?"},
+          {"quem": "Você", "fala": "x²/9 + y²/4 = 1. E sem z, é cilindro elíptico."}
+        ],
+        "erro": "O deslize mais frequente é pegar o coeficiente 4 e pôr embaixo do x², dando x²/4. O coeficiente multiplica em cima. Para ele ir embaixo, você divide pelo total, 36. O segundo erro é dizer elipse e esquecer que z não aparece.",
+        "confira": "Teste o ponto (3, 0, 5). Na equação original: 4·9 + 0 = 36, serve. Na forma reduzida: 9/9 + 0 = 1, serve. O z = 5 não influencia, o que confirma o cilindro. E o ponto (0, 2, 0): 0 + 9·4 = 36 e 0 + 4/4 = 1. Bateu.",
+        "atalho": "Soma de dois quadrados com número positivo do outro lado e uma letra faltando: cilindro elíptico. Para a forma reduzida, divida tudo pelo número do lado direito. O semieixo maior é a raiz do maior denominador, aqui 3 no eixo x."
+      }
+    },
+    {
+      "id": "ga-s6-l14q1d",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Identificar a superfície: 36x² − 4y² + 9z² = 0",
+      "origem": "Lista 14 · Q1d",
+      "enunciado": "Identifique a superfície 36x² − 4y² + 9z² = 0 e escreva-a na forma reduzida (isolando y²).",
+      "alternativas": [
+        {"t": "Cone elíptico: y² = x²/9 + z²/4", "certa": false, "erro": "Você tratou o coeficiente como se fosse o denominador. Ao isolar y², 4y² = 36x² + 9z² dá y² = 9x² + 9z²/4, e 9x² é x²/(1/9), não x²/9."},
+        {"t": "Cone elíptico: y² = x²/(1/9) + z²/(4/9)", "certa": true},
+        {"t": "Hiperboloide de uma folha: x²/(1/9) − y² + z²/(4/9) = 1", "certa": false, "erro": "Aqui o lado direito é 0, não 1. Com zero, a superfície passa pela origem e é um cone, não um hiperboloide."},
+        {"t": "Cone elíptico: x² = y²/9 + z²/4", "certa": false, "erro": "Você pôs o x² isolado, mas o termo de sinal diferente (o único com menos) é y². É esse que fica sozinho de um lado: o eixo do cone é y."},
+        {"t": "Paraboloide hiperbólico: y = x²/9 − z²/4", "certa": false, "erro": "O paraboloide tem uma letra no grau 1. Aqui as três letras estão ao quadrado, e o lado direito é 0: é um cone."}
+      ],
+      "dica": "Isole o termo de sinal diferente (o −4y²) do outro lado e divida por 4. Depois transforme os coeficientes em denominadores.",
+      "resposta": "Cone elíptico de eixo y: y² = x²/(1/9) + z²/(4/9).",
+      "jeitos": {
+        "visual": "Imagine dois funis opostos, ponta com ponta, na origem. O eixo é o y: um funil abre para cima e o outro para baixo. Cada corte horizontal (y constante) é uma elipse que cresce com |y|. Nenhum número do lado direito segura o tamanho, por isso a figura vai até o infinito e passa pelo ponto (0, 0, 0).",
+        "receita": [
+          "Veja o sinal: x² e z² positivos, y² negativo. O termo que tem sinal diferente é y², e ele define o eixo do cone.",
+          "Passe o −4y² para o outro lado: 4y² = 36x² + 9z².",
+          "Divida tudo por 4: y² = 9x² + (9/4)z².",
+          "Escreva os coeficientes como denominadores: 9x² = x²/(1/9) e (9/4)z² = z²/(4/9).",
+          "Nomeie: cone elíptico de eixo y."
+        ],
+        "cotidiano": "Uma ampulheta de vidro é feita de dois cones ligados pela ponta, e a areia passa no ponto de encontro. A superfície da questão é essa ampulheta, mas com elipses no lugar de círculos e sem limite nas extremidades. O gargalo é a origem.",
+        "trabalho": "Pense no 9 e no 9/4 como pesos numa soma ponderada. O y² vale a soma ponderada de x² e z². Para escrever na forma reduzida, converte-se peso em denominador: peso 9 vira denominador 1/9. É como trocar uma taxa por unidade pelo preço de cada unidade.",
+        "conversa": [
+          {"quem": "Você", "fala": "Qual letra eu isolo? Tem uma negativa e duas positivas."},
+          {"quem": "Monitor", "fala": "A de sinal diferente, y². Ela fica sozinha e define o eixo. O que sobra depois de dividir por 4?"},
+          {"quem": "Você", "fala": "y² = 9x² + (9/4)z²."},
+          {"quem": "Monitor", "fala": "Agora transforme 9x² em fração com x² em cima."},
+          {"quem": "Você", "fala": "9x² = x²/(1/9). E z² vira z²/(4/9). Cone elíptico de eixo y."}
+        ],
+        "erro": "O deslize clássico é escrever x²/9 achando que o 9 do coeficiente vai para baixo. Ele não vai: 9x² é x²/(1/9), porque 9·x² = x² ÷ (1/9). Outro erro é chamar de hiperboloide. Com zero do lado direito, é cone. O número 1 só aparece em hiperboloides.",
+        "confira": "Teste o ponto x = 1, z = 0. Na equação original: 36 − 4y² = 0, então y² = 9. Na forma reduzida: y² = 1/(1/9) = 9. Igual. Teste x = 0, z = 2: 9·4 = 36 = 4y², y² = 9. Na forma reduzida: (4)/(4/9) = 9. Bateu.",
+        "atalho": "Três quadrados com um deles de sinal contrário e zero do outro lado: sempre cone. A letra de sinal diferente dá o eixo do cone. Zero do outro lado vira cone, 1 vira hiperboloide, e quem tem uma letra no grau 1 é paraboloide."
+      }
+    },
+    {
+      "id": "ga-s6-l14q1e",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Identificar a superfície: x² + z² − y = 0",
+      "origem": "Lista 14 · Q1e",
+      "enunciado": "Identifique a superfície x² + z² − y = 0 e escreva-a na forma reduzida.",
+      "alternativas": [
+        {"t": "Cone circular: y² = x² + z²", "certa": false, "erro": "No cone, a letra do eixo aparece ao quadrado. Aqui o y está no grau 1, e isso muda tudo: é uma tigela, não um funil."},
+        {"t": "Paraboloide hiperbólico: y = x² − z²", "certa": false, "erro": "Na sela (hiperbólico), os dois quadrados têm sinais opostos. Aqui x² e z² têm o mesmo sinal, então o paraboloide é elíptico."},
+        {"t": "Cilindro parabólico: y = x²", "certa": false, "erro": "Você ignorou o z². Como z aparece, a letra não é livre, e a superfície é uma tigela, não uma calha."},
+        {"t": "Paraboloide elíptico: y = x² + z²", "certa": true},
+        {"t": "Paraboloide elíptico: x = y² + z²", "certa": false, "erro": "Você escolheu o eixo errado. A letra no grau 1 é y, e é ela que fica sozinha de um lado. O eixo da tigela é o y."}
+      ],
+      "dica": "Uma letra está no grau 1 (y) e duas ao quadrado, com o mesmo sinal. Isole a letra do grau 1.",
+      "resposta": "Paraboloide elíptico de eixo y: y = x² + z² (como x² e z² têm coeficiente 1, também é circular).",
+      "jeitos": {
+        "visual": "Pense numa tigela com a boca virada para o lado positivo do eixo y. A ponta de baixo toca a origem. Cortando a tigela em y = 1, aparece a circunferência x² + z² = 1. Cortando em y = 4, a circunferência x² + z² = 4, mais larga. Cortando em y negativo, não aparece nada, porque a soma de quadrados não é negativa.",
+        "receita": [
+          "Conte os graus: x² e z² ao quadrado, y no grau 1.",
+          "Isole a letra do grau 1: y = x² + z².",
+          "Veja os sinais dos quadrados: ambos positivos, então o paraboloide é elíptico (tigela).",
+          "O eixo é a letra do grau 1, ou seja, o eixo y.",
+          "Nomeie: paraboloide elíptico de eixo y."
+        ],
+        "cotidiano": "Uma antena parabólica de TV e uma tigela de sopa funcionam do mesmo jeito: o fundo toca um ponto e a borda sobe em curva. O cálculo da altura é o quadrado da distância ao centro. Aqui o centro é o eixo y e a altura é y = x² + z².",
+        "trabalho": "Pense em y como um custo que cresce com o quadrado do desvio em duas dimensões, x e z. Um desvio pequeno custa pouco, um desvio grande custa muito mais. O mínimo fica na origem. É a mesma forma de uma função de perda quadrática em planilha.",
+        "conversa": [
+          {"quem": "Você", "fala": "Tem três letras. Parece cone ou esfera."},
+          {"quem": "Monitor", "fala": "Veja os expoentes. Quantas estão ao quadrado?"},
+          {"quem": "Você", "fala": "x e z. O y está no grau 1."},
+          {"quem": "Monitor", "fala": "Então é paraboloide. Os dois quadrados têm o mesmo sinal ou sinais opostos?"},
+          {"quem": "Você", "fala": "Mesmo sinal. Paraboloide elíptico, com eixo y."}
+        ],
+        "erro": "O erro comum é ler y² = x² + z², que seria cone. Aqui o y não tem quadrado. Outro erro é errar o eixo e escrever x = y² + z². A letra isolada é a que está no grau 1: é y, e ela dá o eixo da tigela.",
+        "confira": "Teste y = 4: a equação pede x² + z² = 4, uma circunferência de raio 2. Teste o ponto (2, 4, 0): 4 + 0 − 4 = 0, serve. Teste y = −1: x² + z² = −1, impossível. Então não há pontos abaixo da origem. A tigela abre só para y positivo. Bateu.",
+        "atalho": "Uma letra no grau 1 e duas ao quadrado dão paraboloide. Mesmo sinal nos quadrados é elíptico (tigela); sinais opostos é hiperbólico (sela). A letra do grau 1 dá o eixo."
+      }
+    },
+    {
+      "id": "ga-s6-l14q1f",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Identificar a superfície: −4x² + 9y² = 36",
+      "origem": "Lista 14 · Q1f",
+      "enunciado": "Identifique a superfície −4x² + 9y² − 36 = 0 e escreva-a na forma reduzida.",
+      "alternativas": [
+        {"t": "Cilindro hiperbólico: x²/9 − y²/4 = 1", "certa": false, "erro": "Os sinais estão invertidos. Na equação, o y² é positivo e o x² é negativo, então o termo positivo da forma reduzida é y²/4."},
+        {"t": "Hiperboloide de uma folha: −x²/9 + y²/4 + z² = 1", "certa": false, "erro": "Você acrescentou um z² que não existe na equação. Sem z, a hipérbole não gira em torno de nada: ela só corre ao longo de z."},
+        {"t": "Cilindro hiperbólico: −x²/9 + y²/4 = 1", "certa": true},
+        {"t": "Hipérbole no plano xy: −x²/9 + y²/4 = 1", "certa": false, "erro": "A conta está certa, mas a hipérbole é a curva do plano z = 0. A pergunta é sobre a superfície, e como z não aparece, ela vira o cilindro."},
+        {"t": "Cilindro hiperbólico: −x²/4 + y²/9 = 1", "certa": false, "erro": "Você pôs os coeficientes 4 e 9 como denominadores. Dividindo tudo por 36, 4x²/36 = x²/9 e 9y²/36 = y²/4."}
+      ],
+      "dica": "Passe o 36 para o outro lado e divida tudo por 36. Preste atenção ao sinal de cada termo.",
+      "resposta": "Cilindro hiperbólico, de eixo z: −x²/9 + y²/4 = 1.",
+      "jeitos": {
+        "visual": "O termo positivo é y², então a hipérbole abre para cima e para baixo, ao longo do eixo y, em dois ramos: um em y = 2 e outro em y = −2. Como z não aparece, cada ramo vira uma parede curva comprida ao longo de z. A superfície são duas paredes que se afastam uma da outra.",
+        "receita": [
+          "Passe o número para o outro lado: −4x² + 9y² = 36.",
+          "Divida tudo por 36: −x²/9 + y²/4 = 1.",
+          "Há um sinal de menos e um de mais, então é hipérbole. O termo positivo (y²/4) indica que os ramos abrem ao longo de y.",
+          "Os vértices ficam em y = ±2, porque b² = 4.",
+          "A letra z falta: cilindro hiperbólico, de eixo z."
+        ],
+        "cotidiano": "Duas cortinas curvas penduradas em paralelo, uma de cada lado de um corredor, ambas muito longas. Cada cortina tem o mesmo perfil ao longo do comprimento. O corredor está entre elas e as curvas se afastam. É a imagem de dois ramos de hipérbole esticados.",
+        "trabalho": "Pense numa conciliação em que a diferença entre dois lados fica fixa em 1 depois de normalizar. O y²/4 vale 1 mais o x²/9, então o y nunca é menor que 2 em módulo. É a regra de uma faixa proibida: entre −2 e 2, não há ponto.",
+        "conversa": [
+          {"quem": "Você", "fala": "Dividi por 36 e deu x²/9 − y²/4 = 1."},
+          {"quem": "Monitor", "fala": "Olhe os sinais de partida. Qual letra tinha sinal de mais?"},
+          {"quem": "Você", "fala": "O y². O x² tinha menos."},
+          {"quem": "Monitor", "fala": "Então o positivo é y²/4. Reescreva."},
+          {"quem": "Você", "fala": "−x²/9 + y²/4 = 1. Sem z, é cilindro hiperbólico."}
+        ],
+        "erro": "O erro mais comum é trocar os sinais e escrever x²/9 − y²/4 = 1. Isso muda a abertura da hipérbole para o lado de x. O segundo erro é usar o coeficiente como denominador. Quem divide por 36 chega a 9 e 4, na ordem certa.",
+        "confira": "Teste o ponto (0, 2, 0). Equação original: 0 + 9·4 = 36, serve. Forma reduzida: 0 + 4/4 = 1, serve. Teste (0, 0, 0): a original dá 0 − 36 ≠ 0. O centro não pertence à superfície, o que combina com a hipérbole sem ponto entre os ramos. Bateu.",
+        "atalho": "Um mais e um menos com o número do outro lado e uma letra faltando: cilindro hiperbólico. A letra de sinal positivo diz para onde os ramos abrem. Trocar o lugar do menos troca a direção, então olhe o sinal antes de dividir."
+      }
+    }
+  ]
+}

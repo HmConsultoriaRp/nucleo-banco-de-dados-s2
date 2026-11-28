@@ -1,0 +1,225 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l9q9b",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 3,
+      "tema": "Elipse a partir dos vértices",
+      "origem": "Lista 9 · Q9b",
+      "enunciado": "Determine a equação reduzida da elipse cujos vértices são B₁ = (−2, 0), B₂ = (2, 0), A₁ = (0, −3) e A₂ = (0, 3).",
+      "alternativas": [
+        {"t": "x²/9 + y²/4 = 1", "certa": false, "erro": "Você trocou os denominadores. O vértice (2, 0) está no eixo x, então o denominador de x² é 2² = 4. O de y² é 3² = 9."},
+        {"t": "x²/2 + y²/3 = 1", "certa": false, "erro": "Você pôs os semieixos 2 e 3 nos denominadores sem elevar ao quadrado. A forma é x²/b² + y²/a², com 4 e 9."},
+        {"t": "x²/4 − y²/9 = 1", "certa": false, "erro": "O sinal de menos é de hipérbole. Em elipse, os dois termos se somam: x²/4 + y²/9 = 1."},
+        {"t": "x²/4 + y²/5 = 1", "certa": false, "erro": "Você fez 9 − 4 = 5, que é c², a distância ao quadrado dos focos até o centro. O denominador de y² vem do vértice: 3² = 9."},
+        {"t": "x²/4 + y²/9 = 1", "certa": true}
+      ],
+      "dica": "Cada vértice mostra um semieixo: o x dá o denominador de x², o y dá o denominador de y², sempre ao quadrado.",
+      "resposta": "x²/4 + y²/9 = 1.",
+      "ouro": "Sem foco, sem fórmula de c: os vértices já são os semieixos, e os denominadores são os quadrados deles.",
+      "jeitos": {
+        "visual": "Quatro pontos marcados nos eixos: (±2, 0) e (0, ±3). A elipse passa por eles, em pé, mais alta do que larga, com 4 de largura e 6 de altura. O centro é a origem. Como a elipse é mais alta, o eixo maior é vertical, e o 9 vai embaixo do y².",
+        "receita": [
+          "O centro é o ponto do meio entre vértices opostos: (0, 0).",
+          "Semieixo em x: distância de (0, 0) a (2, 0), que é 2. Ao quadrado, 4.",
+          "Semieixo em y: distância de (0, 0) a (0, 3), que é 3. Ao quadrado, 9.",
+          "Escreva x²/4 + y²/9 = 1.",
+          "O maior denominador é 9, no y²: eixo maior vertical, A₁ e A₂ são os vértices do eixo maior."
+        ],
+        "cotidiano": "Um espelho oval pendurado na parede, com 4 de largura e 6 de altura. Você mede o ponto mais afastado em cada direção e anota. Cada medida, ao quadrado, vira o denominador de cada eixo. A figura mais alta tem o denominador maior na posição do y.",
+        "trabalho": "É como ler os limites de duas colunas: o mínimo e o máximo de cada uma. Dois valores por coluna, 2 e 3. A equação é o resumo desses limites, cada um ao quadrado. Na planilha: `=MAX(B:B)^2` devolve o denominador de uma coluna. A elipse é o formato que liga as duas colunas numa só regra.",
+        "conversa": [
+          {"quem": "Você", "fala": "Os vértices são (±2, 0) e (0, ±3). Qual vai com x²?"},
+          {"quem": "Monitor", "fala": "O vértice que está no eixo x. Quanto vale a distância até o centro?"},
+          {"quem": "Você", "fala": "2. Então x²/4."},
+          {"quem": "Monitor", "fala": "E o y?"},
+          {"quem": "Você", "fala": "3, então y²/9."},
+          {"quem": "Monitor", "fala": "Qual é o eixo maior?"},
+          {"quem": "Você", "fala": "O que tem o 9, o vertical. Equação x²/4 + y²/9 = 1."}
+        ],
+        "erro": "Dois erros costumam aparecer. Trocar os denominadores, por achar que o x sempre leva o maior. E esquecer de elevar ao quadrado, escrevendo x²/2 + y²/3. Outro tropeço é usar a fórmula do foco sem precisar dela. Se o enunciado dá os vértices, a equação sai direta.",
+        "confira": "Teste os vértices. (2, 0): 4/4 + 0 = 1. (0, 3): 0 + 9/9 = 1. (−2, 0) e (0, −3) também fecham. Agora um ponto fora, (2, 3): 4/4 + 9/9 = 2, maior que 1, ou seja, fora da elipse, como esperado, porque o canto da caixa fica fora da curva.",
+        "atalho": "Olhe a posição: vértice (2, 0) dá o denominador 4 em x², vértice (0, 3) dá o 9 em y². É só elevar ao quadrado cada coordenada do vértice. Sem conta de c, sem a² = b² + c², sem nenhuma etapa extra."
+      }
+    },
+    {
+      "id": "ga-s6-l9q9c",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Elipse com centro deslocado e focos",
+      "origem": "Lista 9 · Q9c",
+      "enunciado": "Determine a equação reduzida da elipse cujos focos são F₁ = (1, 3) e F₂ = (5, 3) e o eixo maior tem comprimento 6.",
+      "alternativas": [
+        {"t": "(x − 3)²/9 + (y − 3)²/5 = 1", "certa": true},
+        {"t": "(x − 3)²/9 + (y − 3)²/13 = 1", "certa": false, "erro": "Você usou b² = a² + c² = 9 + 4 = 13, que é a relação da hipérbole. Na elipse, b² = a² − c² = 9 − 4 = 5."},
+        {"t": "(x − 3)²/36 + (y − 3)²/32 = 1", "certa": false, "erro": "Você usou 6 como a. O eixo maior mede 2a = 6, então a = 3 e a² = 9. O 6 é o comprimento inteiro."},
+        {"t": "(x − 3)²/5 + (y − 3)²/9 = 1", "certa": false, "erro": "Você trocou os denominadores. Os focos têm o mesmo y, então estão numa linha horizontal e o eixo maior é horizontal: o maior denominador, 9, vai com (x − 3)²."},
+        {"t": "(x − 1)²/9 + (y − 3)²/5 = 1", "certa": false, "erro": "Você pôs o centro em um dos focos. O centro é o ponto médio dos focos: ((1 + 5)/2, 3) = (3, 3)."}
+      ],
+      "dica": "O centro é o meio dos focos. Eixo maior 6 dá a = 3, e a distância do centro a um foco dá c = 2.",
+      "resposta": "(x − 3)²/9 + (y − 3)²/5 = 1.",
+      "ouro": "Centro = ponto médio dos focos; b² = a² − c².",
+      "jeitos": {
+        "visual": "Dois pregos em (1, 3) e (5, 3), na mesma altura, a 4 de distância. O barbante tem 6 de comprimento. O centro é o ponto entre os pregos, (3, 3). A elipse é uma bola achatada, mais larga do que alta: vai de x = 0 até x = 6, e de y = 3 − √5 até y = 3 + √5.",
+        "receita": [
+          "Centro: ponto médio dos focos, ((1 + 5)/2, (3 + 3)/2) = (3, 3).",
+          "Distância do centro a um foco: c = 2, porque 3 − 1 = 2.",
+          "Eixo maior 6: 2a = 6, então a = 3 e a² = 9.",
+          "Cálculo de b²: b² = a² − c² = 9 − 4 = 5.",
+          "Focos na horizontal: o maior denominador vai com x.",
+          "Equação: (x − 3)²/9 + (y − 3)²/5 = 1."
+        ],
+        "cotidiano": "Um jardim oval, com duas fontes nos focos e um caminho que dá a volta. Se o comprimento da volta mais longa, de uma ponta a outra, é 6, então cada ponta fica a 3 do centro. As fontes ficam a 2 do centro, e a largura do jardim sai da diferença entre os quadrados.",
+        "trabalho": "Entradas: coordenadas dos focos e comprimento do eixo. Saídas calculadas: centro, c, a e b². É um pipeline de campos derivados. Na planilha: `=(B1-A1)/2` dá c = 2, e `=C1^2-D1^2` dá b² = 5. O erro típico é mapear c² como b², o que corresponde a juntar colunas pela chave errada.",
+        "conversa": [
+          {"quem": "Você", "fala": "Os focos têm y = 3 nos dois. O centro está onde?"},
+          {"quem": "Monitor", "fala": "Entre eles. Qual é o ponto médio?"},
+          {"quem": "Você", "fala": "(3, 3). A distância até cada foco é c = 2."},
+          {"quem": "Monitor", "fala": "O eixo maior 6 dá quanto de a?"},
+          {"quem": "Você", "fala": "a = 3. Então b² = 9 − 4 = 5."},
+          {"quem": "Monitor", "fala": "O maior denominador vai com qual variável?"},
+          {"quem": "Você", "fala": "Com x, porque os focos estão na horizontal. (x − 3)²/9 + (y − 3)²/5 = 1."}
+        ],
+        "erro": "Três erros. Dar 6 como a, usar a relação da hipérbole, b² = a² + c², ou pôr o centro num foco. O segundo é o mais traiçoeiro: lembre que na elipse o a é o maior, e c é o menor, então b² = a² − c² sempre dá menos do que a².",
+        "confira": "Calcule os focos da sua resposta: c² = 9 − 5 = 4, c = 2, e os focos ficam em (3 ± 2, 3) = (1, 3) e (5, 3). Bate. Teste o vértice (6, 3): 9/9 + 0 = 1. A soma das distâncias de (6, 3) aos focos é 5 + 1 = 6, igual ao eixo maior.",
+        "atalho": "A soma das distâncias aos focos é 2a = 6. Os focos distam 4 entre si, então c = 2. A conta 9 − 4 = 5 é rápida, e na elipse ela é sempre uma subtração. Se você chegar a 13, a conta foi de hipérbole."
+      }
+    },
+    {
+      "id": "ga-s6-l9q9d",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Elipse com vértice do eixo menor e distância focal",
+      "origem": "Lista 9 · Q9d",
+      "enunciado": "Determine a equação reduzida da elipse em que o centro é C = (−3, 3), um dos vértices do eixo menor é D = (−2, 3) e a distância focal é 2.",
+      "alternativas": [
+        {"t": "(x + 3)²/2 + (y − 3)²/1 = 1", "certa": false, "erro": "Você pôs o denominador maior em x. Mas o vértice do eixo menor está na horizontal, em (−2, 3), então o eixo menor é horizontal e o maior é vertical. O 2 vai com (y − 3)²."},
+        {"t": "(x + 3)²/1 + (y − 3)²/5 = 1", "certa": false, "erro": "Você usou a distância focal inteira, 2, como c. A distância focal é 2c, então c = 1, e a² = b² + c² = 1 + 1 = 2. Com c = 2, daria 1 + 4 = 5."},
+        {"t": "(x + 3)²/1 + (y − 3)²/2 = 1", "certa": true},
+        {"t": "(x − 3)²/1 + (y + 3)²/2 = 1", "certa": false, "erro": "Você não trocou os sinais do centro. O centro (−3, 3) dá (x + 3) e (y − 3). Aqui os sinais estão ao contrário, o que desloca a curva para (3, −3)."},
+        {"t": "(x + 2)²/1 + (y − 3)²/2 = 1", "certa": false, "erro": "Você usou o vértice D = (−2, 3) como centro. O centro é dado, C = (−3, 3). D só serve para medir b = 1."}
+      ],
+      "dica": "A distância do centro ao vértice do eixo menor é b. A distância focal é 2c. Depois, a² = b² + c², e o eixo maior fica perpendicular ao menor.",
+      "resposta": "(x + 3)²/1 + (y − 3)²/2 = 1.",
+      "ouro": "O vértice do eixo menor dá b e a direção do eixo menor; o eixo maior é o perpendicular.",
+      "jeitos": {
+        "visual": "O centro está em (−3, 3) e o vértice D em (−2, 3), uma casa à direita. Esse trecho horizontal de comprimento 1 é o semieixo menor, b = 1. Então a elipse é estreita na horizontal e alongada na vertical, em pé. Os focos ficam em cima e embaixo do centro, a 1 de distância.",
+        "receita": [
+          "Distância do centro ao vértice D: b = 1, e a direção é horizontal.",
+          "Como o eixo menor é horizontal, o eixo maior é vertical.",
+          "Distância focal 2c = 2, então c = 1.",
+          "Calcule a² = b² + c² = 1 + 1 = 2.",
+          "O maior denominador, 2, vai com y: (y − 3)²/2.",
+          "Equação: (x + 3)²/1 + (y − 3)²/2 = 1."
+        ],
+        "cotidiano": "Um bambolê achatado visto de frente: estreito de um lado a outro e alto de cima a baixo. Quem mede só a largura da meia-volta, 1, conhece o lado estreito. O lado alto vem de saber a folga entre os pontos de apoio, os focos. A altura sai somando os quadrados.",
+        "trabalho": "Entrada ambígua: o enunciado dá o vértice do eixo menor, não o do maior. É como um campo que chega com o nome de outra coluna: é preciso identificar a que eixo ele pertence antes de usar. Aqui, 1 é b, e não a. Quem lê como a erra. Marque a legenda do campo antes de calcular.",
+        "conversa": [
+          {"quem": "Você", "fala": "D está a 1 do centro. Esse 1 é o a ou o b?"},
+          {"quem": "Monitor", "fala": "O enunciado diz vértice do eixo menor. Qual letra é?"},
+          {"quem": "Você", "fala": "b = 1. E está na horizontal, então o eixo menor é horizontal."},
+          {"quem": "Monitor", "fala": "Distância focal 2 dá quanto de c?"},
+          {"quem": "Você", "fala": "c = 1, porque a distância focal é 2c."},
+          {"quem": "Monitor", "fala": "E o a²?"},
+          {"quem": "Você", "fala": "1 + 1 = 2, vai com y. (x + 3)²/1 + (y − 3)²/2 = 1."}
+        ],
+        "erro": "Três erros: usar a distância focal como c, o que dá 5; pôr o maior denominador no eixo do vértice dado, o que dá a elipse deitada; e usar D como centro. A pista é a palavra menor no enunciado: o vértice dado é de b, e o maior fica perpendicular a ele.",
+        "confira": "Calcule os focos da resposta: a² = 2, b² = 1, c² = 1, c = 1. O eixo maior é vertical, então os focos são (−3, 3 ± 1): (−3, 2) e (−3, 4). A distância entre eles é 2, como no enunciado. O ponto (−2, 3): 1/1 + 0 = 1. Fecha.",
+        "atalho": "Quando b = 1 e c = 1, a² = 2 sem conta. Ao ver centro e vértice na mesma altura, lembre que o eixo daquele vértice é horizontal. Se é o menor, o maior é vertical, e o denominador 2 fica com y."
+      }
+    },
+    {
+      "id": "ga-s6-l9q9e",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 7,
+      "tema": "Elipse com eixo menor fracionário",
+      "origem": "Lista 9 · Q9e",
+      "enunciado": "Determine a equação reduzida da elipse em que o centro é C = (1, −2), um dos focos é (2, −2) e o eixo menor tem comprimento 1.",
+      "alternativas": [
+        {"t": "(x − 1)²/(1/4) + (y + 2)²/(5/4) = 1", "certa": false, "erro": "Você trocou os denominadores. O foco (2, −2) está na horizontal, então o eixo maior é horizontal e o maior denominador, 5/4, vai com (x − 1)²."},
+        {"t": "(x − 1)²/2 + (y + 2)²/1 = 1", "certa": false, "erro": "Você tomou o comprimento 1 do eixo menor como semieixo, b = 1. O semieixo é a metade: b = 1/2, e b² = 1/4. Assim a² = 1/4 + 1 = 5/4."},
+        {"t": "(x − 1)²/(3/4) + (y + 2)²/(1/4) = 1", "certa": false, "erro": "Você subtraiu: a² = c² − b² = 1 − 1/4 = 3/4. Na elipse, a² = b² + c² e sempre sai maior que c². Aqui, 1/4 + 1 = 5/4."},
+        {"t": "(x − 1)²/(5/4) + (y + 2)²/(1/4) = 1", "certa": true},
+        {"t": "(x − 1)²/(3/2) + (y + 2)²/(1/2) = 1", "certa": false, "erro": "Você tomou b² = 1/2, a metade de 1, em vez de b = 1/2 e b² = 1/4. Daí a² = 1/2 + 1 = 3/2."}
+      ],
+      "dica": "Eixo menor 1 significa 2b = 1. Eleve b ao quadrado, some c² = 1 e ache a².",
+      "resposta": "(x − 1)²/(5/4) + (y + 2)²/(1/4) = 1.",
+      "ouro": "Comprimento do eixo é 2 vezes o semieixo: 2b = 1 dá b = 1/2 e b² = 1/4.",
+      "jeitos": {
+        "visual": "O centro é (1, −2) e o foco, (2, −2), uma casa à direita: c = 1, na horizontal. A elipse é deitada. O eixo menor mede só 1, um dedo, então a altura total da curva é 1, de y = −2,5 a y = −1,5. A largura é bem maior: 2a = √5, cerca de 2,24.",
+        "receita": [
+          "Distância do centro ao foco: c = 2 − 1 = 1, na horizontal. Eixo maior horizontal.",
+          "Eixo menor 1: 2b = 1, então b = 1/2.",
+          "Ao quadrado: b² = 1/4.",
+          "Calcule a² = b² + c² = 1/4 + 1 = 5/4.",
+          "O maior denominador, 5/4, vai com x.",
+          "Equação: (x − 1)²/(5/4) + (y + 2)²/(1/4) = 1."
+        ],
+        "cotidiano": "Um elástico em volta de dois pinos separados por 2 desenha uma elipse. Se o elástico é curto, a curva fica fina: o eixo menor mede só 1. A fração 1/4 mostra a ideia, porque um semieixo pequeno, 1/2, ao quadrado fica ainda menor.",
+        "trabalho": "Frações exigem cuidado, como um relatório com valores em milhares e outros em unidades. Convém levar tudo para o mesmo denominador: 1 = 4/4, então a² = 1/4 + 4/4 = 5/4. Na planilha: `=(1/2)^2+1^2` devolve 1,25, que é 5/4. A conferência numérica ajuda, mas a resposta pede a fração.",
+        "conversa": [
+          {"quem": "Você", "fala": "O eixo menor é 1. Então b = 1?"},
+          {"quem": "Monitor", "fala": "Eixo é o diâmetro inteiro. Como se chega ao semieixo?"},
+          {"quem": "Você", "fala": "Dividindo por 2: b = 1/2 e b² = 1/4."},
+          {"quem": "Monitor", "fala": "O foco dá c. Quanto?"},
+          {"quem": "Você", "fala": "c = 1, a² = 1/4 + 1 = 5/4."},
+          {"quem": "Monitor", "fala": "Como fica a equação, com o foco na horizontal?"},
+          {"quem": "Você", "fala": "(x − 1)²/(5/4) + (y + 2)²/(1/4) = 1."}
+        ],
+        "erro": "O erro mais frequente é tomar o comprimento do eixo, 1, como semieixo. Outros: subtrair em vez de somar na relação a² = b² + c², e trocar os denominadores. O primeiro muda tudo: com b = 1, a² = 2, e a elipse fica gorda demais. Atenção também à unidade: eixo é comprimento, semieixo é metade.",
+        "confira": "Calcule c com a sua resposta: c² = 5/4 − 1/4 = 1, c = 1. O foco fica em (1 + 1, −2) = (2, −2), como no enunciado. O eixo menor é 2b = 2 · (1/2) = 1. Também confere. O ponto (1, −3/2), extremo do eixo menor, na equação: 0 + (1/4)/(1/4) = 1.",
+        "atalho": "Ao ver que o eixo menor é 1, escreva logo b² = 1/4. Com c = 1, a² = 1/4 + 1. Dá 5/4 sem multiplicar nada. Dividir por 5/4 equivale a multiplicar por 4/5, e a equação pode ser escrita como 4(x − 1)²/5 + 4(y + 2)² = 1."
+      }
+    },
+    {
+      "id": "ga-s6-l9q10",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 3,
+      "tema": "Esboço da elipse",
+      "origem": "Lista 9 · Q10",
+      "enunciado": "Faça um esboço do gráfico da elipse x²/4 + y²/9 = 1, do exercício 9b. Qual descrição corresponde a esse gráfico?",
+      "alternativas": [
+        {"t": "Centro na origem, eixo maior deitado, vértices (±3, 0) e (0, ±2), focos (±√5, 0)", "certa": false, "erro": "Você leu o 9 como denominador do x². O 9 está embaixo do y², então o eixo maior é vertical, com vértices (0, ±3). A elipse fica em pé, e não deitada."},
+        {"t": "Centro na origem, eixo maior em pé, vértices (0, ±3) e (±2, 0), focos (0, ±√5)", "certa": true},
+        {"t": "Centro na origem, eixo maior em pé, vértices (0, ±3) e (±2, 0), focos (0, ±√13)", "certa": false, "erro": "Você somou 9 + 4 para achar c². Na elipse, c² = a² − b² = 9 − 4 = 5, e os focos ficam em (0, ±√5), mais perto do centro."},
+        {"t": "Circunferência de centro na origem e raio 3", "certa": false, "erro": "Uma circunferência tem os dois denominadores iguais. Aqui são 4 e 9, diferentes, então a curva é achatada: vai de −2 a 2 em x e de −3 a 3 em y."},
+        {"t": "Centro na origem, eixo maior em pé, vértices (0, ±3) e (±2, 0), focos (0, ±2)", "certa": false, "erro": "Você usou o semieixo menor, 2, como c. Os focos ficam em (0, ±c) com c = √5, que vale cerca de 2,24, um pouco mais afastado do que 2."}
+      ],
+      "dica": "O maior denominador diz qual eixo é o maior. Os focos ficam no eixo maior, a c = √(a² − b²) do centro.",
+      "resposta": "Elipse em pé, centro (0, 0), vértices (0, ±3) e (±2, 0), focos (0, ±√5).",
+      "ouro": "Denominador maior em y²: elipse em pé, focos sobre o eixo y.",
+      "jeitos": {
+        "visual": "Desenhe os dois eixos. Marque 2 e −2 no eixo x e 3 e −3 no eixo y. Ligue os quatro pontos por uma curva suave, em formato de ovo em pé: mais alta, 6, do que larga, 4. Os focos ficam dentro, sobre o eixo y, um pouco acima e abaixo do centro, a cerca de 2,24 dele.",
+        "receita": [
+          "Compare os denominadores: 4 em x² e 9 em y². O maior está em y².",
+          "Eixo maior vertical, a = 3. Eixo menor horizontal, b = 2.",
+          "Marque os vértices: (0, ±3) e (±2, 0).",
+          "Calcule c² = 9 − 4 = 5, então c = √5 ≈ 2,24.",
+          "Marque os focos em (0, ±√5), sobre o eixo maior.",
+          "Una os quatro vértices com uma curva suave, sem pontas."
+        ],
+        "cotidiano": "Um ovo em pé no prato. A largura de um lado a outro mede 4 e a altura mede 6. Os dois pontos de apoio internos, os focos, ficam na linha vertical, perto do meio, um pouco acima e abaixo. Quem desenha sem os números tende a deitar o ovo, mas o denominador maior em y indica altura.",
+        "trabalho": "Visualizar antes de calcular é como abrir um gráfico antes de confiar na tabela. Mesmo sem Excel, você enxerga se a forma faz sentido: curva fechada, simétrica, passando por quatro pontos nos eixos. Num gráfico de dispersão, bastaria plotar os quatro vértices e os dois focos para checar.",
+        "conversa": [
+          {"quem": "Você", "fala": "Qual eixo é o maior nesta elipse?"},
+          {"quem": "Monitor", "fala": "Compare os denominadores. Onde está o 9?"},
+          {"quem": "Você", "fala": "Embaixo do y². Então o eixo maior é vertical."},
+          {"quem": "Monitor", "fala": "E os vértices?"},
+          {"quem": "Você", "fala": "(0, ±3) e (±2, 0)."},
+          {"quem": "Monitor", "fala": "Os focos ficam onde?"},
+          {"quem": "Você", "fala": "No eixo maior, a √5 do centro: (0, ±√5)."}
+        ],
+        "erro": "Dois tropeços: deitar a elipse ao achar que o 9 é de x, e pôr os focos no eixo errado ou a distância errada. Outra confusão é calcular c somando os quadrados. Uma checagem visual ajuda: o foco precisa ficar entre o centro e o vértice, e √5 está entre 0 e 3.",
+        "confira": "Substitua os pontos extremos: (2, 0) dá 4/4 + 0 = 1. (0, 3) dá 0 + 9/9 = 1. E o foco deve satisfazer c² = a² − b²: 5 = 9 − 4. Também vale o barbante: a soma das distâncias do vértice (2, 0) aos focos, 2 · √(4 + 5) = 6, igual a 2a. Fecha.",
+        "atalho": "Maior número embaixo do y: em pé. Vértices nos eixos a 2 e a 3 do centro. Focos no eixo do maior, a √(9 − 4) = √5. Sem fazer conta longa, você descreve a figura inteira em quatro frases."
+      }
+    }
+  ]
+}

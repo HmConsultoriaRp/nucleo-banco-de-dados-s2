@@ -1,0 +1,251 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l11q1",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 3,
+      "tema": "Equação reduzida da esfera",
+      "origem": "Lista 11 · Q1",
+      "enunciado": "Obtenha a equação reduzida da superfície esférica de centro C₀ = (1, 2, 3) que passa pelo ponto P = (0, 1, 2). Qual é a equação?",
+      "alternativas": [
+        {"t": "(x + 1)² + (y + 2)² + (z + 3)² = 3", "certa": false, "erro": "Os sinais do centro estão trocados. Dentro do parêntese vai x menos a coordenada do centro: (x − 1)², (y − 2)² e (z − 3)². Com esse centro, o ponto P nem ficaria na esfera: a distância² dele ao ponto (−1, −2, −3) é 1 + 9 + 25 = 35."},
+        {"t": "(x − 1)² + (y − 2)² + (z − 3)² = 3", "certa": true},
+        {"t": "(x − 1)² + (y − 2)² + (z − 3)² = √3", "erro": "O √3 é o raio, mas a equação reduzida leva o raio ao quadrado. As três diferenças dão 1 + 1 + 1 = 3, e esse 3 já é o r². Escrever √3 do lado direito desfaz a igualdade."},
+        {"t": "(x − 1)² + (y − 2)² + (z − 3)² = 9", "erro": "Você elevou ao quadrado de novo: 3 já é o r². Quem fez a raiz de 3 e voltou a elevar ao quadrado deveria ter ficado em 3. O 9 seria o r² de uma esfera de raio 3, que passa longe de P."},
+        {"t": "(x − 1)² + (y − 2)² + (z − 3)² = 14", "erro": "O 14 é 1 + 4 + 9, o quadrado da distância da origem até o centro. O raio sai da distância do centro até o ponto P, que é o que a esfera precisa: 1 + 1 + 1 = 3."}
+      ],
+      "dica": "O raio é a distância do centro até P. Na equação, entra o raio ao quadrado, sem tirar raiz.",
+      "resposta": "r² = (0 − 1)² + (1 − 2)² + (2 − 3)² = 1 + 1 + 1 = 3. Equação: (x − 1)² + (y − 2)² + (z − 3)² = 3.",
+      "jeitos": {
+        "visual": "Imagine uma bola de isopor com o centro cravado em C₀. O ponto P é um alfinete espetado na casca. A distância do centro até o alfinete é o raio, e toda a casca fica a essa mesma distância. Na equação, cada parcela (x − 1)², (y − 2)², (z − 3)² mede o quanto você se afasta do centro numa direção. A soma dos três afastamentos ao quadrado é o r², aqui igual a 3.",
+        "receita": [
+          "Anote o centro C₀ = (1, 2, 3). A equação reduzida tem o formato (x − a)² + (y − b)² + (z − c)² = r².",
+          "Ache o raio. Como P está na esfera, r é a distância de C₀ até P. As diferenças são (0 − 1, 1 − 2, 2 − 3) = (−1, −1, −1).",
+          "Eleve cada diferença ao quadrado e some: 1 + 1 + 1 = 3. Esse valor já é o r², sem raiz.",
+          "Monte a equação: (x − 1)² + (y − 2)² + (z − 3)² = 3."
+        ],
+        "cotidiano": "Pense no alcance de um roteador dentro de um prédio. O aparelho fica num ponto fixo e o sinal chega até o lugar onde você mediu a última barra. Essa medida é o raio. Todo lugar à mesma distância recebe o mesmo sinal, e isso desenha uma bola ao redor do aparelho. O centro é o roteador, P é onde você mediu, e com esses dois dados o resto fica decidido.",
+        "trabalho": "Num filtro de SQL, a esfera vira condição de tolerância: `WHERE POWER(x-1,2)+POWER(y-2,2)+POWER(z-3,2) <= 3`. O número à direita é o r², e não o r. É o mesmo cuidado de uma planilha de conciliação: você compara diferenças ao quadrado contra um limite também ao quadrado, e só tira a raiz se quiser mostrar a distância.",
+        "conversa": [
+          {"quem": "Você", "fala": "Já tenho o centro. O que faço com o ponto P?"},
+          {"quem": "Monitor", "fala": "P está na casca. Logo, a distância de C₀ até P é o raio. Calcule as diferenças."},
+          {"quem": "Você", "fala": "Dão (−1, −1, −1). Elevo ao quadrado e fica 1 + 1 + 1 = 3."},
+          {"quem": "Monitor", "fala": "Esse 3 é o r². Pode escrever direto no lado direito."},
+          {"quem": "Você", "fala": "Então não preciso tirar a raiz?"},
+          {"quem": "Monitor", "fala": "Só se alguém pedir o raio. Aqui o raio seria √3, mas a equação reduzida usa o r²."}
+        ],
+        "erro": "O erro mais comum é trocar o sinal do centro e escrever (x + 1)². Outro é pôr o raio √3 onde vai o r², ou elevar o 3 ao quadrado outra vez e obter 9. Um terceiro é somar 1 + 4 + 9 = 14, que mede a distância da origem ao centro e não diz nada sobre o ponto P.",
+        "confira": "Troque x, y, z pelo ponto P = (0, 1, 2) na equação encontrada: (0 − 1)² + (1 − 2)² + (2 − 3)² = 1 + 1 + 1 = 3. O lado esquerdo deu 3, igual ao direito, então P está na esfera. Teste também o centro: (1, 2, 3) dá 0, menor que 3, e o centro tem de ficar dentro.",
+        "atalho": "Se o ponto está na esfera, a equação sai de uma conta só: a soma dos quadrados das diferenças entre P e o centro. As três diferenças valem −1, então o r² é três vezes 1. Entre as alternativas, só uma junta o centro com os sinais certos e o lado direito 3, o que descarta o raio √3, o 9 e o 14."
+      }
+    },
+    {
+      "id": "ga-s6-l11q2",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 4,
+      "tema": "Equação geral e reduzida da esfera",
+      "origem": "Lista 11 · Q2",
+      "enunciado": "Dê a equação geral e a reduzida da esfera de raio 2 e centro (−1, −1, 3). Qual par de equações está certo?",
+      "alternativas": [
+        {"t": "Reduzida: (x − 1)² + (y − 1)² + (z + 3)² = 4; geral: x² + y² + z² − 2x − 2y + 6z + 7 = 0", "certa": false, "erro": "O centro está com os sinais trocados. O centro (−1, −1, 3) pede (x + 1)², (y + 1)² e (z − 3)². Esse par seria o da esfera de centro (1, 1, −3). A constante 7 até está certa, mas os termos de primeiro grau ficaram com o sinal oposto."},
+        {"t": "Reduzida: (x + 1)² + (y + 1)² + (z − 3)² = 2; geral: x² + y² + z² + 2x + 2y − 6z + 9 = 0", "certa": false, "erro": "Você escreveu o raio 2 no lugar do r². O lado direito é 2² = 4. Com 2, a constante da geral muda de 7 para 11 − 2 = 9, e a esfera passa a ter raio √2."},
+        {"t": "Reduzida: (x + 1)² + (y + 1)² + (z − 3)² = 4; geral: x² + y² + z² + 2x + 2y − 6z + 15 = 0", "certa": false, "erro": "A reduzida está certa, mas na geral você somou o r²: 1 + 1 + 9 + 4 = 15. A constante é a soma dos quadrados do centro menos r²: 11 − 4 = 7."},
+        {"t": "Reduzida: (x + 1)² + (y + 1)² + (z − 3)² = 4; geral: x² + y² + z² + 2x + 2y − 6z + 7 = 0", "certa": true},
+        {"t": "Reduzida: (x + 1)² + (y + 1)² + (z − 3)² = 4; geral: x² + y² + z² + 2x + 2y − 6z − 7 = 0", "erro": "A reduzida está certa. Na geral, você inverteu a subtração: 4 − 11 = −7. O certo é 11 − 4 = +7, porque ao abrir os quadrados do centro entram +1, +1 e +9."}
+      ],
+      "dica": "Comece pela reduzida, que usa o centro e o r². Depois abra os três quadrados e junte as constantes.",
+      "resposta": "Reduzida: (x + 1)² + (y + 1)² + (z − 3)² = 4. Abrindo: x² + 2x + 1 + y² + 2y + 1 + z² − 6z + 9 = 4, logo x² + y² + z² + 2x + 2y − 6z + 7 = 0.",
+      "jeitos": {
+        "visual": "Uma bola de raio 2 com o centro deslocado: um passo para trás em x, um para trás em y e três para cima em z. A reduzida mostra isso à primeira vista, porque o sinal dentro do parêntese é o contrário da coordenada do centro. A geral é a mesma bola com os parênteses abertos, e por isso o centro fica escondido nos termos 2x, 2y e −6z.",
+        "receita": [
+          "Escreva a reduzida (x − a)² + (y − b)² + (z − c)² = r², com (a, b, c) = (−1, −1, 3) e r² = 2² = 4.",
+          "Fica (x + 1)² + (y + 1)² + (z − 3)² = 4. Menos com menos vira mais.",
+          "Abra cada quadrado: x² + 2x + 1, y² + 2y + 1 e z² − 6z + 9.",
+          "Junte as constantes: 1 + 1 + 9 = 11. Passe o 4 para o lado esquerdo: 11 − 4 = 7.",
+          "Resultado geral: x² + y² + z² + 2x + 2y − 6z + 7 = 0."
+        ],
+        "cotidiano": "É como uma receita em duas versões. A reduzida diz de forma direta onde está a bola e qual é o tamanho: centro e raio à vista. A geral é a mesma receita com os ingredientes já misturados. Para voltar da geral à reduzida, você desfaz a mistura completando quadrados. Aqui você fez o caminho inverso, abrindo os parênteses.",
+        "trabalho": "Passar da reduzida para a geral é como abrir uma fórmula agrupada numa planilha: o valor final não muda, só a forma. A constante 7 funciona como total de controle: soma dos quadrados do centro (1 + 1 + 9 = 11) menos o r² (4). Se o total não bater com 7, há erro de sinal em algum termo, como numa conciliação em que a diferença denuncia o lançamento errado.",
+        "conversa": [
+          {"quem": "Você", "fala": "Abri os parênteses e achei +15 na constante. Pode ser?"},
+          {"quem": "Monitor", "fala": "Veja o que entrou. Os quadrados do centro dão 1 + 1 + 9. E o 4?"},
+          {"quem": "Você", "fala": "Somei também o 4, porque estava do lado direito."},
+          {"quem": "Monitor", "fala": "Ao passar o 4 para a esquerda, ele troca de sinal. Fica 11 − 4."},
+          {"quem": "Você", "fala": "Então a constante é 7."},
+          {"quem": "Monitor", "fala": "Isso. Depois confira se o centro continua sendo (−1, −1, 3) a partir de 2x, 2y e −6z."}
+        ],
+        "erro": "Há três tropeços. Um: trocar os sinais do centro e escrever (x − 1)². Dois: colocar o raio 2 do lado direito, quando ali vai r² = 4. Três: errar a constante da geral, ficando com +15 ao somar o 4 ou com −7 ao subtrair na ordem errada. Para não cair, lembre que a constante é sempre a soma dos quadrados do centro menos r².",
+        "confira": "Teste o centro (−1, −1, 3) na geral: 1 + 1 + 9 − 2 − 2 − 18 + 7 = −4, que é −r², como deve ser no miolo da bola. Teste um ponto da casca, como (1, −1, 3), que está a 2 do centro: 1 + 1 + 9 + 2 − 2 − 18 + 7 = 0. Os dois testes bateram.",
+        "atalho": "Com o centro (a, b, c), a geral sempre tem os coeficientes −2a, −2b e −2c. Aqui são +2, +2 e −6, o que elimina o par com sinais invertidos. A constante é a² + b² + c² − r² = 11 − 4 = 7. Entre as alternativas com +2x + 2y − 6z, só uma tem o 7 e o lado direito 4 na reduzida."
+      }
+    },
+    {
+      "id": "ga-s6-l11q3",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Esfera concêntrica por um ponto",
+      "origem": "Lista 11 · Q3",
+      "enunciado": "Dê a equação reduzida da superfície esférica S₁, concêntrica com a superfície esférica S: x² + y² + z² − 2x + 3y − z = 0 e que passa pelo ponto P = (2, 2, 0). Qual é a equação? (Concêntrica quer dizer: mesmo centro.)",
+      "alternativas": [
+        {"t": "(x − 1)² + (y + 3/2)² + (z − 1/2)² = 27/2", "certa": true},
+        {"t": "(x + 1)² + (y − 3/2)² + (z + 1/2)² = 27/2", "erro": "Os sinais do centro estão trocados. Em −2x, o centro é +1; em +3y, é −3/2; em −z, é +1/2. Com o centro errado, o quadrado da distância até P seria 19/2, e não 27/2, então a esfera nem passaria por P."},
+        {"t": "(x − 1)² + (y + 3/2)² + (z − 1/2)² = 7/2", "erro": "O 7/2 é o r² da esfera S original: 1 + 9/4 + 1/4 = 7/2. A S₁ tem o mesmo centro, mas precisa passar por P, e por isso tem outro raio: (2 − 1)² + (2 + 3/2)² + (0 − 1/2)² = 27/2."},
+        {"t": "(x − 2)² + (y + 3)² + (z − 1)² = 26", "erro": "Você tomou o coeficiente inteiro como centro, sem dividir por 2. O centro de −2x é 1, e não 2; o de +3y é −3/2, e não −3; o de −z é 1/2, e não 1."},
+        {"t": "(x − 1)² + (y + 3/2)² + (z − 1/2)² = 729/4", "erro": "O centro está certo, mas 27/2 já é o r². Você elevou ao quadrado de novo: (27/2)² = 729/4. Uma esfera com esse r² estaria enorme perto de P."}
+      ],
+      "dica": "Concêntrica quer dizer mesmo centro. Ache o centro de S metade a metade dos coeficientes, e use P para achar o novo r².",
+      "resposta": "Centro de S, e de S₁: (1, −3/2, 1/2). r² = (2 − 1)² + (2 + 3/2)² + (0 − 1/2)² = 1 + 49/4 + 1/4 = 27/2. Equação: (x − 1)² + (y + 3/2)² + (z − 1/2)² = 27/2. Nota: no gabarito impresso o 27/2 aparece chamado de raio, mas é o r². O raio é √(27/2) = 3√6/2.",
+      "jeitos": {
+        "visual": "Duas cascas de cebola com o mesmo miolo: S é a casca pequena, S₁ é a casca maior, que passa por P. O centro é o mesmo, (1, −3/2, 1/2); só o tamanho muda. A diferença em y entre P e o centro é 7/2, a maior das três, e puxa o r² para 27/2, bem acima do 7/2 de S.",
+        "receita": [
+          "Ache o centro de S: metade dos coeficientes, com sinal trocado. De −2x sai 1, de +3y sai −3/2, de −z sai 1/2. Centro (1, −3/2, 1/2).",
+          "S₁ é concêntrica, então tem o mesmo centro.",
+          "Calcule o r² como a distância² de P ao centro: (2 − 1)² + (2 − (−3/2))² + (0 − 1/2)².",
+          "Isso dá 4/4 + 49/4 + 1/4 = 54/4 = 27/2.",
+          "Escreva (x − 1)² + (y + 3/2)² + (z − 1/2)² = 27/2."
+        ],
+        "cotidiano": "Duas ondas na água quando cai uma pedra: o ponto de queda é o mesmo, e cada onda tem seu tamanho. Concêntrica é isso, mesmo centro e tamanhos diferentes. A onda de S já existe. Você quer a onda que passa pela boia P. O centro vem da onda pronta, e o tamanho vem da distância até a boia.",
+        "trabalho": "É a lógica de uma referência com duas tolerâncias: o mesmo ponto de partida, limites diferentes. O centro sai de S e a tolerância sai de P, como um valor-alvo que calibra a faixa. Em planilha, o centro de cada eixo é `=-COEF/2`, e o r² é a soma dos quadrados das diferenças até P.",
+        "conversa": [
+          {"quem": "Você", "fala": "Posso usar o raio de S, que dá 7/2?"},
+          {"quem": "Monitor", "fala": "Esse 7/2 é o r² de S. A S₁ passa por P, então precisa de outro. Que ponto você usa para medir?"},
+          {"quem": "Você", "fala": "O P. As diferenças até o centro são 1, 7/2 e −1/2."},
+          {"quem": "Monitor", "fala": "Eleve ao quadrado e some."},
+          {"quem": "Você", "fala": "1 + 49/4 + 1/4 = 27/2."},
+          {"quem": "Monitor", "fala": "Esse 27/2 já é o r². Não eleve outra vez."}
+        ],
+        "erro": "Os erros típicos: tomar o coeficiente inteiro como centro, (2, −3, 1), sem dividir por 2; trocar os sinais do centro; reaproveitar o 7/2 de S; e elevar o 27/2 ao quadrado, ficando com 729/4. Cuidado também com o gabarito impresso, que chama o 27/2 de raio: é o r².",
+        "confira": "Troque P na equação: (2 − 1)² + (2 + 3/2)² + (0 − 1/2)² = 1 + 49/4 + 1/4 = 27/2, igual ao lado direito. Agora compare com a geral do professor: abrindo os parênteses, a constante é 1 + 9/4 + 1/4 − 27/2 = 7/2 − 27/2 = −10, e sai x² + y² + z² − 2x + 3y − z − 10 = 0, a mesma do gabarito.",
+        "atalho": "O centro não muda, então S só serve para dar o centro. Todo o resto vem de P. Se uma alternativa repete o 7/2, ela serve só para S. Se tem 26, o centro foi tomado sem dividir por 2. Se tem 729/4, o 27/2 foi elevado de novo. Sobra a que tem centro (1, −3/2, 1/2) e lado direito 27/2."
+      }
+    },
+    {
+      "id": "ga-s6-l11q4",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Ponto dentro, fora ou sobre a esfera",
+      "origem": "Lista 11 · Q4",
+      "enunciado": "Localize os pontos A = (2, 2, 1), B = (1, 1, 3) e C = (0, 0, 9) com relação à esfera de equação x² + y² + z² − 2x − 4y − 6z + 9 = 0. Isto é, decida se cada ponto está fora, dentro ou sobre a esfera. Classifique, na ordem: A, B, C.",
+      "alternativas": [
+        {"t": "A → sobre; B → fora; C → dentro", "certa": false, "erro": "Você inverteu a desigualdade para B e C. Distância² menor que r² é dentro, e maior é fora. B está a 1 do centro (d² = 1 < 5) e C a 41 (d² = 41 > 5)."},
+        {"t": "A → dentro; B → dentro; C → fora", "certa": false, "erro": "Você usou o +9 da equação como r². O r² verdadeiro é 1 + 4 + 9 − 9 = 5. Com 9, o ponto A (d² = 5) parece dentro, mas ele está exatamente sobre a esfera."},
+        {"t": "A → sobre; B → dentro; C → fora", "certa": true},
+        {"t": "A → fora; B → dentro; C → fora", "erro": "Para A, o lado esquerdo da equação dá 0. Zero quer dizer sobre a esfera, e não fora. Fora é quando o resultado é positivo, e dentro é quando é negativo."},
+        {"t": "A → dentro; B → sobre; C → fora", "erro": "Você trocou A e B. O ponto A dá d² = 5, igual ao r², e fica sobre a esfera. O ponto B dá d² = 1, menor que 5, e fica dentro."}
+      ],
+      "dica": "Substitua cada ponto no lado esquerdo da equação. Zero é sobre, negativo é dentro e positivo é fora.",
+      "resposta": "Centro (1, 2, 3), r² = 1 + 4 + 9 − 9 = 5. A: 1 + 0 + 4 = 5, sobre. B: 0 + 1 + 0 = 1, menor que 5, dentro. C: 1 + 4 + 36 = 41, maior que 5, fora. Pelo lado esquerdo da equação: A dá 0, B dá −4 e C dá 36.",
+      "jeitos": {
+        "visual": "Pense num balão. Sobre é o ponto colado na borracha, dentro é o ponto no ar de dentro, fora é o ponto na sala. O lado esquerdo da equação mede o quadrado da distância ao centro menos r². Zero quer dizer que não há folga nem excesso. Negativo é folga, ponto dentro. Positivo é excesso, ponto fora. A está colado, B tem folga e C está longe.",
+        "receita": [
+          "Complete os quadrados para achar o centro e o r²: centro (1, 2, 3) e r² = 1 + 4 + 9 − 9 = 5.",
+          "Para cada ponto, calcule o quadrado da distância ao centro.",
+          "A = (2, 2, 1): 1 + 0 + 4 = 5. Igual ao r², então sobre.",
+          "B = (1, 1, 3): 0 + 1 + 0 = 1. Menor que 5, então dentro.",
+          "C = (0, 0, 9): 1 + 4 + 36 = 41. Maior que 5, então fora."
+        ],
+        "cotidiano": "Você mede, a partir de um poste central, a distância até cada ponto. A cerca está a √5 do poste. Quem está exatamente nessa medida está na cerca, quem está mais perto está dentro e quem está mais longe está fora. Como medir raiz é chato, compare os quadrados: 5 contra 5, 1 contra 5 e 41 contra 5.",
+        "trabalho": "É um teste de tolerância, como numa auditoria por amostragem. O lado esquerdo da equação é o desvio de cada ponto: 0 é exatamente no limite, negativo é dentro da tolerância, positivo estourou. Em SQL: `CASE WHEN d2 = 5 THEN 'sobre' WHEN d2 < 5 THEN 'dentro' ELSE 'fora' END`. Compare sempre d² com r², sem tirar raiz.",
+        "conversa": [
+          {"quem": "Você", "fala": "Preciso do raio. Como saio da equação geral?"},
+          {"quem": "Monitor", "fala": "Complete os quadrados. Os centros saem de −2x, −4y e −6z."},
+          {"quem": "Você", "fala": "Centro (1, 2, 3). E r² = 1 + 4 + 9 − 9 = 5."},
+          {"quem": "Monitor", "fala": "Agora, para A, qual é o quadrado da distância ao centro?"},
+          {"quem": "Você", "fala": "1 + 0 + 4 = 5. Igual ao r², então sobre."},
+          {"quem": "Monitor", "fala": "Repita com B e C. Lembre que menor que 5 é dentro."}
+        ],
+        "erro": "O erro mais frequente é usar o +9 da equação como r². Daí o ponto A, que está na casca, parece dentro, porque 5 é menor que 9. O r² verdadeiro é 14 − 9 = 5. O outro tropeço é inverter a desigualdade: distância² menor que r² é dentro. E zero na equação é sobre, nunca fora.",
+        "confira": "Substitua cada ponto direto no lado esquerdo original. A: 4 + 4 + 1 − 4 − 8 − 6 + 9 = 0. B: 1 + 1 + 9 − 2 − 4 − 18 + 9 = −4. C: 81 − 54 + 9 = 36. Os sinais 0, negativo e positivo dão sobre, dentro e fora, igual ao método das distâncias: os valores 0, −4 e 36 são exatamente d² − r².",
+        "atalho": "Sem completar quadrados: jogue o ponto no lado esquerdo e olhe o sinal. C = (0, 0, 9) já mostra 81 − 54 + 9 = 36, positivo, então C está fora. Isso descarta as combinações com C dentro. Depois, A dá 0 e B dá −4, o que fecha a resposta."
+      }
+    },
+    {
+      "id": "ga-s6-l11q5",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 8,
+      "tema": "Esfera por três pontos com centro num plano",
+      "origem": "Lista 11 · Q5",
+      "enunciado": "Ache uma equação da superfície esférica que passa pelos pontos M = (1, 1, 3), N = (3, 3, 5) e P = (3, 1, 5) e cujo centro está no plano x + y − z = 0. Qual é a equação?",
+      "alternativas": [
+        {"t": "(x + 2)² + (y + 2)² + (z + 4)² = 3", "certa": false, "erro": "Os sinais do centro estão trocados. O centro (−2, −2, −4) até está no plano, mas fica a distância² 9 + 9 + 49 = 67 de M, e não 3. O centro correto é (2, 2, 4)."},
+        {"t": "(x − 7/3)² + (y − 5/3)² + (z − 13/3)² = 4", "erro": "Esse centro é a média das coordenadas de M, N e P, o baricentro. Ele não é equidistante dos três pontos: as distâncias² dele são 4, 8/3 e 4/3. E ele nem está no plano: 7/3 + 5/3 − 13/3 = −1/3, e não 0."},
+        {"t": "(x − 2)² + (y − 2)² + (z − 4)² = 6", "erro": "O centro está certo, mas o r² não. O segmento MN tem comprimento² 12 e é o diâmetro. O raio é a metade do comprimento, então r² = 12/4 = 3. Você dividiu o 12 só por 2."},
+        {"t": "(x − 2)² + (y − 2)² + (z − 4)² = 12", "erro": "O 12 é o quadrado do diâmetro MN. O raio é a metade do diâmetro, então r² = 12/4 = 3. Conferindo: de (2, 2, 4) até M a distância² é 1 + 1 + 1 = 3."},
+        {"t": "(x − 2)² + (y − 2)² + (z − 4)² = 3", "certa": true}
+      ],
+      "dica": "O centro (a, b, c) fica à mesma distância de M, N e P. Igualar essas distâncias ao quadrado faz sumirem os termos a², b² e c², e sobram equações simples.",
+      "resposta": "Igualando as distâncias² de M e N: a + b + c = 8. De M e P: a + c = 6. O plano dá a + b − c = 0. Então b = 2, a − c = −2, a = 2 e c = 4. Centro (2, 2, 4), r² = 1 + 1 + 1 = 3. Equação: (x − 2)² + (y − 2)² + (z − 4)² = 3.",
+      "jeitos": {
+        "visual": "Os três pontos formam um triângulo com ângulo reto em P: PM = (−2, 0, −2) e PN = (0, 2, 0) dão produto escalar 0. Num triângulo retângulo, o centro do círculo é o meio da hipotenusa MN, o ponto (2, 2, 4). A esfera tem o centro numa reta que sai desse ponto, em pé sobre o plano dos três pontos, e o plano do enunciado corta essa reta justamente ali.",
+        "receita": [
+          "Chame o centro de (a, b, c). Ele tem a mesma distância até M, N e P.",
+          "Iguale as distâncias² de M e N. Os quadrados a², b² e c² cancelam e sobra a + b + c = 8.",
+          "Iguale as de M e P. Sobra a + c = 6.",
+          "Use o plano: a + b − c = 0. De a + c = 6 e a + b + c = 8, sai b = 2. Depois a − c = −2, então a = 2 e c = 4.",
+          "Centro (2, 2, 4). O r² é a distância² até M: 1 + 1 + 1 = 3.",
+          "Escreva (x − 2)² + (y − 2)² + (z − 4)² = 3."
+        ],
+        "cotidiano": "Você quer um ponto de encontro à mesma distância de três casas. No espaço, há uma fila inteira de pontos assim, como uma rua. O plano é a segunda regra, que escolhe um só ponto da rua, como o número da casa. Uma regra dá a rua, e a outra dá o endereço exato.",
+        "trabalho": "É um sistema de equações, como os que você resolve no Solver de uma planilha: três condições lineares para três incógnitas a, b e c. Igualar distâncias² elimina os quadrados e deixa só equações de primeiro grau. Conferir é fácil: o mesmo r² precisa sair de M, N e P. Se sair um valor diferente para cada ponto, o centro está errado, como um saldo que não fecha entre três contas.",
+        "conversa": [
+          {"quem": "Você", "fala": "Posso tirar a média das coordenadas dos três pontos?"},
+          {"quem": "Monitor", "fala": "A média é o baricentro, e ele não é equidistante de M, N e P. As distâncias² dele são 4, 8/3 e 4/3."},
+          {"quem": "Você", "fala": "Então igualo as distâncias² dois a dois."},
+          {"quem": "Monitor", "fala": "Isso. Os quadrados cancelam e sobram equações simples."},
+          {"quem": "Você", "fala": "Saiu a + b + c = 8, a + c = 6 e, do plano, a + b − c = 0."},
+          {"quem": "Monitor", "fala": "Resolva. O b sai primeiro, subtraindo a segunda da primeira."}
+        ],
+        "erro": "Quatro tropeços: trocar os sinais do centro; usar o baricentro, que não é equidistante; dividir o quadrado do diâmetro por 2 e achar r² = 6; ou não dividir e ficar com 12, que é o diâmetro ao quadrado. O r² é sempre a distância² do centro a um dos três pontos.",
+        "confira": "Meça do centro (2, 2, 4) até os três pontos. M: 1 + 1 + 1 = 3. N: 1 + 1 + 1 = 3. P: 1 + 1 + 1 = 3. Os três deram 3. O centro está no plano: 2 + 2 − 4 = 0. O baricentro falharia nos dois testes.",
+        "atalho": "Antes da álgebra, teste se o triângulo tem ângulo reto em P. Se tiver, MN é o diâmetro e o centro é o ponto médio (2, 2, 4), com r² = |MN|²/4 = 12/4 = 3. Aqui isso vale porque o enunciado foi montado assim. Depois, confira só se o ponto médio está no plano dado."
+      }
+    },
+    {
+      "id": "ga-s6-l11q6",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Reta perpendicular ao plano e com um diâmetro da esfera",
+      "origem": "Lista 11 · Q6",
+      "enunciado": "Dê uma equação vetorial da reta r perpendicular ao plano π: 10x − 2y + 4z − 1 = 0 e que contém um diâmetro da superfície esférica S: x² + y² + z² − 4x − 4y − 8z + 21 = 0. Qual é a equação?",
+      "alternativas": [
+        {"t": "r: (−2, −2, −4) + t(10, −2, 4), t ∈ R", "certa": false, "erro": "Os sinais do centro estão trocados. De −4x, −4y e −8z sai o centro (2, 2, 4). O ponto (−2, −2, −4) fica do outro lado da origem e não é o centro de S."},
+        {"t": "r: (2, 2, 4) + t(10, −2, 4), t ∈ R", "certa": true},
+        {"t": "r: (2, 2, 4) + t(1, 5, 0), t ∈ R", "erro": "O vetor (1, 5, 0) é paralelo ao plano: 10·1 − 2·5 + 4·0 = 0. Perpendicular ao plano é a direção da normal, (10, −2, 4), e não uma direção que fica dentro do plano."},
+        {"t": "r: (4, 4, 8) + t(10, −2, 4), t ∈ R", "erro": "Você tomou os coeficientes sem dividir por 2. O centro é a metade: (2, 2, 4). A reta com ponto base (4, 4, 8) nem passa pelo centro, então não contém um diâmetro."},
+        {"t": "r: (2, 2, 4) + t(10, 2, 4), t ∈ R", "erro": "Você trocou o sinal do coeficiente de y. A normal é (10, −2, 4), com −2 no meio. O vetor (10, 2, 4) não é múltiplo da normal, então a reta não é perpendicular ao plano."}
+      ],
+      "dica": "A reta passa pelo centro da esfera, porque contém um diâmetro. A direção é a normal do plano, lida nos coeficientes de x, y e z.",
+      "resposta": "Centro de S: (2, 2, 4), r² = 4 + 4 + 16 − 21 = 3. Uma reta que contém um diâmetro passa pelo centro. Perpendicular a π, a direção é a normal (10, −2, 4). Logo r: (2, 2, 4) + t(10, −2, 4), t ∈ R.",
+      "jeitos": {
+        "visual": "Um espeto atravessa a bola pelo meio, passando pelo centro, e fica em pé sobre uma mesa inclinada, o plano π. Em pé quer dizer 90° com a mesa, e a direção a 90° é a normal (10, −2, 4), lida direto da equação. O pedaço do espeto dentro da bola é o diâmetro, com comprimento 2√3.",
+        "receita": [
+          "Ache o centro de S: metade dos coeficientes, com sinal trocado. De −4x, −4y e −8z sai (2, 2, 4).",
+          "Uma reta que contém um diâmetro passa pelo centro, então o ponto base é (2, 2, 4).",
+          "A direção perpendicular a π é a normal, formada pelos coeficientes de π: (10, −2, 4).",
+          "Escreva r: (2, 2, 4) + t(10, −2, 4), t ∈ R."
+        ],
+        "cotidiano": "Uma bola de futebol em cima de uma tábua inclinada. Para atravessar a bola com um espeto que fique a 90° da tábua, o espeto aponta para longe dela. Ele precisa passar pelo meio da bola, senão não seria um diâmetro. Dois dados fecham a reta: um ponto, que é o meio, e uma direção, que é o 90° da tábua.",
+        "trabalho": "É o formato de uma série em planilha: um valor base e um passo fixo. A série começa em (2, 2, 4) e soma (10, −2, 4) a cada linha. O ponto vem de S e a direção vem de π, duas fontes diferentes, como num cruzamento entre duas tabelas. Confira de qual fonte vem cada coluna antes de montar a linha.",
+        "conversa": [
+          {"quem": "Você", "fala": "A reta contém um diâmetro. Então ela passa pelo centro?"},
+          {"quem": "Monitor", "fala": "Sim, todo diâmetro passa pelo centro. Qual é o centro?"},
+          {"quem": "Você", "fala": "Metade dos coeficientes, com sinal trocado: (2, 2, 4)."},
+          {"quem": "Monitor", "fala": "E a direção perpendicular ao plano?"},
+          {"quem": "Você", "fala": "A normal, (10, −2, 4)."},
+          {"quem": "Monitor", "fala": "Pode montar a reta. O raio nem entra aqui."}
+        ],
+        "erro": "Quatro erros: trocar os sinais do centro e ficar com (−2, −2, −4); esquecer de dividir por 2 e usar (4, 4, 8); trocar um sinal da normal, como (10, 2, 4); ou usar uma direção que está dentro do plano, como (1, 5, 0), que dá 10 − 10 = 0 no produto com a normal. Perpendicular ao plano é a normal, e não uma direção do plano.",
+        "confira": "O centro está na reta: t = 0 dá (2, 2, 4). Confira que ele é de S: 4 + 4 + 16 − 8 − 8 − 32 + 21 = −3, que é −r², com r² = 3. Agora a direção: (10, −2, 4) é exatamente o vetor normal de π, então a reta é perpendicular ao plano.",
+        "atalho": "Duas leituras diretas: o ponto base vem da metade dos coeficientes de S com o sinal trocado, e a direção vem dos coeficientes de π sem mexer. Entre as alternativas, o vetor direção tem de ser exatamente (10, −2, 4) e o ponto (2, 2, 4). Só uma tem os dois."
+      }
+    }
+  ]
+}

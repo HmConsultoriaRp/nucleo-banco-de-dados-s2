@@ -1,0 +1,216 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-av3-t1-q1-01",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Circunferência: centro trocado e raio dobrado",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q1 · Q01",
+      "enunciado": "Sejam C = (a, b) o centro e r o raio da circunferência x² + y² − 12x − 4y + 36 = 0. Então a equação da circunferência de centro C₁ = (b, a) e raio R = 2r é:",
+      "alternativas": [
+        {"t": "(x − 2)² + (y − 6)² = 16", "certa": true},
+        {"t": "(x + 2)² + (y + 6)² = 16", "certa": false, "erro": "Esta tem centro (−2, −6). A troca de a e b até apareceu, mas os dois sinais estão trocados. Como o centro é (2, 6), escreve-se (x − 2) e (y − 6), com menos."},
+        {"t": "(x − 6)² + (y − 2)² = 16", "certa": false, "erro": "Esta tem centro (6, 2), que é o centro C original. O enunciado pede C₁ = (b, a), com as coordenadas trocadas: (2, 6). O raio 4 e o 16 estão certos; o centro, não."},
+        {"t": "(x + 6)² + (y − 2)² = 16", "certa": false, "erro": "Esta tem centro (−6, 2): o x ficou com sinal trocado e as coordenadas nem foram trocadas. O centro certo é (2, 6)."},
+        {"t": "(x + 2)² + (y − 6)² = 16", "certa": false, "erro": "Esta tem centro (−2, 6). A troca de coordenadas foi feita, mas o sinal do x saiu errado: o centro é (2, 6), e o certo é (x − 2)."}
+      ],
+      "dica": "Complete os quadrados para achar C e r. Depois troque as coordenadas do centro e dobre o raio. Lembre que o lado direito é o raio ao quadrado.",
+      "resposta": "(x − 2)² + (y − 6)² = 16. Completando quadrados, x² − 12x + y² − 4y + 36 = 0 vira (x − 6)² + (y − 2)² = 4, então C = (6, 2) e r = 2. O novo centro é C₁ = (2, 6) e R = 4, logo R² = 16.",
+      "ouro": "Na equação (x − h)² + (y − k)² = R², o centro é **(h, k) com o sinal de dentro invertido**, e o lado direito é R², não R.",
+      "jeitos": {
+        "visual": "Imagine a circunferência original como uma moeda deitada com o centro em (6, 2) e raio 2. O enunciado manda espelhar o centro na diagonal: o ponto (6, 2) vira (2, 6). Depois a moeda é trocada por outra com o dobro do raio, 4. A moeda nova fica mais acima e mais à esquerda, e cobre uma área quatro vezes maior.",
+        "receita": [
+          "Agrupe: (x² − 12x) + (y² − 4y) = −36.",
+          "Complete os quadrados: (x − 6)² − 36 + (y − 2)² − 4 = −36, ou seja, (x − 6)² + (y − 2)² = 4.",
+          "Leia o centro C = (6, 2) e o raio r = 2.",
+          "Troque as coordenadas: C₁ = (b, a) = (2, 6). Dobre o raio: R = 2 · 2 = 4.",
+          "Monte (x − 2)² + (y − 6)² = R², com R² = 16."
+        ],
+        "cotidiano": "É como pedir um ralo de piscina em outro ponto e com outro tamanho de boca. Primeiro você descobre onde ele está e qual o tamanho dele. Depois pede o mesmo ralo com a posição espelhada e a boca com o dobro da largura. Quem copia a posição antiga erra o lugar, mesmo acertando o tamanho.",
+        "trabalho": "Pense em um relatório que troca as colunas de lugar. Você tem o par (a, b) numa planilha e precisa gerar (b, a) numa segunda aba, com o valor de controle dobrado. A conferência é a mesma de uma conciliação: ler o dado na origem, aplicar a regra pedida e só então lançar. Pular a leitura e copiar a linha antiga repete o erro de origem.",
+        "conversa": [
+          {"quem": "Você", "fala": "Já sei que o raio novo é 4. Marco a letra com 16 e pronto?"},
+          {"quem": "Monitor", "fala": "As cinco alternativas têm 16. O que as diferencia?"},
+          {"quem": "Você", "fala": "O centro. Mas qual é o centro certo?"},
+          {"quem": "Monitor", "fala": "Complete os quadrados da equação original. O que sai?"},
+          {"quem": "Você", "fala": "(x − 6)² + (y − 2)² = 4, centro (6, 2)."},
+          {"quem": "Monitor", "fala": "Agora troque as coordenadas e ponha o sinal de menos na frente de cada uma."}
+        ],
+        "erro": "Dois tropeços aparecem aqui. O primeiro é esquecer de trocar o centro e ficar com (6, 2). O segundo é errar o sinal: o centro (2, 6) pede (x − 2) e (y − 6). Um terceiro cuidado é o lado direito: R = 4 vira 16, e quem escreve = 4 ou = 8 esqueceu de elevar ao quadrado.",
+        "confira": "Teste um ponto. Em (2, 10), que fica 4 acima do novo centro, a conta (2 − 2)² + (10 − 6)² dá 16. Está sobre a curva. Teste também o centro antigo (6, 2): (6 − 2)² + (2 − 6)² = 32, maior que 16, então o ponto fica fora da circunferência nova.",
+        "atalho": "Nem precisa desenvolver tudo. Das cinco alternativas, quatro erram o centro. Calcule só o centro original: metade dos coeficientes, 12/2 = 6 e 4/2 = 2, com sinal trocado. Troque a ordem e ache (2, 6). A única alternativa com (x − 2) e (y − 6) é a primeira."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q1-02",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Ponto sobre a elipse",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q1 · Q02",
+      "enunciado": "Verdadeiro ou falso? O ponto (2, 4√5/3) não pertence à elipse x²/9 + y²/16 = 1.",
+      "alternativas": [
+        {"t": "Verdadeiro: x = 2 fica entre −3 e 3 e y fica entre −4 e 4, então o ponto está dentro da elipse, não sobre ela.", "certa": false, "erro": "Estar entre os limites de x e de y só diz que o ponto cabe na caixa da elipse. O que decide é a soma. Aqui ela dá 4/9 + 5/9 = 1, ou seja, o ponto está exatamente sobre a curva."},
+        {"t": "Falso: 4/9 + 5/9 = 1, então o ponto pertence à elipse.", "certa": true},
+        {"t": "Verdadeiro: (4√5/3)² dá 80/3, então y²/16 = 5/3 e a soma passa de 1.", "certa": false, "erro": "O 3 do denominador também é elevado ao quadrado: (4√5/3)² = 16 · 5/9 = 80/9. Aí y²/16 = 5/9, e 4/9 + 5/9 = 1. Com o erro, a soma sairia 19/9."},
+        {"t": "Verdadeiro: o ponto só pertence à elipse se x = 3 ou y = 4.", "certa": false, "erro": "Os pontos com x = ±3 ou y = ±4 são só os quatro vértices. A elipse tem infinitos outros pontos, e cada x entre −3 e 3 tem um y que fecha a conta igual a 1."},
+        {"t": "Falso: o ponto pertence porque 2 < 3 e 4√5/3 < 4.", "certa": false, "erro": "O veredito está certo, mas o motivo não. Ser menor que 3 e menor que 4 não prova pertencer: um ponto como (0, 0) também passa nesse teste e está dentro da elipse. A prova é a soma dar 1."}
+      ],
+      "dica": "Troque x por 2 e y por 4√5/3 na equação e some as duas frações. Cuidado ao elevar y ao quadrado: a raiz e o denominador entram no quadrado.",
+      "resposta": "Falso. Em x²/9 + y²/16, o ponto dá 4/9 + (80/9)/16 = 4/9 + 5/9 = 1. A conta fecha em 1, então o ponto pertence à elipse. A frase diz que não pertence, por isso é falsa.",
+      "ouro": "Um ponto está **sobre** a elipse quando a soma dá exatamente 1. Menos que 1 é dentro; mais que 1 é fora.",
+      "jeitos": {
+        "visual": "Desenhe a elipse como uma pista oval que vai de −3 a 3 no sentido horizontal e de −4 a 4 no vertical. O ponto fica no lado direito, na parte de cima da pista, com y perto de 3. A soma das duas frações mede a posição: 1 é em cima da linha, menos que 1 é dentro da pista, mais que 1 é no gramado de fora.",
+        "receita": [
+          "Troque x = 2 na primeira fração: 2²/9 = 4/9.",
+          "Eleve y ao quadrado inteiro: (4√5/3)² = 16 · 5/9 = 80/9.",
+          "Divida por 16: (80/9)/16 = 5/9.",
+          "Some: 4/9 + 5/9 = 9/9 = 1.",
+          "Soma igual a 1 quer dizer que o ponto pertence. A frase nega isso, então é falsa."
+        ],
+        "cotidiano": "É como conferir se uma pessoa está exatamente na linha de largada. Estar a poucos passos da linha, dentro do campo, não é estar sobre a linha. O teste é a régua: ou ela acusa zero de folga, ou acusa folga. Na elipse, a régua é a soma das frações, e o resultado esperado é 1.",
+        "trabalho": "Isto é uma conferência de lançamento. A fórmula é a regra de fechamento, e 1 é o saldo que ela precisa dar. Se der 1, o título está no lugar certo. Se der menos ou mais, há diferença para investigar. Aqui deu 1: não há diferença, e quem disse que o ponto não pertence errou.",
+        "conversa": [
+          {"quem": "Você", "fala": "O ponto tem uma raiz estranha. Posso dizer que não pertence?"},
+          {"quem": "Monitor", "fala": "Não sem fazer a conta. O que você coloca no lugar de x?"},
+          {"quem": "Você", "fala": "O 2. Dá 4/9."},
+          {"quem": "Monitor", "fala": "E o y? Lembre que a raiz e o denominador vão ao quadrado."},
+          {"quem": "Você", "fala": "(4√5/3)² = 80/9, e dividido por 16 sobra 5/9."},
+          {"quem": "Monitor", "fala": "Então 4/9 + 5/9 dá quanto? E o que isso diz do ponto?"}
+        ],
+        "erro": "O deslize mais comum é elevar só o numerador: (4√5)² = 80 e esquecer o 9 do denominador. Daí y²/16 sai 5/3 e a soma passa de 1. O segundo erro é decidir pelo olho: o ponto parece estar perto da borda, e quem chuta Verdadeiro nem calcula.",
+        "confira": "Tire a prova pelo outro caminho: isole y. De x = 2, y² = 16 · (1 − 4/9) = 16 · 5/9 = 80/9. Tirando a raiz, y = 4√5/3, que é exatamente a segunda coordenada do ponto. Os dois caminhos chegam no mesmo valor, então o ponto pertence.",
+        "atalho": "Perceba que 4 e 5 somam 9, o denominador do 3². Essa dupla 4/9 e 5/9 é o sinal de que o enunciado foi montado para dar 1. Na prova, se a primeira fração dá 4/9 e a segunda parece completar o inteiro, desconfie da frase negativa."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q1-03",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Elipse com a = b é circunferência",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q1 · Q03",
+      "enunciado": "Verdadeiro ou falso? Na equação x²/a² + y²/b² = 1, se a = b, então temos uma circunferência.",
+      "alternativas": [
+        {"t": "Falso: circunferência e elipse são curvas diferentes, e nunca coincidem.", "certa": false, "erro": "A circunferência é uma elipse especial, com os dois focos no mesmo ponto, o centro. Quando os dois semieixos são iguais, a elipse vira circunferência."},
+        {"t": "Verdadeiro: com a = b, a equação vira x² + y² = a², circunferência de raio a².", "certa": false, "erro": "A equação x² + y² = a² está certa, mas o raio é a, e não a². O lado direito de uma circunferência é o raio ao quadrado: se a² = 25, o raio é 5."},
+        {"t": "Verdadeiro: multiplicando tudo por a², sai x² + y² = a², circunferência de raio a.", "certa": true},
+        {"t": "Falso: só vira circunferência se a = b = 1.", "certa": false, "erro": "Qualquer a = b positivo serve. Com a = b = 5, por exemplo, sai x² + y² = 25, circunferência de raio 5. O valor 1 daria só o círculo unitário."},
+        {"t": "Falso: com a = b a excentricidade passa de 1 e a curva vira hipérbole.", "certa": false, "erro": "Com a = b, c² = a² − b² = 0, então c = 0 e e = 0. Excentricidade acima de 1 é da hipérbole, e a equação dela tem um sinal de menos entre as frações."}
+      ],
+      "dica": "Troque b por a e multiplique a equação por a². Veja que forma conhecida aparece.",
+      "resposta": "Verdadeiro. Com a = b, a equação x²/a² + y²/a² = 1 multiplicada por a² dá x² + y² = a², que é a circunferência de centro na origem e raio a.",
+      "ouro": "Circunferência é **elipse com a = b**: os dois focos se juntam no centro e c = 0.",
+      "jeitos": {
+        "visual": "Pense num barbante preso em dois pregos desenhando a elipse. Quanto mais perto os pregos, mais redonda a volta. Quando os dois pregos ficam no mesmo ponto, o barbante gira solto ao redor de um centro só, e o desenho é uma circunferência. Os semieixos a e b deixam de ser diferentes e passam a ser o mesmo raio.",
+        "receita": [
+          "Escreva x²/a² + y²/b² = 1 e troque b por a.",
+          "Fica x²/a² + y²/a² = 1, os dois com o mesmo denominador.",
+          "Multiplique tudo por a²: x² + y² = a².",
+          "Reconheça: equação de circunferência com centro na origem e raio a.",
+          "Conclua: a frase é verdadeira."
+        ],
+        "cotidiano": "Um retângulo especial é o quadrado: quando os dois lados são iguais, a figura ganha outro nome sem deixar de ser retângulo. Com a elipse é igual. Quando os dois semieixos são iguais, a figura ganha o nome circunferência e continua sendo uma elipse, só mais simples.",
+        "trabalho": "Pense numa tabela de duas colunas com a mesma regra de arredondamento. Se as duas regras forem iguais, você pode juntar tudo em uma só. Aqui, a e b iguais permitem juntar as duas frações em uma única, x² + y² = a², e a fórmula fica mais curta. Menos regra, menos chance de erro.",
+        "conversa": [
+          {"quem": "Você", "fala": "A frase diz que a elipse vira circunferência com a = b. Isso não é outra curva?"},
+          {"quem": "Monitor", "fala": "Faça a conta. O que sobra se você trocar b por a?"},
+          {"quem": "Você", "fala": "x²/a² + y²/a² = 1."},
+          {"quem": "Monitor", "fala": "Multiplique por a². Qual curva você reconhece?"},
+          {"quem": "Você", "fala": "x² + y² = a². Circunferência de raio a."},
+          {"quem": "Monitor", "fala": "Então a frase é verdadeira. Atenção ao raio: é a, e não a²."}
+        ],
+        "erro": "O erro clássico é achar que circunferência e elipse são curvas sem parentesco. Outro é dizer que o raio é a²: o lado direito vale a², mas o raio é a. Um terceiro é pensar que a = b precisa ser 1; qualquer valor positivo igual serve.",
+        "confira": "Use números. Com a = b = 3, a equação x²/9 + y²/9 = 1 vira x² + y² = 9. O ponto (3, 0) cumpre, o ponto (0, 3) cumpre e o ponto (2, √5) também, porque 4 + 5 = 9. Todos a 3 do centro: é circunferência de raio 3.",
+        "atalho": "Na prova, vá direto à regra: a = b leva a c = 0 e a e = 0. Excentricidade zero é a marca da circunferência. Com isso a frase verdadeira sai sem desenvolver nada, e as alternativas que falam em hipérbole ou em curvas diferentes caem de cara."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q1-04",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 3,
+      "tema": "Equação geral da circunferência",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q1 · Q04",
+      "enunciado": "Determine a equação geral da circunferência de centro C₀ = (4, 3) e r = 2.",
+      "alternativas": [
+        {"t": "x² + y² + 8x − 6y + 21 = 0", "certa": false, "erro": "O termo +8x vem de (x + 4)², e isso dá centro x = −4. Para o centro x = 4, o termo é −8x, vindo de (x − 4)². O centro desta equação é (−4, 3)."},
+        {"t": "x² + y² − 8x + 6y + 21 = 0", "certa": false, "erro": "O termo +6y vem de (y + 3)², que dá centro y = −3. O centro desta equação é (4, −3), e o pedido é (4, 3)."},
+        {"t": "x² + y² + 8x + 6y + 21 = 0", "certa": false, "erro": "Os dois sinais saíram trocados: o centro desta equação é (−4, −3). Com centro (4, 3), os termos lineares são −8x e −6y."},
+        {"t": "x² + y² − 8x − 6y + 21 = 0", "certa": true},
+        {"t": "x² + y² − 8x − 6y + 29 = 0", "certa": false, "erro": "Aqui o r² foi somado em vez de subtraído: 16 + 9 + 4 = 29. O certo é 16 + 9 − 4 = 21. Com 29, o lado direito do quadrado completo vira −4, e não existe circunferência."}
+      ],
+      "dica": "Escreva (x − 4)² + (y − 3)² = 2² e desenvolva. O termo constante é h² + k² − r².",
+      "resposta": "x² + y² − 8x − 6y + 21 = 0. De (x − 4)² + (y − 3)² = 4 sai x² − 8x + 16 + y² − 6y + 9 − 4 = 0, isto é, x² + y² − 8x − 6y + 21 = 0.",
+      "ouro": "Constante da equação geral: **h² + k² − r²**. O centro é a metade dos lineares com o sinal trocado.",
+      "jeitos": {
+        "visual": "Veja a circunferência como um carrossel com o eixo em (4, 3) e raio 2. Ele cabe entre x = 2 e x = 6, e entre y = 1 e y = 5. A equação geral é a mesma figura contada em outra língua: os termos −8x e −6y guardam a posição do eixo, e o 21 guarda o tamanho do carrossel.",
+        "receita": [
+          "Parta da forma reduzida: (x − 4)² + (y − 3)² = 2² = 4.",
+          "Desenvolva o primeiro quadrado: x² − 8x + 16.",
+          "Desenvolva o segundo: y² − 6y + 9.",
+          "Passe o 4 para o lado esquerdo: x² − 8x + 16 + y² − 6y + 9 − 4 = 0.",
+          "Some as constantes: 16 + 9 − 4 = 21. A equação é x² + y² − 8x − 6y + 21 = 0."
+        ],
+        "cotidiano": "É como converter uma planta de casa para uma lista de medidas. A forma reduzida diz onde está o centro e o tamanho do raio, como a planta. A geral é a lista tudo misturado. Para voltar da lista à planta, você precisa completar os quadrados; para ir da planta à lista, basta desenvolver.",
+        "trabalho": "Pense em um demonstrativo que mostra o resultado já somado, em vez de linha por linha. A forma geral junta 16, 9 e −4 num único 21. Quem recebe só o 21 não consegue dizer o raio sem refazer a conta. Por isso, na conferência, o bom hábito é guardar também a forma reduzida.",
+        "conversa": [
+          {"quem": "Você", "fala": "Os termos lineares saem com sinal de menos ou de mais?"},
+          {"quem": "Monitor", "fala": "O centro é (4, 3). Como fica (x − 4)² desenvolvido?"},
+          {"quem": "Você", "fala": "x² − 8x + 16."},
+          {"quem": "Monitor", "fala": "E o outro quadrado, com 3?"},
+          {"quem": "Você", "fala": "y² − 6y + 9. Mas e o raio?"},
+          {"quem": "Monitor", "fala": "O r² = 4 vai para o outro lado e subtrai. A constante é 16 + 9 − 4."}
+        ],
+        "erro": "O erro mais comum é o sinal do termo linear: centro positivo gera termo linear negativo. O segundo é somar o r² em vez de subtrair, o que produz 29. Para decidir sem cálculo, lembre que a constante nunca é a soma dos três; o raio entra sempre com sinal de menos.",
+        "confira": "Teste um ponto da circunferência. O ponto (6, 3) fica 2 à direita do centro. Na equação: 36 + 9 − 48 − 18 + 21 = 0. O ponto (4, 5), 2 acima do centro: 16 + 25 − 32 − 30 + 21 = 0. Os dois fecham em zero, então a equação está certa.",
+        "atalho": "Faça direto: o termo em x é −2 vezes a coordenada x do centro, 2 · 4 = 8. O de y é 2 · 3 = 6, ambos com sinal de menos. A constante é 16 + 9 − 4 = 21. Das cinco alternativas, só uma tem −8x, −6y e +21."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q1-05",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Elipse tangente aos eixos",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q1 · Q05",
+      "enunciado": "Verdadeiro ou falso? A elipse de equação 16x² + 25y² + 160x + 200y + 400 = 0 é tangente aos eixos coordenados x e y.",
+      "alternativas": [
+        {"t": "Falso: o centro (−5, −4) fica no terceiro quadrante, então a elipse não pode tocar os eixos.", "certa": false, "erro": "O centro está mesmo em (−5, −4), mas isso não decide. O que decide é o tamanho dos semieixos: 5 na horizontal e 4 na vertical. Eles chegam exatamente até x = 0 e y = 0."},
+        {"t": "Falso: os semieixos são 25 e 16, grandes demais, e a elipse cruza os eixos.", "certa": false, "erro": "25 e 16 são os denominadores, ou seja, a² e b². Os semieixos são as raízes: 5 e 4. Com 5 e 4 e centro (−5, −4), a elipse só encosta nos eixos."},
+        {"t": "Falso: a elipse corta o eixo x em dois pontos.", "certa": false, "erro": "Com y = 0, a equação vira 16x² + 160x + 400 = 0, que tem discriminante 160² − 4 · 16 · 400 = 0. Raiz dupla: um ponto só, x = −5. É tangência, e não corte."},
+        {"t": "Verdadeiro: o centro é (5, 4) e os semieixos são 5 e 4, então toca os eixos.", "certa": false, "erro": "O veredito está certo, mas o centro lido está errado: (x + 5)² e (y + 4)² dão centro (−5, −4), e não (5, 4). Conclusão certa com leitura errada é sorte, não método."},
+        {"t": "Verdadeiro: (x + 5)²/25 + (y + 4)²/16 = 1 toca o eixo y em x = 0 e o eixo x em y = 0, cada um em um ponto só.", "certa": true}
+      ],
+      "dica": "Complete os quadrados para achar o centro e os semieixos. Depois some e subtraia os semieixos ao centro para ver onde a elipse chega.",
+      "resposta": "Verdadeiro. 16x² + 25y² + 160x + 200y + 400 = 0 vira (x + 5)²/25 + (y + 4)²/16 = 1, com centro (−5, −4) e semieixos 5 e 4. A elipse vai de x = −10 a x = 0 e de y = −8 a y = 0, encostando em cada eixo num ponto.",
+      "ouro": "Elipse **tangente** a um eixo quando a distância do centro ao eixo é igual ao semieixo naquela direção.",
+      "jeitos": {
+        "visual": "Desenhe o centro em (−5, −4). A elipse se estende 5 para a esquerda e para a direita, de −10 a 0, e 4 para cima e para baixo, de −8 a 0. O lado direito toca o eixo y no ponto (0, −4) e o lado de cima toca o eixo x em (−5, 0). A curva só encosta, sem atravessar.",
+        "receita": [
+          "Agrupe: 16(x² + 10x) + 25(y² + 8y) = −400.",
+          "Complete os quadrados: 16(x + 5)² − 400 + 25(y + 4)² − 400 = −400.",
+          "Fica 16(x + 5)² + 25(y + 4)² = 400. Divida por 400: (x + 5)²/25 + (y + 4)²/16 = 1.",
+          "Centro (−5, −4), semieixos 5 e 4.",
+          "Extensão: x de −10 a 0 e y de −8 a 0. Encosta em x = 0 e em y = 0: Verdadeiro."
+        ],
+        "cotidiano": "É como encaixar uma bandeja oval no canto de uma mesa. Se a distância do centro da bandeja até cada borda for igual ao meio da largura, a bandeja encosta nas duas bordas sem passar. Se a bandeja for maior que a distância, ela fica pendurada para fora, cortando a borda.",
+        "trabalho": "Pense no teto de um orçamento. O gasto vai de zero a um limite, e o limite pode estar exatamente no teto ou além. Aqui, o limite em cada direção bate no valor zero do eixo. Na auditoria, bater no teto sem ultrapassar é um caso à parte, que se registra como encostou, e não como estourou.",
+        "conversa": [
+          {"quem": "Você", "fala": "O centro está longe dos eixos. Como a elipse pode encostar neles?"},
+          {"quem": "Monitor", "fala": "Quanto vale cada semieixo?"},
+          {"quem": "Você", "fala": "5 na horizontal e 4 na vertical, depois de completar os quadrados."},
+          {"quem": "Monitor", "fala": "E a que distância do centro ficam os eixos?"},
+          {"quem": "Você", "fala": "O eixo y fica a 5 do centro, o eixo x a 4. É a mesma medida."},
+          {"quem": "Monitor", "fala": "Então a elipse encosta nos dois. Isso é tangência."}
+        ],
+        "erro": "Dois deslizes são comuns. Um é tomar 25 e 16 como semieixos, quando são os quadrados; os semieixos são 5 e 4. O outro é esquecer o sinal do centro: x + 5 dá −5, e não 5. Com o sinal errado, a conta de onde a elipse chega muda e o veredito sai no escuro.",
+        "confira": "Teste a tangência em cada eixo. Com y = 0, a equação vira 16x² + 160x + 400 = 0, e o discriminante dá 25600 − 25600 = 0: uma raiz só, x = −5. Com x = 0, a equação vira 25y² + 200y + 400 = 0, discriminante 40000 − 40000 = 0, y = −4. Raiz dupla nos dois eixos.",
+        "atalho": "Compare só números simples: centro (−5, −4), semieixos 5 e 4. O módulo do centro em cada direção é igual ao semieixo daquela direção: 5 com 5, 4 com 4. Igual quer dizer encosta. Se o semieixo fosse maior, cortaria; se fosse menor, ficaria solta."
+      }
+    }
+  ]
+}

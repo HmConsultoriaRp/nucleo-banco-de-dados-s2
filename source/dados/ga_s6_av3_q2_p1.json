@@ -1,0 +1,216 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-av3-t1-q2-01",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Hipérbole e o eixo que ela não corta",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q2 · Q01",
+      "enunciado": "Verdadeiro ou falso? A hipérbole de equação −x²/b² + y²/a² = 1 intercepta o eixo Ox.",
+      "alternativas": [
+        {"t": "Verdadeiro: com y = 0, sai x = ±b, os vértices.", "certa": false, "erro": "Com y = 0, a equação vira −x²/b² = 1, ou seja, x² = −b². Um quadrado nunca é negativo, então não existe x real. O ±b só apareceria se o sinal de menos não estivesse lá."},
+        {"t": "Verdadeiro: toda hipérbole tem dois ramos, e eles cortam os dois eixos.", "certa": false, "erro": "Os ramos cortam só o eixo real, o que contém os vértices. Aqui o sinal de menos está no x², então o eixo real é o Oy, e o Ox fica livre, sem ser cortado."},
+        {"t": "Falso: com y = 0 sobra −x²/b² = 1, ou x² = −b², que não tem solução real.", "certa": true},
+        {"t": "Falso: a hipérbole não intercepta nenhum dos eixos.", "certa": false, "erro": "O veredito está certo, mas o motivo não. Com x = 0, a equação vira y² = a², que dá y = ±a. A curva corta o eixo Oy em (0, a) e (0, −a). Só não corta o Ox."},
+        {"t": "Verdadeiro: ela corta Ox em x = ±a, nos vértices.", "certa": false, "erro": "O a está sob o y², então os vértices ±a ficam no eixo Oy: são (0, ±a). Para cortar Ox, a curva precisaria do x² com sinal positivo."}
+      ],
+      "dica": "Para achar onde a curva corta o eixo Ox, faça y = 0 e veja se sobra uma equação em x com solução real.",
+      "resposta": "Falso. No eixo Ox, y = 0. A equação vira −x²/b² = 1, isto é, x² = −b². Um número real elevado ao quadrado não dá negativo, então não há ponto. A curva corta o eixo Oy, em (0, ±a), mas não o Ox.",
+      "ouro": "Em uma hipérbole, **o eixo real é o da variável com sinal positivo**. O outro eixo ela não corta.",
+      "jeitos": {
+        "visual": "Desenhe dois ramos abrindo para cima e para baixo, como duas taças viradas uma para a outra, uma em cima e outra embaixo, com os bicos em (0, a) e (0, −a). Entre as duas taças existe um corredor largo ao longo do eixo horizontal. A linha Ox passa por esse corredor sem tocar em nada.",
+        "receita": [
+          "Para cortar o eixo Ox, o ponto precisa ter y = 0.",
+          "Troque y por 0 na equação: −x²/b² + 0 = 1.",
+          "Multiplique por −b²: x² = −b².",
+          "Como b² é positivo, −b² é negativo, e nenhum número real ao quadrado dá negativo.",
+          "Sem solução real, não há ponto em Ox. A frase é falsa."
+        ],
+        "cotidiano": "É como mandar uma água passar por um cano que está tampado. A água entra se a abertura existir. Na hipérbole, a abertura de cada ramo está virada para o lado do sinal positivo. Tentar passar pelo lado do sinal negativo é bater na parede: a conta devolve um quadrado negativo, que é o aviso de parede.",
+        "trabalho": "Pense numa consulta SQL com filtro que nenhum registro cumpre. Se você filtra y = 0 e a tabela tem só linhas com y de módulo pelo menos a, o resultado vem vazio. A conta x² = −b² é o mesmo vazio: a tabela de pontos reais não tem linha que atenda ao filtro, e vazio não é erro, é a resposta.",
+        "conversa": [
+          {"quem": "Você", "fala": "Para cortar o Ox eu faço y = 0, certo?"},
+          {"quem": "Monitor", "fala": "Certo. O que sobra da equação?"},
+          {"quem": "Você", "fala": "−x²/b² = 1."},
+          {"quem": "Monitor", "fala": "Passando o b² para o outro lado, o que você tem?"},
+          {"quem": "Você", "fala": "x² = −b². Um quadrado negativo. Não existe."},
+          {"quem": "Monitor", "fala": "Então a curva não toca o Ox. Em qual eixo estão os vértices?"}
+        ],
+        "erro": "O erro típico é esquecer o sinal de menos e escrever x² = b², chegando a x = ±b. Outro é achar que a hipérbole sempre toca os dois eixos, como a elipse. Ela só toca o eixo real. E um terceiro é confundir qual letra marca o vértice: o a, aqui, mora no y.",
+        "confira": "Confira trocando números. Com a = 2 e b = 3, a curva é −x²/9 + y²/4 = 1. Em y = 0: −x²/9 = 1, sem solução. Em x = 0: y²/4 = 1, y = ±2. O Oy é cortado em dois pontos e o Ox em nenhum, como a resposta diz.",
+        "atalho": "Olhe qual termo carrega o sinal de menos. Aqui é o x², então o x nunca fecha em 1 sozinho. Hipérbole corta apenas o eixo da variável positiva. Sem fazer conta, a pergunta sobre o Ox já tem resposta: não corta, falso."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q2-02",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Excentricidade da hipérbole",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q2 · Q02",
+      "enunciado": "Verdadeiro ou falso? A excentricidade da hipérbole de equação x² − 3y² + 3 = 0 é e = 2.",
+      "alternativas": [
+        {"t": "Verdadeiro: o 2 aparece porque b² − a² = 3 − 1 = 2.", "certa": false, "erro": "O veredito está certo, mas o método não. Que b² − a² dê 2 é coincidência de números. A conta certa é c² = a² + b² = 4, c = 2 e e = c/a = 2."},
+        {"t": "Falso: excentricidade de hipérbole é sempre menor que 1.", "certa": false, "erro": "Menor que 1 é da elipse. Na hipérbole, c é maior que a, então e = c/a é maior que 1. Isso já diz que e = 2 é possível."},
+        {"t": "Falso: e = b/a = √3, usando só os denominadores.", "certa": false, "erro": "A excentricidade é c/a, e não b/a. O c sai de c² = a² + b² = 1 + 3 = 4, então c = 2 e e = 2. A razão b/a = √3 aparece na inclinação das assíntotas."},
+        {"t": "Falso: c² = b² − a² = 2, então e = √2.", "certa": false, "erro": "Na hipérbole, o c² é a soma, c² = a² + b², e não a diferença. A conta com subtração mistura a hipérbole com a fórmula da elipse, que usa a² = b² + c²."},
+        {"t": "Verdadeiro: y²/1 − x²/3 = 1, então a² = 1, b² = 3, c² = a² + b² = 4 e e = c/a = 2.", "certa": true}
+      ],
+      "dica": "Passe a equação para a forma = 1 e ache a² e b². Para hipérbole, c² = a² + b², e e = c/a.",
+      "resposta": "Verdadeiro. De x² − 3y² + 3 = 0 sai −x² + 3y² = 3, e dividindo por 3, y² − x²/3 = 1. Então a² = 1, b² = 3, c² = 1 + 3 = 4, c = 2 e e = c/a = 2/1 = 2.",
+      "ouro": "Na hipérbole, **c² = a² + b²** e e = c/a. O a² é o denominador do termo positivo.",
+      "jeitos": {
+        "visual": "A excentricidade mede quão abertos são os ramos. Com e perto de 1, a hipérbole é fechada, quase uma agulha. Com e alto, os ramos ficam abertos e retos. Aqui os vértices estão em (0, ±1) e os focos em (0, ±2): o foco está duas vezes mais longe do centro que o vértice, por isso e = 2.",
+        "receita": [
+          "Passe o 3 para o outro lado: x² − 3y² = −3.",
+          "Multiplique por −1: −x² + 3y² = 3. Divida por 3: y² − x²/3 = 1.",
+          "O termo positivo é o y², então a² = 1. O outro denominador é b² = 3.",
+          "Calcule c² = a² + b² = 1 + 3 = 4, então c = 2.",
+          "e = c/a = 2/1 = 2. A frase é verdadeira."
+        ],
+        "cotidiano": "Pense numa rampa. A inclinação mede quanto ela sobe para cada metro andado. A excentricidade é uma régua parecida: compara a distância do foco ao centro com a do vértice ao centro. Aqui o foco está 2 metros do centro para cada 1 metro do vértice. Quanto maior, mais aberta a curva.",
+        "trabalho": "É uma razão de controle, como a relação entre dois totais do balancete. Você divide o valor de um lado, c, pelo valor de referência, a. Se a razão passa de 1, algo está maior que a referência, e aqui isso é a marca da hipérbole. Se o valor dá menos que 1, a base é de elipse, e o relatório está lendo a curva errada.",
+        "conversa": [
+          {"quem": "Você", "fala": "A equação tem +3 sozinho. Como acho o a e o b?"},
+          {"quem": "Monitor", "fala": "Isole os termos de x e y de um lado. Para onde vai o 3?"},
+          {"quem": "Você", "fala": "Para o outro lado: x² − 3y² = −3. Dividindo, y² − x²/3 = 1."},
+          {"quem": "Monitor", "fala": "Quem é o a² e quem é o b²?"},
+          {"quem": "Você", "fala": "a² = 1, o do termo positivo, e b² = 3."},
+          {"quem": "Monitor", "fala": "Agora c² e a razão e = c/a."}
+        ],
+        "erro": "Três erros pegam a turma. O primeiro é achar que a equação já está na forma reduzida e ler a² = 1, b² = 3 sem passar pelo sinal. O segundo é usar a subtração da elipse. O terceiro é dividir b/a em vez de c/a. Todos levam a um número que parece plausível, e por isso passam batido.",
+        "confira": "Veja pelos pontos. O vértice é (0, 1) e o foco é (0, 2). A razão dos dois é 2/1 = 2. Confira também que o ponto (3, 2) está na curva: 2² − 3²/3 = 4 − 3 = 1. A conta fecha, e a forma y² − x²/3 = 1 está certa.",
+        "atalho": "Pule a forma reduzida cheia. De x² − 3y² + 3 = 0, leia direto: o termo do y é o positivo depois de passar o sinal, e os números são 1 e 3. Some: 1 + 3 = 4, e a raiz é 2, dividida pela raiz de 1, que é 1. Sai 2 sem escrever mais nada."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q2-03",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Foco de uma parábola fora da origem",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q2 · Q03",
+      "enunciado": "Determine o foco da parábola de equação y² − 12x − 6y + 57 = 0.",
+      "alternativas": [
+        {"t": "F = (1, 3)", "certa": false, "erro": "Esta posição fica 3 à esquerda do vértice (4, 3). A parábola abre para a direita, porque o x é positivo em (y − 3)² = 12(x − 4). O foco fica à direita, em (7, 3)."},
+        {"t": "F = (3, 7)", "certa": false, "erro": "É o foco certo com as coordenadas trocadas, (7, 3) virou (3, 7). Aqui o eixo é horizontal, y = 3, e o foco tem y = 3."},
+        {"t": "F = (3, 5)", "certa": false, "erro": "O ponto não sai da conta: o vértice é (4, 3) e p = 3. O foco precisa estar sobre o eixo de simetria, y = 3, e este ponto está em y = 5."},
+        {"t": "F = (7, 3)", "certa": true},
+        {"t": "F = (3, −5)", "certa": false, "erro": "Este ponto não está sobre o eixo de simetria, y = 3. O foco de uma parábola sempre fica no eixo dela, a p do vértice, aqui na mesma altura do vértice."}
+      ],
+      "dica": "Isole o termo em y, complete o quadrado e coloque na forma (y − k)² = 4p(x − h). O vértice é (h, k) e o foco fica a p dele.",
+      "resposta": "F = (7, 3). De y² − 6y = 12x − 57 sai (y − 3)² = 12x − 48 = 12(x − 4). O vértice é (4, 3), 4p = 12, então p = 3. Como o x é positivo, a parábola abre para a direita, e o foco é (4 + 3, 3) = (7, 3).",
+      "ouro": "Em (y − k)² = 4p(x − h): **vértice (h, k), foco a p do vértice** no eixo da parábola, no lado para onde ela abre.",
+      "jeitos": {
+        "visual": "Desenhe uma parábola deitada, aberta para a direita, com o bico no vértice (4, 3). Dentro da boca, no meio do caminho, fica o foco, 3 unidades à direita do bico, em (7, 3). Atrás do bico, 3 unidades à esquerda, passa a diretriz vertical x = 1. O foco e a diretriz ficam em lados opostos do vértice.",
+        "receita": [
+          "Deixe só o y de um lado: y² − 6y = 12x − 57.",
+          "Complete o quadrado em y somando 9: (y − 3)² = 12x − 48.",
+          "Fatore o 12: (y − 3)² = 12(x − 4). Vértice (4, 3).",
+          "Compare com 4p = 12, então p = 3.",
+          "Como o x tem sinal positivo, abre para a direita: F = (4 + 3, 3) = (7, 3)."
+        ],
+        "cotidiano": "Uma antena parabólica reúne o sinal num ponto só, o foco. O foco fica na frente do fundo da antena, dentro da boca. Aqui a antena está virada para a direita, e o ponto de captação está 3 unidades à frente do fundo. Pôr o captador atrás do fundo da antena seria como errar o sentido da abertura.",
+        "trabalho": "Pense no ponto de equilíbrio entre duas contas. O vértice é esse ponto. O foco e a diretriz ficam à mesma distância dele, cada um de um lado. Errar o lado, como no foco (1, 3), mantém a distância certa, 3, mas põe o ponto no lado errado, e a divergência só aparece no sinal.",
+        "conversa": [
+          {"quem": "Você", "fala": "O y² está sozinho. Isso quer dizer que a parábola abre para cima?"},
+          {"quem": "Monitor", "fala": "Quando o quadrado é do y, o eixo é horizontal. Para que lado abre?"},
+          {"quem": "Você", "fala": "Depois de completar, (y − 3)² = 12(x − 4). O x é positivo: abre para a direita."},
+          {"quem": "Monitor", "fala": "E o p?"},
+          {"quem": "Você", "fala": "4p = 12, então p = 3. O vértice é (4, 3)."},
+          {"quem": "Monitor", "fala": "O foco fica a p do vértice, para o lado da abertura. Quais as coordenadas?"}
+        ],
+        "erro": "O erro principal é achar o sentido da abertura: pôr o foco à esquerda do vértice dá (1, 3), que é um ponto da diretriz, e não o foco. O segundo é esquecer de fatorar o 12 e ler o vértice com x = 48. O terceiro é trocar x e y no foco, pondo (3, 7).",
+        "confira": "Teste a definição. O ponto (7, 9) está na parábola: 81 − 84 − 54 + 57 = 0. Ele fica a 6 do foco (7, 3) na vertical. A distância dele à diretriz x = 1 é 7 − 1 = 6. As duas distâncias são iguais, como pede a definição de parábola.",
+        "atalho": "Vá direto ao que importa: vértice e p. Metade do 6 dá 3, que é o y do vértice. Constante: 57 − 9 = 48, e 48/12 = 4, o x do vértice. O 12 dividido por 4 dá p = 3. Foco = (4 + 3, 3). Só uma alternativa tem y = 3 e x = 7."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q2-04",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Assíntotas da hipérbole",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q2 · Q04",
+      "enunciado": "Determine as equações das retas assíntotas à hipérbole x²/5² − y²/4² = 1.",
+      "alternativas": [
+        {"t": "y = ±(4/5)x", "certa": true},
+        {"t": "y = ±(5/4)x", "certa": false, "erro": "É a razão invertida. Com o x² positivo, a inclinação das assíntotas é b/a = 4/5, e não a/b. Com 5/4, as retas ficariam mais inclinadas do que a hipérbole permite."},
+        {"t": "y = ±(3/5)x", "certa": false, "erro": "O 3 vem de √(25 − 16), conta que só vale para a elipse. Na hipérbole, a inclinação é b/a = 4/5, sem passar pelo c."},
+        {"t": "y = ±(4/3)x", "certa": false, "erro": "O 3 vem de √(25 − 16), que é conta de elipse, e foi posto no denominador. As assíntotas só dependem de a = 5 e b = 4."},
+        {"t": "y = ±(3/4)x", "certa": false, "erro": "O 3 vem de √(25 − 16), conta da elipse, posto sobre o 4. A razão certa não usa o c: é b/a = 4/5."}
+      ],
+      "dica": "Com x² positivo, as assíntotas são y = ±(b/a)x. Leia a e b nos denominadores, já elevados ao quadrado: 5² e 4².",
+      "resposta": "y = ±(4/5)x. Em x²/5² − y²/4² = 1, a = 5 e b = 4. Com o eixo real horizontal, as assíntotas são y = ±(b/a)x = ±(4/5)x.",
+      "ouro": "Com o x² positivo, a inclinação é **b/a**: o denominador do y² em cima, o do x² embaixo.",
+      "jeitos": {
+        "visual": "Desenhe um retângulo com 10 de largura e 8 de altura, centrado na origem: a vai de −5 a 5 e b de −4 a 4. As duas diagonais do retângulo são as assíntotas. A hipérbole tem os vértices no meio dos lados verticais, em (±5, 0), e os ramos se abrem para fora, encostando nas diagonais sem tocar.",
+        "receita": [
+          "Leia os denominadores: 5² e 4², então a = 5 e b = 4.",
+          "Como o x² é positivo, o eixo real é o horizontal.",
+          "Use a regra y = ±(b/a)x.",
+          "Troque: y = ±(4/5)x.",
+          "Confira: a inclinação 4/5 é menor que 1, e a curva é mais larga que alta."
+        ],
+        "cotidiano": "Pense numa escada encostada em uma parede: a inclinação é a altura dividida pela base. Aqui a base é 5 e a altura é 4, então a rampa sobe 4 para cada 5 que anda. Inverter a razão faria a rampa subir 5 para cada 4, bem mais íngreme que a hipérbole permite.",
+        "trabalho": "É como calcular uma taxa a partir de duas colunas: a variação do y dividida pela variação do x. Em planilha, você divide a coluna certa pela coluna certa, e inverter as duas dá uma taxa diferente, que ainda parece razoável. Para evitar, escreva a conta antes: assíntota = b/a.",
+        "conversa": [
+          {"quem": "Você", "fala": "O 5² e o 4² já estão elevados. Preciso tirar a raiz?"},
+          {"quem": "Monitor", "fala": "Os denominadores são a² e b². O que isso diz de a e b?"},
+          {"quem": "Você", "fala": "a = 5 e b = 4."},
+          {"quem": "Monitor", "fala": "O x² é positivo. A inclinação é b/a ou a/b?"},
+          {"quem": "Você", "fala": "b/a. Então 4/5."},
+          {"quem": "Monitor", "fala": "Falta o sinal: as duas assíntotas passam pela origem, uma subindo e outra descendo."}
+        ],
+        "erro": "A pegadinha é inverter a razão e escolher 5/4. Aqui b = 4 é menor que a = 5, então a inclinação sai menor que 1. Outro erro é calcular c, com a raiz de 25 + 16, ou de 25 − 16, e usá-lo. As assíntotas dependem só de a e b.",
+        "confira": "Teste um ponto. No vértice (5, 0) o retângulo vai até y = 4. A reta y = (4/5)x, em x = 5, vale 4, o canto do retângulo. Isso mostra que a diagonal passa pelo canto, como as assíntotas devem passar. A curva passa por (5, 0), onde x²/25 = 1.",
+        "atalho": "Só duas ideias. Primeira: quem tem o sinal positivo é o x², então a razão é b sobre a. Segunda: b está embaixo do y², a embaixo do x². Sem desenvolver nada, 4 sobre 5. A inclinação menor que 1 elimina 5/4 e 4/3."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q2-05",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Parábola com foco no centro de uma elipse",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q2 · Q05",
+      "enunciado": "Encontre a equação canônica da parábola cujo foco é o centro da elipse de equação 4x² + y² − 32x − 2y + 61 = 0 e a diretriz é a reta tangente à elipse no ponto (4, −1).",
+      "alternativas": [
+        {"t": "y + 1 = (1/8)(x − 4)²", "certa": false, "erro": "O foco (4, 1) bate, mas o vértice (4, −1) está em cima da diretriz y = −1. O vértice precisa ficar no meio entre foco e diretriz: (4, 0). Aqui a diretriz iria para y = −3."},
+        {"t": "y − 0 = (1/4)(x − 4)²", "certa": true},
+        {"t": "y − 4 = (1/8)(x − 2)²", "certa": false, "erro": "O vértice (2, 4) e p = 2 colocam o foco em (2, 6), e não em (4, 1). O foco é o centro da elipse, (4, 1), e o vértice sai da média com a diretriz."},
+        {"t": "y − 3 = −(1/8)(x − 4)²", "certa": false, "erro": "O foco bate, (4, 1), mas a parábola abre para baixo, com vértice (4, 3) e diretriz y = 5. A diretriz do enunciado é y = −1, abaixo do foco, então a parábola abre para cima."},
+        {"t": "y − 2 = −(1/4)(x − 4)²", "certa": false, "erro": "O foco bate, (4, 1), mas a parábola abre para baixo, com vértice (4, 2) e diretriz y = 3. A diretriz do enunciado é y = −1, abaixo do foco, então a parábola abre para cima."}
+      ],
+      "dica": "Ache o centro da elipse completando quadrados. A tangente no ponto de baixo da elipse é horizontal. O vértice da parábola fica no meio entre o foco e a diretriz.",
+      "resposta": "y − 0 = (1/4)(x − 4)². A elipse vira (x − 4)²/1 + (y − 1)²/4 = 1, com centro (4, 1) e semieixo vertical 2. No ponto (4, −1), a tangente é a reta horizontal y = −1. O vértice fica a meio caminho: (4, 0), e p = 1. Então (x − 4)² = 4(y − 0).",
+      "ouro": "A tangente no ponto mais baixo de uma elipse é **horizontal**. O vértice da parábola é o ponto médio do foco e da diretriz, e p é a metade dessa distância.",
+      "jeitos": {
+        "visual": "Desenhe a elipse em pé, com centro (4, 1) e ponto mais baixo (4, −1). A tangente nesse ponto é uma linha deitada, y = −1, que será a diretriz. Acima, o centro (4, 1) é o foco. No meio do caminho, em (4, 0), fica o vértice. A parábola nasce nele e abre para cima, envolvendo o foco.",
+        "receita": [
+          "Complete os quadrados: 4(x − 4)² + (y − 1)² = 4, ou (x − 4)²/1 + (y − 1)²/4 = 1. Centro (4, 1).",
+          "Semieixo vertical 2: o ponto mais baixo é (4, 1 − 2) = (4, −1). A tangente ali é y = −1.",
+          "Foco (4, 1), diretriz y = −1: vértice no meio, (4, 0), e p = 1.",
+          "A diretriz está abaixo do foco, então abre para cima: (x − 4)² = 4p(y − 0).",
+          "Com p = 1: y − 0 = (1/4)(x − 4)²."
+        ],
+        "cotidiano": "Imagine uma lâmpada pendurada e uma linha de giz no chão, abaixo dela. O fundo da curva, o vértice, fica a meio caminho entre a lâmpada e a linha. Se a linha estivesse acima da lâmpada, a curva se abriria para baixo.",
+        "trabalho": "É um problema de dois dados cruzados: a elipse entrega o foco e o ponto de tangência entrega a diretriz. O resultado depende de ler corretamente as duas fontes. Na auditoria, errar o foco ou a diretriz equivale a conciliar com o extrato do mês errado: tudo parece coerente, mas o resultado final não bate com nada.",
+        "conversa": [
+          {"quem": "Você", "fala": "Preciso do foco e da diretriz. Onde estão?"},
+          {"quem": "Monitor", "fala": "O foco é o centro da elipse. Complete os quadrados."},
+          {"quem": "Você", "fala": "4(x − 4)² + (y − 1)² = 4. Centro (4, 1)."},
+          {"quem": "Monitor", "fala": "E a tangente em (4, −1)? A elipse é mais alta que larga."},
+          {"quem": "Você", "fala": "Esse é o ponto mais baixo, então a tangente é horizontal: y = −1."},
+          {"quem": "Monitor", "fala": "Agora o vértice no meio e o p. Para que lado a parábola abre?"}
+        ],
+        "erro": "Os dois erros dominantes são pôr o vértice sobre a diretriz, e não no meio, e errar o sentido da abertura. A diretriz abaixo do foco pede abertura para cima, com sinal positivo. Também é comum confundir a tangente: a do ponto mais baixo é horizontal, e não vertical.",
+        "confira": "Teste a definição em um ponto. O ponto (6, 1) está na parábola: (1/4)(6 − 4)² = 1. A distância dele ao foco (4, 1) é 2. A distância à diretriz y = −1 é 1 − (−1) = 2. As duas distâncias coincidem, como a definição exige.",
+        "atalho": "Foco (4, 1) e diretriz y = −1 dão p = (1 − (−1))/2 = 1 e vértice (4, 0). Com p = 1, o fator é 1/(4p) = 1/4. Entre as cinco alternativas, só uma tem vértice (4, 0) e fator 1/4, e abre para cima."
+      }
+    }
+  ]
+}

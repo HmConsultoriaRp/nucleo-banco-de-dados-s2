@@ -1,0 +1,246 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l14q8",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 7,
+      "tema": "Interseção de dois cilindros parabólicos (cúbica em z)",
+      "origem": "Lista 14 · Q8",
+      "enunciado": "Determine a interseção das quádricas S1: z²/4 = y e S2: y²/4 = z.",
+      "alternativas": [
+        {"t": "Uma reta: X = (0, 0, 0) + λ(1, 0, 0)", "certa": false, "erro": "Essa reta é só uma das duas soluções. Ao substituir y de S1 em S2, sai z·(z³ − 64) = 0, que tem duas raízes reais: z = 0 e z = 4."},
+        {"t": "Dois pontos: (0, 0, 0) e (0, 4, 4)", "certa": false, "erro": "Você esqueceu que x é livre. Nenhuma das duas equações tem x, e por isso cada ponto vira uma reta na direção (1, 0, 0)."},
+        {"t": "Retas paralelas: X = (0, 0, 0) + λ(1, 0, 0) e X = (0, 16, 4) + λ(1, 0, 0)", "certa": false, "erro": "Em z = 4, S1 dá y = 16/4 = 4, e não 16. Você esqueceu de dividir por 4."},
+        {"t": "Retas paralelas: X = (0, 0, 0) + λ(1, 0, 0) e X = (0, 4, 4) + λ(1, 0, 0)", "certa": true},
+        {"t": "Parábola: z²/4 = y", "certa": false, "erro": "Essa parábola é S1 sozinha. A interseção também precisa satisfazer S2, e isso deixa só dois valores de z."}
+      ],
+      "dica": "Troque y por z²/4 na segunda equação e resolva para z. Depois lembre que x é livre.",
+      "resposta": "Com y = z²/4 em y²/4 = z: z⁴/64 = z, então z(z³ − 64) = 0, z = 0 ou z = 4. Daí y = 0 ou y = 4. Com x livre: duas retas paralelas.",
+      "jeitos": {
+        "visual": "S1 é uma calha que abre para y positivo, vista de lado como a curva y = z²/4. S2 é outra calha, y²/4 = z, que abre para z positivo. No plano yz, as duas curvas se cruzam em dois pontos: a origem e o ponto (4, 4). Cada ponto de cruzamento vira uma linha ao longo de x.",
+        "receita": [
+          "De S1: y = z²/4. Substitua em S2: (z²/4)²/4 = z.",
+          "Calcule: (z⁴/16)/4 = z⁴/64, então z⁴/64 = z.",
+          "Passe tudo para um lado e fatore: z⁴ − 64z = 0, ou z(z³ − 64) = 0.",
+          "Raízes reais: z = 0 ou z³ = 64, isto é, z = 4.",
+          "Calcule y em S1: z = 0 dá y = 0 e z = 4 dá y = 16/4 = 4. Com x livre: retas por (0, 0, 0) e (0, 4, 4), na direção (1, 0, 0)."
+        ],
+        "cotidiano": "Duas calhas atravessadas, uma de boca para cima e outra de boca para o lado, que se cortam em dois lugares. Cada lugar é um encontro de bordas que corre ao longo do comprimento comum. Os dois encontros são as duas retas paralelas da resposta.",
+        "trabalho": "É um JOIN em duas colunas, y e z, com duas regras que dependem uma da outra. Resolver o JOIN dá dois casos: (y, z) = (0, 0) e (4, 4). A coluna x não participa das regras, e por isso cada caso se repete para todo x. O resultado não é um valor, é uma lista infinita de linhas por caso.",
+        "conversa": [
+          {"quem": "Você", "fala": "Substituí y = z²/4 em y²/4 = z e deu z⁴/64 = z."},
+          {"quem": "Monitor", "fala": "Como você resolve isso sem dividir por z?"},
+          {"quem": "Você", "fala": "Passo tudo para um lado: z(z³ − 64) = 0."},
+          {"quem": "Monitor", "fala": "Quais são as raízes reais?"},
+          {"quem": "Você", "fala": "z = 0 e z = 4. Os y são 0 e 4. E x é livre, então são duas retas."}
+        ],
+        "erro": "O erro mais comum é dividir por z dos dois lados e perder a raiz z = 0. Divida só depois de fatorar. O segundo é responder pontos, esquecendo que x é livre. O terceiro é errar a conta de y: z = 4 dá y = 16/4 = 4.",
+        "confira": "Teste (0, 0, 0) em S1: 0 = 0, e em S2: 0 = 0. Serve. Teste (0, 4, 4) em S1: 16/4 = 4 = y, serve; em S2: 16/4 = 4 = z, serve. Teste (0, 1, 2): S1 dá 4/4 = 1, serve, mas S2 dá 1/4 ≠ 2. Fora. Bateu.",
+        "atalho": "Duas parábolas que se cruzam: substitua uma na outra e fatore. Aqui o fator z deixa o 0 e o 64 deixa o 4 (porque 4·4·4 = 64). Como x não aparece, cada cruzamento vira uma reta."
+      }
+    },
+    {
+      "id": "ga-s6-l14q9a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 6,
+      "tema": "Completar quadrados: elipsoide deslocado",
+      "origem": "Lista 14 · Q9a",
+      "enunciado": "A quádrica 4x² + y² + 3z² − 8x + 2y + 6z = −7 é uma quádrica deslocada da origem. Complete o quadrado e determine qual é a quádrica e o centro.",
+      "alternativas": [
+        {"t": "Elipsoide de centro C = (1, −1, −1)", "certa": true},
+        {"t": "Elipsoide de centro C = (−1, 1, 1)", "certa": false, "erro": "Você trocou os sinais do centro. Em 4(x − 1)², o centro é x = 1, e em (y + 1)², o centro é y = −1: o sinal dentro do parêntese é o contrário do centro."},
+        {"t": "Hiperboloide de uma folha de centro C = (1, −1, −1)", "certa": false, "erro": "Os três quadrados têm sinal positivo, e o lado direito fica 1. Sem sinal de menos, a superfície é um elipsoide."},
+        {"t": "Elipsoide de centro C = (2, −1, −1)", "certa": false, "erro": "Você dividiu −8 por 4 e parou em 2. O centro é a metade disso: −(−8)/(2·4) = 1."},
+        {"t": "Elipsoide de centro C = (1, −1, −3)", "certa": false, "erro": "Você usou 6/2 = 3 e esqueceu de dividir também pelo 3 que multiplica z². O centro é −6/(2·3) = −1."}
+      ],
+      "dica": "Agrupe cada letra, tire o coeficiente do quadrado em evidência e complete o quadrado. Some no lado direito o que você acrescentou.",
+      "resposta": "4(x − 1)² + (y + 1)² + 3(z + 1)² = 1: elipsoide de centro (1, −1, −1).",
+      "jeitos": {
+        "visual": "Um elipsoide é uma bola achatada. Aqui, o 4 em x aperta a bola nessa direção, e o 3 em z também, mas menos. O resultado é uma bola oval cujo centro saiu da origem e foi parar em (1, −1, −1). Completar o quadrado serve para encontrar esse centro sem desenhar.",
+        "receita": [
+          "Agrupe: 4x² − 8x = 4(x² − 2x), y² + 2y, e 3z² + 6z = 3(z² + 2z).",
+          "Complete cada grupo: 4(x² − 2x + 1) − 4, (y² + 2y + 1) − 1 e 3(z² + 2z + 1) − 3.",
+          "Escreva: 4(x − 1)² + (y + 1)² + 3(z + 1)² − 4 − 1 − 3 = −7.",
+          "Passe as constantes: 4(x − 1)² + (y + 1)² + 3(z + 1)² = −7 + 8 = 1.",
+          "Três quadrados positivos e 1 do outro lado: elipsoide. Centro: x = 1, y = −1, z = −1."
+        ],
+        "cotidiano": "Um balão de festa oval que você desloca da posição do chão para um canto do quarto. Ele não muda de forma, só muda de lugar. Completar o quadrado é separar duas coisas: a forma (os coeficientes) e o lugar (o centro).",
+        "trabalho": "É como padronizar uma coluna: subtrair a média (o centro) antes de olhar a variação. Depois de subtrair, sobra a forma pura: 4X² + Y² + 3Z² = 1. A média de cada coluna é o centro, e é isso que o completamento de quadrado encontra.",
+        "conversa": [
+          {"quem": "Você", "fala": "No x, tenho 4x² − 8x. O centro é 2, porque 8/4 = 2?"},
+          {"quem": "Monitor", "fala": "Tire o 4 em evidência: 4(x² − 2x). Agora complete."},
+          {"quem": "Você", "fala": "x² − 2x + 1 = (x − 1)². O centro é 1."},
+          {"quem": "Monitor", "fala": "E no y, y² + 2y?"},
+          {"quem": "Você", "fala": "(y + 1)² − 1, centro −1. Em z, 3(z + 1)², centro −1. Total à direita: −7 + 4 + 1 + 3 = 1."}
+        ],
+        "erro": "O erro mais comum é esquecer de somar à direita o que foi acrescentado à esquerda. Aqui entram 4, 1 e 3, e o 4 vem de 4·1, não de 1. O segundo é trocar o sinal do centro: (y + 1)² tem centro em y = −1.",
+        "confira": "Substitua o centro (1, −1, −1) na equação original: 4 + 1 + 3 − 8 − 2 − 6 = −8, e −8 é o mínimo de 4x² + y² + 3z² − 8x + 2y + 6z (a equação diz que o valor é −7, um pouco acima do mínimo, o que cabe num elipsoide pequeno). Pela forma completada: o lado direito é 1, positivo. Bateu.",
+        "atalho": "Centro de cada letra: o coeficiente linear dividido por −2 vezes o coeficiente do quadrado. Em x: −(−8)/(2·4) = 1. Em y: −2/(2·1) = −1. Em z: −6/(2·3) = −1. Com os três sinais positivos e lado direito 1, o nome é elipsoide."
+      }
+    },
+    {
+      "id": "ga-s6-l14q9b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 6,
+      "tema": "Completar quadrados: hiperboloide de duas folhas",
+      "origem": "Lista 14 · Q9b",
+      "enunciado": "A quádrica x² − y² − z² + 8x − 2y + 6z = −5 é uma quádrica deslocada da origem. Complete o quadrado e determine qual é a quádrica e o centro.",
+      "alternativas": [
+        {"t": "Hiperboloide de uma folha de centro C = (−4, −1, 3)", "certa": false, "erro": "Você contou só um sinal de menos. Há dois, os de y² e z², e com dois sinais de menos o hiperboloide tem duas folhas."},
+        {"t": "Elipsoide de centro C = (−4, −1, 3)", "certa": false, "erro": "Elipsoide exige os três quadrados com o mesmo sinal. Aqui, y² e z² têm o sinal oposto ao de x²."},
+        {"t": "Hiperboloide de duas folhas de centro C = (−4, −1, 3)", "certa": true},
+        {"t": "Hiperboloide de duas folhas de centro C = (4, 1, −3)", "certa": false, "erro": "Você trocou os sinais do centro. Em (x + 4)², o centro é x = −4: o sinal dentro do parêntese é o contrário do centro."},
+        {"t": "Hiperboloide de duas folhas de centro C = (−8, −2, 6)", "certa": false, "erro": "Você usou os coeficientes lineares sem dividir por 2. Para x, 8/2 = 4, e o centro é −4. Em y, 2/2 = 1, e o centro é −1."}
+      ],
+      "dica": "Complete o quadrado em x, y e z, somando à direita o que foi acrescentado, e conte os sinais de menos quando o lado direito for 1.",
+      "resposta": "(x + 4)² − (y + 1)² − (z − 3)² = 1: hiperboloide de duas folhas de centro (−4, −1, 3).",
+      "jeitos": {
+        "visual": "Duas tigelas separadas, uma virada para cada lado ao longo do eixo x, como duas taças de boca para fora. O centro fica entre elas, em (−4, −1, 3), onde não há nada. Cada tigela começa a um passo do centro, em x = −4 ± 1, e abre para fora.",
+        "receita": [
+          "Agrupe cada letra: (x² + 8x) − (y² + 2y) − (z² − 6z) = −5.",
+          "Complete: (x + 4)² − 16, depois −[(y + 1)² − 1], depois −[(z − 3)² − 9].",
+          "Escreva: (x + 4)² − 16 − (y + 1)² + 1 − (z − 3)² + 9 = −5.",
+          "Junte as constantes: −16 + 1 + 9 = −6. Passe: (x + 4)² − (y + 1)² − (z − 3)² = −5 + 6 = 1.",
+          "Um sinal de mais e dois de menos, com 1 do outro lado: duas folhas. Centro: (−4, −1, 3)."
+        ],
+        "cotidiano": "Duas taças de vinho ocas, uma de frente para a outra, com as bocas para fora e o fundo quase se tocando. O espaço entre os fundos não pertence à superfície. A taça só existe a partir de uma distância fixa do centro, e esse é o ponto do hiperboloide de duas folhas.",
+        "trabalho": "Contar sinais é como classificar uma planilha por sinal: um positivo e dois negativos dão duas folhas. A regra do 1 do outro lado vem pronta: zero negativos é elipsoide, um é uma folha, dois é duas folhas. A contagem é sempre feita depois do completamento de quadrado.",
+        "conversa": [
+          {"quem": "Você", "fala": "No y, tenho −y² − 2y. Tiro o sinal de menos em evidência?"},
+          {"quem": "Monitor", "fala": "Sim: −(y² + 2y) = −[(y + 1)² − 1]. O que sobra de constante?"},
+          {"quem": "Você", "fala": "+1. No z, −(z² − 6z) = −[(z − 3)² − 9], sobra +9. No x, sobra −16."},
+          {"quem": "Monitor", "fala": "Some: −16 + 1 + 9 = −6. Passe para o outro lado."},
+          {"quem": "Você", "fala": "Dá 1. Dois sinais de menos, então duas folhas, centro (−4, −1, 3)."}
+        ],
+        "erro": "O erro mais comum é errar o sinal da constante quando há um sinal de menos na frente: −(y² + 2y) vira −(y + 1)² + 1, e não −1. O segundo é contar um só sinal de menos. Os centros saem trocando o sinal dentro do parêntese.",
+        "confira": "Teste o centro (−4, −1, 3) na equação original: 16 − 1 − 9 − 32 + 2 + 18 = −6. Pela forma completada, o centro dá 0 + 0 + 0 = 0 ≠ 1, então o centro não pertence à superfície, como esperado em duas folhas. Teste (−3, −1, 3): 1 = 1, serve. Bateu.",
+        "atalho": "Com 1 do outro lado, conte os sinais de menos: um é uma folha, dois são duas folhas. O centro sai de −(coeficiente linear)/(2·coeficiente do quadrado), com o sinal do quadrado: em x, −8/2 = −4; em y, −(−2)/(2·(−1)) = −1."
+      }
+    },
+    {
+      "id": "ga-s6-l14q9c",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 8,
+      "tema": "Completar quadrados: hiperboloide de uma folha com centro fracionário",
+      "origem": "Lista 14 · Q9c",
+      "enunciado": "A quádrica 2x² − 3y² + 4z² − 8x − 6y + 12z = 10 é uma quádrica deslocada da origem. Complete o quadrado e determine qual é a quádrica e o centro.",
+      "alternativas": [
+        {"t": "Hiperboloide de duas folhas de centro C = (2, −1, −3/2)", "certa": false, "erro": "Há um só sinal de menos (o de y²). Com 1 do outro lado, um sinal de menos dá hiperboloide de uma folha, e dois dão duas folhas."},
+        {"t": "Hiperboloide de uma folha de centro C = (−2, 1, 3/2)", "certa": false, "erro": "Você trocou todos os sinais do centro. Em 2(x − 2)², o centro é x = 2, e em 4(z + 3/2)², o centro é z = −3/2."},
+        {"t": "Hiperboloide de uma folha de centro C = (2, −1, −3)", "certa": false, "erro": "Você usou 12/4 = 3 e esqueceu de dividir por 2. O centro de z é −12/(2·4) = −3/2."},
+        {"t": "Elipsoide de centro C = (2, −1, −3/2)", "certa": false, "erro": "O y² tem sinal oposto aos de x² e z². Elipsoide exige sinais iguais nos três."},
+        {"t": "Hiperboloide de uma folha de centro C = (2, −1, −3/2)", "certa": true}
+      ],
+      "dica": "Tire o coeficiente de cada letra em evidência antes de completar o quadrado. Some à direita o que acrescentou, inclusive o sinal do −3.",
+      "resposta": "2(x − 2)² − 3(y + 1)² + 4(z + 3/2)² = 24: hiperboloide de uma folha de centro (2, −1, −3/2).",
+      "jeitos": {
+        "visual": "Um tubo com cintura, como uma torre de usina nuclear. O eixo do tubo é o y, porque é a única letra com sinal de menos. O gargalo fica na altura y = −1 e o tubo alarga para cima e para baixo. O centro, no meio do gargalo, é (2, −1, −3/2). Ele fica no vazio dentro do tubo, e não na parede.",
+        "receita": [
+          "Em x: 2x² − 8x = 2(x² − 4x) = 2[(x − 2)² − 4] = 2(x − 2)² − 8.",
+          "Em y: −3y² − 6y = −3(y² + 2y) = −3[(y + 1)² − 1] = −3(y + 1)² + 3.",
+          "Em z: 4z² + 12z = 4(z² + 3z) = 4[(z + 3/2)² − 9/4] = 4(z + 3/2)² − 9.",
+          "Junte: 2(x − 2)² − 3(y + 1)² + 4(z + 3/2)² − 8 + 3 − 9 = 10, e −8 + 3 − 9 = −14.",
+          "Passe: o lado direito é 10 + 14 = 24. Um sinal de menos: uma folha. Centro: (2, −1, −3/2)."
+        ],
+        "cotidiano": "Uma torre de resfriamento de usina: cintura estreita no meio e boca larga em cima e embaixo. O centro é o meio do ponto mais estreito. Completar o quadrado é achar esse meio, e os sinais mostram que há uma cintura, e não duas tigelas.",
+        "trabalho": "O completamento de quadrado equivale a centrar cada coluna na sua média antes de somar variações. A fração 3/2 em z não deve assustar: é como uma média de 1,5. Escrever −3/2 como 1,5 na planilha ajuda a conferir o centro antes de passar para a forma reduzida.",
+        "conversa": [
+          {"quem": "Você", "fala": "No z, 4z² + 12z. O centro é −3?"},
+          {"quem": "Monitor", "fala": "Tire o 4: 4(z² + 3z). Qual é a metade de 3?"},
+          {"quem": "Você", "fala": "3/2. Então (z + 3/2)², e a constante é 4·9/4 = 9."},
+          {"quem": "Monitor", "fala": "Some as três constantes: −8, +3 e −9."},
+          {"quem": "Você", "fala": "−14. Lado direito 24. Um sinal de menos, uma folha, centro (2, −1, −3/2)."}
+        ],
+        "erro": "O erro mais comum é esquecer de multiplicar a constante pelo coeficiente: 2·4 = 8, 3·1 = 3 e 4·9/4 = 9. Outro é perder o sinal do −3, que muda de −3 para +3 quando se tira o sinal de menos. O último é errar a metade de 3 e chegar a −3 no lugar de −3/2.",
+        "confira": "Teste a forma completada: 2·(x − 2)² vale 2x² − 8x + 8, −3(y + 1)² vale −3y² − 6y − 3 e 4(z + 3/2)² vale 4z² + 12z + 9. A soma é 2x² − 3y² + 4z² − 8x − 6y + 12z + 14, que é igual a 10 + 14 = 24 quando a equação original vale. Bateu.",
+        "atalho": "Centro por letra: −(coeficiente linear)/(2·coeficiente do quadrado). Em x: 8/(2·2) = 2. Em y: −(−6)/(2·(−3)) = −1. Em z: −12/(2·4) = −3/2. Um sinal de menos com lado direito positivo: uma folha."
+      }
+    },
+    {
+      "id": "ga-s6-l14q9d",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 8,
+      "tema": "Completar quadrados: hiperboloide de uma folha com sinal na frente",
+      "origem": "Lista 14 · Q9d",
+      "enunciado": "A quádrica −9x² + 16y² + 4z² − 36x − 64y − 24z = 80 é uma quádrica deslocada da origem. Complete o quadrado e determine qual é a quádrica e o centro.",
+      "alternativas": [
+        {"t": "Hiperboloide de duas folhas de centro C = (−2, 2, 3)", "certa": false, "erro": "Aqui só o x² tem sinal de menos. Com 1 do outro lado, um sinal de menos dá uma folha, e dois dão duas folhas."},
+        {"t": "Hiperboloide de uma folha de centro C = (−2, 2, 3)", "certa": true},
+        {"t": "Hiperboloide de uma folha de centro C = (2, −2, −3)", "certa": false, "erro": "Você trocou os sinais do centro. Em (x + 2)², o centro é x = −2, e em (y − 2)², o centro é y = 2."},
+        {"t": "Hiperboloide de uma folha de centro C = (−4, 4, 6)", "certa": false, "erro": "Você usou os coeficientes lineares sem dividir por 2. Em x, −36/(2·(−9)) = 2, e o centro é −2, não −4."},
+        {"t": "Elipsoide de centro C = (−2, 2, 3)", "certa": false, "erro": "O x² tem sinal oposto ao de y² e z². Elipsoide pede os três quadrados com o mesmo sinal."}
+      ],
+      "dica": "Tire o coeficiente de cada letra em evidência, inclusive o −9. Depois some à direita o que você acrescentou ou retirou.",
+      "resposta": "−9(x + 2)² + 16(y − 2)² + 4(z − 3)² = 144, ou seja, −(x + 2)²/16 + (y − 2)²/9 + (z − 3)²/36 = 1: hiperboloide de uma folha de centro (−2, 2, 3).",
+      "jeitos": {
+        "visual": "Um tubo com cintura, cujo eixo é o x, porque é a única letra com sinal de menos. O tubo se alarga para a direita e para a esquerda do centro (−2, 2, 3). O corte de través, em x = −2, é uma elipse, a cintura do tubo.",
+        "receita": [
+          "Em x: −9x² − 36x = −9(x² + 4x) = −9[(x + 2)² − 4] = −9(x + 2)² + 36.",
+          "Em y: 16y² − 64y = 16(y² − 4y) = 16[(y − 2)² − 4] = 16(y − 2)² − 64.",
+          "Em z: 4z² − 24z = 4(z² − 6z) = 4[(z − 3)² − 9] = 4(z − 3)² − 36.",
+          "Junte: −9(x + 2)² + 16(y − 2)² + 4(z − 3)² + 36 − 64 − 36 = 80, e 36 − 64 − 36 = −64.",
+          "Passe: o lado direito é 80 + 64 = 144. Um sinal de menos: uma folha. Centro: (−2, 2, 3)."
+        ],
+        "cotidiano": "Uma torre de resfriamento deitada, com o eixo na horizontal, de ponta a ponta. A cintura fica no meio e as bocas se abrem para os lados. A pergunta sobre o centro é a pergunta sobre onde está o meio da cintura, e os números do enunciado já o escondem na equação.",
+        "trabalho": "Cada letra é como uma coluna a centrar: a média de x é −2, a de y é 2, a de z é 3. O 144 do lado direito é o total que sobra depois de centrar, e dividir por ele coloca a equação na forma com 1, pronta para ler os semieixos 4, 3 e 6.",
+        "conversa": [
+          {"quem": "Você", "fala": "No x tenho −9x² − 36x. Faço −9(x² + 4x)?"},
+          {"quem": "Monitor", "fala": "Isso. Complete o quadrado dentro do parêntese."},
+          {"quem": "Você", "fala": "(x + 2)² − 4. Multiplicando por −9, fica −9(x + 2)² + 36."},
+          {"quem": "Monitor", "fala": "Faça o mesmo em y e em z e some as constantes."},
+          {"quem": "Você", "fala": "36 − 64 − 36 = −64. À direita, 80 + 64 = 144. Um menos, uma folha."}
+        ],
+        "erro": "O erro mais comum é errar o sinal da constante do x: −9 vezes −4 dá +36, e não −36. Outro é deixar de multiplicar a constante pelo coeficiente (16·4 = 64; 4·9 = 36). O terceiro é contar sinais antes de completar, quando o 1 do outro lado ainda não existe.",
+        "confira": "Expanda a forma completada: −9(x + 2)² = −9x² − 36x − 36, 16(y − 2)² = 16y² − 64y + 64 e 4(z − 3)² = 4z² − 24z + 36. A soma dá o lado esquerdo original mais 64, igual a 144. Então o original vale 80. Bateu.",
+        "atalho": "Centro por letra: −(coeficiente linear)/(2·coeficiente do quadrado). Em x: −(−36)/(2·(−9)) = −2. Em y: 64/(2·16) = 2. Em z: 24/(2·4) = 3. Um sinal de menos e 1 do outro lado dão uma folha."
+      }
+    },
+    {
+      "id": "ga-s6-l14q9e",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 8,
+      "tema": "Completar quadrados: hiperboloide de duas folhas com constante solta",
+      "origem": "Lista 14 · Q9e",
+      "enunciado": "A quádrica 2x² − 3y² − 4z² − 12x − 6y − 21 = 0 é uma quádrica deslocada da origem. Complete o quadrado e determine qual é a quádrica e o centro.",
+      "alternativas": [
+        {"t": "Hiperboloide de uma folha de centro C = (3, −1, 0)", "certa": false, "erro": "Há dois sinais de menos (y² e z²) e um de mais. Com 1 do outro lado, dois menos dão duas folhas."},
+        {"t": "Hiperboloide de duas folhas de centro C = (−3, 1, 0)", "certa": false, "erro": "Você trocou os sinais do centro. Em 2(x − 3)², o centro é x = 3, e em (y + 1)², o centro é y = −1."},
+        {"t": "Hiperboloide de duas folhas de centro C = (6, −2, 0)", "certa": false, "erro": "Você usou os coeficientes lineares sem dividir pelo dobro do coeficiente. Em x, 12/(2·2) = 3, e não 6."},
+        {"t": "Hiperboloide de duas folhas de centro C = (3, −1, 0)", "certa": true},
+        {"t": "Elipsoide de centro C = (3, −1, 0)", "certa": false, "erro": "O sinal de x² é oposto ao de y² e z². Elipsoide exige os três com o mesmo sinal."}
+      ],
+      "dica": "Passe o −21 para o outro lado antes de completar os quadrados. Como z não tem termo linear, o centro dele é 0.",
+      "resposta": "2(x − 3)² − 3(y + 1)² − 4z² = 36, ou seja, (x − 3)²/18 − (y + 1)²/12 − z²/9 = 1: hiperboloide de duas folhas de centro (3, −1, 0).",
+      "jeitos": {
+        "visual": "Duas tigelas separadas ao longo do eixo x, uma à direita e outra à esquerda do centro (3, −1, 0), de bocas para fora. Entre elas há um vão vazio de largura 2√18 = 6√2. O z não tem termo linear, e por isso o centro fica no plano z = 0.",
+        "receita": [
+          "Passe o −21: 2x² − 3y² − 4z² − 12x − 6y = 21.",
+          "Em x: 2x² − 12x = 2(x² − 6x) = 2[(x − 3)² − 9] = 2(x − 3)² − 18.",
+          "Em y: −3y² − 6y = −3(y² + 2y) = −3[(y + 1)² − 1] = −3(y + 1)² + 3.",
+          "Em z: −4z² já é um quadrado perfeito, sem termo linear. O centro de z é 0.",
+          "Junte: 2(x − 3)² − 3(y + 1)² − 4z² − 18 + 3 = 21, então o lado direito é 21 + 15 = 36. Dois menos: duas folhas. Centro: (3, −1, 0)."
+        ],
+        "cotidiano": "Duas taças viradas de boca para fora, com o fundo de uma de frente para o fundo da outra, separadas por um vão. Uma letra sem termo linear, como o z aqui, significa que o centro está sobre um plano de simetria, e fica fácil saber que a coordenada é zero.",
+        "trabalho": "Uma coluna sem termo linear já está centrada na média zero, e não precisa de ajuste. É como uma coluna que já foi padronizada. O trabalho é nas outras duas, cuja média (3 e −1) se descobre completando o quadrado. A constante solta −21 é o ajuste inicial, que vai para o outro lado como um saldo.",
+        "conversa": [
+          {"quem": "Você", "fala": "Tenho −21 sozinho. Onde ele entra?"},
+          {"quem": "Monitor", "fala": "Passe para o lado direito primeiro. Vira +21."},
+          {"quem": "Você", "fala": "Depois completo x e y. No x, 2(x − 3)² − 18. No y, −3(y + 1)² + 3."},
+          {"quem": "Monitor", "fala": "E o z?"},
+          {"quem": "Você", "fala": "Não tem termo linear, o centro é 0. À direita, 21 + 18 − 3 = 36. Dois menos, duas folhas."}
+        ],
+        "erro": "O erro mais comum é esquecer de passar o −21 para o outro lado antes de somar as constantes. Outro é errar o sinal da constante do y: −3 vezes −1 dá +3, e passando para a direita sai −3. O terceiro é inventar um centro para o z, que não tem termo linear.",
+        "confira": "Expanda: 2(x − 3)² = 2x² − 12x + 18 e −3(y + 1)² = −3y² − 6y − 3. A soma com −4z² é 2x² − 3y² − 4z² − 12x − 6y + 15. Como o lado esquerdo original vale 21, essa forma vale 21 + 15 = 36. Bateu.",
+        "atalho": "Centro por letra: −(coeficiente linear)/(2·coeficiente do quadrado). Em x: 12/(2·2) = 3. Em y: −(−6)/(2·(−3)) = −1. Em z: 0, porque não há termo linear. Dois sinais de menos com lado direito 1 dão duas folhas."
+      }
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l13q3c",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Corte do paraboloide hiperbólico por z = −2",
+      "origem": "Lista 13 · Q3c",
+      "enunciado": "Seja S o paraboloide hiperbólico y = x²/16 − z²/8. Determine, caso exista, a interseção de S com o plano z = −2.",
+      "alternativas": [
+        {"t": "Parábola: y = x²/16 − 1/2", "certa": true},
+        {"t": "Parábola: y = x²/16 − 1/4", "certa": false, "erro": "Você não elevou o −2 ao quadrado e usou 2/8 = 1/4. A parcela é (−2)²/8 = 4/8 = 1/2."},
+        {"t": "Parábola: y = x²/16 + 1/2", "certa": false, "erro": "Você perdeu o menos do termo. Em S, o termo é −z²/8, e com z² = 4 ele vale −4/8 = −1/2. O sinal vem da equação e não muda com o valor de z."},
+        {"t": "Parábola: y = x²/16 − 4", "certa": false, "erro": "O (−2)² = 4 está certo, mas faltou dividir por 8. A parcela −z²/8 com z = −2 vale −4/8 = −1/2."},
+        {"t": "Parábola: y = −x²/16 + 1/2", "certa": false, "erro": "Você inverteu o sinal da equação inteira. Só o termo de z muda de valor ao fixar z, e o x²/16 continua positivo. A parábola abre para cima, e não para baixo."}
+      ],
+      "dica": "Troque z por −2. O quadrado de −2 é 4, e o sinal de menos do termo −z²/8 fica.",
+      "resposta": "Com z = −2: y = x²/16 − (−2)²/8 = x²/16 − 4/8 = x²/16 − 1/2. É uma parábola abrindo para cima, no plano z = −2, com vértice em (0, −1/2, −2).",
+      "jeitos": {
+        "visual": "Cortando a sela pelo plano z = −2, a faca vai na direção do eixo x. O perfil é um U normal, subindo para os lados, porque o x² é positivo. O fundo do U fica abaixo do zero, em y = −1/2, por causa do −z²/8 com z² = 4.",
+        "receita": [
+          "Substitua z = −2 na equação de S.",
+          "(−2)² = 4.",
+          "O termo −z²/8 vira −4/8 = −1/2.",
+          "Fica y = x²/16 − 1/2.",
+          "O x² é positivo: o U abre para cima."
+        ],
+        "cotidiano": "A mesma sela cortada de lado mostra o assento, um U normal. Quanto mais você se afasta do meio da sela no sentido de z, mais fundo fica o U. A faca em z = −2 caiu num ponto em que o fundo do U está 1/2 abaixo do que estaria no meio.",
+        "trabalho": "Depois do filtro `WHERE z = -2`, o termo de z vira um desconto fixo de 1/2. O único comportamento que varia é o de x: y = x²/16 − 1/2. Em planilha, `=B1^2/16-0,5`. O erro frequente é deixar o sinal do desconto sumir e somar, como lançar uma saída como se fosse entrada.",
+        "conversa": [
+          {"quem": "Você", "fala": "Troquei z por −2 e fiquei com +4/8. Pode?"},
+          {"quem": "Monitor", "fala": "Veja o sinal do termo em S: é −z²/8. Qual é o resultado?"},
+          {"quem": "Você", "fala": "−(4)/8 = −1/2."},
+          {"quem": "Monitor", "fala": "Escreva a equação."},
+          {"quem": "Você", "fala": "y = x²/16 − 1/2."},
+          {"quem": "Monitor", "fala": "Parábola abrindo para cima, com fundo em −1/2."}
+        ],
+        "erro": "Os erros: não elevar o −2 ao quadrado e ficar com −2/8 = −1/4; esquecer de dividir por 8; perder o menos do termo e ficar com +1/2; e inverter o sinal de x², como se a parábola abrisse para baixo. O sinal de z²/8 vem da equação e não muda com o valor de z.",
+        "confira": "Com x = 0: y = −1/2, e S dá 0 − 4/8 = −1/2. Com x = 4: y = 1 − 1/2 = 1/2, e S dá 16/16 − 4/8 = 1/2. Com x² = 8: y = 8/16 − 1/2 = 0, e S dá 8/16 − 4/8 = 0.",
+        "atalho": "Em y = x²/16 − z²/8, com z = −2, o desconto é 4/8 = 1/2. Só falta o sinal: menos. A alternativa com 1/4 esqueceu o quadrado, a com 4 esqueceu a divisão, a com +1/2 perdeu o menos, e a com −x²/16 inverteu tudo."
+      }
+    },
+    {
+      "id": "ga-s6-l13q4",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Corte do paraboloide elíptico pelo plano do vértice",
+      "origem": "Lista 13 · Q4",
+      "enunciado": "O que resulta a interseção do paraboloide elíptico x = y²/2 + z²/4 com o plano x = 0?",
+      "alternativas": [
+        {"t": "Elipse: y²/2 + z²/4 = 1", "certa": false, "erro": "Essa elipse é a interseção com x = 1. Em x = 0, o lado direito da equação é 0, e não 1, e a elipse encolhe até um ponto."},
+        {"t": "Apenas o ponto (0, 0, 0)", "certa": true},
+        {"t": "Parábola: x = y²/2", "certa": false, "erro": "Essa parábola aparece ao fixar z = 0, e não x = 0. Aqui o plano fixa o x, e o que sobra é y²/2 + z²/4 = 0."},
+        {"t": "Não há interseção", "certa": false, "erro": "O plano x = 0 toca o paraboloide no fundo da tigela, o vértice (0, 0, 0). Só não haveria interseção em x negativo, e aqui x = 0 serve."},
+        {"t": "Duas retas que se cruzam: z = ±√2·y", "certa": false, "erro": "Duas retas viriam de sinais opostos, como em y²/2 − z²/4 = 0. Aqui os dois termos são positivos, e a soma só é zero se y = 0 e z = 0."}
+      ],
+      "dica": "Troque x por 0. Os dois termos do lado direito são quadrados divididos por números positivos.",
+      "resposta": "Com x = 0: 0 = y²/2 + z²/4. As duas parcelas são maiores ou iguais a 0, então a soma só é zero se as duas forem zero: y = 0 e z = 0. A interseção é o ponto (0, 0, 0), o vértice.",
+      "jeitos": {
+        "visual": "O plano x = 0 encosta no fundo da tigela, como uma folha de papel tocando a ponta de um funil. O fundo é o vértice, e nada mais. Para x > 0, o plano cortaria elipses crescentes. Em x = 0, a elipse encolhe até virar um ponto.",
+        "receita": [
+          "Substitua x = 0: 0 = y²/2 + z²/4.",
+          "Cada parcela é maior ou igual a 0.",
+          "Uma soma de duas parcelas não negativas só vale 0 se as duas valem 0.",
+          "Então y = 0 e z = 0.",
+          "A interseção é o ponto (0, 0, 0)."
+        ],
+        "cotidiano": "Uma bola de gude apoiada numa mesa: o contato é um ponto. O plano x = 0 é a mesa, e o paraboloide é a bola, que só toca nesse ponto. Se a mesa subisse para x = 1, ela cortaria uma fatia oval da bola, uma elipse.",
+        "trabalho": "É uma soma de parcelas não negativas que só zera quando todas zeram, como uma coluna de multas que totaliza zero apenas se nenhuma multa foi lançada. Em SQL, `WHERE y*y/2 + z*z/4 = 0` devolve só a linha com y = 0 e z = 0. A mesma lógica serve para qualquer soma de quadrados.",
+        "conversa": [
+          {"quem": "Você", "fala": "Substituí x = 0. E agora?"},
+          {"quem": "Monitor", "fala": "Fica 0 = y²/2 + z²/4. Algum termo pode ser negativo?"},
+          {"quem": "Você", "fala": "Não, são quadrados."},
+          {"quem": "Monitor", "fala": "Então a soma ser zero exige o quê?"},
+          {"quem": "Você", "fala": "y = 0 e z = 0."},
+          {"quem": "Monitor", "fala": "A interseção é o ponto (0, 0, 0)."}
+        ],
+        "erro": "Os erros: dizer elipse, que só aparece com lado direito positivo; dizer parábola, que vem de fixar z ou y; dizer que não há interseção, esquecendo o vértice; e dizer duas retas, o que exigiria sinais opostos. Soma de quadrados é zero só num ponto.",
+        "confira": "Teste (0, 0, 0): 0 = 0 + 0, vale. Teste (0, 1, 0): 0 = 1/2, falso. Teste (0, 0, 1): 0 = 1/4, falso. Qualquer outro ponto do plano dá soma positiva. Só o vértice serve.",
+        "atalho": "Paraboloide elíptico cortado pelo plano que passa no vértice, perpendicular ao eixo, dá um ponto. Pense numa tigela apoiada numa mesa. As outras alternativas dependem de lado direito positivo, de sinais opostos ou de um plano diferente."
+      }
+    },
+    {
+      "id": "ga-s6-l13q5",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 7,
+      "tema": "Paraboloide elíptico por dois pontos",
+      "origem": "Lista 13 · Q5",
+      "enunciado": "Determine o paraboloide elíptico que passa pelos pontos (5, 4, 3) e (10, 2, 9) e cujas elipses são centradas no eixo Ox. Qual é a equação?",
+      "alternativas": [
+        {"t": "x = y²/9 + z²/4", "certa": false, "erro": "Os denominadores estão trocados. No ponto (5, 4, 3), essa equação dá 16/9 + 9/4 = 145/36 ≈ 4,03, e não 5. O y² leva o denominador 4 e o z² leva o 9."},
+        {"t": "x = y²/2 + z²/3", "certa": false, "erro": "Você usou a e b no lugar de a² e b². No ponto (5, 4, 3), essa equação dá 16/2 + 9/3 = 11, e não 5. Os denominadores são os quadrados dos semieixos."},
+        {"t": "x = 4y² + 9z²", "certa": false, "erro": "Você pôs os números 4 e 9 como coeficientes, quando eles são denominadores. No ponto (5, 4, 3), essa equação dá 64 + 81 = 145, e não 5."},
+        {"t": "x = y²/4 + z²/9", "certa": true},
+        {"t": "x = y²/4 − z²/9", "certa": false, "erro": "O sinal de menos faria um paraboloide hiperbólico, e o enunciado pede elíptico. No ponto (5, 4, 3), essa equação dá 4 − 1 = 3, e não 5."}
+      ],
+      "dica": "A forma é x = y²/a² + z²/b². Cada ponto dá uma equação em a² e b². Use u = 1/a² e v = 1/b² para o sistema ficar de primeiro grau.",
+      "resposta": "Forma: x = u·y² + v·z², com u = 1/a² e v = 1/b². Ponto (5, 4, 3): 16u + 9v = 5. Ponto (10, 2, 9): 4u + 81v = 10. Multiplicando a segunda por 4: 16u + 324v = 40. Subtraindo a primeira: 315v = 35, então v = 1/9. Depois 4u = 10 − 9 = 1, então u = 1/4. Logo a² = 4 e b² = 9: x = y²/4 + z²/9.",
+      "jeitos": {
+        "visual": "A tigela está deitada, com o eixo no x e o fundo na origem. Quanto maior o x, maior a elipse do corte. Os dois pontos dados dizem em que tamanho estão as elipses: em x = 5 passa o ponto (y, z) = (4, 3), e em x = 10 passa (2, 9). Cada ponto dá uma condição, e duas condições fixam os dois números a² e b².",
+        "receita": [
+          "Eixo no x e elipses centradas: a forma é x = y²/a² + z²/b².",
+          "Chame u = 1/a² e v = 1/b². A equação vira x = u·y² + v·z².",
+          "Ponto (5, 4, 3): 5 = 16u + 9v.",
+          "Ponto (10, 2, 9): 10 = 4u + 81v.",
+          "Multiplique a segunda por 4: 40 = 16u + 324v. Subtraia a primeira: 35 = 315v, então v = 1/9.",
+          "Volte na segunda: 4u = 10 − 9 = 1, então u = 1/4. Logo a² = 4 e b² = 9."
+        ],
+        "cotidiano": "Você tem duas fotos de uma taça, cada uma com uma marca de nível. As duas marcas dizem quão larga é a taça em cada nível. Com duas medidas, você descobre os dois tamanhos que faltam: a largura em y e a largura em z. É um problema de duas incógnitas e duas medidas.",
+        "trabalho": "É um sistema 2×2, como os que o Solver de uma planilha resolve: duas condições e dois parâmetros. A troca u = 1/a² e v = 1/b² deixa o sistema linear, e a solução sai por eliminação. Depois, confira os dois pontos na equação final: `=B1^2/4+C1^2/9` deve devolver 5 e 10. Se não devolver, algum coeficiente está errado.",
+        "conversa": [
+          {"quem": "Você", "fala": "Não sei a nem b. Como acho?"},
+          {"quem": "Monitor", "fala": "Use os dois pontos. Cada um vira uma equação em 1/a² e 1/b²."},
+          {"quem": "Você", "fala": "16u + 9v = 5 e 4u + 81v = 10."},
+          {"quem": "Monitor", "fala": "Elimine o u. Multiplique a segunda por 4."},
+          {"quem": "Você", "fala": "315v = 35, então v = 1/9, e u = 1/4."},
+          {"quem": "Monitor", "fala": "Então a² = 4 e b² = 9. Confira os dois pontos."}
+        ],
+        "erro": "Os erros: trocar os denominadores 4 e 9; usar a e b em vez de a² e b², ficando com 2 e 3; escrever os números 4 e 9 como coeficientes de y² e z²; e pôr um sinal de menos, o que daria hiperbólico, quando o enunciado pede elíptico. Teste os dois pontos.",
+        "confira": "Ponto (5, 4, 3): 16/4 + 9/9 = 4 + 1 = 5. Ponto (10, 2, 9): 4/4 + 81/9 = 1 + 9 = 10. Os dois dão o x pedido. A alternativa de denominadores trocados daria 145/36 ≈ 4,03 no primeiro ponto, e não 5.",
+        "atalho": "Teste o primeiro ponto nas alternativas: (5, 4, 3) precisa dar 5. A com 4y² + 9z² dá 145, a com y²/2 + z²/3 dá 11, a com −z²/9 dá 3 e a de denominadores trocados dá cerca de 4,03. Só y²/4 + z²/9 dá 4 + 1 = 5. Confirme com o segundo ponto: 1 + 9 = 10."
+      }
+    },
+    {
+      "id": "ga-s6-l13q6",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Equação de esfera que degenera em um ponto",
+      "origem": "Lista 13 · Q6",
+      "enunciado": "O que resulta a equação x² + y² + z² − 2x − 4y + 2z + 6 = 0?",
+      "alternativas": [
+        {"t": "Esfera de centro (1, 2, −1) e raio √6", "certa": false, "erro": "Você esqueceu de descontar o +6 da equação. O r² é a soma dos quadrados do centro menos a constante: 1 + 4 + 1 − 6 = 0, e não 6."},
+        {"t": "Conjunto vazio", "certa": false, "erro": "Você somou o 6 do lado errado e achou r² = −6 − 6 = −12. O certo é 6 − 6 = 0. Raio² zero dá um ponto, e vazio só aparece com r² negativo."},
+        {"t": "O ponto (−1, −2, 1)", "certa": false, "erro": "Os sinais do centro estão trocados. De −2x, −4y e +2z saem as coordenadas 1, 2 e −1. O ponto (−1, −2, 1) nem satisfaz a equação: 1 + 4 + 1 + 2 + 8 + 2 + 6 = 24."},
+        {"t": "Esfera de centro (1, 2, −1) e raio 1", "certa": false, "erro": "O r² é 0, e não 1. Com raio 1, a conta seria 6 − const = 1, ou seja, const = 5. Aqui a constante é 6, e o r² é 6 − 6 = 0."},
+        {"t": "O ponto (1, 2, −1)", "certa": true}
+      ],
+      "dica": "Complete os quadrados. O que sobra do lado direito é o r², e ele pode ser positivo, zero ou negativo.",
+      "resposta": "(x − 1)² + (y − 2)² + (z + 1)² = 1 + 4 + 1 − 6 = 0. Uma soma de quadrados igual a zero só vale se cada parcela é zero: x = 1, y = 2, z = −1. Resulta o ponto (1, 2, −1).",
+      "jeitos": {
+        "visual": "Uma esfera que encolheu até virar um ponto. Ao completar os quadrados, o centro sai em (1, 2, −1) e o r² sai de 1 + 4 + 1 − 6 = 0. Raio zero: a bola virou o próprio centro.",
+        "receita": [
+          "Complete os quadrados: x² − 2x = (x − 1)² − 1, y² − 4y = (y − 2)² − 4 e z² + 2z = (z + 1)² − 1.",
+          "Some tudo: (x − 1)² + (y − 2)² + (z + 1)² − 6 + 6 = 0.",
+          "Os −6 e +6 se cancelam: (x − 1)² + (y − 2)² + (z + 1)² = 0.",
+          "Soma de quadrados igual a zero: cada um é zero. O ponto é (1, 2, −1)."
+        ],
+        "cotidiano": "Uma bexiga que murchou tanto que só sobrou o pontinho de borracha no lugar do centro. Quando o r² dá zero, a bola não tem espessura nem tamanho. A equação parece de esfera, mas só um ponto a satisfaz.",
+        "trabalho": "É um balanço que fecha em zero: o que entrou, 6, é igual ao que saiu, 6, e o saldo é nulo. O total dos quadrados do centro é 1 + 4 + 1 = 6, e o termo constante é +6. O r² é a diferença entre os dois valores. Saldo zero deixa só um ponto, saldo positivo daria uma esfera e saldo negativo, nada.",
+        "conversa": [
+          {"quem": "Você", "fala": "Completei os quadrados e deu (x − 1)² + (y − 2)² + (z + 1)² = 0. É esfera de raio zero?"},
+          {"quem": "Monitor", "fala": "É uma soma de quadrados igual a zero. Alguma parcela pode ser negativa?"},
+          {"quem": "Você", "fala": "Não. Então cada uma é zero."},
+          {"quem": "Monitor", "fala": "Quais são x, y e z?"},
+          {"quem": "Você", "fala": "x = 1, y = 2, z = −1."},
+          {"quem": "Monitor", "fala": "Um ponto só."}
+        ],
+        "erro": "Os erros: esquecer o +6 e achar esfera de raio √6; somar o 6 do lado errado e dar vazio; trocar os sinais do centro; e arredondar o raio para 1. O r² vale exatamente 0.",
+        "confira": "Troque (1, 2, −1) na equação original: 1 + 4 + 1 − 2 − 8 − 2 + 6 = 0. Vale. Troque (2, 2, −1): 4 + 4 + 1 − 4 − 8 − 2 + 6 = 1, e não zera. Só o centro serve.",
+        "atalho": "Calcule o r² direto: soma dos quadrados do centro menos a constante. O centro (1, 2, −1) vem da metade dos coeficientes, com sinal trocado. Então 1 + 4 + 1 − 6 = 0. Quando r² = 0, é ponto. Se viesse positivo, esfera, e se viesse negativo, vazio."
+      }
+    },
+    {
+      "id": "ga-s6-l13q7",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Lugar geométrico: equidista de um plano e de um ponto",
+      "origem": "Lista 13 · Q7",
+      "enunciado": "Obtenha a equação do lugar geométrico dos pontos que equidistam do plano π: x = 2 e do ponto P = (−2, 0, 0). Que conjunto é este?",
+      "alternativas": [
+        {"t": "Paraboloide elíptico: x = y²/8 + z²/8", "certa": false, "erro": "O sinal está trocado. O ponto P fica do lado negativo de x, e o plano do lado positivo. A superfície abre para o lado do ponto, o negativo de x, e por isso o x é negativo: x = −y²/8 − z²/8."},
+        {"t": "Paraboloide elíptico: x = −y²/4 − z²/4", "certa": false, "erro": "Na conta, aparecem −4x de um lado e +4x do outro. Eles se somam: −8x = y² + z². Você dividiu por 4, mas o certo é dividir por 8."},
+        {"t": "Paraboloide elíptico: x = −y²/8 − z²/8", "certa": true},
+        {"t": "O plano x = 0", "certa": false, "erro": "O plano x = 0 é o conjunto equidistante de dois pontos simétricos, como (2, 0, 0) e (−2, 0, 0). Aqui um dos lados é um plano, e o resultado é curvo: um paraboloide."},
+        {"t": "Paraboloide hiperbólico: x = (z² − y²)/8", "certa": false, "erro": "Na equação −8x = y² + z², os dois quadrados têm o mesmo sinal. Sinais opostos dariam uma sela, e aqui não há o menos entre y² e z²."}
+      ],
+      "dica": "Escreva a distância ao plano e a distância ao ponto, iguale as duas e eleve ao quadrado. Os termos x² cancelam.",
+      "resposta": "Distância ao plano x = 2: |x − 2|. Distância a P: √((x + 2)² + y² + z²). Igualando e elevando ao quadrado: x² − 4x + 4 = x² + 4x + 4 + y² + z². Cancelando x² e 4: −8x = y² + z², ou x = −y²/8 − z²/8. É um paraboloide elíptico, com vértice na origem, abrindo para o lado negativo de x.",
+      "jeitos": {
+        "visual": "É a parábola levada para o espaço: os pontos à mesma distância de um ponto (o foco) e de um plano (a diretriz). O foco está em (−2, 0, 0) e o plano em x = 2, então o vértice fica no meio, na origem. A superfície abre para o lado do foco, o negativo de x, e é redonda ao redor do eixo x.",
+        "receita": [
+          "Distância do ponto (x, y, z) ao plano x = 2: |x − 2|.",
+          "Distância ao ponto P: √((x + 2)² + y² + z²).",
+          "Iguale e eleve ao quadrado: (x − 2)² = (x + 2)² + y² + z².",
+          "Desenvolva: x² − 4x + 4 = x² + 4x + 4 + y² + z².",
+          "Corte o que se repete: −8x = y² + z².",
+          "Isole o x: x = −y²/8 − z²/8, paraboloide elíptico."
+        ],
+        "cotidiano": "Numa antena parabólica, o ponto onde o sinal se concentra é o foco, e o plano é uma régua de referência atrás do prato. Qualquer ponto do prato fica à mesma distância do foco e da régua, e é isso que dá o formato. Aqui, o prato é redondo e abre para o lado do foco.",
+        "trabalho": "Igualar duas distâncias é um critério de equilíbrio, como o ponto em que dois custos se igualam. Elevar ao quadrado tira a raiz e o módulo sem mudar a igualdade, e os termos x² e 4 cancelam. Em planilha, `=(B1-2)^2-((B1+2)^2+C1^2+D1^2)` deve dar 0 sobre a superfície. Se não der, o lançamento tem erro.",
+        "conversa": [
+          {"quem": "Você", "fala": "Igualei as distâncias e deu −4x = 4x + y² + z². Posso dividir por 4?"},
+          {"quem": "Monitor", "fala": "Junte os x: −4x − 4x. Quanto dá?"},
+          {"quem": "Você", "fala": "−8x = y² + z²."},
+          {"quem": "Monitor", "fala": "Agora isole o x."},
+          {"quem": "Você", "fala": "x = −y²/8 − z²/8."},
+          {"quem": "Monitor", "fala": "Os dois quadrados têm o mesmo sinal: elíptico, abrindo para o lado negativo de x."}
+        ],
+        "erro": "Os erros: dividir por 4 em vez de por 8, ao esquecer de somar −4x com −4x; perder o menos e abrir para o lado errado; pensar que o conjunto é um plano, como seria para dois pontos; e dar sinais opostos aos quadrados, como numa sela.",
+        "confira": "O vértice (0, 0, 0) dista 2 do plano x = 2 e 2 do ponto P. Outro ponto: com x = −2, a equação dá y² + z² = 16, por exemplo (−2, 4, 0). Distância ao plano: |−2 − 2| = 4. Distância a P: √(0 + 16 + 0) = 4. As duas valem 4.",
+        "atalho": "Foco à esquerda e plano à direita: a superfície abre para a esquerda, então o sinal é menos. A conta dá 8 porque os dois 4x se somam (4 + 4). Entre as alternativas, a de sinal positivo abre para o lado do plano, a de 4 esqueceu a soma, a de plano x = 0 vale para dois pontos, e a hiperbólica trocou o sinal."
+      }
+    },
+    {
+      "id": "ga-s6-l13q8",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 7,
+      "tema": "Lugar geométrico: soma das distâncias a dois pontos",
+      "origem": "Lista 13 · Q8",
+      "enunciado": "Determine a equação do lugar geométrico dos pontos P = (x, y, z) tais que a soma das distâncias de P aos dois pontos (2, 0, 0) e (−2, 0, 0) é igual a 6. Que lugar geométrico é este?",
+      "alternativas": [
+        {"t": "Elipsoide: x²/9 + y²/5 + z²/5 = 1", "certa": true},
+        {"t": "Elipsoide: x²/36 + y²/32 + z²/32 = 1", "certa": false, "erro": "A soma 6 é igual a 2a, e não a. Então a = 3 e a² = 9. Você usou a = 6, com c = 2, e achou b² = 36 − 4 = 32."},
+        {"t": "Elipsoide: x²/9 + y²/13 + z²/13 = 1", "certa": false, "erro": "Na elipse, b² = a² − c² = 9 − 4 = 5. A conta 9 + 4 = 13 é da hipérbole, em que c² = a² + b². Aqui a soma constante é de elipse."},
+        {"t": "Hiperboloide de uma folha: x²/9 + y²/5 − z²/5 = 1", "certa": false, "erro": "Soma constante das distâncias aos focos dá elipsoide. Hiperboloide vem de diferença constante. Também não há motivo para o sinal de menos em z²: y e z são simétricos."},
+        {"t": "Elipsoide: x²/9 + y² + z² = 1", "certa": false, "erro": "Você calculou b = a − c = 3 − 2 = 1, sem elevar ao quadrado. O certo é b² = a² − c² = 9 − 4 = 5."}
+      ],
+      "dica": "A soma das distâncias é 2a. Os focos dão c. Na elipse, b² = a² − c². O eixo maior fica na linha dos focos.",
+      "resposta": "Soma = 2a = 6, então a = 3. Os focos estão em (±2, 0, 0): c = 2. b² = a² − c² = 9 − 4 = 5. A superfície é de revolução em torno do eixo x: x²/9 + y²/5 + z²/5 = 1. É um elipsoide alongado em x, com semieixos 3, √5 e √5.",
+      "jeitos": {
+        "visual": "Um barbante de 6 palmos preso em dois pregos, em (2, 0, 0) e (−2, 0, 0), e um lápis esticando o barbante. Girando o lápis em torno da linha dos pregos, ele varre uma superfície inteira: o elipsoide, parecido com uma bola de rúgbi, alongado no eixo x. O semieixo em x vale 3 e, nos outros dois eixos, √5 ≈ 2,24.",
+        "receita": [
+          "Soma constante das distâncias a dois focos é a definição da elipse e, no espaço, do elipsoide. A soma vale 2a = 6, então a = 3.",
+          "Os focos estão em (±2, 0, 0): c = 2.",
+          "Na elipse, a² = b² + c². Então b² = 9 − 4 = 5.",
+          "O eixo maior fica no x, onde estão os focos. Em y e em z, o semieixo é √5.",
+          "Equação: x²/9 + y²/5 + z²/5 = 1."
+        ],
+        "cotidiano": "Dois pregos numa tábua, um barbante de 6 palmos amarrado neles e um lápis esticando o barbante. O lápis só anda onde a soma das duas partes do barbante é 6. Girando a tábua em torno da linha dos pregos, o lápis varre a bola de rúgbi.",
+        "trabalho": "É a regra de um orçamento fixo: a soma dos dois pedaços é sempre 6. Gastar mais de um lado tira do outro, e o conjunto das combinações possíveis desenha a elipse. Em planilha, a restrição `=RAIZ((x-2)^2+y^2+z^2)+RAIZ((x+2)^2+y^2+z^2)` deve dar 6 em todo ponto da superfície. Teste (3, 0, 0): 1 + 5 = 6.",
+        "conversa": [
+          {"quem": "Você", "fala": "A soma é 6, então a = 6?"},
+          {"quem": "Monitor", "fala": "A soma é 2a. Quanto vale a?"},
+          {"quem": "Você", "fala": "3."},
+          {"quem": "Monitor", "fala": "E o c? Os focos estão em ±2."},
+          {"quem": "Você", "fala": "c = 2, e b² = a² − c² = 5."},
+          {"quem": "Monitor", "fala": "Em torno do eixo x, y e z são iguais: x²/9 + y²/5 + z²/5 = 1."}
+        ],
+        "erro": "Os erros: tomar a = 6 em vez de a = 3, porque a soma é 2a; usar b² = a² + c², que é da hipérbole; calcular b = a − c sem os quadrados; e achar que soma constante dá hiperboloide, quando quem tem diferença constante é a hipérbole.",
+        "confira": "Teste (3, 0, 0): distâncias 1 e 5, soma 6. Teste (0, √5, 0): a distância a cada foco é √(4 + 5) = 3, soma 6. Teste (0, 0, √5): também 6. A equação dá 9/9 = 1 e 5/5 = 1 nos três pontos.",
+        "atalho": "Soma 6 é 2a, então a² = 9. Focos em ±2 dão c² = 4. Elipse usa a² − c²: b² = 5. A alternativa de a² = 36 usou a soma como a, a de 13 somou c², a de 1 tirou c sem elevar ao quadrado, e a do hiperboloide trocou soma por diferença."
+      }
+    }
+  ]
+}

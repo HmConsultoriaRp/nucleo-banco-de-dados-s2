@@ -1,0 +1,88 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l10q14",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Classificar curvas pela equação",
+      "origem": "Lista 10 · Q14",
+      "enunciado": "Classifique, na ordem, cada equação com o nome da curva plana que ela descreve. As curvas possíveis são Elipse, Hipérbole, Reta, Circunferência e Parábola. (I) x²/3 + y²/4 = 1. (II) x/9 + y/4 = 1. (III) x²/9 + y/4 = 1. (IV) y²/4 − x²/3 = 1. (V) x²/2 + y²/2 = 1.",
+      "alternativas": [
+        {
+          "t": "I → Elipse; II → Elipse; III → Parábola; IV → Hipérbole; V → Circunferência",
+          "certa": false,
+          "erro": "Em (II) não há quadrados: x/9 + y/4 = 1 é de primeiro grau, e equação de primeiro grau em x e y é uma reta, que corta os eixos em (9, 0) e (0, 4)."
+        },
+        {
+          "t": "I → Elipse; II → Reta; III → Elipse; IV → Hipérbole; V → Circunferência",
+          "certa": false,
+          "erro": "Em (III) só o x está ao quadrado, e o y está na primeira potência. Um quadrado só é a marca da parábola: y = 4 − 4x²/9."
+        },
+        {
+          "t": "I → Elipse; II → Reta; III → Parábola; IV → Elipse; V → Circunferência",
+          "certa": false,
+          "erro": "Em (IV) há dois quadrados com sinal de menos entre eles, y²/4 − x²/3 = 1. Sinal de menos entre os quadrados é hipérbole, aberta para cima e para baixo."
+        },
+        {
+          "t": "I → Elipse; II → Reta; III → Parábola; IV → Hipérbole; V → Elipse",
+          "certa": false,
+          "erro": "Em (V) os dois denominadores são iguais a 2, então é x² + y² = 2, uma circunferência de raio √2. A circunferência é elipse com os dois semieixos iguais, e a lista pede esse nome mais específico."
+        },
+        {
+          "t": "I → Elipse; II → Reta; III → Parábola; IV → Hipérbole; V → Circunferência",
+          "certa": true
+        }
+      ],
+      "dica": "Conte os quadrados e olhe o sinal entre eles. Nenhum quadrado: reta. Um quadrado: parábola. Dois quadrados com mais: elipse (ou circunferência se os denominadores forem iguais). Dois quadrados com menos: hipérbole.",
+      "resposta": "I elipse (3 ≠ 4); II reta (sem quadrado); III parábola (um quadrado); IV hipérbole (sinal de menos); V circunferência (2 = 2).",
+      "jeitos": {
+        "visual": "Imagine cada equação como um desenho. (I) é uma oval mais alta que larga. (II) é uma linha reta inclinada, que corta o eixo x em 9 e o eixo y em 4. (III) é uma taça, aberta para baixo. (IV) é um par de ramos, um em cima e outro embaixo. (V) é um círculo perfeito, de raio √2 ≈ 1,41.",
+        "receita": [
+          "Conte quantas letras estão ao quadrado. (II) tem zero: reta. (III) tem uma: parábola.",
+          "As outras têm dois quadrados. Olhe o sinal entre eles: (IV) tem menos, hipérbole.",
+          "Restam (I) e (V), com sinal de mais. Compare os denominadores.",
+          "(I) tem 3 e 4, diferentes: elipse. (V) tem 2 e 2, iguais: circunferência.",
+          "Junte na ordem: I elipse, II reta, III parábola, IV hipérbole, V circunferência."
+        ],
+        "cotidiano": "Pense em cinco peças de uma loja de jogos: uma sem curva nenhuma (a reta), uma com uma única curva (a parábola), uma oval, um círculo e um par de curvas separadas. Quem arruma a prateleira só precisa contar curvas e olhar o sinal. Dois quadrados com mais: peça fechada; com menos: peças em dois pedaços.",
+        "trabalho": "É uma classificação por regras, como separar lançamentos por tipo: sem quadrado, um quadrado, dois com mais, dois com menos. Cada regra é um filtro, e as cinco linhas caem em cinco grupos diferentes. Confira a distribuição: se todas caíssem no mesmo grupo, haveria erro na regra. Aqui são cinco grupos, um para cada nome.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Todas parecem elipses, têm x e y e igual a 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Conte os quadrados em cada uma. (II) tem algum?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. É x/9 + y/4 = 1, de primeiro grau. É uma reta."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E (III)?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Só o x está ao quadrado. Parábola."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "(IV) e (V)?"
+          },
+          {
+            "quem": "Você",
+            "fala": "(IV) tem sinal de menos, hipérbole. (V) tem 2 e 2, circunferência. E (I) é elipse."
+          }
+        ],
+        "erro": "O erro mais comum é chamar tudo de elipse porque todas têm x, y e '= 1'. Outro é não notar que x/9 e y/4 não têm quadrado, e que x²/9 + y/4 tem só um. E o terceiro é chamar (V) de elipse: com denominadores iguais, o nome é circunferência.",
+        "confira": "Teste (II) em dois pontos: (9, 0) dá 1 e (0, 4) dá 1, e a reta passa pelos dois. Teste (III): (0, 4) dá 0 + 1 = 1, e (3, 0) dá 1 + 0 = 1, uma taça passando por esses pontos. Teste (V): x² + y² = 2, e o ponto (1, 1) dá 1 + 1 = 2.",
+        "atalho": "Receita de bolso, em quatro linhas: nenhum quadrado, reta. Um quadrado, parábola. Dois quadrados com mais, elipse (circunferência se os denominadores forem iguais). Dois quadrados com menos, hipérbole. Quatro linhas resolvem toda a lista."
+      }
+    }
+  ]
+}

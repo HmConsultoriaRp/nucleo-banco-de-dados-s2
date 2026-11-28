@@ -1,0 +1,246 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l14q4b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Cilindro hiperbólico cortado por y = 0",
+      "origem": "Lista 14 · Q4b",
+      "enunciado": "Seja S o cilindro hiperbólico S: x²/4 − y²/16 = 1. Determine, caso exista, a interseção com o plano y = 0.",
+      "alternativas": [
+        {"t": "Conjunto vazio", "certa": false, "erro": "Com y = 0 sobra x²/4 = 1, que tem solução real: x = ±2. O vazio só aparece quando o quadrado teria de ser negativo."},
+        {"t": "Hipérbole: x²/4 − y²/16 = 1", "certa": false, "erro": "Essa hipérbole é o corte do plano z = 0. Com y = 0, o termo em y some e a curva deixa de existir como hipérbole."},
+        {"t": "Retas paralelas: X = (0, ±4, 0) + λ(0, 0, 1)", "certa": false, "erro": "Você usou o eixo errado. Com y = 0, quem sobra é o x, então os pontos têm x = ±2, e não y = ±4."},
+        {"t": "Uma reta: X = (2, 0, 0) + λ(0, 0, 1)", "certa": false, "erro": "Você pegou só a raiz positiva. De x² = 4 saem duas raízes, 2 e −2, e portanto duas retas."},
+        {"t": "Retas paralelas: X = (±2, 0, 0) + λ(0, 0, 1)", "certa": true}
+      ],
+      "dica": "Troque y por 0, resolva para x e lembre que z é livre.",
+      "resposta": "Com y = 0: x²/4 = 1, então x = ±2. Com z livre: duas retas paralelas, X = (±2, 0, 0) + λ(0, 0, 1).",
+      "jeitos": {
+        "visual": "O cilindro tem duas paredes curvas, uma à direita (x ≥ 2) e outra à esquerda (x ≤ −2). Os pontos mais próximos do centro de cada parede estão em x = 2 e x = −2. O plano y = 0 passa pelo meio e toca cada parede exatamente na linha desses pontos, que corre ao longo de z.",
+        "receita": [
+          "Substitua y = 0: x²/4 − 0 = 1.",
+          "Multiplique por 4: x² = 4.",
+          "Tire a raiz: x = 2 ou x = −2.",
+          "A letra z não aparece, então z é livre: cada ponto vira uma reta na direção (0, 0, 1).",
+          "Resposta: X = (±2, 0, 0) + λ(0, 0, 1)."
+        ],
+        "cotidiano": "Duas paredes curvas de um corredor longo, uma de cada lado. Uma linha de giz traçada no chão pelo meio do corredor bate nas duas paredes, uma vez em cada. As batidas são as duas retas. O comprimento do corredor, z, faz cada ponto de batida virar uma linha.",
+        "trabalho": "Um filtro WHERE y = 0 simplifica a regra para x² = 4. A coluna x aceita dois valores, −2 e 2, e a coluna z aceita qualquer valor. A tabela filtrada tem então duas famílias de linhas, que formam duas retas verticais. Os dois valores de x vêm da raiz positiva e da negativa.",
+        "conversa": [
+          {"quem": "Você", "fala": "Com y = 0 achei x = 2."},
+          {"quem": "Monitor", "fala": "De x² = 4 saem quantas raízes?"},
+          {"quem": "Você", "fala": "Duas: 2 e −2."},
+          {"quem": "Monitor", "fala": "E o z, o que ele faz?"},
+          {"quem": "Você", "fala": "Corre livre. Cada ponto vira uma reta, então são duas retas paralelas."}
+        ],
+        "erro": "O deslize comum é guardar só x = 2, esquecendo o −2. A raiz quadrada tem dois sinais. O outro é pensar em dois pontos: em três eixos, a letra ausente deixa o z livre e transforma cada ponto numa reta.",
+        "confira": "Teste (2, 0, 9): 4/4 − 0 = 1, serve. Teste (−2, 0, −1): 4/4 − 0 = 1, serve. Teste (3, 0, 0): 9/4 ≠ 1, fora. Só x = ±2 fecha a conta com y = 0. Bateu.",
+        "atalho": "Na hipérbole x²/4 − y²/16 = 1, o plano y = 0 sempre toca os vértices, em x = ±2. Como o cilindro deixa z livre, cada vértice vira uma reta."
+      }
+    },
+    {
+      "id": "ga-s6-l14q4c",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Cilindro hiperbólico cortado por z = 0",
+      "origem": "Lista 14 · Q4c",
+      "enunciado": "Seja S o cilindro hiperbólico S: x²/4 − y²/16 = 1. Determine, caso exista, a interseção com o plano z = 0.",
+      "alternativas": [
+        {"t": "Elipse: x²/4 + y²/16 = 1", "certa": false, "erro": "Você trocou o menos por mais. A equação do cilindro tem subtração, e o corte por z = 0 mantém o sinal: continua hipérbole."},
+        {"t": "Hipérbole: x²/4 − y²/16 = 1", "certa": true},
+        {"t": "Retas concorrentes: y = ±2x, no plano z = 0", "certa": false, "erro": "Você trocou o 1 por 0. Duas retas que se cruzam aparecem em x²/4 − y²/16 = 0, e o lado direito aqui vale 1."},
+        {"t": "Conjunto vazio", "certa": false, "erro": "Como z não aparece na equação, fixar z = 0 não elimina nada. Todos os pontos (x, y) da curva continuam valendo."},
+        {"t": "Parábola: x = y²/16", "certa": false, "erro": "Parábola tem uma letra no grau 1. Aqui x e y estão ao quadrado, com sinais opostos: é hipérbole."}
+      ],
+      "dica": "A letra z não aparece. O que fixar z = 0 muda na equação?",
+      "resposta": "Como z não aparece, o corte é a base: hipérbole x²/4 − y²/16 = 1 no plano z = 0.",
+      "jeitos": {
+        "visual": "O plano z = 0 é o chão e corta as duas paredes curvas na horizontal. A marca é o desenho de duas curvas abertas, uma à direita (que passa por x = 2) e outra à esquerda (por x = −2), sem ponto entre elas. É a hipérbole que serve de base ao cilindro.",
+        "receita": [
+          "Veja que z não aparece na equação.",
+          "Fixar z = 0 não altera nenhum termo.",
+          "A equação continua x²/4 − y²/16 = 1.",
+          "Com a² = 4 e b² = 16: os vértices ficam em x = ±2 e os ramos abrem ao longo de x.",
+          "Resposta: hipérbole x²/4 − y²/16 = 1, no plano z = 0."
+        ],
+        "cotidiano": "Quando uma cortina curva é cortada de través, aparece o mesmo contorno em qualquer altura, porque a peça tem o mesmo perfil de cima a baixo. O chão de um corredor mostra as duas paredes como duas curvas que se afastam. É o desenho de base se repetindo.",
+        "trabalho": "Num filtro WHERE z = 0 sobre uma tabela em que z não entra na regra, nenhuma linha cai. O resultado é a tabela inteira, vista num plano. Aqui, todos os pares (x, y) válidos continuam, e eles desenham a hipérbole.",
+        "conversa": [
+          {"quem": "Você", "fala": "O que muda com z = 0?"},
+          {"quem": "Monitor", "fala": "Há z na equação?"},
+          {"quem": "Você", "fala": "Não há."},
+          {"quem": "Monitor", "fala": "Então o corte é exatamente a curva-base."},
+          {"quem": "Você", "fala": "Hipérbole x²/4 − y²/16 = 1."}
+        ],
+        "erro": "O deslize comum é achar que todo corte muda a curva e inventar algo, como elipse ou vazio. Fixar uma letra que não aparece não faz nada. Outro é confundir com o 0 do lado direito e escrever retas concorrentes.",
+        "confira": "Teste (2, 0, 0): 4/4 − 0 = 1, serve. Teste (−2, 0, 0): também serve. Teste (0, 0, 0): 0 ≠ 1, fora, o que combina com o corredor vazio no meio. Bateu.",
+        "atalho": "Num cilindro com eixo z, o plano z = k mostra a base inteira, qualquer que seja k. Hipérbole na equação, hipérbole no corte. Só os planos que contêm o eixo, como x = k ou y = k, trocam a curva por retas ou vazio."
+      }
+    },
+    {
+      "id": "ga-s6-l14q5a",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Cilindro parabólico cortado por x = 2",
+      "origem": "Lista 14 · Q5a",
+      "enunciado": "Seja S o cilindro parabólico S: z²/4 = y. Determine, caso exista, a interseção com o plano x = 2.",
+      "alternativas": [
+        {"t": "Uma reta: X = (2, 0, 0) + λ(0, 1, 0)", "certa": false, "erro": "Uma reta não aparece aqui. A equação z²/4 = y continua ligando y e z, e a curva dessa ligação é uma parábola."},
+        {"t": "Parábola: z²/4 = y + 2", "certa": false, "erro": "Você somou o 2 do plano à equação. O valor x = 2 só fixa a posição no eixo x. Como x não aparece na equação, nada muda nela."},
+        {"t": "Conjunto vazio", "certa": false, "erro": "Para o vazio, a equação teria de impedir x = 2. Como x não aparece, qualquer valor de x é aceito."},
+        {"t": "Parábola: z²/4 = y", "certa": true},
+        {"t": "Um ponto: (2, 0, 0)", "certa": false, "erro": "O ponto (2, 0, 0) serve, mas não é o único: (2, 1, 2) também. Com y e z ligados por z²/4 = y, sobra uma curva inteira."}
+      ],
+      "dica": "A letra x não aparece na equação. O que acontece ao fixar x = 2?",
+      "resposta": "Como x não aparece, o corte é a própria parábola z²/4 = y, no plano x = 2.",
+      "jeitos": {
+        "visual": "O cilindro parabólico é uma calha comprida, com o comprimento no eixo x. O plano x = 2 corta a calha de través, como uma fatia de pão. A marca é o perfil da calha, uma curva parabólica no plano yz. Esse perfil é o mesmo em qualquer ponto do comprimento.",
+        "receita": [
+          "Veja que x não aparece na equação z²/4 = y.",
+          "Fixar x = 2 não altera nenhum termo.",
+          "A equação continua z²/4 = y, agora desenhada no plano x = 2.",
+          "Uma letra no grau 1 (y) e outra ao quadrado (z) formam uma parábola, com vértice em (2, 0, 0).",
+          "Resposta: parábola z²/4 = y."
+        ],
+        "cotidiano": "Uma calha de chuva de seção curva e muito comprida. Em qualquer ponto do comprimento, um corte mostra o mesmo desenho. Aqui o comprimento é o eixo x, e o desenho é uma parábola. A fatia em x = 2 é igual à fatia em x = 100.",
+        "trabalho": "Numa tabela com colunas x, y e z, a regra z²/4 = y não envolve x. Um filtro WHERE x = 2 não elimina nenhuma linha por causa da regra. Sobram todos os pares (y, z) válidos, e eles desenham a parábola. O filtro fixa a coluna, mas não altera a relação entre as outras duas.",
+        "conversa": [
+          {"quem": "Você", "fala": "O plano é x = 2. Como entro na equação?"},
+          {"quem": "Monitor", "fala": "A letra x aparece nela?"},
+          {"quem": "Você", "fala": "Não."},
+          {"quem": "Monitor", "fala": "Então fixar x não muda nada. O que sobra?"},
+          {"quem": "Você", "fala": "A parábola z²/4 = y no plano x = 2."}
+        ],
+        "erro": "O erro é somar o 2 em algum termo, como se o plano entrasse na equação. O plano x = 2 só entra onde há x. Outro erro é esperar reta ou ponto: o corte transversal de um cilindro repete a curva-base.",
+        "confira": "Teste (2, 1, 2): 4/4 = 1, serve. Teste (2, 4, 4): 16/4 = 4, serve. Teste (50, 1, 2) fora do plano: a equação também vale, o que mostra que x é livre. A fatia em x = 2 é a parábola. Bateu.",
+        "atalho": "O corte do cilindro por um plano perpendicular ao seu eixo repete a curva-base. Aqui o eixo é x e o plano é x = 2: a curva-base é a parábola z²/4 = y."
+      }
+    },
+    {
+      "id": "ga-s6-l14q5b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Cilindro parabólico cortado por y = 1",
+      "origem": "Lista 14 · Q5b",
+      "enunciado": "Seja S o cilindro parabólico S: z²/4 = y. Determine, caso exista, a interseção com o plano y = 1.",
+      "alternativas": [
+        {"t": "Retas paralelas: X = (0, 1, ±2) + λ(1, 0, 0)", "certa": true},
+        {"t": "Parábola: z²/4 = 1", "certa": false, "erro": "Isso não é parábola: sobrou só z, sem outra letra no grau 1. A equação z²/4 = 1 dá valores fixos de z, que são retas."},
+        {"t": "Retas paralelas: X = (0, 1, ±4) + λ(1, 0, 0)", "certa": false, "erro": "De z²/4 = 1 sai z² = 4, e não 16. A raiz de 4 é 2."},
+        {"t": "Uma reta: X = (0, 1, 2) + λ(1, 0, 0)", "certa": false, "erro": "Você pegou só a raiz positiva. De z² = 4 saem z = 2 e z = −2, então são duas retas."},
+        {"t": "Dois pontos: (0, 1, 2) e (0, 1, −2)", "certa": false, "erro": "Você esqueceu que x é livre. Como x não aparece, cada ponto vira uma reta na direção (1, 0, 0)."}
+      ],
+      "dica": "Troque y por 1, resolva para z e lembre que x é livre.",
+      "resposta": "Com y = 1: z²/4 = 1, então z = ±2. Com x livre: duas retas paralelas, X = (0, 1, ±2) + λ(1, 0, 0).",
+      "jeitos": {
+        "visual": "A calha parabólica tem o fundo em y = 0 e as bordas sobem para y positivo. O plano y = 1 é uma tábua horizontal pousada na calha a uma altura de 1. Ela encosta nas duas bordas da calha, em z = 2 e z = −2, e a linha de contato corre ao longo do comprimento, o eixo x.",
+        "receita": [
+          "Substitua y = 1: z²/4 = 1.",
+          "Multiplique por 4: z² = 4.",
+          "Tire a raiz: z = 2 ou z = −2.",
+          "Como x não aparece, x é livre: cada ponto vira uma reta na direção (1, 0, 0).",
+          "Resposta: X = (0, 1, ±2) + λ(1, 0, 0)."
+        ],
+        "cotidiano": "Encha uma calha até um nível fixo de água. A linha da água toca as duas bordas internas da calha, uma de cada lado. São duas linhas paralelas, que correm ao longo de todo o comprimento. A altura da água é o plano y = 1.",
+        "trabalho": "Um filtro WHERE y = 1 reduz a regra a z² = 4. Dois valores de z passam (2 e −2), e a coluna x, sem regra, aceita qualquer valor. A tabela filtrada tem duas famílias de linhas, que formam duas retas. Conferir os dois sinais da raiz evita perder metade do resultado.",
+        "conversa": [
+          {"quem": "Você", "fala": "Com y = 1 sobra z²/4 = 1."},
+          {"quem": "Monitor", "fala": "Resolva para z."},
+          {"quem": "Você", "fala": "z² = 4, então z = 2."},
+          {"quem": "Monitor", "fala": "Só um valor?"},
+          {"quem": "Você", "fala": "Também −2. E o x corre livre, então são duas retas paralelas."}
+        ],
+        "erro": "Dois deslizes aparecem: guardar só z = 2, perdendo o −2, e responder pontos em vez de retas. Outro é trocar a raiz: z²/4 = 1 dá z² = 4, então z = ±2, e não ±4.",
+        "confira": "Teste (7, 1, 2): 4/4 = 1, serve. Teste (−3, 1, −2): 4/4 = 1, serve. Teste (0, 1, 4): 16/4 = 4 ≠ 1, fora. As duas retas ficam a ±2 do eixo, na altura y = 1. Bateu.",
+        "atalho": "Num cilindro parabólico z²/4 = y, o plano y = k, com k positivo, dá duas retas paralelas; com k = 0, uma reta; com k negativo, vazio. As retas ficam em z = ±2√k."
+      }
+    },
+    {
+      "id": "ga-s6-l14q5c",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Cilindro parabólico cortado por z = 2",
+      "origem": "Lista 14 · Q5c",
+      "enunciado": "Seja S o cilindro parabólico S: z²/4 = y. Determine, caso exista, a interseção com o plano z = 2.",
+      "alternativas": [
+        {"t": "Parábola: z²/4 = y", "certa": false, "erro": "Essa parábola é o corte do plano x = 2, que é perpendicular ao eixo da calha. Em z = 2, a letra z deixa de variar e a curva vira reta."},
+        {"t": "Um ponto: (0, 1, 2)", "certa": false, "erro": "O ponto (0, 1, 2) serve, mas x não aparece na equação, então todo (x, 1, 2) serve também. Isso forma uma reta."},
+        {"t": "Reta: X = (0, 1, 2) + λ(1, 0, 0)", "certa": true},
+        {"t": "Reta: X = (0, 2, 2) + λ(1, 0, 0)", "certa": false, "erro": "Você pôs y = 2, igualando y a z. A equação pede y = z²/4 = 4/4 = 1."},
+        {"t": "Retas paralelas: X = (0, 1, ±2) + λ(1, 0, 0)", "certa": false, "erro": "Essas duas retas são o corte do plano y = 1. Em z = 2, há um único valor de z, e portanto uma única reta."}
+      ],
+      "dica": "Troque z por 2 e ache y. Depois lembre que x é livre.",
+      "resposta": "Com z = 2: y = 4/4 = 1. Com x livre: uma reta, X = (0, 1, 2) + λ(1, 0, 0).",
+      "jeitos": {
+        "visual": "A calha corre ao longo de x. O plano z = 2 é uma parede em pé, paralela ao comprimento da calha, que encosta numa das bordas num ponto de cada seção. Esses pontos formam uma linha ao longo de x, na altura y = 1. É a linha de contato, uma só reta.",
+        "receita": [
+          "Substitua z = 2: 2²/4 = y.",
+          "Calcule: 4/4 = 1, então y = 1.",
+          "A letra x não aparece, então x é livre.",
+          "O ponto (0, 1, 2) serve e anda na direção (1, 0, 0).",
+          "Resposta: reta X = (0, 1, 2) + λ(1, 0, 0)."
+        ],
+        "cotidiano": "Uma calha comprida e uma régua encostada em pé numa das bordas, no sentido do comprimento. A régua toca a calha numa linha só, que acompanha o comprimento. Essa é a reta da resposta: um único contato, esticado ao longo do eixo x.",
+        "trabalho": "Um filtro WHERE z = 2 fixa a coluna z. A regra z²/4 = y calcula y = 1, um único valor. A coluna x continua livre. Sobra uma só família de linhas, que forma uma reta. Quando um filtro deixa um valor para cada coluna fixa e uma livre, o resultado é uma reta.",
+        "conversa": [
+          {"quem": "Você", "fala": "Com z = 2 achei y = 1. Então o ponto é (0, 1, 2)."},
+          {"quem": "Monitor", "fala": "O que o x faz na equação?"},
+          {"quem": "Você", "fala": "Nada, ele não aparece."},
+          {"quem": "Monitor", "fala": "Então x pode ser qualquer valor. O que sobra?"},
+          {"quem": "Você", "fala": "Uma reta na direção (1, 0, 0), passando por (0, 1, 2)."}
+        ],
+        "erro": "O erro comum é parar no ponto (0, 1, 2). A letra x é livre, então o ponto se repete e vira uma reta. Outro erro é confundir com y = 1, que dá duas retas. Aqui o plano z = 2 tem uma só raiz.",
+        "confira": "Teste (5, 1, 2): 4/4 = 1, serve. Teste (−3, 1, 2): serve. Teste (0, 2, 2): 4/4 = 1 ≠ 2, fora. Só y = 1 fecha a conta com z = 2. Bateu.",
+        "atalho": "Num cilindro parabólico, o plano z = k fixa y = k²/4 e deixa x livre: sempre uma reta. O plano y = k dá duas retas, e o plano x = k dá a parábola."
+      }
+    },
+    {
+      "id": "ga-s6-l14q6a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Cone elíptico cortado por x = 0",
+      "origem": "Lista 14 · Q6a",
+      "enunciado": "Seja S o cone elíptico S: x²/4 + y²/16 = z². Determine, caso exista, a interseção com o plano x = 0.",
+      "alternativas": [
+        {"t": "Hipérbole: y²/16 − z² = 1", "certa": false, "erro": "Você pôs 1 no lado direito. Com x = 0, sobra y²/16 = z², que tem 0 do outro lado: o resultado são retas, não hipérbole."},
+        {"t": "Retas concorrentes: X = (0, 0, 0) + λ(0, ±2, 1)", "certa": false, "erro": "Você usou y = ±2z. De y²/16 = z² sai y² = 16z², então y = ±4z, e a direção é (0, ±4, 1)."},
+        {"t": "Um ponto: (0, 0, 0)", "certa": false, "erro": "O ponto só aparece quando z = 0, que é outro plano. Em x = 0, y e z estão ligados por y = ±4z, e isso é um par de retas."},
+        {"t": "Retas paralelas: X = (0, ±4, 0) + λ(0, 0, 1)", "certa": false, "erro": "Essas retas paralelas vêm de cilindros. O cone passa pela origem, e as retas do corte se cruzam nela."},
+        {"t": "Retas concorrentes: X = (0, 0, 0) + λ(0, ±4, 1)", "certa": true}
+      ],
+      "dica": "Com x = 0, sobra y²/16 = z². Tire a raiz dos dois lados, com os dois sinais.",
+      "resposta": "Com x = 0: y²/16 = z², então y = ±4z. Duas retas que se cruzam na origem: X = (0, 0, 0) + λ(0, ±4, 1).",
+      "jeitos": {
+        "visual": "O cone tem a ponta na origem e abre para cima (z > 0) e para baixo (z < 0). O plano x = 0 passa pelo eixo do cone e o corta ao meio. Aparece um X deitado no plano yz: duas retas que se cruzam na origem, uma subindo para a direita e outra subindo para a esquerda.",
+        "receita": [
+          "Substitua x = 0: y²/16 = z².",
+          "Multiplique por 16: y² = 16z².",
+          "Tire a raiz dos dois lados: y = 4z ou y = −4z.",
+          "Cada equação é uma reta que passa pela origem: direção (0, 4, 1) e direção (0, −4, 1).",
+          "Resposta: X = (0, 0, 0) + λ(0, ±4, 1)."
+        ],
+        "cotidiano": "Uma casquinha de sorvete dupla, ponta com ponta, cortada ao meio por uma faca que passa pelo eixo. A faca mostra dois triângulos que se tocam no vértice, formando um X. As laterais desses triângulos são as duas retas.",
+        "trabalho": "Um filtro WHERE x = 0 reduz a regra a y² = 16z², que vale quando y = 4z ou y = −4z. São duas relações lineares, cada uma uma reta. Quando o lado direito é 0, o resultado costuma ser relações lineares; só com um número positivo aparecem curvas.",
+        "conversa": [
+          {"quem": "Você", "fala": "Com x = 0 sobrou y²/16 = z². Parece uma hipérbole."},
+          {"quem": "Monitor", "fala": "Hipérbole tem 1 do outro lado. Aqui tem?"},
+          {"quem": "Você", "fala": "Não, só z² sozinho. Então tiro a raiz: y = ±4z."},
+          {"quem": "Monitor", "fala": "E o que são essas duas equações?"},
+          {"quem": "Você", "fala": "Duas retas pela origem, com direção (0, ±4, 1)."}
+        ],
+        "erro": "O erro comum é chamar de hipérbole só porque há dois quadrados com sinais diferentes quando passados para o mesmo lado. Sem o 1, é zero, e zero dá retas. O outro é a raiz: y² = 16z² dá y = ±4z, e não ±2z.",
+        "confira": "Teste (0, 4, 1): 0 + 16/16 = 1 = 1², serve. Teste (0, −4, 1): também serve. Teste (0, 4, 2): 1 ≠ 4, fora. Os pontos andam em y = ±4z. Bateu.",
+        "atalho": "No cone, os planos que passam pelo eixo (x = 0 ou y = 0) dão duas retas concorrentes. A direção sai da raiz dos denominadores: aqui 16 dá 4, e 1 aparece em z."
+      }
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-av3-t1-q6-06",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Cilindro hiperbólico cortado por x = k",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q6 · Q06",
+      "enunciado": "Verdadeiro ou falso? Sempre há interseção do cilindro hiperbólico x²/a² − y²/b² = 1 com um plano x = k.",
+      "alternativas": [
+        {"t": "Verdadeiro: o plano x = k corta qualquer superfície que se estende ao infinito.", "certa": false, "erro": "Estender-se ao infinito não garante cruzar todos os planos. Este cilindro só existe onde |x| ≥ a. Um plano x = k com |k| < a passa por fora dele, sem tocar."},
+        {"t": "Verdadeiro: o cilindro tem z livre, então cobre todos os valores de x.", "certa": false, "erro": "O z livre alarga o cilindro na vertical, mas não muda os valores de x. Da equação, x²/a² = 1 + y²/b² ≥ 1, então |x| ≥ a. Valores de x entre −a e a nunca ocorrem."},
+        {"t": "Falso: o plano x = k nunca corta o cilindro, qualquer que seja k.", "certa": false, "erro": "Com |k| > a o plano corta, e dá duas retas paralelas. Com |k| = a dá uma reta. Só com |k| < a não há interseção."},
+        {"t": "Falso: só há interseção quando k = 0.", "certa": false, "erro": "Com k = 0 sai −y²/b² = 1, impossível: não há interseção. É justamente o contrário: k = 0 está entre os valores que não cortam."},
+        {"t": "Falso: se |k| < a o plano não toca o cilindro. Com a = 2, b = 4 e k = 1 sai y²/16 = −3/4, impossível.", "certa": true}
+      ],
+      "dica": "Troque x por k e olhe o sinal do que sobra em y²/b². Quadrado não pode ser negativo.",
+      "resposta": "Falso. Com x = k: y²/b² = k²/a² − 1. Se |k| < a, o lado direito é negativo e não há solução: interseção vazia. Com a = 2, b = 4 e k = 1: y²/16 = 1/4 − 1 = −3/4. Só com |k| ≥ a há retas.",
+      "ouro": "No cilindro hiperbólico, os valores de x ficam **fora** do intervalo (−a, a). Plano x = k com **|k| < a** dá **vazio**.",
+      "jeitos": {
+        "visual": "Olhe de cima. A hipérbole tem dois ramos, um à esquerda e outro à direita, e entre eles há uma faixa vazia, de x = −a até x = a. O cilindro são duas paredes que seguem esses ramos. Um plano x = k que cai na faixa vazia passa entre as duas paredes, sem tocar em nenhuma.",
+        "receita": [
+          "Troque x por k na equação: k²/a² − y²/b² = 1.",
+          "Isole o y: y²/b² = k²/a² − 1.",
+          "Se |k| < a, k²/a² é menor que 1 e o lado direito é negativo.",
+          "Quadrado não é negativo: sem solução, interseção vazia.",
+          "Basta um caso sem interseção para o sempre ser Falso."
+        ],
+        "cotidiano": "Imagine um corredor com duas paredes grossas dos lados e um vão enorme no meio, onde ninguém pode pisar. Se você traçar uma linha dentro do vão, ela não encosta em parede nenhuma. Só linhas fora do vão encontram as paredes. O sempre da frase ignora o vão.",
+        "trabalho": "É uma regra de validação que aceita só valores fora de uma faixa. Num cadastro que só aceita valor a partir de 2 ou abaixo de −2, qualquer dado entre −2 e 2 é rejeitado. Aqui, x entre −a e a é rejeitado pela equação. A palavra sempre é o erro clássico, porque um único valor rejeitado derruba a regra.",
+        "conversa": [
+          {"quem": "Você", "fala": "Troquei x por k. Como fica a equação?"},
+          {"quem": "Monitor", "fala": "Isole y²/b²."},
+          {"quem": "Você", "fala": "y²/b² = k²/a² − 1."},
+          {"quem": "Monitor", "fala": "Para k = 1 e a = 2, quanto dá?"},
+          {"quem": "Você", "fala": "1/4 − 1 = −3/4. Quadrado negativo não existe."},
+          {"quem": "Monitor", "fala": "Então há plano que não corta. A frase com sempre é Falsa."}
+        ],
+        "erro": "A palavra sempre pede um contraexemplo, e quem não testa nenhum marca Verdadeiro. O erro de raciocínio é achar que o z livre cobre todos os x. O z alarga o cilindro, mas não preenche o vão. Outro erro é concluir que não há interseção nunca, esquecendo o caso |k| > a.",
+        "confira": "Teste três planos com a = 2 e b = 4. Com k = 1: y²/16 = −3/4, vazio. Com k = 2: y²/16 = 0, uma reta, y = 0. Com k = 3: y²/16 = 5/4, y² = 20, duas retas paralelas. Os três casos mostram os três comportamentos, e o primeiro derruba a palavra sempre.",
+        "atalho": "Em frase com sempre, procure um caso que quebre. Aqui, escolha k pequeno, perto de 0, como k = 1: cai dentro do vão. Em cilindro hiperbólico, o vão é |x| < a. Um k nesse vão já responde: Falso. Não precisa estudar os outros casos."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q6-07",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Corte do cone elíptico",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q6 · Q07",
+      "enunciado": "Seja o cone elíptico de equação x² = y²/4 + z²/16. Fazendo a interseção com o plano z = 4, obtemos:",
+      "alternativas": [
+        {"t": "Hipérbole de equação x²/16 − z²/256 = 1", "certa": false, "erro": "Essa hipérbole é o corte do plano y = 8: x² = 64/4 + z²/16 = 16 + z²/16. Aqui o plano fixa z, e a letra z some da equação."},
+        {"t": "Hipérbole de equação x²/1 − y²/4 = 1", "certa": true},
+        {"t": "Ponto (0, 0, 0)", "certa": false, "erro": "O ponto aparece no corte do plano x = 0, que dá y²/4 + z²/16 = 0. O plano z = 4 não passa pela ponta do cone, então o corte é uma curva."},
+        {"t": "Elipse de equação y²/16 + z²/64 = 1", "certa": false, "erro": "Essa elipse é o corte do plano x = 2: 4 = y²/4 + z²/16, e dividir por 4 dá y²/16 + z²/64 = 1. O plano dado fixa z, e não x."},
+        {"t": "Retas Concorrentes: X = (0, 0, 0) + λ(1, 0, ±4)", "certa": false, "erro": "Essas retas são o corte do plano y = 0: x² = z²/16, ou z = ±4x. O plano z = 4 não passa pela origem, então não dá retas pela origem."}
+      ],
+      "dica": "Troque z por 4. O termo z²/16 vira um número. Passe os termos de x e y para o mesmo lado e leia o sinal.",
+      "resposta": "Hipérbole x²/1 − y²/4 = 1. Com z = 4: x² = y²/4 + 16/16 = y²/4 + 1, ou x² − y²/4 = 1. O sinal de menos entre x² e y² mostra uma hipérbole, com vértices em (±1, 0, 4).",
+      "ouro": "No cone, o plano que **trava uma letra de dentro da soma** deixa um número solto e dá **hipérbole**, se o plano não passa pela origem.",
+      "jeitos": {
+        "visual": "O cone é uma ampulheta com as pontas se tocando na origem, aberta ao longo do eixo x. O plano z = 4 corta de lado, longe da ponta. Cortando de lado, o plano pega os dois cones da ampulheta e mostra dois ramos abertos, um para cada lado: a hipérbole.",
+        "receita": [
+          "Troque z por 4: x² = y²/4 + 4²/16.",
+          "Calcule 4²/16 = 16/16 = 1, então x² = y²/4 + 1.",
+          "Passe y²/4 para o outro lado: x² − y²/4 = 1.",
+          "Escreva x²/1 − y²/4 = 1.",
+          "O sinal de menos entre dois quadrados, igual a 1, é uma hipérbole."
+        ],
+        "cotidiano": "Pense numa ampulheta de vidro cortada de lado por uma serra. O corte não passa pelo gargalo. O serrote atravessa os dois bulbos e deixa duas bordas curvas, uma em cada bulbo. Esses dois ramos separados são a hipérbole. Se a serra passasse pelo gargalo, as bordas virariam retas cruzadas.",
+        "trabalho": "Trocar z por 4 é como fixar um filtro de período numa tabela dinâmica. Uma dimensão deixa de variar, e a regra que dependia de duas passa a depender de uma. Aqui, o termo z²/16 vira o número 1, e a regra fica x² − y²/4 = 1. Quem filtra sem calcular o número solto perde a resposta.",
+        "conversa": [
+          {"quem": "Você", "fala": "O plano é z = 4. O que acontece com z²/16?"},
+          {"quem": "Monitor", "fala": "Troque z por 4 e calcule."},
+          {"quem": "Você", "fala": "16/16 = 1. Então x² = y²/4 + 1."},
+          {"quem": "Monitor", "fala": "Agora passe o y²/4 para o lado esquerdo."},
+          {"quem": "Você", "fala": "x² − y²/4 = 1, que é x²/1 − y²/4 = 1."},
+          {"quem": "Monitor", "fala": "Um menos entre dois quadrados, igual a 1: hipérbole."}
+        ],
+        "erro": "Cada alternativa errada é o corte de outro plano. A hipérbole de 256 é y = 8, a elipse é x = 2, o ponto é x = 0 e as retas são y = 0. Quem não olha qual letra foi fixada pega a conta de outro corte. Marque a letra do plano e troque só ela.",
+        "confira": "Teste um ponto. Em x = 1 e y = 0: 1 − 0 = 1, serve. No cone original, (1, 0, 4): x² = 1 e y²/4 + z²/16 = 0 + 16/16 = 1. Bateu. Outro ponto, com y = 2: x² = 4/4 + 1 = 2, e o ponto (√2, 2, 4) está no cone: 2 = 4/4 + 16/16.",
+        "atalho": "Um plano que fixa z e não passa pela origem, num cone cuja letra isolada é x, dá hipérbole. Para a forma, o número solto é z²/16 com z = 4, ou seja, 1, que fica do lado de y². Resultado imediato: x² − y²/4 = 1. Se o plano passasse pela origem (z = 0), sobrariam duas retas cruzadas."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q6-08",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Classificar quádricas pelos coeficientes",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q6 · Q08",
+      "enunciado": "Considere a equação Ax² + By² + Cz² + Dxy + Exz + Fyz + Gx + Hy + Iz + J = 0. Classifique, na ordem (no Moodle, cada linha tinha uma lista com os nomes): 1) A = 4, B = 2, C = −1, J = −8 e D = E = F = G = H = I = 0; 2) A = 1, B = 4, J = −4 e C = D = E = F = G = H = I = 0; 3) A = 1, B = 2, C = −4 e D = E = F = G = H = I = J = 0; 4) A = −2, B = −4, C = 1, J = −8 e D = E = F = G = H = I = 0; 5) A = 1, B = 2, I = −4 e C = D = E = F = G = H = J = 0.",
+      "alternativas": [
+        {"t": "1 → Hiperboloide de 2 folhas; 2 → Cilindro Elíptico; 3 → Cone Elíptico; 4 → Hiperboloide de 1 folha; 5 → Paraboloide Elíptico", "certa": false, "erro": "Trocou as linhas 1 e 4. A linha 1 vira x²/2 + y²/4 − z²/8 = 1, com um menos: 1 folha. A linha 4 vira −x²/4 − y²/2 + z²/8 = 1, com dois menos: 2 folhas."},
+        {"t": "1 → Hiperboloide de 1 folha; 2 → Elipsoide; 3 → Cone Elíptico; 4 → Hiperboloide de 2 folhas; 5 → Paraboloide Elíptico", "certa": false, "erro": "Na linha 2, C = 0, então o z não aparece: x² + 4y² = 4. Falta uma letra, e isso é cilindro: x²/4 + y² = 1, Cilindro Elíptico. Elipsoide precisa das três letras."},
+        {"t": "1 → Hiperboloide de 1 folha; 2 → Cilindro Elíptico; 3 → Cone Elíptico; 4 → Hiperboloide de 2 folhas; 5 → Paraboloide Elíptico", "certa": true},
+        {"t": "1 → Hiperboloide de 1 folha; 2 → Cilindro Elíptico; 3 → Hiperboloide de 1 folha; 4 → Hiperboloide de 2 folhas; 5 → Paraboloide Elíptico", "certa": false, "erro": "Na linha 3, J = 0, então não há = 1 para contar sinais: x² + 2y² − 4z² = 0. Três letras, sinais diferentes e lado direito zero são marca de Cone Elíptico."},
+        {"t": "1 → Hiperboloide de 1 folha; 2 → Cilindro Elíptico; 3 → Cone Elíptico; 4 → Hiperboloide de 2 folhas; 5 → Paraboloide Hiperbólico", "certa": false, "erro": "Na linha 5, A = 1 e B = 2 têm o mesmo sinal: x² + 2y² = 4z. Dois quadrados de mesmo sinal com z solto dão tigela: Paraboloide Elíptico. Hiperbólico pediria sinais diferentes."}
+      ],
+      "dica": "Para cada linha, escreva a equação só com o que vale algo. Veja se falta uma letra, se há letra solta e se o lado direito é 0 ou 1.",
+      "resposta": "1 → Hiperboloide de 1 folha (4x² + 2y² − z² = 8, um menos); 2 → Cilindro Elíptico (x² + 4y² = 4, sem z); 3 → Cone Elíptico (x² + 2y² − 4z² = 0); 4 → Hiperboloide de 2 folhas (−2x² − 4y² + z² = 8, dois menos); 5 → Paraboloide Elíptico (x² + 2y² = 4z).",
+      "ouro": "Primeiro veja a **estrutura**: letra faltando é cilindro, lado direito 0 é cone, letra solta é paraboloide. Só depois **conte os sinais de menos**.",
+      "jeitos": {
+        "visual": "Cinco formas diferentes. Linha 1 é um tubo com cintura, e linha 4 são duas tigelas separadas, viradas uma para a outra. Linha 2 é um tubo reto, em pé, sem pontas. Linha 3 é um cone duplo, pontas se tocando na origem. Linha 5 é uma tigela com a ponta na origem.",
+        "receita": [
+          "Linha 1: 4x² + 2y² − z² = 8. Divida por 8: x²/2 + y²/4 − z²/8 = 1. Um menos: 1 folha.",
+          "Linha 2: x² + 4y² = 4, sem z. Divida por 4: x²/4 + y² = 1. Cilindro Elíptico.",
+          "Linha 3: x² + 2y² − 4z² = 0. Lado direito zero, três letras: Cone Elíptico.",
+          "Linha 4: −2x² − 4y² + z² = 8. Divida por 8: −x²/4 − y²/2 + z²/8 = 1. Dois menos: 2 folhas.",
+          "Linha 5: x² + 2y² = 4z. Z solto e sinais iguais: Paraboloide Elíptico."
+        ],
+        "cotidiano": "Pense em separar peças de uma oficina. Uma é um tubo reto, outra uma ampulheta, outra uma tigela, outra um tubo com cintura e outra duas tigelas. Antes de medir cada peça, você olha a forma geral. O que muda uma peça da outra é só o jeito de ler a equação, um por um.",
+        "trabalho": "É classificar lançamentos em contas, em duas camadas. Primeiro a estrutura: tem coluna faltando, tem coluna solta, o total é zero? Depois o detalhe: o sinal de cada coluna. Na planilha isso vira um SE dentro de outro SE. Se você pula a primeira camada, joga a linha 2 no elipsoide e a linha 3 no hiperboloide.",
+        "conversa": [
+          {"quem": "Você", "fala": "A linha 2 tem A = 1 e B = 4. Posso dividir por J e conferir os sinais?"},
+          {"quem": "Monitor", "fala": "Primeiro veja se falta letra."},
+          {"quem": "Você", "fala": "Falta o z, C = 0. Então é cilindro."},
+          {"quem": "Monitor", "fala": "E o nome?"},
+          {"quem": "Você", "fala": "Os dois sinais são de mais, então é Cilindro Elíptico."},
+          {"quem": "Monitor", "fala": "Agora a linha 3. O que muda?"},
+          {"quem": "Você", "fala": "J = 0, então o lado direito é zero e é cone."}
+        ],
+        "erro": "Os erros vêm de pular a estrutura. Linha 2 sem z não é elipsoide, é cilindro. Linha 3 com J = 0 não tem = 1, então não se contam sinais, é cone. Linha 5 tem letra solta, é paraboloide. E os sinais de 1 e 4 se contam depois de dividir por 8, e não antes: um menos é 1 folha, dois é 2 folhas.",
+        "confira": "Confira a divisão de cada = 1. Linha 1: 8/4 = 2, 8/2 = 4 e 8/1 = 8, então x²/2 + y²/4 − z²/8 = 1. Linha 4: 8/2 = 4, 8/4 = 2 e 8/1 = 8, então −x²/4 − y²/2 + z²/8 = 1. Linha 2: 4/1 = 4 e 4/4 = 1, então x²/4 + y² = 1. A estrutura de cada linha confere com o nome.",
+        "atalho": "Quatro olhadas na ordem. Falta letra: cilindro. Letra solta: paraboloide. Lado direito zero: cone. Senão, divida por J e conte os menos: zero é elipsoide, um é 1 folha, dois é 2 folhas. Com essa ordem, cada linha sai em poucos segundos, sem refazer contas."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q6-09",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Cilindro hiperbólico cortado por y = 3",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q6 · Q09",
+      "enunciado": "Seja o cilindro hiperbólico de equação y²/16 − z²/4 = 1. Fazendo a interseção com o plano y = 3, obtemos:",
+      "alternativas": [
+        {"t": "Conjunto Vazio", "certa": true},
+        {"t": "Reta: X = (0, 4, 0) + λ(1, 0, 0)", "certa": false, "erro": "Essa reta é o corte do plano y = 4: 16/16 − z²/4 = 1 dá z = 0. O plano pedido é y = 3, que fica antes do vértice da hipérbole."},
+        {"t": "Retas Paralelas: X = (0, 8, ±√12) + λ(1, 0, 0)", "certa": false, "erro": "Essas retas são o corte do plano y = 8: 64/16 − z²/4 = 1 dá z² = 12. O plano pedido é y = 3, e não y = 8."},
+        {"t": "Retas Concorrentes: X = (0, 8, ±√12) + λ(1, 0, 0)", "certa": false, "erro": "Além de ser o corte de y = 8, as duas retas teriam a mesma direção (1, 0, 0), e retas de mesma direção são paralelas, nunca concorrentes."},
+        {"t": "Retas Paralelas: X = (0, ±8, √12) + λ(1, 0, 0)", "certa": false, "erro": "Um plano y = 3 fixa o y em 3, e não em ±8. Esse y duplo não vem de plano nenhum. O valor √12 também é do corte de y = 8."}
+      ],
+      "dica": "Troque y por 3 e isole z²/4. Se der negativo, não existe z.",
+      "resposta": "Conjunto Vazio. Com y = 3: 9/16 − z²/4 = 1, então z²/4 = 9/16 − 1 = −7/16 e z² = −7/4. Quadrado não é negativo, então nenhum ponto serve.",
+      "ouro": "No cilindro y²/16 − z²/4 = 1, só há pontos com **|y| ≥ 4**. O plano **y = 3** cai no vão e dá **Conjunto Vazio**.",
+      "jeitos": {
+        "visual": "Olhe o plano yz. A hipérbole tem dois ramos, um para y positivo, que começa em y = 4, e outro para y negativo, que começa em y = −4. Entre y = −4 e y = 4 há uma faixa vazia. O plano y = 3 cai nessa faixa, e como o cilindro só repete a hipérbole ao longo de x, o plano passa sem tocar em nada.",
+        "receita": [
+          "Troque y por 3: 3²/16 − z²/4 = 1.",
+          "Calcule 3²/16 = 9/16.",
+          "Isole: z²/4 = 9/16 − 1 = −7/16.",
+          "Então z² = −7/4, e quadrado de número real não é negativo.",
+          "Sem solução: Conjunto Vazio."
+        ],
+        "cotidiano": "Imagine uma rua com duas calçadas separadas por um vão largo, e uma régua posta no vão, entre as calçadas. A régua não encosta em nada. O plano y = 3 é essa régua, e o vão é a faixa de −4 a 4. As calçadas só começam em y = 4 e y = −4.",
+        "trabalho": "É como uma regra que aceita valores só a partir de um mínimo. Se o limite é 4 e o dado é 3, o filtro devolve zero linhas. Em SQL, WHERE y = 3 numa tabela que só tem y ≥ 4 ou y ≤ −4 retorna conjunto vazio. A consulta está certa; o dado é que não existe.",
+        "conversa": [
+          {"quem": "Você", "fala": "Troquei y por 3. Como isolo o z?"},
+          {"quem": "Monitor", "fala": "Calcule 3²/16 e passe para o outro lado."},
+          {"quem": "Você", "fala": "9/16 − z²/4 = 1, então z²/4 = −7/16."},
+          {"quem": "Monitor", "fala": "Um quadrado pode ser negativo?"},
+          {"quem": "Você", "fala": "Não. Então não há z."},
+          {"quem": "Monitor", "fala": "Sem ponto nenhum: Conjunto Vazio."}
+        ],
+        "erro": "Cuidado com o valor do plano. As alternativas com √12 são a conta do plano y = 8. Quem lê y = 8 em vez de y = 3 encontra z² = 12 e escolhe retas paralelas. Releia o plano antes de calcular. Outro erro é achar que o plano sempre corta o cilindro, o que não vale para y entre −4 e 4.",
+        "confira": "Compare três planos. Com y = 3: z² = −7/4, vazio. Com y = 4: 16/16 = 1, então z = 0, uma reta. Com y = 8: z²/4 = 4 − 1 = 3, z² = 12, duas retas paralelas. O plano y = 3 está antes do primeiro valor que serve, o 4, e por isso dá vazio.",
+        "atalho": "Ache o vértice da hipérbole: com z = 0, y²/16 = 1, y = ±4. Planos com |y| < 4 dão vazio, |y| = 4 dão uma reta e |y| > 4 dão duas retas paralelas. Como 3 é menor que 4, a resposta é Conjunto Vazio, sem calcular z."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q6-10",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Gráfico do cone pelo eixo",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q6 · Q10",
+      "enunciado": "O gráfico da equação y² = x²/a² + z²/c² é: (No Moodle as opções eram figuras 3D, com o eixo x em vermelho, o y em verde e o z em azul. Aqui elas estão descritas em palavras.)",
+      "alternativas": [
+        {"t": "Um cone duplo, com as pontas se tocando na origem e o eixo do cone no eixo x", "certa": false, "erro": "Cone ao longo de x vem de x² = y²/b² + z²/c², com o x sozinho. Aqui o termo sozinho é y², então o eixo do cone é outro."},
+        {"t": "Um cone duplo, com as pontas se tocando na origem e o eixo do cone no eixo z", "certa": false, "erro": "Cone ao longo de z vem de z² = x²/a² + y²/b², com o z sozinho. Aqui o termo sozinho é y², então o eixo do cone não é z."},
+        {"t": "Um tubo reto, em pé, ao longo do eixo z", "certa": false, "erro": "Tubo vem de equação sem uma letra e igual a 1, como x²/a² + y²/b² = 1. Aqui as três letras aparecem e o lado direito não tem número solto, e isso é cone."},
+        {"t": "Um cone duplo, com as pontas se tocando na origem e o eixo do cone no eixo y", "certa": true},
+        {"t": "Duas calhas separadas, uma acima e outra abaixo, correndo ao longo de um eixo", "certa": false, "erro": "Calhas separadas são o cilindro hiperbólico, com uma letra faltando, um sinal de menos e = 1. Aqui as três letras aparecem, todas com sinal de mais do lado direito."}
+      ],
+      "dica": "A letra que fica sozinha, ao quadrado, num dos lados é o eixo do cone. Os outros dois termos do outro lado são só soma.",
+      "resposta": "Um cone duplo, com o eixo do cone no eixo y. A equação y² = x²/a² + z²/c² não tem número solto e tem y² sozinho de um lado. Cada fatia com y = k é uma elipse, e a elipse cresce com |k|. O eixo é o y, o eixo verde.",
+      "ouro": "Cone: **letra sozinha ao quadrado = soma das outras duas**. O **eixo do cone** é a letra sozinha.",
+      "jeitos": {
+        "visual": "Duas ampulhetas coladas pela ponta, na origem. A ampulheta se abre ao longo de uma só direção, a da letra sozinha, y. Fatie com um plano y = k: sai uma elipse, e quanto maior o |k|, maior ela fica. Em y = 0 a elipse encolhe até um ponto, a origem, onde as duas pontas se tocam.",
+        "receita": [
+          "Veja qual letra está sozinha do lado esquerdo: y².",
+          "Veja o lado direito: x²/a² + z²/c², só soma e nenhum número solto.",
+          "Três letras e lado direito sem constante: é cone.",
+          "O eixo do cone é a letra sozinha: o eixo y.",
+          "Escolha a figura com o cone duplo ao longo do eixo verde."
+        ],
+        "cotidiano": "Dois cones de sorvete encostados pela ponta formam o cone duplo. A direção do cone é a do cabo do sorvete. Aqui o cabo aponta ao longo de y. Se a equação fosse x² = y²/b² + z²/c², o cabo apontaria ao longo de x, e o mesmo cone ficaria deitado de outro jeito.",
+        "trabalho": "É a coluna-chave de uma tabela dinâmica, aquela que organiza tudo. As outras duas colunas só explicam a chave. A letra sozinha é a chave, e define a direção do cone. Se a equação mudar a chave de y² para x², o relatório gira, ainda que os mesmos dados apareçam do outro lado.",
+        "conversa": [
+          {"quem": "Você", "fala": "Qual letra manda no eixo do cone?"},
+          {"quem": "Monitor", "fala": "A que está sozinha de um lado. Aqui?"},
+          {"quem": "Você", "fala": "O y."},
+          {"quem": "Monitor", "fala": "E o que o lado direito diz?"},
+          {"quem": "Você", "fala": "Só soma de x² e z², sem número solto. Então é cone."},
+          {"quem": "Monitor", "fala": "Cone com eixo y, o eixo verde. É a figura alongada em y."}
+        ],
+        "erro": "Dois tropeços aparecem. O primeiro é escolher o cone ao longo de x ou de z, que também parecem corretos, mas vêm de outras equações. O segundo é confundir com tubo: tubo exige letra faltando e = 1. Aqui falta nada e não há 1. O que fecha a conta é olhar a letra sozinha.",
+        "confira": "Teste números. Com a = 2 e c = 3, o ponto (2, 1, 0) serve: 1 = 4/4 + 0. O ponto (0, 1, 3) também: 1 = 0 + 9/9. Já (0, 0, 0) serve, e (1, 0, 0) não: 0 = 1/4 é falso. Todos os pontos com y diferente de 0 estão em elipses crescentes, e o eixo é o y.",
+        "atalho": "Em equação do tipo letra² = soma de duas outras letras ao quadrado, sem constante, o eixo do cone é a letra sozinha. Aqui é y. Se estiver em dúvida na figura, procure o desenho em que as duas pontas do cone saem ao longo do eixo verde, o y, e se tocam na origem."
+      }
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-av3-t1-q6-01",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Cilindros e cone pelo que falta na equação",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q6 · Q01",
+      "enunciado": "Classifique, na ordem, as superfícies quádricas a seguir (no Moodle, cada linha tinha uma lista com os nomes): 1) y = x²/a²; 2) z² = x²/a² + y²/b²; 3) x²/a² + y²/b² = 1; 4) x²/a² − y²/b² = 1.",
+      "alternativas": [
+        {"t": "1 → Parábola; 2 → Cone Elíptico; 3 → Elipse; 4 → Hipérbole", "certa": false, "erro": "Parábola, elipse e hipérbole são curvas de um plano. No espaço, uma equação sem uma das letras descreve um cilindro, e a pergunta fala em superfícies quádricas. As linhas 1, 3 e 4 são cilindros."},
+        {"t": "1 → Cilindro Parabólico; 2 → Cone Elíptico; 3 → Cilindro Hiperbólico; 4 → Cilindro Elíptico", "certa": false, "erro": "Trocou as linhas 3 e 4. Na linha 3 os dois termos somam, o que dá elipse e cilindro elíptico. Na linha 4 há sinal de menos, o que dá hipérbole e cilindro hiperbólico."},
+        {"t": "1 → Cilindro Parabólico; 2 → Cilindro Elíptico; 3 → Cone Elíptico; 4 → Cilindro Hiperbólico", "certa": false, "erro": "Trocou as linhas 2 e 3. A linha 2 tem as três letras, x, y e z, e nenhum termo solto, que é a marca do cone. A linha 3 não tem z, que é a marca do cilindro."},
+        {"t": "1 → Cilindro Parabólico; 2 → Cone Elíptico; 3 → Cilindro Elíptico; 4 → Cilindro Hiperbólico", "certa": true},
+        {"t": "1 → Parábola; 2 → Cone Elíptico; 3 → Cilindro Elíptico; 4 → Cilindro Hiperbólico", "certa": false, "erro": "Só a linha 1 está errada. A equação y = x²/a² não tem z, então no espaço é um cilindro, o Cilindro Parabólico. Chamar de Parábola é nomear só a curva do plano xy."}
+      ],
+      "dica": "Veja primeiro quais letras aparecem. Se falta uma, é cilindro, e o tipo vem da curva das letras que sobram.",
+      "resposta": "1 → Cilindro Parabólico; 2 → Cone Elíptico; 3 → Cilindro Elíptico; 4 → Cilindro Hiperbólico. As linhas 1, 3 e 4 não têm z: são cilindros, que correm ao longo do z. A linha 2 tem as três letras e zero do outro lado: é um cone.",
+      "ouro": "Equação **sem uma letra** é **cilindro**, e o nome vem da curva: parábola, elipse ou hipérbole. Não chame a quádrica pelo nome da curva.",
+      "jeitos": {
+        "visual": "Desenhe no plano xy a parábola, a elipse e a hipérbole. Agora imagine que cada uma deixa um rastro ao correr ao longo do eixo z, a letra que falta. O rastro é uma parede curva: o cilindro. A linha 2 é diferente: as três letras entram, e a superfície se fecha em duas pontas que se tocam na origem, o cone.",
+        "receita": [
+          "Para cada linha, liste as letras que aparecem.",
+          "Linhas 1, 3 e 4 só têm x e y: falta o z, então são cilindros ao longo do z.",
+          "Dê o nome da curva do plano: linha 1 é parábola, 3 é elipse (soma), 4 é hipérbole (menos).",
+          "Troque o nome da curva pelo da superfície: Cilindro Parabólico, Elíptico, Hiperbólico.",
+          "A linha 2 tem as três letras e nenhum número solto: Cone Elíptico."
+        ],
+        "cotidiano": "Uma lata de atum é um cilindro: o mesmo círculo repetido de baixo até em cima. Se você trocar o círculo por uma elipse, vira um cilindro elíptico. Se trocar por uma parábola, vira uma calha. O nome do cilindro é sempre o nome da curva que se repete ao longo da letra que falta.",
+        "trabalho": "É como uma coluna que se repete em todas as linhas de uma planilha. Se o z não aparece na equação, ele não filtra nada: qualquer valor de z serve, e a curva do plano xy se repete para todos os z. O nome da superfície vem da curva, como o nome de um relatório vem da regra que ele repete.",
+        "conversa": [
+          {"quem": "Você", "fala": "A linha 1 é y = x²/a². Então é uma parábola?"},
+          {"quem": "Monitor", "fala": "No plano xy, sim. Mas no espaço, qual letra não aparece?"},
+          {"quem": "Você", "fala": "O z."},
+          {"quem": "Monitor", "fala": "Então o z é livre e a parábola se repete ao longo dele."},
+          {"quem": "Você", "fala": "Vira um cilindro parabólico. E a linha 4, com menos, vira cilindro hiperbólico."},
+          {"quem": "Monitor", "fala": "Isso. E a linha 2, que tem as três letras, é um cone."}
+        ],
+        "erro": "A pegadinha da questão está nas opções Parábola, Elipse e Hipérbole. Elas existem para quem lê x²/a² − y²/b² = 1 e responde só com o nome da curva. A pergunta fala em superfícies quádricas, e no espaço uma equação sem uma letra é um cilindro. Outro deslize é trocar 3 e 4, esquecendo que o menos faz a hipérbole.",
+        "confira": "Teste um ponto da linha 3 com a = 2 e b = 3. O ponto (2, 0, 0) serve: 4/4 + 0 = 1. O ponto (2, 0, 7) também: o z não aparece e vale qualquer número. Isso mostra a repetição ao longo de z. Na linha 2, o ponto (0, 0, 1) não serve: 1 = 0 é falso. Só a origem serve com x e y zerados.",
+        "atalho": "Duas perguntas por linha. Falta uma letra? Então é cilindro, e o nome vem da curva: só mais é elíptico, menos é hiperbólico, uma letra sem quadrado é parabólico. Estão as três letras e o lado direito é zero? É cone. Com isso as quatro linhas saem sem conta."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q6-02",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Interseção de dois cilindros parabólicos",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q6 · Q02",
+      "enunciado": "Determine a interseção das quádricas S1: y = x²/4 e S2: x = y²/4.",
+      "alternativas": [
+        {"t": "2 Retas Paralelas de equações r: X = (0, 0, 0) + λ(0, 0, 1) e s: X = (−4, 4, 0) + λ(0, 0, 1)", "certa": false, "erro": "O ponto (−4, 4, 0) está em S1, porque 16/4 = 4, mas não está em S2: y²/4 = 4 e x vale −4. Falha na segunda equação."},
+        {"t": "2 Retas Paralelas de equações r: X = (0, 0, 0) + λ(0, 0, 1) e s: X = (4, 4, 0) + λ(0, 0, 1)", "certa": true},
+        {"t": "2 Retas Paralelas de equações r: X = (0, 0, 0) + λ(0, 0, 1) e s: X = (−4, −4, 0) + λ(0, 0, 1)", "certa": false, "erro": "O ponto (−4, −4, 0) falha nas duas: S1 pede y = 16/4 = 4, e aqui y = −4. Os quadrados nunca dão resultado negativo."},
+        {"t": "2 Retas Paralelas de equações r: X = (0, 0, 0) + λ(0, 0, 1) e s: X = (4, −4, 0) + λ(0, 0, 1)", "certa": false, "erro": "O ponto (4, −4, 0) está em S2, porque 16/4 = 4, mas não está em S1: x²/4 = 4 e y vale −4. Falha na primeira equação."},
+        {"t": "1 Reta de equação r: X = (0, 0, 0) + λ(0, 0, 1)", "certa": false, "erro": "A origem é uma solução, mas não a única. O ponto (4, 4, 0) também está nas duas: 16/4 = 4 em cada. Falta a segunda reta."}
+      ],
+      "dica": "Ache os pontos (x, y) que servem nas duas equações. Como o z não aparece, cada ponto vira uma reta paralela ao eixo z.",
+      "resposta": "2 retas paralelas: r por (0, 0, 0) e s por (4, 4, 0), ambas com direção (0, 0, 1). Colocando y = x²/4 em x = y²/4 sai x = x⁴/64, ou x(x³ − 64) = 0, que dá x = 0 ou x = 4. Os valores de y são 0 e 4. O z é livre.",
+      "ouro": "Dois cilindros sem o **z**: ache os pontos (x, y) comuns e cada um vira uma **reta paralela ao eixo z**.",
+      "jeitos": {
+        "visual": "Olhe de cima, no plano xy. A parábola S1 abre para cima e a parábola S2 abre para a direita. Elas se cruzam em dois pontos: a origem e (4, 4). Como o z não aparece em nenhuma das duas, cada ponto de cruzamento vira uma reta em pé, uma estaca fincada no chão.",
+        "receita": [
+          "Substitua y de S1 em S2: x = (x²/4)²/4 = x⁴/64.",
+          "Passe tudo para um lado: x⁴ − 64x = 0, ou x(x³ − 64) = 0.",
+          "Os valores reais são x = 0 e x = 4.",
+          "Volte em y = x²/4: x = 0 dá y = 0, e x = 4 dá y = 16/4 = 4.",
+          "O z é livre: r passa por (0, 0, 0) e s por (4, 4, 0), ambas com direção (0, 0, 1)."
+        ],
+        "cotidiano": "É como dois muros curvos que se cruzam em dois pontos no chão. Em cada ponto de cruzamento, a quina se estende de baixo até o teto: uma linha vertical. Como os muros não dependem da altura, os dois cruzamentos viram duas quinas paralelas, uma na origem e outra em (4, 4).",
+        "trabalho": "É um cruzamento de duas tabelas por duas chaves, x e y. A coluna z não participa do JOIN, então cada par (x, y) que casa nas duas gera todas as linhas de z. Achar os pares é a conta; replicar o z é automático. Na conciliação é igual: o que bate na chave vale para todo o período.",
+        "conversa": [
+          {"quem": "Você", "fala": "Substituí y de S1 em S2 e deu x = x⁴/64. E agora?"},
+          {"quem": "Monitor", "fala": "Passe tudo para um lado e fatore."},
+          {"quem": "Você", "fala": "x⁴ − 64x = 0, então x(x³ − 64) = 0. O x vale 0 ou 4."},
+          {"quem": "Monitor", "fala": "E o y de cada um?"},
+          {"quem": "Você", "fala": "Para x = 0, y = 0. Para x = 4, y = 4."},
+          {"quem": "Monitor", "fala": "O z é livre, então cada ponto vira uma reta com direção (0, 0, 1)."}
+        ],
+        "erro": "O primeiro erro é achar só a origem e marcar 1 reta. O segundo é aceitar um ponto que serve em S1 mas falha em S2, como (−4, 4, 0) ou (4, −4, 0). Cada alternativa errada acerta uma das duas equações e erra a outra. Teste os pontos nas duas, sempre.",
+        "confira": "Teste (4, 4, 0) nas duas: S1 dá y = 16/4 = 4, correto. S2 dá x = 16/4 = 4, correto. Teste (−4, 4, 0): S1 dá 4, correto, mas S2 pede x = 4 e aqui x = −4. Falha. Teste (4, −4, 0): S2 dá 4, correto, mas S1 pede y = 4 e aqui y = −4. Falha. Só os dois pontos certos passam nas duas.",
+        "atalho": "Sem resolver o polinômio: teste os pontos das alternativas. Cada um precisa dar y = x²/4 e x = y²/4. Como quadrado nunca é negativo, x e y precisam ser os dois não negativos, o que elimina (−4, 4), (−4, −4) e (4, −4). Sobra (4, 4), e a reta pela origem é comum a todas."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q6-03",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Planos, reta e vazio a partir dos coeficientes",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q6 · Q03",
+      "enunciado": "Considere a equação Ax² + By² + Cz² + Dxy + Exz + Fyz + Gx + Hy + Iz + J = 0. Classifique, na ordem (no Moodle, cada linha tinha uma lista com os nomes): 1) B = 1, J = −1 e todos os outros coeficientes iguais a 0; 2) B = 1, C = 1 e todos os outros iguais a 0; 3) B = 1, C = −1 e todos os outros iguais a 0; 4) A = 1, B = 1, C = 1, J = 5 e D = E = F = G = H = I = 0; 5) B = 1 e todos os outros iguais a 0.",
+      "alternativas": [
+        {"t": "1 → 2 Planos Paralelos; 2 → Ponto; 3 → 2 Planos Concorrentes; 4 → Conjunto Vazio; 5 → 1 Plano", "certa": false, "erro": "A linha 2 é y² + z² = 0, que dá y = 0 e z = 0 com x livre. Isso é o eixo x inteiro, uma reta, e não um ponto."},
+        {"t": "1 → 2 Planos Paralelos; 2 → 1 Reta; 3 → 2 Planos Concorrentes; 4 → Ponto; 5 → 1 Plano", "certa": false, "erro": "A linha 4 é x² + y² + z² = −5, impossível, porque a soma de quadrados não é negativa. Ponto só ocorreria com J = 0. Com J = 5 não sobra nenhum ponto."},
+        {"t": "1 → 2 Planos Paralelos; 2 → 1 Reta; 3 → 2 Planos Paralelos; 4 → Conjunto Vazio; 5 → 1 Plano", "certa": false, "erro": "A linha 3 é y² − z² = 0, ou (y − z)(y + z) = 0: y = z ou y = −z. Os dois planos se cortam no eixo x, então são concorrentes, e não paralelos."},
+        {"t": "1 → 1 Plano; 2 → 1 Reta; 3 → 2 Planos Concorrentes; 4 → Conjunto Vazio; 5 → 2 Planos Paralelos", "certa": false, "erro": "Trocou as linhas 1 e 5. A linha 1 é y² − 1 = 0, ou y = ±1: dois planos paralelos. A linha 5 é y² = 0, ou y = 0: um plano só."},
+        {"t": "1 → 2 Planos Paralelos; 2 → 1 Reta; 3 → 2 Planos Concorrentes; 4 → Conjunto Vazio; 5 → 1 Plano", "certa": true}
+      ],
+      "dica": "Escreva a equação de cada linha com só os coeficientes que valem algo. Depois veja o que cada uma pede de y, z e x.",
+      "resposta": "1 → 2 Planos Paralelos (y = ±1); 2 → 1 Reta (y = z = 0, o eixo x); 3 → 2 Planos Concorrentes (y = z ou y = −z); 4 → Conjunto Vazio (x² + y² + z² = −5); 5 → 1 Plano (y = 0). Na lista do Moodle, Ponto sobrava.",
+      "ouro": "Letras que **faltam** ficam **livres**: uma equação só em y descreve **planos** perpendiculares ao eixo y. Duas letras com mais viram **reta**.",
+      "jeitos": {
+        "visual": "Linha 1: y = 1 e y = −1, duas folhas de papel paralelas. Linha 5: y = 0, uma folha só. Linha 3: y = z e y = −z, duas folhas que se cruzam como um X, e o encontro é o eixo x. Linha 2: y = 0 e z = 0 ao mesmo tempo, que é a reta onde as folhas se encontram. Linha 4: nenhum ponto.",
+        "receita": [
+          "Linha 1: y² − 1 = 0 dá y = 1 ou y = −1: 2 planos paralelos.",
+          "Linha 2: y² + z² = 0 exige y = 0 e z = 0, com x livre: 1 reta.",
+          "Linha 3: y² − z² = 0, ou (y − z)(y + z) = 0: 2 planos que se cortam.",
+          "Linha 4: x² + y² + z² + 5 = 0 pede soma de quadrados igual a −5: vazio.",
+          "Linha 5: y² = 0 dá y = 0: 1 plano."
+        ],
+        "cotidiano": "Pense nas portas de um prédio. Duas paredes paralelas formam um corredor. Duas paredes que se cruzam formam uma quina. Uma parede só é um plano. A quina onde as duas se encontram é uma reta. E uma sala com tamanho negativo não existe: é o conjunto vazio.",
+        "trabalho": "É como classificar filtros em uma consulta. WHERE y = 1 OR y = −1 devolve duas faixas separadas. WHERE y = 0 devolve uma faixa. WHERE y = 0 AND z = 0 devolve uma linha só. E WHERE x² + y² + z² = −5 não devolve nada, porque a soma de quadrados nunca é negativa. Cada linha da questão é um filtro assim.",
+        "conversa": [
+          {"quem": "Você", "fala": "A linha 2 é y² + z² = 0. Isso é um ponto?"},
+          {"quem": "Monitor", "fala": "Quais letras aparecem?"},
+          {"quem": "Você", "fala": "Só y e z. O x não aparece."},
+          {"quem": "Monitor", "fala": "Então o x é livre. Qual é o resultado?"},
+          {"quem": "Você", "fala": "y = 0 e z = 0, com x qualquer. É a reta do eixo x."},
+          {"quem": "Monitor", "fala": "Certo. Ponto sobrou na lista como pegadinha."}
+        ],
+        "erro": "O erro mais comum é chamar y² + z² = 0 de ponto, esquecendo que o x é livre. Outro é trocar planos paralelos por concorrentes: y² − 1 = 0 separa em y = 1 e y = −1, que nunca se cruzam, e y² − z² = 0 cruza no eixo x. O terceiro é achar que J positivo com soma de quadrados dá ponto.",
+        "confira": "Teste números. Linha 2: (5, 0, 0) serve, e (5, 1, 0) não. Linha 3: (0, 2, 2) e (0, 2, −2) servem, e (0, 2, 1) não. Linha 1: (7, 1, 3) e (7, −1, 3) servem. Linha 4: o menor valor de x² + y² + z² é 0, então 0 + 5 = 5, nunca 0. Linha 5: qualquer ponto com y = 0.",
+        "atalho": "Conte quantas letras aparecem. Uma letra só: planos paralelos ao eixo dela, e o número de planos vem da equação (y² = 0 é um, y² = 1 é dois). Duas letras com mais e zero do outro lado: reta. Duas letras com menos: planos concorrentes. Três letras com mais e J positivo: vazio."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q6-04",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Completar quadrados de uma quádrica deslocada",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q6 · Q04",
+      "enunciado": "A quádrica 2x² + y² + z² − 4x − 2y + 2z + 3 = 0 é uma quádrica deslocada da origem. Complete o quadrado e determine qual é a quádrica e a equação.",
+      "alternativas": [
+        {"t": "Elipsoide: (x − 1)²/(1/2) + (y − 1)² + (z + 1)² = 1", "certa": true},
+        {"t": "Hiperboloide de 2 folhas: (x − 1)²/(1/2) − (y − 1)² − (z + 1)² = 1", "certa": false, "erro": "Os sinais de menos não existem. Os três quadrados saem somados: 2(x − 1)² + (y − 1)² + (z + 1)² = 1. Dois sinais de menos seriam hiperboloide de 2 folhas."},
+        {"t": "Hiperboloide de 1 folha: (x − 1)²/(1/2) − (y − 1)² + (z + 1)² = 1", "certa": false, "erro": "O y² tem coeficiente positivo, +1, e continua positivo depois de completar o quadrado. Não existe nenhum sinal de menos. Um sinal só daria 1 folha."},
+        {"t": "Elipsoide: (x − 1)²/2 + (y − 1)² + (z + 1)² = 1", "certa": false, "erro": "O tipo está certo, mas o denominador não. 2(x − 1)² é igual a (x − 1)²/(1/2), e não a (x − 1)²/2. Dividir por 1/2 é multiplicar por 2."},
+        {"t": "Hiperboloide de 1 folha: (x − 1)²/2 − (y − 1)² + (z + 1)² = 1", "certa": false, "erro": "Erra o sinal do y² e também o denominador do x: 2(x − 1)² vira (x − 1)²/(1/2), e não (x − 1)²/2. O tipo certo é elipsoide."}
+      ],
+      "dica": "Agrupe x, y e z. Complete cada quadrado e passe os números para o outro lado. Depois conte os sinais de menos.",
+      "resposta": "Elipsoide: (x − 1)²/(1/2) + (y − 1)² + (z + 1)² = 1. Em x: 2x² − 4x = 2(x − 1)² − 2. Em y: y² − 2y = (y − 1)² − 1. Em z: z² + 2z = (z + 1)² − 1. Somando: 2(x − 1)² + (y − 1)² + (z + 1)² − 4 + 3 = 0, então a soma vale 1.",
+      "ouro": "Completar quadrado: o que você **soma** dentro, desconta fora. E **2(x − 1)²** é o mesmo que **(x − 1)²/(1/2)**. Sem sinal de menos, é elipsoide.",
+      "jeitos": {
+        "visual": "Antes da conta, a superfície está deslocada da origem. Completar o quadrado é puxar o centro de volta: x − 1, y − 1 e z + 1 dizem que o centro está em (1, 1, −1). A forma é um ovo, mais estreito em x. O semieixo em x é √(1/2), cerca de 0,71, e os outros dois valem 1.",
+        "receita": [
+          "Agrupe: 2x² − 4x + y² − 2y + z² + 2z + 3 = 0.",
+          "Em x: 2(x² − 2x) = 2(x − 1)² − 2.",
+          "Em y: y² − 2y = (y − 1)² − 1. Em z: z² + 2z = (z + 1)² − 1.",
+          "Junte: 2(x − 1)² + (y − 1)² + (z + 1)² − 2 − 1 − 1 + 3 = 0.",
+          "Isso dá 2(x − 1)² + (y − 1)² + (z + 1)² = 1. Nenhum menos: elipsoide, com (x − 1)²/(1/2)."
+        ],
+        "cotidiano": "É como acertar o ponto de partida de um mapa. A superfície não sai da origem; sai do ponto (1, 1, −1). Completar o quadrado é anotar esse deslocamento. O que sobra é a mesma forma de sempre, só que com o centro no lugar certo.",
+        "trabalho": "É o ajuste de saldo inicial em uma conciliação. Você soma um valor dentro do parêntese e desconta o mesmo valor fora, para que o total fique igual. Em cada letra o ajuste é diferente: 2, 1 e 1. No fim a soma dos ajustes é 4, e o 3 do enunciado cobre um deles. O saldo fecha em 1.",
+        "conversa": [
+          {"quem": "Você", "fala": "Começo completando o x. Como fica 2x² − 4x?"},
+          {"quem": "Monitor", "fala": "Tire o 2 em evidência primeiro."},
+          {"quem": "Você", "fala": "2(x² − 2x) = 2(x − 1)² − 2."},
+          {"quem": "Monitor", "fala": "Agora o y e o z."},
+          {"quem": "Você", "fala": "y² − 2y = (y − 1)² − 1 e z² + 2z = (z + 1)² − 1. Juntando, sai 2(x − 1)² + (y − 1)² + (z + 1)² = 1."},
+          {"quem": "Monitor", "fala": "E como escrever o 2(x − 1)² no formato dividido?"},
+          {"quem": "Você", "fala": "(x − 1)²/(1/2). É um elipsoide."}
+        ],
+        "erro": "Dois deslizes cobrem as alternativas erradas. O primeiro é escrever (x − 1)²/2, quando o certo é dividir por 1/2. O segundo é inventar sinal de menos. Os coeficientes de x², y² e z² são todos positivos, e completar quadrado não troca sinal. Sem menos, o tipo só pode ser elipsoide.",
+        "confira": "Teste um ponto da resposta, como (1, 2, −1): o centro mais 1 em y. Na resposta: 0 + 1 + 0 = 1, correto. Na equação original: 2 + 4 + 1 − 4 − 4 − 2 + 3 = 0. Bateu. Outro ponto, (1, 1, 0): na resposta 0 + 0 + 1 = 1, e na original 2 + 1 + 0 − 4 − 2 + 0 + 3 = 0.",
+        "atalho": "Olhe só os coeficientes: 2, 1 e 1 são todos positivos, e a soma dos ajustes dá um lado direito positivo. Sem menos, é elipsoide, e as quatro alternativas com menos caem. Entre as duas que sobram, o denominador do x é 1/2, e não 2, porque o coeficiente 2 multiplica o quadrado."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q6-05",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Hipérbole ou cilindro hiperbólico",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q6 · Q05",
+      "enunciado": "Verdadeiro ou falso? A quádrica x²/4 − y²/9 = 1 é chamada de hipérbole.",
+      "alternativas": [
+        {"t": "Verdadeiro: tem a forma x²/a² − y²/b² = 1 da hipérbole, com a = 2 e b = 3.", "certa": false, "erro": "A forma é a da hipérbole, mas hipérbole é a curva do plano xy. Como quádrica, no espaço, a equação sem z descreve uma superfície: o cilindro hiperbólico."},
+        {"t": "Falso: no espaço, ela é um hiperboloide de 1 folha.", "certa": false, "erro": "Hiperboloide pede as três letras ao quadrado, x², y² e z². Aqui falta o z, e isso faz da superfície um cilindro."},
+        {"t": "Falso: como não aparece z, no espaço ela é um cilindro hiperbólico.", "certa": true},
+        {"t": "Falso: no espaço, ela é um cone hiperbólico.", "certa": false, "erro": "Cone tem as três letras e lado direito igual a 0. Aqui o lado direito é 1 e falta o z. O nome vem do que falta: cilindro."},
+        {"t": "Verdadeiro: o sinal de menos entre os quadrados só existe na hipérbole.", "certa": false, "erro": "Sinal de menos aparece também no cilindro hiperbólico, nos hiperboloides, no cone e na sela. Ele indica hipérbole só no plano. No espaço, o que decide é a letra que falta."}
+      ],
+      "dica": "A pergunta fala em quádrica, que é superfície no espaço. Veja qual letra não aparece na equação.",
+      "resposta": "Falso. Como quádrica, x²/4 − y²/9 = 1 é um cilindro hiperbólico: a hipérbole do plano xy se repete ao longo do eixo z. A hipérbole é só a curva que aparece quando se corta o cilindro por um plano z = k.",
+      "ouro": "**Quádrica** é superfície. Equação **sem uma letra** é **cilindro**: aqui, cilindro hiperbólico, e não hipérbole.",
+      "jeitos": {
+        "visual": "No plano xy, a equação desenha uma hipérbole, com dois ramos abertos, um à esquerda e outro à direita. No espaço, o z não é restrito, então esses ramos viram duas paredes curvas que sobem e descem sem fim, uma de cada lado. Cada fatia horizontal mostra a hipérbole de novo, mas o objeto inteiro é o cilindro.",
+        "receita": [
+          "Leia a palavra da pergunta: quádrica é superfície no espaço.",
+          "Veja as letras: aparecem x e y, e o z não aparece.",
+          "Letra que falta fica livre: a curva se repete ao longo de z.",
+          "A curva do plano é uma hipérbole, pelo menos entre x² e y².",
+          "Então a superfície é um cilindro hiperbólico, e chamá-la de hipérbole é Falso."
+        ],
+        "cotidiano": "O nome da lata e o nome da tampa não são o mesmo. A tampa é um círculo, a lata é um cilindro. Aqui a hipérbole é a tampa, vista de cima, e o cilindro hiperbólico é a superfície inteira. Quando alguém pergunta pela lata, responder só com o nome da tampa deixa a resposta incompleta.",
+        "trabalho": "É a diferença entre o nome de uma coluna e o nome da tabela. A hipérbole é a coluna que aparece no plano xy. A quádrica é a tabela inteira, com o z repetindo as linhas. Quem confunde as duas relata a coluna como se fosse o relatório. A pergunta pede a tabela, e o nome dela é cilindro hiperbólico.",
+        "conversa": [
+          {"quem": "Você", "fala": "A equação é de hipérbole. Por que é Falso?"},
+          {"quem": "Monitor", "fala": "A pergunta fala em quádrica. Isso é curva ou superfície?"},
+          {"quem": "Você", "fala": "Superfície, no espaço."},
+          {"quem": "Monitor", "fala": "Qual letra não aparece na equação?"},
+          {"quem": "Você", "fala": "O z. Então a curva se repete ao longo dele."},
+          {"quem": "Monitor", "fala": "Isso é um cilindro hiperbólico. Por isso a frase é Falsa."}
+        ],
+        "erro": "A armadilha é a semelhança com a equação da hipérbole. A forma é a mesma, e quem responde de memória marca Verdadeiro. A palavra que muda tudo é quádrica. No espaço, falta uma letra, então é cilindro. Outro deslize é inventar z para chamar de hiperboloide ou de cone.",
+        "confira": "Teste pontos. (2, 0, 0) serve: 4/4 − 0 = 1. (2, 0, 5) também serve, e (2, 0, −7) também. O z é qualquer número, então o conjunto de pontos é uma parede e não uma curva. Isso é o cilindro. Uma hipérbole teria só os pontos com z = 0.",
+        "atalho": "Gatilho de prova: a palavra quádrica ou superfície com uma letra faltando significa cilindro. Hipérbole, elipse e parábola são nomes de curvas, usados quando a pergunta fala em curva ou em plano. Aqui a palavra é quádrica, e a resposta é Falso."
+      }
+    }
+  ]
+}

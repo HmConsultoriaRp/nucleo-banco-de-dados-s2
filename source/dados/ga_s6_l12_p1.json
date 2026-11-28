@@ -1,0 +1,474 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l12q1a",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Esfera ou elipsoide",
+      "origem": "Lista 12 · Q1a",
+      "enunciado": "Identifique a superfície x² + y² + z² = 16 e escreva na forma reduzida (lado direito igual a 1).",
+      "alternativas": [
+        {
+          "t": "Esfera de raio 16; forma reduzida x²/16² + y²/16² + z²/16² = 1",
+          "certa": false,
+          "erro": "O 16 da equação é o raio ao quadrado, não o raio. O raio é a raiz: √16 = 4."
+        },
+        {
+          "t": "Elipsoide x²/4 + y²/4 + z²/4 = 1",
+          "certa": false,
+          "erro": "Você tirou a raiz do 16 e pôs o resultado no denominador. Na forma reduzida o denominador é o semieixo ao quadrado, então fica 16."
+        },
+        {
+          "t": "Esfera de raio 4; forma reduzida x²/16 + y²/16 + z²/16 = 1",
+          "certa": true
+        },
+        {
+          "t": "Hiperboloide de uma folha x²/16 + y²/16 − z²/16 = 1",
+          "certa": false,
+          "erro": "Não existe sinal de menos na equação original. Zero sinais de menos com = 1 é elipsoide (aqui, esfera)."
+        },
+        {
+          "t": "Esfera de raio 8; forma reduzida x²/8 + y²/8 + z²/8 = 1",
+          "certa": false,
+          "erro": "Você dividiu 16 por 2. Para o raio é preciso tirar a raiz quadrada, não pegar a metade."
+        }
+      ],
+      "dica": "Os três quadrados têm o mesmo coeficiente e o mesmo sinal. Para chegar ao 1, divida tudo por 16.",
+      "resposta": "Esfera de raio 4 (caso particular do elipsoide, com a = b = c = 4): x²/16 + y²/16 + z²/16 = 1.",
+      "jeitos": {
+        "visual": "Imagine uma bola de bilhar no centro do espaço. Todo ponto da casca está à mesma distância do centro, e essa distância é o raio. A equação x² + y² + z² = 16 diz: distância ao quadrado igual a 16. Logo o raio é 4. A esfera é o elipsoide em que os três semieixos têm o mesmo tamanho.",
+        "receita": [
+          "Olhe os sinais: x², y² e z² vêm todos com mais e coeficiente 1. Sem sinal de menos e com = 1, é elipsoide; com coeficientes iguais, é esfera.",
+          "Forma reduzida pede o lado direito igual a 1. Divida a equação inteira por 16.",
+          "Fica x²/16 + y²/16 + z²/16 = 1.",
+          "Cada denominador é um semieixo ao quadrado: a² = b² = c² = 16, então a = b = c = 4.",
+          "Conclusão: esfera de raio 4, centro na origem."
+        ],
+        "cotidiano": "Uma bola de futebol enche igual em todas as direções. Meça do centro até a casca para cima, para o lado ou para a frente: dá sempre o mesmo número. O elipsoide é uma bola amassada, mais comprida numa direção. Aqui nada foi amassado, e por isso os três denominadores saem iguais.",
+        "trabalho": "Dividir por 16 é o mesmo que passar cada termo para percentual do total, deixando a soma em 1. Na planilha seria =B2/16 em cada coluna. A forma reduzida é a equação escrita nessa base 1, e cada denominador mostra de imediato o tamanho do eixo ao quadrado.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A equação não tem denominador. Como eu escrevo a forma reduzida?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Divida os dois lados por 16. O que sobra no lado direito?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Sobra 1. E os termos viram x²/16, y²/16 e z²/16."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Agora leia os denominadores. Eles são a², b² e c². Quanto vale a?"
+          },
+          {
+            "quem": "Você",
+            "fala": "√16 = 4. E b e c também são 4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Três semieixos iguais: é esfera de raio 4."
+          }
+        ],
+        "erro": "O erro clássico é chamar o 16 de raio. Na equação x² + y² + z² = r², o número do lado direito é o raio ao quadrado. Para conferir, teste um ponto: (4, 0, 0) satisfaz 16 + 0 + 0 = 16. Já (16, 0, 0) daria 256, fora da superfície.",
+        "confira": "Teste três pontos da casca: (4, 0, 0), (0, −4, 0) e (0, 0, 4). Em todos, a soma dos quadrados dá 16 e, na forma reduzida, 16/16 = 1. Os pontos ficam a 4 unidades do centro, o que confirma o raio.",
+        "atalho": "Se os três termos têm coeficiente igual e sinal de mais, é esfera. O raio é a raiz do número do lado direito. Aqui é só √16 = 4, e a forma reduzida repete o 16 nos três denominadores."
+      }
+    },
+    {
+      "id": "ga-s6-l12q1b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Reduzir elipsoide",
+      "origem": "Lista 12 · Q1b",
+      "enunciado": "Identifique a superfície 2x² + 4y² + z² − 16 = 0 e escreva na forma reduzida.",
+      "alternativas": [
+        {
+          "t": "Elipsoide: x²/8 + y²/4 + z²/16 = 1",
+          "certa": true
+        },
+        {
+          "t": "Elipsoide: x²/16 + y²/16 + z²/16 = 1",
+          "certa": false,
+          "erro": "Você dividiu o 16 só do lado direito e ignorou que os coeficientes 2 e 4 também precisam ir para o denominador. Isso descreveria uma esfera."
+        },
+        {
+          "t": "Elipsoide: x²/32 + y²/64 + z²/16 = 1",
+          "certa": false,
+          "erro": "Você multiplicou os coeficientes pelo 16 (2 · 16 = 32 e 4 · 16 = 64). O certo é dividir: 16/2 = 8 e 16/4 = 4."
+        },
+        {
+          "t": "Elipsoide: x²/2 + y²/4 + z² = 1",
+          "certa": false,
+          "erro": "Você só passou os coeficientes para baixo, esquecendo de dividir pelo 16. 2x² = 16 não vira x²/2 = 1."
+        },
+        {
+          "t": "Hiperboloide de uma folha: x²/8 + y²/4 − z²/16 = 1",
+          "certa": false,
+          "erro": "O −16 é um número solto, que passa para o outro lado e vira +16. O termo em z² continua com sinal de mais, então não há menos na letra."
+        }
+      ],
+      "dica": "Passe o −16 para o lado direito e divida tudo por 16. Cada coeficiente vira um denominador.",
+      "resposta": "Elipsoide centrado na origem com a² = 8, b² = 4 e c² = 16: x²/8 + y²/4 + z²/16 = 1.",
+      "jeitos": {
+        "visual": "Pense numa bola de borracha achatada e esticada. Os três semieixos descrevem até onde ela chega em x, em y e em z. Aqui o elipsoide vai até √8 ≈ 2,83 em x, até 2 em y e até 4 em z. A maior dimensão está em z, onde o denominador é maior.",
+        "receita": [
+          "Passe o −16 para o lado direito: 2x² + 4y² + z² = 16.",
+          "Os três termos têm sinal de mais e o lado direito é positivo: elipsoide.",
+          "Divida todos os termos por 16: 2x²/16 + 4y²/16 + z²/16 = 1.",
+          "Simplifique: 2/16 = 1/8, 4/16 = 1/4.",
+          "Forma reduzida: x²/8 + y²/4 + z²/16 = 1. Os semieixos são √8, 2 e 4."
+        ],
+        "cotidiano": "Uma caixa de papelão com tampa solta: x e y são as medidas da base, z a altura. Para saber o tamanho real dela, você divide o espaço total pelo quanto cada direção 'pesa' na conta. O coeficiente 2 em x² diz que x pesa mais, então x chega menos longe. Por isso o denominador de x é menor.",
+        "trabalho": "É um rateio. O total 16 é dividido pelo peso de cada eixo: 16/2 para x, 16/4 para y e 16/1 para z. Na planilha: =16/2, =16/4, =16/1. Quanto maior o peso do coeficiente, menor o denominador e menor o alcance daquele eixo.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Posso dividir só o lado direito por 16?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Não. A divisão vale para a equação inteira: todos os termos do lado esquerdo e o 16 do direito."
+          },
+          {
+            "quem": "Você",
+            "fala": "Então 2x²/16 vira x²/8?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. E 4y²/16 vira y²/4, enquanto z²/16 fica como está."
+          },
+          {
+            "quem": "Você",
+            "fala": "E como sei que é elipsoide?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Todos os sinais são de mais e o lado direito é 1. Nenhum menos, nenhuma folha dupla."
+          }
+        ],
+        "erro": "Dois tropeços aparecem aqui. O primeiro é multiplicar em vez de dividir, o que leva a 32 e 64. O segundo é deixar os coeficientes no numerador, como x²/2 em vez de x²/8. Teste o ponto (√8, 0, 0): 2 · 8 = 16, bate com a equação original.",
+        "confira": "Teste os pontos de cada eixo. Em x = √8: 2 · 8 = 16. Em y = 2: 4 · 4 = 16. Em z = 4: 16. Os três cumprem 2x² + 4y² + z² = 16, então os semieixos √8, 2 e 4 estão corretos.",
+        "atalho": "Regra rápida: denominador = lado direito dividido pelo coeficiente. Com o 16 do lado direito, 16/2 = 8, 16/4 = 4, 16/1 = 16. Se o seu denominador saiu maior que 16 em algum eixo, você multiplicou em vez de dividir."
+      }
+    },
+    {
+      "id": "ga-s6-l12q1c",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Reduzir elipsoide",
+      "origem": "Lista 12 · Q1c",
+      "enunciado": "Identifique a superfície 36x² + 16y² + 9z² − 144 = 0 e escreva na forma reduzida.",
+      "alternativas": [
+        {
+          "t": "Elipsoide: x²/36 + y²/16 + z²/9 = 1",
+          "certa": false,
+          "erro": "Você usou os coeficientes como denominadores e esqueceu o 144. Para chegar ao 1 é preciso dividir a equação toda por 144."
+        },
+        {
+          "t": "Elipsoide: x²/16 + y²/9 + z²/4 = 1",
+          "certa": false,
+          "erro": "Os denominadores estão na ordem trocada. 36x² dá 144/36 = 4 para o x; o 16 pertence ao z, não ao x."
+        },
+        {
+          "t": "Elipsoide: x²/180 + y²/160 + z²/153 = 1",
+          "certa": false,
+          "erro": "Você somou 144 aos coeficientes (36 + 144 = 180 e assim por diante). A operação certa é dividir 144 por cada coeficiente."
+        },
+        {
+          "t": "Hiperboloide de uma folha: x²/4 + y²/9 − z²/16 = 1",
+          "certa": false,
+          "erro": "Você confundiu com o item seguinte, em que 9z² tem sinal de menos. Aqui todos os termos são de mais, então é elipsoide."
+        },
+        {
+          "t": "Elipsoide: x²/4 + y²/9 + z²/16 = 1",
+          "certa": true
+        }
+      ],
+      "dica": "Leve o 144 para o lado direito, divida tudo por 144 e simplifique cada fração.",
+      "resposta": "Elipsoide com a² = 4, b² = 9 e c² = 16: x²/4 + y²/9 + z²/16 = 1. Semieixos 2, 3 e 4.",
+      "jeitos": {
+        "visual": "Desenhe uma bola de rúgbi deitada. Ela tem três medidas: até 2 no eixo x, até 3 no eixo y e até 4 no eixo z. A mais longa é z, de ponta a ponta, 8 unidades. Os denominadores 4, 9 e 16 guardam esses alcances ao quadrado.",
+        "receita": [
+          "Passe o −144 para a direita: 36x² + 16y² + 9z² = 144.",
+          "Todos os sinais são de mais: elipsoide.",
+          "Divida tudo por 144.",
+          "36/144 = 1/4, 16/144 = 1/9 e 9/144 = 1/16.",
+          "Forma reduzida: x²/4 + y²/9 + z²/16 = 1. Semieixos: 2, 3 e 4."
+        ],
+        "cotidiano": "Pense em três caixas de som com a mesma potência total de 144. Cada uma recebe uma parcela diferente, de acordo com o coeficiente. Quem tem coeficiente maior (36) fica com a menor fatia, 144/36 = 4. Por isso o eixo com o maior coeficiente é o mais curto.",
+        "trabalho": "Passar para a forma reduzida é normalizar a equação para base 1. Em planilha, cada denominador é =144/coeficiente. O que muda na prática é que agora o eixo maior, a primeira coisa que o professor pergunta, se lê direto no maior denominador.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Os coeficientes são 36, 16 e 9. Posso usar esses números nos denominadores?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Não. Eles precisam de uma divisão antes. O que você faz com o 144?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Divido a equação inteira por 144."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Certo. Quanto dá 144/36?"
+          },
+          {
+            "quem": "Você",
+            "fala": "4. Depois 144/16 = 9 e 144/9 = 16."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Fica x²/4 + y²/9 + z²/16 = 1. Elipsoide, com z como eixo mais comprido."
+          }
+        ],
+        "erro": "É comum ler 36, 16 e 9 como os denominadores, o que dá x²/36 + y²/16 + z²/9. Teste o ponto (6, 0, 0), que ficaria no vértice: 36 · 36 = 1296, muito maior que 144. O ponto certo é (2, 0, 0): 36 · 4 = 144. Se o teste falha, o denominador está errado.",
+        "confira": "Teste os vértices: (2, 0, 0) dá 36 · 4 = 144; (0, 3, 0) dá 16 · 9 = 144; (0, 0, 4) dá 9 · 16 = 144. Os três valem 144, o que confirma os semieixos 2, 3 e 4.",
+        "atalho": "Os produtos coeficiente × denominador dão sempre 144: 36 · 4, 16 · 9 e 9 · 16. Se algum produto não bater, o denominador está errado. Isso elimina de cara as opções com 36, 16 e 9 como denominadores."
+      }
+    },
+    {
+      "id": "ga-s6-l12q1d",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Hiperboloide de uma folha",
+      "origem": "Lista 12 · Q1d",
+      "enunciado": "Identifique a superfície 36x² + 16y² − 9z² − 144 = 0 e escreva na forma reduzida.",
+      "alternativas": [
+        {
+          "t": "Elipsoide: x²/4 + y²/9 + z²/16 = 1",
+          "certa": false,
+          "erro": "Você ignorou o sinal de menos de 9z². Esse menos transforma a superfície em hiperboloide."
+        },
+        {
+          "t": "Hiperboloide de uma folha: x²/4 + y²/9 − z²/16 = 1, com eixo no eixo z",
+          "certa": true
+        },
+        {
+          "t": "Hiperboloide de duas folhas: x²/4 + y²/9 − z²/16 = 1",
+          "certa": false,
+          "erro": "Um único sinal de menos com = 1 dá uma folha. Duas folhas pedem dois menos."
+        },
+        {
+          "t": "Hiperboloide de uma folha: x²/36 + y²/16 − z²/9 = 1",
+          "certa": false,
+          "erro": "Você usou os coeficientes como denominadores e esqueceu de dividir por 144. Os denominadores certos são 144/36 = 4, 144/16 = 9 e 144/9 = 16."
+        },
+        {
+          "t": "Hiperboloide de uma folha: x²/4 − y²/9 + z²/16 = 1",
+          "certa": false,
+          "erro": "O menos ficou na letra errada. Na equação original o sinal de menos acompanha o z², e é ele que marca o eixo do tubo."
+        }
+      ],
+      "dica": "Conte os sinais de menos depois de passar o 144 para a direita: um menos, uma folha.",
+      "resposta": "Hiperboloide de uma folha, eixo z: x²/4 + y²/9 − z²/16 = 1.",
+      "jeitos": {
+        "visual": "Imagine um tubo de ventilação em pé, mais fino no meio e abrindo para cima e para baixo. É o hiperboloide de uma folha. A cintura fica em z = 0, onde o corte é a elipse x²/4 + y²/9 = 1, e o tubo se alarga para os dois lados ao longo do eixo z.",
+        "receita": [
+          "Passe o −144 para a direita: 36x² + 16y² − 9z² = 144.",
+          "Divida tudo por 144: x²/4 + y²/9 − z²/16 = 1.",
+          "Conte os sinais de menos: um só.",
+          "Com = 1, um menos significa hiperboloide de uma folha.",
+          "O eixo é a letra do menos: z. A cintura em z = 0 é a elipse x²/4 + y²/9 = 1."
+        ],
+        "cotidiano": "Uma torre de resfriamento de usina tem exatamente esse formato: estreita no meio e larga nas pontas. Aqui o tubo corre ao longo do eixo z. O sinal de menos aponta a direção que o tubo segue, e os dois sinais de mais descrevem a seção em volta.",
+        "trabalho": "Pense num relatório com três colunas, em que uma entra com sinal contrário. Mesmo valor absoluto, mas o saldo muda de natureza: o menos vira uma 'saída'. Contar sinais é o primeiro passo de conferência, como olhar se um lançamento entrou como débito ou crédito antes de somar.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Por que não é elipsoide, se quase tudo é positivo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Porque 9z² tem sinal de menos. Basta um menos para quebrar o elipsoide."
+          },
+          {
+            "quem": "Você",
+            "fala": "Quantos menos eu preciso para ser de duas folhas?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Dois. Um menos é uma folha, só um tubo contínuo."
+          },
+          {
+            "quem": "Você",
+            "fala": "E o eixo do tubo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "É a letra do menos, o z. Aí vem o corte em z = 0: a elipse x²/4 + y²/9 = 1."
+          }
+        ],
+        "erro": "Quem lê '36, 16 e 9' direto como denominadores perde a conta toda. O outro vacilo é achar que dois sinais iguais com um diferente muda a regra: não muda. Um menos, uma folha. Duas folhas só aparecem com dois menos e = 1.",
+        "confira": "Confira a cintura: em z = 0, 36x² + 16y² = 144 vira x²/4 + y²/9 = 1, uma elipse real. Em z = 4, 36x² + 16y² = 144 + 144 = 288, uma elipse maior. A superfície cresce quando |z| aumenta, como um tubo aberto.",
+        "atalho": "Contagem de sinais com = 1: zero menos, elipsoide; um menos, uma folha; dois menos, duas folhas. Aqui há um menos. O eixo é a letra com sinal diferente dos outros, o z, e os denominadores saem de 144 dividido pelos coeficientes."
+      }
+    },
+    {
+      "id": "ga-s6-l12q1e",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Hiperboloide de uma folha",
+      "origem": "Lista 12 · Q1e",
+      "enunciado": "Identifique a superfície 4x² − y² + 4z² − 4 = 0 e escreva na forma reduzida.",
+      "alternativas": [
+        {
+          "t": "Elipsoide: x² + y²/4 + z² = 1",
+          "certa": false,
+          "erro": "O sinal de menos em y² não pode ser trocado de graça. Com um menos, a superfície não é fechada: é hiperboloide."
+        },
+        {
+          "t": "Hiperboloide de uma folha: x²/4 − y² + z²/4 = 1",
+          "certa": false,
+          "erro": "Você pôs os coeficientes como denominadores. Dividir 4x² = 4 por 4 deixa x², sem denominador, e −y² = 4 pede y²/4."
+        },
+        {
+          "t": "Hiperboloide de duas folhas: −x² + y²/4 − z² = 1",
+          "certa": false,
+          "erro": "Para trocar todos os sinais seria preciso multiplicar por −1, o que também muda o lado direito para −1. A equação reduzida não ficaria igual a 1."
+        },
+        {
+          "t": "Hiperboloide de uma folha: x²/1 − y²/4 + z²/1 = 1, com eixo no eixo y",
+          "certa": true
+        },
+        {
+          "t": "Hiperboloide de uma folha: x² − y²/4 + z² = 1, com eixo no eixo x",
+          "certa": false,
+          "erro": "A forma está certa, mas o eixo não. O eixo é a letra do sinal diferente, y. Em x e em z a superfície produz elipses."
+        }
+      ],
+      "dica": "Passe o −4 para a direita e divida por 4. Um menos com = 1 é uma folha; o eixo é o y.",
+      "resposta": "Hiperboloide de uma folha, eixo y: x² − y²/4 + z² = 1 (x²/1 e z²/1). A cintura em y = 0 é a circunferência x² + z² = 1.",
+      "jeitos": {
+        "visual": "Um copo de vidro com a cintura apertada, deitado de lado. O tubo corre ao longo do eixo y. Na cintura (y = 0) o corte é a circunferência x² + z² = 1, de raio 1, e conforme y cresce o círculo aumenta. Como x e z entram do mesmo jeito, o tubo é redondo.",
+        "receita": [
+          "Passe o −4 para a direita: 4x² − y² + 4z² = 4.",
+          "Divida tudo por 4: x² − y²/4 + z² = 1.",
+          "Escreva os denominadores: x²/1 − y²/4 + z²/1 = 1.",
+          "Conte os sinais de menos: um só, então é de uma folha.",
+          "O eixo é o y (sinal diferente). A cintura em y = 0 é a circunferência x² + z² = 1."
+        ],
+        "cotidiano": "Como uma lata de refrigerante apertada no meio: redonda em volta, mais estreita na cintura e mais larga nas pontas. Se x e z têm denominadores iguais, o corte é um círculo perfeito. A lata aqui está deitada sobre o eixo y.",
+        "trabalho": "Dividir por 4 é uma padronização, como colocar tudo em base 1. O coeficiente 4 de x² e z² some, porque 4/4 = 1, e o −y² vira −y²/4. Ao conferir um relatório, você também divide pelo total para que a leitura caia na mesma escala.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Sobrou x² sem denominador. Está certo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Está. É x²/1 escrito de forma curta: 4x²/4 = x²."
+          },
+          {
+            "quem": "Você",
+            "fala": "E o y²? O 4 foi para baixo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Sim. −y² = 4 fica −y²/4 depois da divisão por 4."
+          },
+          {
+            "quem": "Você",
+            "fala": "Um menos só. Então qual é o eixo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O y. É a letra do sinal diferente. Nos cortes y = k saem circunferências."
+          }
+        ],
+        "erro": "O engano mais comum é pensar que o denominador 1 não conta e esquecer o y²/4. Outro é achar que o eixo é x porque ele vem primeiro. O eixo do tubo é a letra com sinal diferente dos outros, e aqui é o y.",
+        "confira": "Corte em y = 0: 4x² + 4z² = 4, ou x² + z² = 1, uma circunferência de raio 1. Corte em y = 2: 4x² + 4z² = 4 + 4 = 8, ou x² + z² = 2, uma circunferência maior. O tubo cresce com |y|, o que confirma uma folha.",
+        "atalho": "Um menos e = 1: uma folha. O sinal diferente está no y, então o eixo é y. Como os denominadores de x e z são iguais (1 e 1), a cintura é circunferência. Se a opção disser eixo x ou elipsoide, descarte."
+      }
+    },
+    {
+      "id": "ga-s6-l12q1f",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Hiperboloide de duas folhas",
+      "origem": "Lista 12 · Q1f",
+      "enunciado": "Identifique a superfície z² − 4x² − 4y² = 4 e escreva na forma reduzida.",
+      "alternativas": [
+        {
+          "t": "Hiperboloide de uma folha: z²/4 − x² − y² = 1",
+          "certa": false,
+          "erro": "A forma está certa, mas o nome não. Dois sinais de menos com = 1 dão duas folhas. Uma folha só tem um menos."
+        },
+        {
+          "t": "Hiperboloide de duas folhas: z² − x²/4 − y²/4 = 1",
+          "certa": false,
+          "erro": "Você passou o 4 dos termos x² e y² para o denominador, mas deixou z² sem dividir. É preciso dividir tudo por 4: z²/4 − x² − y² = 1."
+        },
+        {
+          "t": "Hiperboloide de duas folhas: z²/4 − x²/1 − y²/1 = 1, com eixo no eixo z",
+          "certa": true
+        },
+        {
+          "t": "Cone circular de eixo z: z² − 4x² − 4y² = 0",
+          "certa": false,
+          "erro": "Cone só aparece quando o lado direito é 0. Aqui o lado direito é 4, o que separa a superfície em duas folhas."
+        },
+        {
+          "t": "Hiperboloide de duas folhas, eixo x: z²/4 − x² − y² = 1",
+          "certa": false,
+          "erro": "O eixo é a letra de sinal diferente, aquela única com mais. Aqui é o z, que tem sinal de mais, e as folhas se abrem ao longo de z."
+        }
+      ],
+      "dica": "Divida tudo por 4. Depois conte os sinais de menos: dois menos e = 1 significa duas folhas.",
+      "resposta": "Hiperboloide de duas folhas, eixo z, com vértices (0, 0, ±2): z²/4 − x² − y² = 1.",
+      "jeitos": {
+        "visual": "Duas tigelas viradas uma para a outra, separadas por um vazio. A de cima começa em z = 2 e abre para cima, a de baixo começa em z = −2 e abre para baixo. Entre z = −2 e z = 2 não existe superfície. Os vértices são (0, 0, ±2).",
+        "receita": [
+          "Divida a equação por 4: z²/4 − x² − y² = 1.",
+          "Escreva os denominadores: z²/4 − x²/1 − y²/1 = 1.",
+          "Conte os sinais de menos: dois.",
+          "Com = 1, dois menos significam duas folhas.",
+          "O eixo é a letra do sinal diferente (mais): z. Vértices em z = ±2."
+        ],
+        "cotidiano": "Dois funis de sorvete encostados pela ponta mas não grudados, afastados 4 unidades. Cada funil é uma folha. Em qualquer altura entre eles não passa nada, como uma prateleira vazia entre duas pilhas. O eixo do conjunto é o z, que é a letra do mais.",
+        "trabalho": "Pense em duas faixas de preço separadas por uma faixa vazia. Em z entre −2 e 2 não há registro; só de 2 para cima ou de −2 para baixo. Na planilha, um filtro que teste se ABS(z) é menor que 2 mostra esse vazio. Duas folhas é isso: dois blocos separados.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A equação não tem x²/1 escrito. Posso deixar assim?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Pode. x² é x²/1. Mas confira os dois sinais de menos."
+          },
+          {
+            "quem": "Você",
+            "fala": "z² tem mais, x² e y² têm menos. São dois menos."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Com = 1, dois menos, duas folhas."
+          },
+          {
+            "quem": "Você",
+            "fala": "E o eixo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A letra do mais, o z. Os vértices ficam em z = ±2, de z²/4 = 1."
+          }
+        ],
+        "erro": "Há três confusões comuns. Chamar de uma folha porque lembrou do modelo da questão anterior. Dividir só um dos termos por 4. E achar que 'z² − 4x² − 4y² = 4' é cone, mas cone exige o lado direito igual a 0.",
+        "confira": "Procure pontos: em z = 2, x² + y² = 0 e só sobra (0, 0, 2), o vértice. Em z = 0, −4x² − 4y² = 4 não tem solução real. Em z = 4, 4x² + 4y² = 12, uma circunferência. Existem pontos só quando |z| ≥ 2, o que mostra duas folhas.",
+        "atalho": "Passos curtos: dividir por 4, contar os menos, ler o eixo. Com = 1 e dois menos, são duas folhas. O eixo é a letra de sinal diferente, aqui o z (mais), e os vértices vêm de z² = 4, isto é, z = ±2."
+      }
+    }
+  ]
+}

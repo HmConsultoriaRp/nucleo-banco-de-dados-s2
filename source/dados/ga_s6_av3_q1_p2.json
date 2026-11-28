@@ -1,0 +1,132 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-av3-t1-q1-06",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Elipse na forma reduzida e circunferência de raio a",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q1 · Q06",
+      "enunciado": "Seja a elipse de equação 3x² + 4y² − 36x − 24y + 132 = 0. Colocando esta equação na forma reduzida encontramos a, b e C, centro da elipse. Determine a circunferência de centro C e raio r = a.",
+      "alternativas": [
+        {"t": "(x − 6)² + (y − 3)² = 3", "certa": false, "erro": "O centro (6, 3) está certo, mas o lado direito é b² = 3, e não a². Pelo enunciado, r = a = 2, então r² = 4."},
+        {"t": "(x + 6)² + (y + 3)² = 3", "certa": false, "erro": "Dois erros juntos. O centro sai (−6, −3), com os sinais trocados, e o lado direito é b² = 3, quando deveria ser a² = 4."},
+        {"t": "(x − 6)² + (y − 3)² = 12", "certa": false, "erro": "O 12 é o lado direito antes de dividir a equação por 12. Depois de dividir, a elipse tem 1 do lado direito e denominadores 4 e 3. O raio é a = 2 e r² = 4, e não 12."},
+        {"t": "(x − 6)² + (y − 3)² = 4", "certa": true},
+        {"t": "(x + 6)² + (y + 3)² = 4", "certa": false, "erro": "O raio ao quadrado está certo, 4, mas os sinais do centro estão trocados: o centro desta equação é (−6, −3). O da elipse é (6, 3), com (x − 6) e (y − 3)."}
+      ],
+      "dica": "Complete os quadrados e divida por 12 para chegar em = 1. Os denominadores são a² e b². Depois escreva a circunferência com raio a.",
+      "resposta": "(x − 6)² + (y − 3)² = 4. Completando quadrados, 3(x − 6)² + 4(y − 3)² = 12, e dividindo por 12, (x − 6)²/4 + (y − 3)²/3 = 1. Então C = (6, 3), a² = 4 e a = 2 (o semieixo maior). A circunferência tem r² = a² = 4.",
+      "ouro": "Depois de dividir para ficar = 1, o **maior denominador é a²**. O raio pedido é a, e a equação leva r² = a² = 4.",
+      "jeitos": {
+        "visual": "Imagine a elipse como uma pista oval deitada com centro em (6, 3). Ela vai 2 para cada lado na horizontal e √3 para cima e para baixo. A circunferência pedida usa o mesmo centro e o raio igual ao semieixo maior, 2. Ela encosta na pista nos dois pontos mais distantes na horizontal, (4, 3) e (8, 3), e fica por fora no resto.",
+        "receita": [
+          "Agrupe: 3(x² − 12x) + 4(y² − 6y) = −132.",
+          "Complete os quadrados: 3(x − 6)² − 108 + 4(y − 3)² − 36 = −132.",
+          "Passe as constantes: 3(x − 6)² + 4(y − 3)² = 12.",
+          "Divida por 12: (x − 6)²/4 + (y − 3)²/3 = 1. Centro (6, 3), a² = 4 (maior), b² = 3.",
+          "Raio r = a = 2, então r² = 4. A circunferência é (x − 6)² + (y − 3)² = 4."
+        ],
+        "cotidiano": "Pense numa mesa oval e num tampo redondo que você vai encaixar nela. O tampo redondo deve ter o centro igual ao da mesa e o diâmetro igual ao comprimento maior. Escolher o lado menor daria um tampo menor que a mesa. O semieixo maior é a medida certa por convenção do problema.",
+        "trabalho": "É a normalização de uma fórmula antes de ler seus parâmetros. Em planilha, você só enxerga o parâmetro depois de colocar a coluna na mesma base. Aqui, a base é o 1 do lado direito. Antes de dividir por 12, os números 3 e 4 parecem coeficientes; depois, mostram os verdadeiros tamanhos, 4 e 3, e o 4 é o do semieixo maior.",
+        "conversa": [
+          {"quem": "Você", "fala": "Completei os quadrados e deu 3(x − 6)² + 4(y − 3)² = 12. Já posso ler o raio?"},
+          {"quem": "Monitor", "fala": "Falta o 1 do lado direito. O que você faz com o 12?"},
+          {"quem": "Você", "fala": "Divido tudo por 12. Fica (x − 6)²/4 + (y − 3)²/3 = 1."},
+          {"quem": "Monitor", "fala": "Qual denominador é o maior, e quanto vale o a?"},
+          {"quem": "Você", "fala": "O 4 é o maior, então a² = 4 e a = 2."},
+          {"quem": "Monitor", "fala": "O raio é a = 2. Qual é o lado direito da circunferência?"}
+        ],
+        "erro": "O erro mais frequente é usar b² = 3 no lado direito, porque o 3 é o primeiro número que aparece na equação. Outro é parar em = 12 e achar que 12 é o raio ao quadrado. Também atenção aos sinais do centro: (x − 6) e (y − 3), pois os termos lineares são negativos.",
+        "confira": "Teste o ponto (8, 3). Na elipse: (8 − 6)²/4 + 0 = 1, cumpre. Na circunferência: (8 − 6)² + 0 = 4, também cumpre. O ponto fica nas duas curvas, como deve ser, já que o raio é o semieixo maior e (8, 3) é o vértice do lado direito.",
+        "atalho": "Ache o centro direto: metade de 36 dividida por 3 dá 6, e metade de 24 dividida por 4 dá 3. O centro é (6, 3). O raio vem de 12/3 = 4 (a²) e 12/4 = 3 (b²), onde 12 é o resultado depois de completar os quadrados. O maior vale 4, então r² = 4."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q1-07",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Focos de uma elipse fora da origem",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q1 · Q07",
+      "enunciado": "Os focos da elipse 3x² + 4y² + 36x + 24y + 96 = 0 são:",
+      "alternativas": [
+        {"t": "F₁ = (−3, −4) e F₂ = (−3, −8)", "certa": false, "erro": "Aqui o centro é (−3, −6), com x e y trocados de lugar, e os focos ficam na vertical. O centro certo é (−6, −3), e os focos ficam na horizontal, porque o maior denominador, 16, está sob o x."},
+        {"t": "F₁ = (−4, −3) e F₂ = (−8, −3)", "certa": true},
+        {"t": "F₁ = (4, 3) e F₂ = (8, 3)", "certa": false, "erro": "O centro desta resposta é (6, 3): os dois sinais do centro foram invertidos. Como a equação tem (x + 6) e (y + 3), o centro é (−6, −3)."},
+        {"t": "F₁ = (3, 4) e F₂ = (3, 8)", "certa": false, "erro": "O centro desta resposta é (3, 6): coordenadas trocadas e sinais invertidos. Os focos também estão na vertical, quando o eixo maior é horizontal."},
+        {"t": "F₁ = (−4, 3) e F₂ = (−8, 3)", "certa": false, "erro": "O centro desta resposta é (−6, 3). O x está certo, mas o y deveria ser −3: o termo é (y + 3), que dá centro com y = −3."}
+      ],
+      "dica": "Complete os quadrados, divida para ficar = 1 e ache c² = a² − b². O maior denominador diz se os focos ficam na horizontal ou na vertical.",
+      "resposta": "F₁ = (−4, −3) e F₂ = (−8, −3). Completando quadrados, 3(x + 6)² + 4(y + 3)² = 48, ou (x + 6)²/16 + (y + 3)²/12 = 1. Centro (−6, −3), a² = 16, b² = 12, c² = 4 e c = 2. Eixo maior horizontal, focos em (−6 ± 2, −3).",
+      "ouro": "Focos ficam **no eixo do maior denominador**, a c do centro, com c² = a² − b².",
+      "jeitos": {
+        "visual": "Marque o centro (−6, −3). O maior denominador, 16, está sob o x, então a elipse é mais comprida na horizontal: vai de −10 a −2. Os dois pregos do barbante ficam dentro dela, no eixo horizontal, a 2 unidades do centro de cada lado: em (−4, −3) e em (−8, −3). Os pregos nunca saem do eixo maior.",
+        "receita": [
+          "Agrupe: 3(x² + 12x) + 4(y² + 6y) = −96.",
+          "Complete: 3(x + 6)² − 108 + 4(y + 3)² − 36 = −96, logo 3(x + 6)² + 4(y + 3)² = 48.",
+          "Divida por 48: (x + 6)²/16 + (y + 3)²/12 = 1. Centro (−6, −3).",
+          "Calcule c² = a² − b² = 16 − 12 = 4, então c = 2.",
+          "O eixo maior é o do x, então os focos são (−6 + 2, −3) = (−4, −3) e (−6 − 2, −3) = (−8, −3)."
+        ],
+        "cotidiano": "Os focos são como as duas traves de um campo comprido: ficam sobre a linha do meio no sentido do comprimento, equidistantes do centro. Se o campo é deitado, as traves ficam à esquerda e à direita. Colocar as traves em cima e embaixo mudaria o jogo inteiro.",
+        "trabalho": "É como localizar o dado que sustenta o saldo. A elipse fica ancorada em dois pontos de controle, os focos, e a soma das distâncias a eles não muda. Se você lê o centro com o sinal trocado, ancora o relatório na conta errada, e cada conferência seguinte repete o erro. Fixar a origem certa vale mais que a conta.",
+        "conversa": [
+          {"quem": "Você", "fala": "Depois de completar os quadrados, o centro é (6, 3) ou (−6, −3)?"},
+          {"quem": "Monitor", "fala": "A equação tem (x + 6) e (y + 3). O que isso diz do centro?"},
+          {"quem": "Você", "fala": "Que os valores saem com sinal oposto: (−6, −3)."},
+          {"quem": "Monitor", "fala": "Agora os denominadores, 16 e 12. Quem fica sob o x?"},
+          {"quem": "Você", "fala": "O 16, o maior. O eixo maior é horizontal e c² = 4, c = 2."},
+          {"quem": "Monitor", "fala": "Então some e subtraia 2 do x do centro, mantendo y."}
+        ],
+        "erro": "Os erros típicos são três. Ler o centro sem inverter o sinal. Trocar as coordenadas, pondo y no lugar de x. E posicionar os focos na direção errada, na vertical quando o maior denominador está no x. Outro deslize é usar c² = a² + b², fórmula da hipérbole.",
+        "confira": "Use a definição. O vértice (−2, −3) fica a 2 de F₁ = (−4, −3) e a 6 de F₂ = (−8, −3). A soma dá 8, que é 2a, pois a = 4. Se os focos estivessem errados, essa soma não bateria com 2a para os quatro vértices.",
+        "atalho": "Calcule só três números: o centro (−6, −3), c² = 16 − 12 = 4 e a direção horizontal. As alternativas já trazem os pares de focos prontos. Só uma tem centro no ponto médio (−6, −3) e focos separados na horizontal, a 2 do centro."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q1-08",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Equação da elipse a partir de centro, vértice e distância focal",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q1 · Q08",
+      "enunciado": "Determine a elipse cujo centro é C = (−6, 3), um dos vértices do eixo maior é D = (−6, 5) e a distância focal é 2.",
+      "alternativas": [
+        {"t": "4x² + 3y² + 48x − 18y + 159 = 0", "certa": true},
+        {"t": "9x² + 8y² + 108x − 48y + 324 = 0", "certa": false, "erro": "Esta tem o centro certo, (−6, 3), e eixo maior vertical, mas a² = 9. O vértice fica em (−6, 6), e não em (−6, 5). Aqui a = 3, quando o enunciado dá a = 2."},
+        {"t": "4x² + 3y² + 48x − 24y + 180 = 0", "certa": false, "erro": "O termo −24y põe o centro em (−6, 4), e não em (−6, 3). O restante, os coeficientes 4 e 3, está certo, mas o centro errado muda a equação toda."},
+        {"t": "3x² + 4y² + 36x − 24y + 132 = 0", "certa": false, "erro": "Esta é a elipse deitada: a² = 4 está sob o x, e os vértices do eixo maior ficam em (−4, 3) e (−8, 3). O vértice D = (−6, 5) pede eixo maior vertical, com a² = 4 sob o y."},
+        {"t": "3x² + 4y² + 30x − 24y + 99 = 0", "certa": false, "erro": "O termo +30x põe o centro em (−5, 3), e não em (−6, 3). E o eixo maior é horizontal, mas o vértice D indica eixo vertical."}
+      ],
+      "dica": "A distância do centro ao vértice é a. A distância focal é 2c. Ache b² = a² − c² e veja se o eixo maior é vertical ou horizontal pela posição de D.",
+      "resposta": "4x² + 3y² + 48x − 18y + 159 = 0. De C a D, a = 2 e o eixo maior é vertical. Distância focal 2 = 2c, então c = 1 e b² = 4 − 1 = 3. Fica (x + 6)²/3 + (y − 3)²/4 = 1; multiplicando por 12 e desenvolvendo, sai 4x² + 3y² + 48x − 18y + 159 = 0.",
+      "ouro": "Vértice no eixo maior dá **a**; distância focal é **2c**; e b² = a² − c². O maior denominador vai sob a variável do eixo maior.",
+      "jeitos": {
+        "visual": "Marque o centro em (−6, 3) e o ponto D = (−6, 5), 2 acima. A elipse é alta, não larga: o eixo maior é vertical. Os pregos do barbante ficam em (−6, 4) e (−6, 2), 1 acima e 1 abaixo do centro. A largura é menor: b = √3 para cada lado, um pouco menos que 2.",
+        "receita": [
+          "Meça de C a D: a = |5 − 3| = 2. Como x não muda, o eixo maior é vertical.",
+          "Distância focal 2 significa 2c = 2, então c = 1.",
+          "Calcule b² = a² − c² = 4 − 1 = 3.",
+          "Escreva (x + 6)²/3 + (y − 3)²/4 = 1 e multiplique por 12: 4(x + 6)² + 3(y − 3)² = 12.",
+          "Desenvolva: 4x² + 48x + 144 + 3y² − 18y + 27 − 12 = 0, ou seja, 4x² + 3y² + 48x − 18y + 159 = 0."
+        ],
+        "cotidiano": "Pense numa cápsula de remédio em pé. A altura total, de ponta a ponta, é o dobro de a. O espaço entre os dois pontos de foco, dentro, é 2c. A largura vem do que sobra: b² = a² − c². Dando a altura e o espaço entre os focos, o contorno fica decidido.",
+        "trabalho": "É montar um cadastro a partir de poucos campos obrigatórios. Você recebeu o centro, um vértice e a distância focal; os demais campos se derivam: a, c, b² e depois a equação. Em SQL, seria preencher uma tabela com colunas calculadas. O risco é digitar a coluna derivada com valor de outra linha, o que dá uma equação válida, mas de outra elipse.",
+        "conversa": [
+          {"quem": "Você", "fala": "O vértice D é (−6, 5). Isso quer dizer a = 5?"},
+          {"quem": "Monitor", "fala": "A é a distância de C até D, e não a coordenada de D. Quanto dá?"},
+          {"quem": "Você", "fala": "De (−6, 3) a (−6, 5): 2. Então a = 2."},
+          {"quem": "Monitor", "fala": "E a distância focal 2?"},
+          {"quem": "Você", "fala": "É 2c, então c = 1 e b² = 4 − 1 = 3."},
+          {"quem": "Monitor", "fala": "O 4 vai sob o y, que é o eixo maior. Escreva a equação e multiplique por 12."}
+        ],
+        "erro": "O erro mais comum é pôr o 4 sob o x, deitando a elipse, quando o vértice está acima do centro. Outro é tomar a distância focal como c, e achar b² = 4 − 4. Um terceiro é errar a constante final, 144 + 27 − 12 = 159.",
+        "confira": "Veja se D pertence à equação. Com x = −6 e y = 5: 4 · 36 + 3 · 25 − 288 − 90 + 159 = 144 + 75 − 288 − 90 + 159 = 0. E a soma das distâncias de D aos focos (−6, 4) e (−6, 2) é 1 + 3 = 4, que é 2a. Os dois testes fecham.",
+        "atalho": "Olhe só para os coeficientes de x² e y². O eixo maior é vertical, então o y² leva o denominador maior, e depois de multiplicar por 12 o coeficiente do y² é o menor: 3, e o do x² é 4. Isso já elimina as alternativas com 3x² + 4y² e a de 9 e 8."
+      }
+    }
+  ]
+}

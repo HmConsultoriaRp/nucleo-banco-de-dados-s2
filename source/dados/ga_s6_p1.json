@@ -5,9 +5,13 @@
       "semana": 6,
       "titulo": "Cônicas e quádricas: curvas e superfícies do segundo grau",
       "chamada": "Ler uma equação do segundo grau e dizer que curva ou superfície ela desenha, onde fica o centro e onde ficam os focos.",
-      "fonte": "Prévia pela ementa do PPC — trocar quando o material da semana chegar",
-      "previa": true,
+      "fonte": "Listas 9 a 14 e avaliações da Semana 4 e 5 — Prof. Danilo Adrian Marques",
+      "previa": false,
       "blocos": [
+        {
+          "titulo": "Dicas do professor, confirmadas nas avaliações",
+          "texto": "Valem as notas 10 das seis avaliações da Semana 4 e 5. **Distância focal** é a distância entre os dois focos: 2c. O **a da elipse** é sempre o semieixo maior, o do denominador maior. Na elipse, a² = b² + c²; na hipérbole, c² = a² + b². A hipérbole tem 2 vértices (os reais), a elipse tem 4 e a parábola tem 1. A esfera é um caso particular do elipsoide, e não o contrário. Com o lado direito igual a 1, conte os sinais de menos: nenhum é elipsoide, um é hiperboloide de uma folha, dois é hiperboloide de duas folhas. Equação sem uma das letras, chamada de quádrica ou superfície, é um **cilindro**, e não a curva plana. Nos Verdadeiro ou Falso, o professor troca um único número para tornar a frase falsa: refaça a conta inteira. E nunca responda com o enunciado cortado: confira o plano, o ponto e o sinal."
+        },
         {
           "titulo": "Cônica: o corte de um cone",
           "texto": "Pegue um cone duplo, duas casquinhas de sorvete encostadas pela ponta, e corte com um plano. Conforme a inclinação do plano, a borda do corte é uma circunferência, uma elipse, uma parábola ou uma hipérbole. Na geometria analítica, cada uma vira uma equação do segundo grau em x e y. Cada cônica também tem uma definição por distâncias, usando pontos especiais (os focos) e, na parábola, uma reta especial (a diretriz). As fórmulas da semana saem dessas distâncias. Ler a equação é descobrir qual cônica ela é, onde está o centro ou o vértice e onde ficam os focos."

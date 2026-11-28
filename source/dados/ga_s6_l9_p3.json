@@ -1,0 +1,223 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l9q5",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 8,
+      "tema": "Interseção de duas circunferências",
+      "origem": "Lista 9 · Q5",
+      "enunciado": "Encontre os pontos de interseção das circunferências x² + y² − 6x − 2y + 2 = 0 e (x − 4)² + (y − 2)² = 10.",
+      "alternativas": [
+        {"t": "(3, 1) e (4, 2)", "certa": false, "erro": "Esses são os centros das duas circunferências, e não os pontos em que elas se cruzam. Um centro fica no meio da curva, longe da borda."},
+        {"t": "Só o ponto (1, 3)", "certa": false, "erro": "Você achou a raiz x = 1 e parou. A equação x² − 6x + 5 = 0 tem duas raízes, 1 e 5. Cada uma dá um ponto, e as duas circunferências se cruzam em dois pontos."},
+        {"t": "(1, 5) e (5, 9)", "certa": false, "erro": "Você trocou o sinal da reta radical e usou y = x + 4. Subtraindo as equações dá −2x − 2y + 8 = 0, ou seja, y = 4 − x."},
+        {"t": "(−1, 5) e (−5, 9)", "certa": false, "erro": "O sinal do termo 6x virou +6x e as raízes de x² + 6x + 5 = 0 saíram −1 e −5. A equação certa, x² − 6x + 5 = 0, tem raízes 1 e 5."},
+        {"t": "(1, 3) e (5, −1)", "certa": true}
+      ],
+      "dica": "Desenvolva a segunda equação e subtraia da primeira. Sobra uma reta. Troque na primeira circunferência.",
+      "resposta": "Os pontos são (1, 3) e (5, −1).",
+      "ouro": "Subtrair as duas equações elimina x² + y² e deixa uma reta, que cruza a circunferência nos pontos procurados.",
+      "jeitos": {
+        "visual": "Duas rodas de bicicleta se sobrepõem parcialmente. Os pontos de interseção são onde os aros se cruzam, dois pontos. A reta que passa pelos dois é a reta radical, o fio que liga os cruzamentos. Subtrair as equações acha essa reta, e substituí-la numa circunferência dá os dois pontos.",
+        "receita": [
+          "Desenvolva a segunda: x² + y² − 8x − 4y + 10 = 0.",
+          "Subtraia da primeira: (−6x − 2y + 2) − (−8x − 4y + 10) = 2x + 2y − 8 = 0.",
+          "Isole: y = 4 − x. Esta é a reta que passa pelos dois cruzamentos.",
+          "Substitua na primeira: x² + (4 − x)² − 6x − 2(4 − x) + 2 = 0, que dá 2x² − 12x + 10 = 0, ou x² − 6x + 5 = 0.",
+          "As raízes são x = 1 e x = 5.",
+          "Volte à reta: x = 1 dá y = 3, e x = 5 dá y = −1."
+        ],
+        "cotidiano": "Dois sinais de wi-fi cobrem áreas redondas que se sobrepõem. Os lugares onde o sinal de um acaba no mesmo ponto em que o do outro acaba são os dois cruzamentos. Você descobre onde ficam subtraindo as regras de cobertura: o que é comum a ambas some, e o que sobra é um corredor reto entre os dois pontos.",
+        "trabalho": "É como achar as linhas que aparecem em dois relatórios ao mesmo tempo. Cada circunferência é uma regra de filtro, e a interseção é o que satisfaz as duas. Em SQL: `WHERE x*x+y*y-6*x-2*y+2=0 AND (x-4)*(x-4)+(y-2)*(y-2)=10`. Subtrair as regras faz o papel de um filtro mais simples, a reta, que reduz o trabalho de busca.",
+        "conversa": [
+          {"quem": "Você", "fala": "Resolvo as duas equações de segundo grau juntas?"},
+          {"quem": "Monitor", "fala": "Dá para evitar. O que sobra se você subtrair uma da outra, já desenvolvidas?"},
+          {"quem": "Você", "fala": "Os termos x² e y² somem. Fica 2x + 2y − 8 = 0, ou y = 4 − x."},
+          {"quem": "Monitor", "fala": "Certo. Ponha essa reta na primeira circunferência."},
+          {"quem": "Você", "fala": "Dá x² − 6x + 5 = 0, com raízes 1 e 5."},
+          {"quem": "Monitor", "fala": "E os pontos?"},
+          {"quem": "Você", "fala": "(1, 3) e (5, −1). Testo nas duas equações para garantir."}
+        ],
+        "erro": "O tropeço clássico é achar uma raiz só e dar um ponto. Outro é errar o sinal ao subtrair as equações, o que muda a reta e leva a pontos falsos. Para pegar o erro, teste cada ponto nas duas circunferências: um ponto que passa numa e falha na outra veio de conta errada.",
+        "confira": "Teste (1, 3). Na primeira: 1 + 9 − 6 − 6 + 2 = 0. Na segunda: (1 − 4)² + (3 − 2)² = 9 + 1 = 10. Teste (5, −1). Primeira: 25 + 1 − 30 + 2 + 2 = 0. Segunda: 1 + 9 = 10. Os dois pontos passam nas duas, e a conferência prova que são mesmo cruzamentos.",
+        "atalho": "Subtrair as gerais dá a reta 2x + 2y = 8, isto é, x + y = 4. Todo ponto de interseção precisa somar 4 nas coordenadas: 1 + 3 e 5 − 1. Se um candidato das alternativas não soma 4, descarte antes de fazer qualquer outra conta."
+      }
+    },
+    {
+      "id": "ga-s6-l9q6",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Circunferência pelas extremidades do diâmetro",
+      "origem": "Lista 9 · Q6",
+      "enunciado": "As extremidades de um diâmetro de uma circunferência são (−2, −1) e (−4, −3). Determine a equação reduzida da circunferência.",
+      "alternativas": [
+        {"t": "(x − 3)² + (y − 2)² = 2", "certa": false, "erro": "Você achou o ponto médio certo, (−3, −2), mas o escreveu sem trocar o sinal. O centro (−3, −2) dá os parênteses (x + 3) e (y + 2)."},
+        {"t": "(x + 3)² + (y + 2)² = 8", "certa": false, "erro": "Você usou o diâmetro ao quadrado: (2² + 2²) = 8. O raio é a metade do diâmetro, e por isso r² = 8/4 = 2."},
+        {"t": "(x + 3)² + (y + 2)² = 2", "certa": true},
+        {"t": "(x + 3)² + (y + 2)² = √2", "certa": false, "erro": "O raio é √2, mas o lado direito pede r², que é 2. Com √2 ali, o raio da curva seria 2^(1/4)."},
+        {"t": "(x + 2)² + (y + 1)² = 2", "certa": false, "erro": "Você usou uma extremidade do diâmetro como centro. O centro é o ponto médio das extremidades, (−3, −2)."}
+      ],
+      "dica": "O centro é o ponto médio do diâmetro. O raio é metade da distância entre as extremidades.",
+      "resposta": "(x + 3)² + (y + 2)² = 2.",
+      "ouro": "Centro = ponto médio das extremidades; r² = distância² / 4.",
+      "jeitos": {
+        "visual": "Uma régua atravessando a circunferência de lado a lado, passando pelo meio: o diâmetro. O meio da régua é o centro, (−3, −2). Cada ponta fica a √2 do centro, indo 1 para um lado e 1 para o outro. A régua inteira mede √8, o dobro do raio, e é por isso que o lado direito não é 8.",
+        "receita": [
+          "Centro: ponto médio, ((−2 + (−4))/2, (−1 + (−3))/2) = (−3, −2).",
+          "Diâmetro ao quadrado: (−2 − (−4))² + (−1 − (−3))² = 4 + 4 = 8.",
+          "Raio ao quadrado: 8/4 = 2, porque r = d/2 e então r² = d²/4.",
+          "Outra via: distância do centro a uma extremidade, (−2 + 3)² + (−1 + 2)² = 2.",
+          "Monte a reduzida: (x + 3)² + (y + 2)² = 2."
+        ],
+        "cotidiano": "Uma mesa redonda tem as bordas opostas marcadas por dois pontos. O meio entre elas é o centro da mesa. Se você mede entre as duas marcas, vai de ponta a ponta, o diâmetro. O raio é a metade dessa medida. Como a equação usa o raio ao quadrado, divide-se por 4, e não por 2.",
+        "trabalho": "Ponto médio é uma média simples, como a média entre dois saldos. Na planilha: `=(A1+A2)/2` dá o centro de cada coordenada. O raio vem do diâmetro, e dividir o diâmetro ao quadrado por 4 evita a raiz no meio. É a mesma lógica de quando se trabalha com variância em vez de desvio-padrão.",
+        "conversa": [
+          {"quem": "Você", "fala": "Tenho duas extremidades. Ponho uma delas como centro?"},
+          {"quem": "Monitor", "fala": "O centro fica no meio do diâmetro. Como se acha o ponto do meio?"},
+          {"quem": "Você", "fala": "Média das coordenadas: (−3, −2)."},
+          {"quem": "Monitor", "fala": "O raio é a distância do centro até uma ponta. Quanto dá ao quadrado?"},
+          {"quem": "Você", "fala": "1 + 1 = 2."},
+          {"quem": "Monitor", "fala": "E se você tivesse medido ponta a ponta?"},
+          {"quem": "Você", "fala": "Daria 8, que é o diâmetro ao quadrado. Dividindo por 4 volta ao 2."}
+        ],
+        "erro": "Dois tropeços aparecem aqui. Usar uma extremidade como centro, ou pôr o diâmetro ao quadrado, 8, no lado direito. Outro, menos comum, é errar o sinal do ponto médio. A conferência é simples: as duas extremidades têm de satisfazer a equação.",
+        "confira": "Teste a extremidade (−2, −1): (−2 + 3)² + (−1 + 2)² = 1 + 1 = 2. Bate. Teste a outra, (−4, −3): (−1)² + (−1)² = 2. Também bate. Se o lado direito fosse 8, nenhuma das duas fecharia, e o erro apareceria imediatamente.",
+        "atalho": "As extremidades diferem em 2 nas duas coordenadas. Metade de cada diferença é 1, e esses são os catetos do triângulo que liga o centro a uma ponta: 1 + 1 = 2. Basta tomar a metade da diferença em cada eixo, elevar ao quadrado e somar."
+      }
+    },
+    {
+      "id": "ga-s6-l9q7",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 8,
+      "tema": "Circunferência por três pontos",
+      "origem": "Lista 9 · Q7",
+      "enunciado": "Determine a equação geral, o centro e o raio da circunferência que passa pelos pontos (5, 0), (8, −3) e (2, −3).",
+      "alternativas": [
+        {"t": "Geral: x² + y² − 10x + 6y + 25 = 0; centro (5, −3); raio 3", "certa": true},
+        {"t": "Geral: x² + y² − 10x − 6y + 25 = 0; centro (5, 3); raio 3", "certa": false, "erro": "O sinal do termo em y ficou trocado. Os três pontos têm y = 0 ou y = −3, e o centro tem y = −3. O termo é +6y."},
+        {"t": "Geral: x² + y² − 10x + 6y − 47 = 0; centro (5, −3); raio 9", "certa": false, "erro": "Você pôs o 9 como se fosse o raio. O raio é 3, e o r² é 9. Com o termo solto 25 + 9 − 81 = −47, a circunferência ficaria enorme e não passaria por (5, 0)."},
+        {"t": "Geral: x² + y² − 10x + 6y + 43 = 0; centro (5, −3); raio 3", "certa": false, "erro": "O centro e o raio estão certos. No termo solto você somou o r²: 25 + 9 + 9 = 43. O certo é 25 + 9 − 9 = 25."},
+        {"t": "Geral: x² + y² + 10x − 6y + 25 = 0; centro (−5, 3); raio 3", "certa": false, "erro": "Você inverteu os dois sinais do centro. O centro tem x = 5 e y = −3, porque os pontos estão do lado positivo de x e abaixo do eixo."}
+      ],
+      "dica": "Os pontos (8, −3) e (2, −3) têm o mesmo y. O centro está a meio caminho entre eles, em x = 5.",
+      "resposta": "Geral: x² + y² − 10x + 6y + 25 = 0; centro (5, −3); raio 3.",
+      "ouro": "O centro fica à mesma distância dos três pontos: use a mediatriz de dois deles para fixar uma coordenada.",
+      "jeitos": {
+        "visual": "Três pontos fixam uma única circunferência, como três pregos fixam um aro. Os pontos (8, −3) e (2, −3) estão na mesma altura. O centro fica na linha vertical x = 5, bem no meio. O ponto (5, 0) está em cima dessa linha, 3 acima de (5, −3). Então o centro está 3 abaixo, e o raio é 3.",
+        "receita": [
+          "Os pontos (8, −3) e (2, −3) têm o mesmo y. O centro está em x = (8 + 2)/2 = 5.",
+          "Seja o centro (5, k). A distância ao ponto (5, 0) é |k|, e ao ponto (8, −3) vale √(9 + (k + 3)²).",
+          "Igualando ao quadrado: k² = 9 + k² + 6k + 9, que dá 6k = −18 e k = −3.",
+          "Centro (5, −3) e r² = (−3)² = 9, então r = 3.",
+          "Reduzida: (x − 5)² + (y + 3)² = 9.",
+          "Geral: x² + y² − 10x + 6y + 25 + 9 − 9 = 0, ou seja, x² + y² − 10x + 6y + 25 = 0."
+        ],
+        "cotidiano": "Você quer o ponto de uma caixa d'água que fique à mesma distância de três casas. Entre duas casas na mesma rua, o meio da rua é o primeiro candidato. Depois você anda para o lado até igualar com a terceira casa. Esse ajuste dá a altura certa.",
+        "trabalho": "Três pontos geram um sistema de três equações. É um sistema linear, como o que se resolve na planilha com MATRIZ.MULT e MATRIZ.INVERSO. Mas, aqui, os pontos têm mesmo y em dois deles, o que dá o centro em x de graça e reduz o trabalho. Procurar atalhos assim é o que se faz num dado bem estruturado.",
+        "conversa": [
+          {"quem": "Você", "fala": "Tenho três pontos. Monto um sistema com D, E e F?"},
+          {"quem": "Monitor", "fala": "Dá, mas há um atalho. Repare nos dois pontos com y = −3."},
+          {"quem": "Você", "fala": "Estão na mesma altura. O centro está em x = 5, no meio deles."},
+          {"quem": "Monitor", "fala": "Bom. Agora o y do centro: use a mesma distância até (5, 0) e até (8, −3)."},
+          {"quem": "Você", "fala": "k² = 9 + (k + 3)², que dá k = −3."},
+          {"quem": "Monitor", "fala": "E o raio?"},
+          {"quem": "Você", "fala": "A distância de (5, −3) a (5, 0) é 3. A geral é x² + y² − 10x + 6y + 25 = 0."}
+        ],
+        "erro": "O erro comum é trocar o sinal do centro ao passar da reduzida para a geral. O outro é esquecer que o termo solto é a² + b² − r², e somar r². Teste cada um dos três pontos na geral: se algum não fechar em zero, a geral está errada.",
+        "confira": "Teste os três pontos em x² + y² − 10x + 6y + 25. Ponto (5, 0): 25 + 0 − 50 + 0 + 25 = 0. Ponto (8, −3): 64 + 9 − 80 − 18 + 25 = 0. Ponto (2, −3): 4 + 9 − 20 − 18 + 25 = 0. Os três fecham. Fica provado que a circunferência passa pelos três.",
+        "atalho": "Quando dois pontos compartilham y, o centro tem x no meio deles. Quando um terceiro ponto está na mesma vertical do centro, o raio é a diferença de alturas. Aqui, de (5, 0) até o centro (5, −3) são 3 unidades. Ver a geometria economiza o sistema."
+      }
+    },
+    {
+      "id": "ga-s6-l9q8",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Condição para ser circunferência",
+      "origem": "Lista 9 · Q8",
+      "enunciado": "Qual a condição de k para que a equação x² + y² − 4x + 2y + k − 3 = 0 seja uma circunferência?",
+      "alternativas": [
+        {"t": "k > 8", "certa": false, "erro": "Você inverteu a desigualdade. O raio ao quadrado é 8 − k, e para ser positivo é preciso k menor que 8, não maior."},
+        {"t": "k < 5", "certa": false, "erro": "Você esqueceu do −3 junto de k. O termo solto é F = k − 3, e r² = 4 + 1 − (k − 3) = 8 − k. Sem o −3, você teria 5 − k."},
+        {"t": "k < 2", "certa": false, "erro": "Você trocou o sinal do 3 e fez 5 − (k + 3) = 2 − k. O termo solto é k − 3, e subtraí-lo dá 5 − k + 3."},
+        {"t": "k < 8", "certa": true},
+        {"t": "k ≤ 8", "certa": false, "erro": "Com k = 8, o raio ao quadrado vale 0 e a equação descreve um único ponto, (2, −1), e não uma circunferência. A condição pede r² estritamente maior que 0."}
+      ],
+      "dica": "Calcule r² = (D/2)² + (E/2)² − F e exija r² > 0. O F aqui é k − 3.",
+      "resposta": "k < 8.",
+      "ouro": "Circunferência exige r² > 0; r² = 0 vira um ponto e r² < 0 não tem pontos.",
+      "jeitos": {
+        "visual": "A equação x² + y² − 4x + 2y = 3 − k pode ser lida como (x − 2)² + (y + 1)² = 8 − k. O lado direito é o raio ao quadrado. Se 8 − k é positivo, há um círculo. Se é zero, ele encolhe até um ponto. Se é negativo, o círculo some: nenhum ponto do plano resolve a equação.",
+        "receita": [
+          "Complete os quadrados: x² − 4x = (x − 2)² − 4 e y² + 2y = (y + 1)² − 1.",
+          "Substitua: (x − 2)² − 4 + (y + 1)² − 1 + k − 3 = 0.",
+          "Passe os números soltos: (x − 2)² + (y + 1)² = 4 + 1 − k + 3 = 8 − k.",
+          "Para ser circunferência, o lado direito tem de ser positivo: 8 − k > 0.",
+          "Resolva: k < 8."
+        ],
+        "cotidiano": "Um balão só existe se tiver ar. Com ar positivo, ele é uma bola. Sem ar nenhum, é um ponto de borracha murcha. Com ar negativo, não existe. A equação funciona igual: o lado direito é o volume de ar, e precisa ser maior que zero para ter forma de círculo.",
+        "trabalho": "É um teste de validade de dado, como exigir que uma margem seja maior que zero antes de calcular um percentual. Na planilha: `=SE(8-K2>0;\"circunferência\";SE(8-K2=0;\"ponto\";\"vazio\"))`. Três saídas possíveis, e só a primeira serve ao exercício. A decisão em cima do r² é a mesma de um alerta de limite.",
+        "conversa": [
+          {"quem": "Você", "fala": "Preciso que k deixe a equação ser uma circunferência. Qual é o teste?"},
+          {"quem": "Monitor", "fala": "O raio ao quadrado precisa ser positivo. Como se calcula?"},
+          {"quem": "Você", "fala": "(D/2)² + (E/2)² − F. D = −4, E = 2, F = k − 3."},
+          {"quem": "Monitor", "fala": "Substitua."},
+          {"quem": "Você", "fala": "4 + 1 − (k − 3) = 5 − k + 3 = 8 − k."},
+          {"quem": "Monitor", "fala": "E a condição?"},
+          {"quem": "Você", "fala": "8 − k > 0, então k < 8. Sem o igual, porque no 8 vira um ponto."}
+        ],
+        "erro": "Três erros aparecem. Esquecer do −3 e chegar a k < 5. Trocar o sinal do 3 e chegar a k < 2. Ou incluir k = 8, que dá raio zero. O sinal de menos na frente de (k − 3) é o ponto que mais derruba: ele distribui para os dois termos.",
+        "confira": "Teste um valor dentro e um fora. Com k = 0, r² = 8, positivo: circunferência. Com k = 8, r² = 0: um ponto. Com k = 10, r² = −2: nada. Com k = 8, a equação x² + y² − 4x + 2y + 5 = 0 dá (x − 2)² + (y + 1)² = 0, só o ponto (2, −1).",
+        "atalho": "Olhe só os números: 4 + 1 = 5 vem dos termos de x e y, e k − 3 está do outro lado com sinal trocado. O resultado é 5 − k + 3 = 8 − k. O limite é k = 8, e como o círculo desaparece nele, a desigualdade é estrita."
+      }
+    },
+    {
+      "id": "ga-s6-l9q9a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Elipse: focos no eixo x e eixo maior",
+      "origem": "Lista 9 · Q9a",
+      "enunciado": "Determine a equação reduzida da elipse em que F₁ = (−5, 0), F₂ = (5, 0) e o eixo maior tem comprimento 26.",
+      "alternativas": [
+        {"t": "x²/144 + y²/169 = 1", "certa": false, "erro": "Você trocou os denominadores. Os focos estão no eixo x, então o eixo maior é horizontal e o maior denominador, 169, vai embaixo do x²."},
+        {"t": "x²/169 + y²/144 = 1", "certa": true},
+        {"t": "x²/169 + y²/25 = 1", "certa": false, "erro": "Você usou c² = 25 como b². Na elipse, b² = a² − c² = 169 − 25 = 144. O 25 mede onde ficam os focos, e não a largura vertical."},
+        {"t": "x²/676 + y²/651 = 1", "certa": false, "erro": "Você usou 26 como a. O eixo maior mede 2a = 26, então a = 13 e a² = 169. O 26 é o comprimento inteiro."},
+        {"t": "x²/13 + y²/12 = 1", "certa": false, "erro": "Você pôs a = 13 e b = 12 nos denominadores sem elevar ao quadrado. A forma é x²/a² + y²/b², com 169 e 144."}
+      ],
+      "dica": "Eixo maior 26 dá a = 13. Focos em (±5, 0) dão c = 5. Use b² = a² − c².",
+      "resposta": "x²/169 + y²/144 = 1.",
+      "ouro": "Elipse: a² = b² + c². Com a = 13 e c = 5 sai b = 12.",
+      "jeitos": {
+        "visual": "Dois pregos em (−5, 0) e (5, 0) e um barbante de 26 de comprimento. Esticando o barbante com a caneta, ela desenha a elipse: a soma das distâncias aos pregos é sempre 26. A curva toca o eixo x em ±13 e o eixo y em ±12. O eixo maior é horizontal, porque os pregos estão sobre o eixo x.",
+        "receita": [
+          "O eixo maior mede 2a = 26, então a = 13.",
+          "Os focos estão em (±5, 0): c = 5, e o centro é a origem.",
+          "Use a² = b² + c²: 169 = b² + 25, então b² = 144.",
+          "Focos no eixo x: o maior denominador vai embaixo de x².",
+          "Equação: x²/169 + y²/144 = 1."
+        ],
+        "cotidiano": "Uma pista de corrida em forma oval, com dois pontos de abastecimento no eixo comprido. O comprimento total da pista, de ponta a ponta, é o eixo maior, 26. Os pontos de abastecimento ficam a 5 do centro. A largura da pista, 2b, sai da relação entre esses números.",
+        "trabalho": "Dois números dados e um derivado: a e c são entradas, b² é calculado. Na planilha: `=A1^2-C1^2` com A1 = 13 e C1 = 5 devolve 144. É o tipo de campo calculado de uma tabela que você confere depois. O erro comum é lançar c² no lugar de b², o que equivale a mapear a coluna errada.",
+        "conversa": [
+          {"quem": "Você", "fala": "O eixo maior é 26. Então a = 26?"},
+          {"quem": "Monitor", "fala": "26 é o comprimento do eixo inteiro. Quanto vale a, o semieixo?"},
+          {"quem": "Você", "fala": "A metade: 13."},
+          {"quem": "Monitor", "fala": "Os focos dão c. E a relação da elipse?"},
+          {"quem": "Você", "fala": "c = 5, e a² = b² + c². Então b² = 169 − 25 = 144."},
+          {"quem": "Monitor", "fala": "Qual denominador vai com x²?"},
+          {"quem": "Você", "fala": "O maior, 169, porque os focos estão no eixo x."}
+        ],
+        "erro": "Três erros comuns. Usar 26 como a. Usar c² como b². Ou trocar os denominadores. O primeiro é de leitura: o enunciado dá o comprimento do eixo, e a é a metade. Os outros dois, de método: lembre que na elipse o maior é a² e c² é o que se tira dele.",
+        "confira": "Veja se o foco está onde deveria. Com a² = 169 e b² = 144, c² = 169 − 144 = 25 e c = 5. Os focos são (±5, 0), como o enunciado. Teste também o vértice (13, 0): 169/169 + 0 = 1. E o ponto (0, 12): 0 + 144/144 = 1. Tudo fecha.",
+        "atalho": "Os números 5, 12, 13 formam um trio pitagórico: 25 + 144 = 169. Quando c = 5 e a = 13, a conta de b dá 12 de cabeça. Esse trio aparece em exercícios de lista, e reconhecê-lo evita fazer a subtração."
+      }
+    }
+  ]
+}

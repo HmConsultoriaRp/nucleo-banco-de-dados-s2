@@ -1,0 +1,495 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l10q6b",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 4,
+      "tema": "Parâmetro k: elipse com focos no eixo x",
+      "origem": "Lista 10 · Q6b",
+      "enunciado": "A equação x²/(k − 3) + y²/(2k − 10) = 1 descreve uma elipse, uma circunferência, uma hipérbole ou nada, conforme o valor de k. Para quais valores de k ela é uma elipse com os focos no eixo x?",
+      "alternativas": [
+        {
+          "t": "3 < k < 7",
+          "certa": false,
+          "erro": "Esqueceu que 2k − 10 também precisa ser positivo, o que exige k > 5. Entre 3 e 5 esse denominador é negativo e a curva vira hipérbole."
+        },
+        {
+          "t": "5 < k < 7",
+          "certa": true
+        },
+        {
+          "t": "k > 7",
+          "certa": false,
+          "erro": "Com k > 7 o denominador de y² é o maior, então o semieixo maior está no y e os focos ficam no eixo y."
+        },
+        {
+          "t": "3 < k < 5",
+          "certa": false,
+          "erro": "Nesse intervalo 2k − 10 é negativo. Com um denominador negativo a equação é de hipérbole, não de elipse."
+        },
+        {
+          "t": "k < 7",
+          "certa": false,
+          "erro": "Faltou a positividade. Com k menor que 5, pelo menos um denominador é negativo ou zero, e a curva deixa de ser elipse."
+        }
+      ],
+      "dica": "Duas condições: os dois denominadores positivos, e o do x² maior que o do y² (o semieixo maior fica no x).",
+      "resposta": "k − 3 > 0 e 2k − 10 > 0 dão k > 5; k − 3 > 2k − 10 dá k < 7. Resposta: 5 < k < 7.",
+      "jeitos": {
+        "visual": "Numa elipse os dois termos são positivos. O eixo maior fica no x quando o denominador do x² é o maior: assim a oval é mais larga que alta, com focos nas pontas do eixo horizontal. Por exemplo, k = 6 dá x²/3 + y²/2 = 1, mais larga (√3 ≈ 1,73) que alta (√2 ≈ 1,41).",
+        "receita": [
+          "Elipse pede os dois denominadores positivos: k − 3 > 0 (k > 3) e 2k − 10 > 0 (k > 5). Fica k > 5.",
+          "Focos no eixo x pedem o x² com o maior denominador: k − 3 > 2k − 10.",
+          "Resolva: 7 > k, isto é, k < 7.",
+          "Junte as duas condições: 5 < k < 7.",
+          "Teste um valor do meio, k = 6: x²/3 + y²/2 = 1, elipse com o maior denominador no x."
+        ],
+        "cotidiano": "Dois alunos disputando espaço numa sala: cada denominador é o tamanho da mesa em uma direção, e as duas têm de existir, ou seja, ser positivas. A mesa do x tem de ser a maior para a sala ficar comprida na horizontal. Quando a sala fica comprida no x, os focos ficam nas pontas do corredor.",
+        "trabalho": "Pense em duas regras de validação em SQL, `WHERE k > 5 AND k < 7`. A primeira filtra denominadores inválidos, a segunda escolhe o eixo. Cada uma elimina uma faixa de k. Depois de separar em faixas, teste um ponto de cada uma, como k = 4, 6 e 8, para ver que só o do meio satisfaz as duas regras.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Para elipse, só preciso k − 3 > 0, então k > 3."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o outro denominador? Também precisa ser positivo."
+          },
+          {
+            "quem": "Você",
+            "fala": "2k − 10 > 0 dá k > 5. Então k > 5."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Agora os focos no eixo x. Qual denominador tem de ser maior?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O do x², k − 3 > 2k − 10, então k < 7."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Junte."
+          },
+          {
+            "quem": "Você",
+            "fala": "5 < k < 7."
+          }
+        ],
+        "erro": "O erro comum é parar em k > 3 e esquecer a positividade do segundo denominador. Outro é escolher o lado da desigualdade ao contrário, k > 7, que põe os focos no y. O terceiro é incluir os extremos: k = 5 anula um denominador e k = 7 dá circunferência.",
+        "confira": "Teste k = 6: x²/3 + y²/2 = 1. Denominadores 3 e 2, ambos positivos, 3 > 2, elipse com focos no x. Teste k = 4: x²/1 + y²/(−2) = 1, hipérbole, fora. Teste k = 8: x²/5 + y²/6 = 1, focos no y, fora.",
+        "atalho": "Os pontos de corte são os valores que mexem em algo: 3 e 5 zeram denominadores, 7 iguala os dois. Em ordem crescente, 3, 5, 7. A faixa entre o 5 e o 7 é a única em que ambos são positivos e o do x é o maior."
+      }
+    },
+    {
+      "id": "ga-s6-l10q6c",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 4,
+      "tema": "Parâmetro k: elipse com focos no eixo y",
+      "origem": "Lista 10 · Q6c",
+      "enunciado": "A equação x²/(k − 3) + y²/(2k − 10) = 1 descreve uma elipse, uma circunferência, uma hipérbole ou nada, conforme o valor de k. Para quais valores de k ela é uma elipse com os focos no eixo y?",
+      "alternativas": [
+        {
+          "t": "k > 7",
+          "certa": true
+        },
+        {
+          "t": "5 < k < 7",
+          "certa": false,
+          "erro": "Nesse intervalo o denominador do x² ainda é o maior, então os focos estão no eixo x."
+        },
+        {
+          "t": "k > 5",
+          "certa": false,
+          "erro": "Faltou comparar os dois: entre 5 e 7 o maior denominador ainda é o do x². Para o y² ser o maior é preciso 2k − 10 > k − 3."
+        },
+        {
+          "t": "k < 3",
+          "certa": false,
+          "erro": "Com k < 3 os dois denominadores são negativos, e a equação não tem pontos reais (conjunto vazio)."
+        },
+        {
+          "t": "k = 7",
+          "certa": false,
+          "erro": "Em k = 7 os dois denominadores são iguais a 4: é a circunferência, não uma elipse."
+        }
+      ],
+      "dica": "Os focos ficam no eixo do maior denominador. Aqui é o y² que deve ter o maior denominador.",
+      "resposta": "2k − 10 > k − 3 dá k > 7, e com k > 7 os dois denominadores são positivos.",
+      "jeitos": {
+        "visual": "Dessa vez a oval é mais alta que larga, e os focos ficam nas pontas do eixo vertical. Por exemplo, k = 8 dá x²/5 + y²/6 = 1: a altura é √6 ≈ 2,45 e a largura é √5 ≈ 2,24. Quanto maior o k, mais alta fica a oval em relação à largura.",
+        "receita": [
+          "Compare os denominadores: o do y² deve ser maior, 2k − 10 > k − 3.",
+          "Passe o k e os números: 2k − k > 10 − 3, ou seja, k > 7.",
+          "Confira a positividade: com k > 7, k − 3 > 4 e 2k − 10 > 4, os dois positivos.",
+          "Resposta: k > 7. Teste k = 8: x²/5 + y²/6 = 1, maior denominador no y."
+        ],
+        "cotidiano": "Imagine uma bola de rúgbi. Se está em pé, o eixo comprido é vertical, e os focos ficam em cima e embaixo, dentro da bola. O denominador do y² é o tamanho da altura ao quadrado. Para a bola ficar em pé, esse denominador tem de ganhar do denominador da largura.",
+        "trabalho": "A questão é um filtro de faixas de k. Aqui só sobra uma faixa aberta, k > 7. Numa planilha, uma fórmula `=SE(E(A1>7;A1<100);\"focos em y\";\"outro\")` marca a faixa. Depois de separar em faixas, confira que o resultado não cai 100% num só grupo: valores abaixo de 7 devem cair em outra classe.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Os focos no eixo y, então o y² tem de ter denominador maior."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Escreva a desigualdade."
+          },
+          {
+            "quem": "Você",
+            "fala": "2k − 10 > k − 3, então k > 7."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a positividade dos denominadores?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Com k > 7, k − 3 vale mais que 4. O outro também. Os dois são positivos."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o que acontece em k = 7?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Os dois valem 4, é circunferência. Fica de fora."
+          }
+        ],
+        "erro": "O deslize mais comum é parar em k > 5, a condição de positividade do y², sem comparar os dois denominadores. Outro é confundir qual denominador manda no eixo: o foco vai para o eixo do denominador maior, não do menor. E o terceiro é incluir o 7, que dá circunferência.",
+        "confira": "Teste k = 8: x²/5 + y²/6 = 1, denominador maior no y, elipse com focos em y. Teste k = 6: x²/3 + y²/2 = 1, focos em x, fora. Teste k = 7: x²/4 + y²/4 = 1, círculo, fora.",
+        "atalho": "Reaproveite a faixa do item anterior: o ponto de corte é o mesmo 7. Abaixo dele (e acima de 5), focos em x. Acima, focos em y. Não há outro intervalo, porque para k > 7 as duas condições de positividade já valem."
+      }
+    },
+    {
+      "id": "ga-s6-l10q6d",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 4,
+      "tema": "Parâmetro k: hipérbole com focos no eixo x",
+      "origem": "Lista 10 · Q6d",
+      "enunciado": "A equação x²/(k − 3) + y²/(2k − 10) = 1 descreve uma elipse, uma circunferência, uma hipérbole ou nada, conforme o valor de k. Para quais valores de k ela é uma hipérbole com os focos no eixo x?",
+      "alternativas": [
+        {
+          "t": "5 < k < 7",
+          "certa": false,
+          "erro": "Nesse intervalo os dois denominadores são positivos: a curva é elipse, não hipérbole."
+        },
+        {
+          "t": "k > 5",
+          "certa": false,
+          "erro": "Com k > 5 os dois denominadores são positivos (k − 3 > 2 e 2k − 10 > 0): é elipse ou circunferência, sem sinal de menos."
+        },
+        {
+          "t": "k < 3",
+          "certa": false,
+          "erro": "Com k < 3 os dois denominadores são negativos e a equação não tem pontos reais."
+        },
+        {
+          "t": "3 < k < 5",
+          "certa": true
+        },
+        {
+          "t": "Nunca é possível",
+          "certa": false,
+          "erro": "É possível: k = 4 dá x²/1 + y²/(−2) = 1, isto é, x² − y²/2 = 1, uma hipérbole com focos no eixo x."
+        }
+      ],
+      "dica": "Hipérbole é a equação com um denominador positivo e outro negativo. Os focos vão para o eixo do termo positivo.",
+      "resposta": "x² positivo (k − 3 > 0) e y² negativo (2k − 10 < 0) dão 3 < k < 5.",
+      "jeitos": {
+        "visual": "Quando um denominador é negativo, o sinal de menos aparece entre os termos, e a oval abre em dois ramos. Se o x² é o positivo, os ramos abrem para a direita e para a esquerda, e os focos ficam no eixo x. Com k = 4 sai x² − y²/2 = 1, com vértices em (±1, 0).",
+        "receita": [
+          "Hipérbole com focos em x: o termo positivo é o do x², o negativo é o do y².",
+          "O x² positivo pede k − 3 > 0, isto é, k > 3.",
+          "O y² negativo pede 2k − 10 < 0, isto é, k < 5.",
+          "Junte: 3 < k < 5. Teste k = 4: x²/1 − y²/2 = 1, hipérbole com focos no x."
+        ],
+        "cotidiano": "Pense em um semáforo com duas luzes: uma verde (denominador positivo), outra vermelha (negativo). Se as duas fossem verdes, seria elipse. Se as duas vermelhas, nenhuma imagem. Com uma verde e uma vermelha, sai a hipérbole. A luz verde diz em qual eixo estão os focos: aqui, a do x.",
+        "trabalho": "Pense numa tabela com duas colunas de sinais, uma por denominador. Positivo-positivo é elipse, positivo-negativo é hipérbole, negativo-negativo é vazio. Em cada faixa de k você só precisa dos sinais. É como classificar lançamentos em créditos e débitos antes de fazer qualquer conta com os valores.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Hipérbole: um sinal positivo, um negativo. Qual vai em x?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Focos no eixo x pedem o positivo no x²."
+          },
+          {
+            "quem": "Você",
+            "fala": "Então k − 3 > 0 e 2k − 10 < 0. Dá k > 3 e k < 5."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Junte e teste um valor."
+          },
+          {
+            "quem": "Você",
+            "fala": "3 < k < 5. Com k = 4, x²/1 + y²/(−2) = 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Que curva é essa?"
+          },
+          {
+            "quem": "Você",
+            "fala": "x² − y²/2 = 1, uma hipérbole com focos no x."
+          }
+        ],
+        "erro": "O erro é confundir 'focos no eixo x' com 'x² com o maior denominador', que vale para a elipse. Na hipérbole o foco vai para o eixo do termo positivo, não do maior. Outro é achar que a hipérbole é impossível aqui: ela existe, com focos no eixo x, no intervalo 3 < k < 5.",
+        "confira": "Teste k = 4: x²/1 + y²/(−2) = 1, ou x² − y²/2 = 1, hipérbole com x² positivo. Teste k = 6: x²/3 + y²/2 = 1, elipse, fora. Teste k = 2: x²/(−1) + y²/(−6) = 1, vazio, fora.",
+        "atalho": "Pontos de corte: 3 e 5. Entre eles, o primeiro denominador é positivo e o segundo é negativo. Abaixo de 3, ambos negativos. Acima de 5, ambos positivos. A faixa do meio é a da hipérbole com focos em x."
+      }
+    },
+    {
+      "id": "ga-s6-l10q6e",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 4,
+      "tema": "Parâmetro k: hipérbole com focos no eixo y",
+      "origem": "Lista 10 · Q6e",
+      "enunciado": "A equação x²/(k − 3) + y²/(2k − 10) = 1 descreve uma elipse, uma circunferência, uma hipérbole ou nada, conforme o valor de k. Para quais valores de k ela é uma hipérbole com os focos no eixo y?",
+      "alternativas": [
+        {
+          "t": "k < 3",
+          "certa": false,
+          "erro": "Com k < 3 os dois denominadores são negativos, e a equação não tem pontos. Isso não é hipérbole."
+        },
+        {
+          "t": "3 < k < 5",
+          "certa": false,
+          "erro": "Nesse intervalo o x² é positivo e o y² é negativo: é hipérbole, mas com focos no eixo x, não no y."
+        },
+        {
+          "t": "Nunca é possível",
+          "certa": true
+        },
+        {
+          "t": "k > 7",
+          "certa": false,
+          "erro": "Com k > 7 os dois denominadores são positivos: é elipse com focos em y."
+        },
+        {
+          "t": "k < 5",
+          "certa": false,
+          "erro": "Esse intervalo mistura k < 3 (vazio) e 3 < k < 5 (hipérbole com focos em x). Nenhum dos dois é hipérbole com focos em y."
+        }
+      ],
+      "dica": "Focos em y pedem o y² positivo e o x² negativo: k − 3 < 0 e 2k − 10 > 0. Veja se essas duas condições podem valer juntas.",
+      "resposta": "k < 3 e k > 5 não podem valer ao mesmo tempo, então nunca é possível.",
+      "jeitos": {
+        "visual": "Para os ramos abrirem para cima e para baixo, o y² precisa ser o positivo e o x² o negativo. Mas isso exigiria k abaixo de 3 e acima de 5 ao mesmo tempo. Na reta numérica as duas semirretas não se encontram: o 3 vem antes do 5, e não existe número em que a hipérbole assuma essa posição.",
+        "receita": [
+          "Hipérbole com focos em y: o y² é positivo, o x² é negativo.",
+          "O x² negativo pede k − 3 < 0, isto é, k < 3.",
+          "O y² positivo pede 2k − 10 > 0, isto é, k > 5.",
+          "As duas condições (k < 3 e k > 5) não têm número em comum. Resposta: nunca é possível.",
+          "Confirme a mesma coisa pelo outro lado: qualquer k testado cai em elipse, vazio ou hipérbole com focos em x."
+        ],
+        "cotidiano": "Pense em duas portas que só abrem em andares que não coincidem: uma abre abaixo do 3º andar e a outra só acima do 5º. Nenhum andar serve às duas. Aqui as portas são as duas condições de sinal, e como elas não podem estar abertas ao mesmo tempo, a hipérbole com focos em y não existe nesta família.",
+        "trabalho": "Quando duas regras de validação se contradizem, a consulta devolve zero linhas, como `WHERE k < 3 AND k > 5`. Isso não é erro: é uma resposta válida, que se escreve 'nunca é possível' (conjunto vazio de valores de k). Na conciliação, uma divergência que nenhum lançamento explica também é resposta, e se registra.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Focos em y. Então o y² é positivo e o x² é negativo."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Escreva as duas condições."
+          },
+          {
+            "quem": "Você",
+            "fala": "k − 3 < 0 dá k < 3, e 2k − 10 > 0 dá k > 5."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Existe um número que seja menor que 3 e maior que 5?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. Então nunca é possível."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso mesmo. Ao testar k = 2, k = 4 e k = 6, o que aparece?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Vazio, hipérbole com focos em x e elipse."
+          }
+        ],
+        "erro": "O erro é forçar uma resposta: mesmo sem solução, muita gente escreve '3 < k < 5' por reflexo do item anterior, ou 'k < 3', onde os sinais dos denominadores parecem 'combinar'. Assim a hipérbole do item d, com focos em x, é confundida com a do item e.",
+        "confira": "Teste uma amostra: k = 0 (vazio), k = 4 (hipérbole com focos em x), k = 6 (elipse), k = 10 (elipse). Em nenhuma sobra uma hipérbole com y² positivo. Uma varredura mais fina em k de −30 a 30, de décimo em décimo, confirma: nenhum valor dá x² negativo e y² positivo ao mesmo tempo.",
+        "atalho": "Antes de calcular, olhe os dois sinais: para o y² ser positivo, k > 5; para o x² ser negativo, k < 3. Como 5 > 3, as condições são incompatíveis. Dá para responder em dez segundos só comparando 3 e 5."
+      }
+    },
+    {
+      "id": "ga-s6-l10q6f",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Parâmetro k: conjunto vazio",
+      "origem": "Lista 10 · Q6f",
+      "enunciado": "A equação x²/(k − 3) + y²/(2k − 10) = 1 descreve uma elipse, uma circunferência, uma hipérbole ou nada, conforme o valor de k. Para quais valores de k a equação representa o conjunto vazio?",
+      "alternativas": [
+        {
+          "t": "k < 5",
+          "certa": false,
+          "erro": "Entre 3 e 5, o x² tem denominador positivo e a curva é uma hipérbole, que não é vazia. O vazio exige os dois denominadores negativos."
+        },
+        {
+          "t": "3 < k < 5",
+          "certa": false,
+          "erro": "Nesse intervalo a curva é hipérbole com focos no x, que tem pontos."
+        },
+        {
+          "t": "Nunca é possível",
+          "certa": false,
+          "erro": "É possível: k = 0 dá x²/(−3) + y²/(−10) = 1. A soma de dois números que nunca são positivos não pode dar 1."
+        },
+        {
+          "t": "k > 7",
+          "certa": false,
+          "erro": "Com k > 7 os dois denominadores são positivos: é elipse com focos em y, que tem pontos."
+        },
+        {
+          "t": "k < 3",
+          "certa": true
+        }
+      ],
+      "dica": "Soma de duas partes que nunca são positivas não pode dar 1. Veja quando os dois denominadores são negativos.",
+      "resposta": "k − 3 < 0 e 2k − 10 < 0 valem juntas para k < 3.",
+      "jeitos": {
+        "visual": "Com os dois denominadores negativos, cada termo é um número negativo ou zero. Você teria de achar x e y tais que a soma de dois números que nunca são positivos dê 1. Não existe. Então o gráfico é um plano em branco: não há nenhum ponto da curva para desenhar.",
+        "receita": [
+          "Procure quando os dois denominadores são negativos: k − 3 < 0 e 2k − 10 < 0.",
+          "A primeira dá k < 3, a segunda dá k < 5.",
+          "Ambas valem quando k < 3.",
+          "Nesse caso, x²/(negativo) + y²/(negativo) ≤ 0, que nunca é igual a 1. Conjunto vazio.",
+          "Teste k = 0: x²/(−3) + y²/(−10) = 1 não tem solução real."
+        ],
+        "cotidiano": "Imagine encher um copo com duas torneiras que só sugam água. Por mais que você abra, o nível nunca sobe até 1. Cada termo é uma torneira que só subtrai: o mais que ele consegue é zero. A soma nunca chega a 1, e o copo fica vazio para sempre, sem nenhum ponto no gráfico.",
+        "trabalho": "Uma tabela cujas duas colunas só têm valores menores ou iguais a zero nunca soma um total positivo. Nesse caso, uma consulta `SELECT ... WHERE total = 1` retorna zero linhas. Aqui é o mesmo: faça a classificação por sinal antes de qualquer cálculo. É o caso negativo com negativo da tabela de sinais.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Vazio seria quando as duas partes têm denominador negativo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Escreva as duas condições."
+          },
+          {
+            "quem": "Você",
+            "fala": "k − 3 < 0 dá k < 3 e 2k − 10 < 0 dá k < 5."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Para as duas valerem ao mesmo tempo, qual é a faixa?"
+          },
+          {
+            "quem": "Você",
+            "fala": "k < 3, porque dentro dela as duas valem."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Por que isso é vazio?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Soma de dois números ≤ 0 não é 1, então não tem ponto."
+          }
+        ],
+        "erro": "O erro é parar em k < 5, que só garante um denominador negativo. Entre 3 e 5, o x² tem denominador positivo e a curva existe como hipérbole. Outro é dizer que 'nunca é possível', confundindo com o item e, que pedia outra coisa.",
+        "confira": "Teste k = 0: −x²/3 − y²/10 = 1, que não tem solução (lado esquerdo ≤ 0). Teste k = 4: x²/1 − y²/2 = 1, tem pontos, como (1, 0). Teste k = 2,9: denominadores −0,1 e −4,2, vazio. E k = 3,1: 0,1 e −3,8, hipérbole.",
+        "atalho": "O ponto de corte é o 3, não o 5. O 5 só começa a valer quando o x² também já é negativo ou zero. Regra: o vazio é a faixa abaixo do menor dos zeros dos denominadores, que são 3 e 5, ou seja, k < 3."
+      }
+    },
+    {
+      "id": "ga-s6-l10q7",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Lugar geométrico: soma das distâncias constante",
+      "origem": "Lista 10 · Q7",
+      "enunciado": "Considere dois pontos distintos A e B de um plano. O lugar geométrico dos pontos P desse plano tal que a soma das distâncias de P aos pontos A e B é constante é uma curva denominada:",
+      "alternativas": [
+        {
+          "t": "Hipérbole",
+          "certa": false,
+          "erro": "A hipérbole é a curva em que a diferença (em valor absoluto) das distâncias aos dois focos é constante, e não a soma."
+        },
+        {
+          "t": "Elipse",
+          "certa": true
+        },
+        {
+          "t": "Reta",
+          "certa": false,
+          "erro": "A reta é o lugar dos pontos equidistantes de dois pontos (a mediatriz): é a distância a A igual à distância a B, e não a soma constante."
+        },
+        {
+          "t": "Circunferência",
+          "certa": false,
+          "erro": "A circunferência é o conjunto dos pontos à mesma distância de um único ponto, o centro. Aqui há dois pontos fixos."
+        },
+        {
+          "t": "Parábola",
+          "certa": false,
+          "erro": "A parábola mede a distância a um ponto (foco) e a uma reta (diretriz), e não a dois pontos."
+        }
+      ],
+      "dica": "Lembre do barbante preso em dois pregos, esticado com a ponta do lápis: o comprimento é a soma das duas distâncias.",
+      "resposta": "Soma constante das distâncias a dois pontos fixos: elipse.",
+      "jeitos": {
+        "visual": "Finque dois pregos em A e B e prenda um barbante frouxo neles. Estique o barbante com a ponta de um lápis e dê a volta. O lápis desenha uma oval: a elipse. O comprimento do barbante é a soma das distâncias, constante. Os pregos são os focos, e quanto mais afastados entre si, mais achatada fica a oval.",
+        "receita": [
+          "Leia a definição: soma das distâncias a dois pontos fixos, constante.",
+          "Compare com as outras: hipérbole é diferença, parábola é ponto e reta, circunferência é um só ponto.",
+          "Associe com o barbante nos dois pregos: dá uma oval.",
+          "Resposta: elipse. Os pontos A e B são os focos."
+        ],
+        "cotidiano": "O jardineiro desenha um canteiro oval com uma corda amarrada em duas estacas: a corda tem comprimento fixo, e a ponta do giz traça o contorno. É o mesmo princípio de uma pista de corrida oval. A soma das distâncias às estacas é o comprimento da corda, que não muda. Esse é o desenho clássico da elipse.",
+        "trabalho": "Em uma conciliação com duas contas de origem, imagine que a soma dos dois saldos deve dar sempre o mesmo total. Esse total constante é a corda. Cada lançamento válido é um ponto da curva. Se a regra fosse 'diferença constante', o que se desenharia seria uma hipérbole, e se a regra fosse 'só uma conta', uma circunferência.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Soma das distâncias a dois pontos. Lembra a circunferência?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A circunferência usa um só ponto, o centro. Aqui são dois pontos, A e B."
+          },
+          {
+            "quem": "Você",
+            "fala": "Então é a hipérbole?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A hipérbole usa a diferença das distâncias, não a soma."
+          },
+          {
+            "quem": "Você",
+            "fala": "Soma de duas distâncias constante... o barbante nos dois pregos?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso, o desenho da elipse."
+          },
+          {
+            "quem": "Você",
+            "fala": "Então a resposta é elipse."
+          }
+        ],
+        "erro": "A confusão mais comum é entre elipse e hipérbole, porque as duas têm dois focos: soma constante é elipse e diferença constante é hipérbole. Outro engano é a circunferência, que é o caso em que os dois focos coincidem, mas a definição pede dois pontos distintos A e B.",
+        "confira": "Teste com números: A = (−3, 0), B = (3, 0), soma 10. O ponto P = (5, 0): distâncias 2 e 8, soma 10. O ponto Q = (0, 4): distâncias 5 e 5, soma 10. Os dois estão na mesma curva, uma elipse com a = 5, c = 3 e b = 4.",
+        "atalho": "Palavra-chave: soma = elipse. Diferença = hipérbole. Distância a ponto e reta = parábola. Distância a um só ponto = circunferência. Quatro palavras para lembrar e a questão fecha em segundos."
+      }
+    }
+  ]
+}

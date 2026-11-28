@@ -1,0 +1,246 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l11q7",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Distância de um ponto à esfera",
+      "origem": "Lista 11 · Q7",
+      "enunciado": "Calcule a distância do ponto P = (5, −1, 3) à esfera x² + y² + z² − 2x + 2y − 4z + 2 = 0. Qual é essa distância?",
+      "alternativas": [
+        {"t": "√17 + 2", "certa": false, "erro": "Você somou o raio, como se P estivesse do outro lado da bola. P está fora (√17 ≈ 4,12 é maior que o raio 2), então o trecho até a casca é a distância ao centro menos o raio."},
+        {"t": "√17", "certa": false, "erro": "Esse é o tamanho do trecho de P até o centro da esfera. A esfera é só a casca, e falta tirar o raio 2 desse trecho."},
+        {"t": "√17 − 4", "certa": false, "erro": "Você subtraiu o r² = 4, e não o raio 2. A distância ao centro e o raio estão na mesma unidade, mas o r² não. O certo é √17 − 2."},
+        {"t": "√17 − 2", "certa": true},
+        {"t": "√13", "certa": false, "erro": "√(17 − 4) é o comprimento do trecho da tangente de P até a esfera, e não a distância até ela. A distância é o menor caminho, que passa pelo centro: √17 − 2."}
+      ],
+      "dica": "Ache centro e raio. Se o ponto está fora, a distância à esfera é a distância ao centro menos o raio.",
+      "resposta": "Centro (1, −1, 2), r² = 1 + 1 + 4 − 2 = 4, r = 2. Distância de P ao centro: √(16 + 0 + 1) = √17 ≈ 4,12, maior que 2, então P está fora. Distância à esfera: √17 − 2 ≈ 2,12.",
+      "jeitos": {
+        "visual": "Você está a √17 passos do centro de uma bola de raio 2. Andando em linha reta até o centro, a primeira coisa que você toca é a casca, depois de percorrer √17 menos o raio. O trecho de 2 que sobra dentro da bola não conta, porque a distância é até a casca. Ponto fora da bola: subtrai o raio. Ponto dentro: a conta seria o raio menos a distância.",
+        "receita": [
+          "Ache o centro e o raio de S. O centro vem da metade dos coeficientes: (1, −1, 2). O r² é 1 + 1 + 4 − 2 = 4, então r = 2.",
+          "Calcule a distância de P ao centro: (5 − 1, −1 − (−1), 3 − 2) = (4, 0, 1), e √(16 + 0 + 1) = √17.",
+          "Compare com o raio: √17 ≈ 4,12 é maior que 2, então P está fora.",
+          "Para ponto fora, a distância à esfera é a distância ao centro menos o raio: √17 − 2."
+        ],
+        "cotidiano": "Você está numa praça com uma fonte redonda no meio. A distância até a fonte não é a distância até o centro dela, e sim até a borda. Você mede até o centro e tira o raio da fonte. Se esquecer de tirar, sobra a medida até o meio da água, que não é onde seus pés conseguem chegar.",
+        "trabalho": "Em dados, é a margem entre um valor e um limite: a medida até o centro da faixa menos a meia-largura da faixa. A distância ao centro, √17, é o valor bruto, e o raio 2 é a folga que a faixa já cobre. O resto, √17 − 2, é quanto o ponto está acima do limite, como o desvio de uma tolerância estourada.",
+        "conversa": [
+          {"quem": "Você", "fala": "Achei a distância de P ao centro: √17. É essa a resposta?"},
+          {"quem": "Monitor", "fala": "Essa é até o centro. A esfera é só a casca. Qual é o raio?"},
+          {"quem": "Você", "fala": "O r² é 4, então r = 2."},
+          {"quem": "Monitor", "fala": "P está dentro ou fora?"},
+          {"quem": "Você", "fala": "√17 passa de 4, então fora."},
+          {"quem": "Monitor", "fala": "Fora: tire o raio. Dá √17 − 2."}
+        ],
+        "erro": "Quatro erros: parar em √17, que é até o centro; somar o raio em vez de subtrair; subtrair o r² = 4 em vez do raio 2; e usar √(17 − 4) = √13, que é o comprimento da tangente. Antes da conta, descubra se o ponto está fora, porque a regra muda se ele estiver dentro.",
+        "confira": "A tangente √13 ≈ 3,61 é mais longa que √17 − 2 ≈ 2,12, como deve ser, porque é um caminho inclinado. Além disso, 2,12 + 2 = 4,12 = √17: o trecho até a casca mais o raio fecha a distância até o centro.",
+        "atalho": "Fora da esfera: distância ao centro menos raio. Com P = (5, −1, 3) e centro (1, −1, 2), o vetor é (4, 0, 1) e a norma é √17. Só resta tirar o 2. Alternativa com +2 dá mais que a distância até o centro, e alternativa com −4 trocou o raio pelo r²."
+      }
+    },
+    {
+      "id": "ga-s6-l11q8",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Extremidades do diâmetro perpendicular a um plano",
+      "origem": "Lista 11 · Q8",
+      "enunciado": "Determine as extremidades do diâmetro da esfera x² + y² + z² + 4x − 4y = 0 que é perpendicular ao plano x − y − 2 = 0. Quais são as extremidades?",
+      "alternativas": [
+        {"t": "(0, 0, 0) e (−4, 4, 0)", "certa": true},
+        {"t": "(−2, 2, 0) e (0, 0, 0)", "erro": "O ponto (−2, 2, 0) é o centro, e não uma extremidade. As extremidades ficam a um raio, 2√2, do centro, uma para cada lado, na direção da normal do plano."},
+        {"t": "(2, −2, 0) e (−6, 6, 0)", "erro": "O passo a partir do centro foi (4, −4, 0), que mede 4√2, o dobro do raio. O passo certo é (2, −2, 0), que mede 2√2. Esses pontos nem estão na esfera."},
+        {"t": "(0, 4, 0) e (−4, 0, 0)", "erro": "Esses dois pontos estão na esfera e a ligação passa pelo centro, mas a direção entre eles é (4, 4, 0), paralela ao plano: (4, 4, 0)·(1, −1, 0) = 0. O diâmetro pedido tem a direção da normal, (1, −1, 0)."},
+        {"t": "(−2 + 2√2, 2 − 2√2, 0) e (−2 − 2√2, 2 + 2√2, 0)", "erro": "Você multiplicou o raio 2√2 pelo vetor (1, −1, 0) sem dividir pela norma √2. Assim o passo mede 4, e não 2√2. O passo certo é o raio vezes o vetor unitário (1, −1, 0)/√2, que dá (2, −2, 0)."}
+      ],
+      "dica": "A direção do diâmetro é a normal do plano, (1, −1, 0). Parta do centro e ande um raio para cada lado.",
+      "resposta": "Centro (−2, 2, 0), r² = 4 + 4 = 8, r = 2√2. Normal do plano: (1, −1, 0), com norma √2. Passo de comprimento r: 2√2 · (1, −1, 0)/√2 = (2, −2, 0). Extremidades: (−2, 2, 0) ± (2, −2, 0), isto é, (0, 0, 0) e (−4, 4, 0).",
+      "jeitos": {
+        "visual": "O diâmetro é um espeto que passa pelo centro (−2, 2, 0) e aponta na direção da normal (1, −1, 0). Do centro, você anda um raio para cada lado. Como o raio é 2√2 e o vetor (1, −1, 0) mede √2, o passo certo é duas vezes esse vetor, (2, −2, 0). Cada extremidade fica a esse passo do centro, e uma delas cai na origem.",
+        "receita": [
+          "Ache o centro e o raio: centro (−2, 2, 0), r² = 4 + 4 = 8, r = 2√2.",
+          "A direção do diâmetro é a normal do plano, (1, −1, 0).",
+          "Ajuste o comprimento para r. Como (1, −1, 0) mede √2, o fator é 2√2/√2 = 2, e o passo é (2, −2, 0).",
+          "Extremidades: centro ± passo, isto é, (−2 + 2, 2 − 2, 0) e (−2 − 2, 2 + 2, 0)."
+        ],
+        "cotidiano": "Uma bola de basquete com um espeto passando pelo centro. Para descobrir onde o espeto sai, você parte do centro e anda um raio para cada lado, na direção do espeto. Quem anda sem medir sai longe ou perto demais. A régua aqui é o comprimento: o passo tem de medir exatamente o raio.",
+        "trabalho": "É um ajuste de escala, como converter uma coluna para outra unidade. O vetor (1, −1, 0) aponta para o lugar certo, mas mede √2, e você precisa dele medindo 2√2. O fator de conversão é 2√2/√2 = 2. Em planilha, `=RAIZ(8)/RAIZ(2)` dá 2. Esse fator multiplica a direção, e o resultado é o passo.",
+        "conversa": [
+          {"quem": "Você", "fala": "A direção é (1, −1, 0). Somo isso ao centro?"},
+          {"quem": "Monitor", "fala": "Com esse comprimento, você anda √2. O raio é 2√2. Quanto falta?"},
+          {"quem": "Você", "fala": "Preciso multiplicar por 2."},
+          {"quem": "Monitor", "fala": "Então o passo é (2, −2, 0). Agora vá para os dois lados."},
+          {"quem": "Você", "fala": "(−2 + 2, 2 − 2, 0) = (0, 0, 0) e (−2 − 2, 2 + 2, 0) = (−4, 4, 0)."},
+          {"quem": "Monitor", "fala": "Confirme que as duas estão na esfera."}
+        ],
+        "erro": "Quatro tropeços: tratar o centro como extremidade; andar um passo de 4 em vez de 2, dobrando o raio; multiplicar o raio pelo vetor sem dividir por √2, o que deixa raízes soltas; e pegar dois pontos da esfera cuja ligação passa pelo centro mas fica paralela ao plano, como (0, 4, 0) e (−4, 0, 0).",
+        "confira": "As duas extremidades estão na esfera? Em (0, 0, 0), o lado esquerdo vale 0. Em (−4, 4, 0): 16 + 16 − 16 − 16 = 0. O ponto médio é (−2, 2, 0), o centro. A direção entre elas é (−4, 4, 0), múltipla de (1, −1, 0), a normal do plano. Os três testes passaram.",
+        "atalho": "A esfera não tem termo constante, então ela passa pela origem, e (0, 0, 0) é candidato a extremidade. A outra é o simétrico em relação ao centro (−2, 2, 0): 2·(−2, 2, 0) − (0, 0, 0) = (−4, 4, 0). Só uma alternativa traz a origem junto com esse simétrico."
+      }
+    },
+    {
+      "id": "ga-s6-l11q9a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Valores de λ que dão uma esfera",
+      "origem": "Lista 11 · Q9a",
+      "enunciado": "Determine o conjunto de valores reais de λ para que a equação x² + y² + z² − 6x − 2y − 4z = λ − 5 represente uma esfera.",
+      "alternativas": [
+        {"t": "λ > 5", "certa": false, "erro": "Você exigiu λ − 5 > 0 sem completar os quadrados. O lado direito só vira r² depois de somar 9 + 1 + 4 = 14 dos dois lados: r² = λ − 5 + 14 = λ + 9."},
+        {"t": "λ > 19", "certa": false, "erro": "Você subtraiu os 14 em vez de somar: λ − 5 − 14 = λ − 19. Ao completar quadrados, o que se soma ao lado esquerdo também se soma ao direito."},
+        {"t": "λ ≥ −9", "certa": false, "erro": "Com λ = −9, o r² vale 0 e a equação descreve um ponto, e não uma esfera. Para ser esfera, o r² tem de ser positivo, com desigualdade estrita."},
+        {"t": "λ < −9", "certa": false, "erro": "A desigualdade está invertida. Com λ < −9, o r² é negativo e a equação não tem nenhum ponto real. Esfera exige r² positivo, ou seja, λ maior que −9."},
+        {"t": "λ > −9", "certa": true}
+      ],
+      "dica": "Complete os quadrados nas três letras. O que sobra do lado direito é o r², e ele precisa ser positivo para ter esfera.",
+      "resposta": "(x − 3)² + (y − 1)² + (z − 2)² = λ − 5 + 9 + 1 + 4 = λ + 9. Esfera exige r² > 0, logo λ + 9 > 0, ou seja, λ > −9.",
+      "jeitos": {
+        "visual": "O lado esquerdo, depois de completar quadrados, vira a soma de três quadrados em torno do centro (3, 1, 2). O lado direito, λ + 9, é o r². Se o r² é positivo, a casca existe e é uma esfera. Se for zero, a casca encolhe até virar o próprio centro. Se for negativo, não há casca em lugar nenhum, porque uma soma de quadrados não dá número negativo.",
+        "receita": [
+          "Complete os quadrados: x² − 6x vira (x − 3)² − 9, y² − 2y vira (y − 1)² − 1 e z² − 4z vira (z − 2)² − 4.",
+          "Passe os 9, 1 e 4 para a direita, somando: (x − 3)² + (y − 1)² + (z − 2)² = λ − 5 + 14.",
+          "O lado direito é λ + 9. Ele é o r².",
+          "Para ser esfera, r² > 0, então λ + 9 > 0 e λ > −9."
+        ],
+        "cotidiano": "Pense numa fábrica de bolas que recebe o pedido de um tamanho, λ + 9. Pedido positivo, a fábrica faz uma bola. Pedido zero, entrega só um pontinho. Pedido negativo, devolve o pedido, porque não existe bola de tamanho negativo. A tarefa pergunta qual pedido é aceito para sair uma bola de verdade.",
+        "trabalho": "É a validação de um campo de entrada: o r² precisa ser maior que zero, como numa regra de planilha que rejeita valor negativo ou nulo. O parâmetro λ entra pela expressão λ + 9. Em SQL: `WHERE lambda + 9 > 0`. Os 14 vêm de completar os quadrados e é fácil esquecê-los, como esquecer um ajuste de fechamento.",
+        "conversa": [
+          {"quem": "Você", "fala": "O lado direito é λ − 5. Já posso dizer que λ − 5 > 0?"},
+          {"quem": "Monitor", "fala": "Ainda não. Você completou os quadrados?"},
+          {"quem": "Você", "fala": "Não. Preciso somar 9, 1 e 4 dos dois lados."},
+          {"quem": "Monitor", "fala": "Faça isso. Qual é o lado direito agora?"},
+          {"quem": "Você", "fala": "λ − 5 + 14, ou seja, λ + 9."},
+          {"quem": "Monitor", "fala": "Esse é o r². Para esfera, tem de ser maior que zero."}
+        ],
+        "erro": "Os erros: exigir λ − 5 > 0 sem completar quadrados e chegar a λ > 5; subtrair os 14 em vez de somar e chegar a λ > 19; usar ≥ e incluir λ = −9, que dá um ponto; ou inverter a desigualdade. Lembre que completar quadrados soma o mesmo valor dos dois lados.",
+        "confira": "Teste λ = 0: o r² vale 9, positivo, e sai uma esfera de raio 3. Teste λ = −9: r² = 0, só o ponto. Teste λ = −10: r² = −1, nenhum ponto. Os três casos mostram a fronteira em −9.",
+        "atalho": "A fronteira é sempre onde r² = 0. Os termos 9, 1 e 4 vêm de (6/2)², (2/2)² e (4/2)², e somam 14. Então a fronteira é λ − 5 + 14 = 0, ou seja, λ = −9. Esfera é o lado maior que a fronteira. Entre as alternativas, só uma tem −9 sem o igual e com o sinal de maior."
+      }
+    },
+    {
+      "id": "ga-s6-l11q9b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Valor de λ que dá um ponto",
+      "origem": "Lista 11 · Q9b",
+      "enunciado": "Determine o conjunto de valores reais de λ para que a equação x² + y² + z² − 6x − 2y − 4z = λ − 5 represente um ponto.",
+      "alternativas": [
+        {"t": "λ = 5", "certa": false, "erro": "Você igualou λ − 5 a zero sem completar os quadrados. O r² só aparece depois de somar 9 + 1 + 4 = 14 ao lado direito: r² = λ − 5 + 14 = λ + 9."},
+        {"t": "λ = 19", "certa": false, "erro": "Você subtraiu os 14 em vez de somar: λ − 5 − 14 = 0 dá 19. Completar quadrados soma ao lado direito o que se somou ao esquerdo."},
+        {"t": "λ = −9", "certa": true},
+        {"t": "λ = −14", "certa": false, "erro": "Você esqueceu o −5 do lado direito e usou r² = λ + 14. Com o −5, o r² é λ + 9, e o ponto aparece em λ = −9."},
+        {"t": "λ = 9", "certa": false, "erro": "Houve erro de sinal ao passar o 9 para o outro lado: λ + 9 = 0 dá λ = −9, e não 9. Em λ = 9, o r² vale 18 e a equação é uma esfera."}
+      ],
+      "dica": "Um ponto é uma esfera de raio zero. Complete os quadrados e iguale o lado direito a zero.",
+      "resposta": "(x − 3)² + (y − 1)² + (z − 2)² = λ + 9. Um ponto aparece quando r² = 0: λ + 9 = 0, ou seja, λ = −9. O ponto é o centro (3, 1, 2).",
+      "jeitos": {
+        "visual": "A bola encolhe quando λ diminui. Em λ = −9, o r² chega a zero e a casca vira um único ponto, o centro (3, 1, 2). É o caso de fronteira entre ter bola (λ maior que −9) e não ter nada (λ menor que −9).",
+        "receita": [
+          "Complete os quadrados: (x − 3)² + (y − 1)² + (z − 2)² = λ − 5 + 14 = λ + 9.",
+          "Um ponto é uma esfera de raio zero: r² = 0.",
+          "Resolva λ + 9 = 0, que dá λ = −9.",
+          "O ponto é o centro (3, 1, 2): só ele deixa os três quadrados iguais a zero."
+        ],
+        "cotidiano": "Uma bexiga murchando. Com ar demais, é bola. Quando o ar acaba, a borracha cai num ponto só, o lugar onde ficava o centro. Esse instante corresponde a um valor exato de λ, e não a um intervalo: o raio chega a zero num único valor.",
+        "trabalho": "É um valor de corte, como o limite em que uma margem vira zero. Antes dele o resultado é positivo (esfera), depois é negativo (nada), e só o valor exato dá zero (um ponto). Numa planilha, `=SE(B1+9=0;1;0)` testa igualdade, e por isso a resposta é um único número, e não uma faixa.",
+        "conversa": [
+          {"quem": "Você", "fala": "Um ponto é quando a bola some?"},
+          {"quem": "Monitor", "fala": "Quando o r² vale zero. Só o centro satisfaz a equação."},
+          {"quem": "Você", "fala": "λ + 9 = 0, então λ = −9."},
+          {"quem": "Monitor", "fala": "E qual é o ponto?"},
+          {"quem": "Você", "fala": "O centro, (3, 1, 2)."},
+          {"quem": "Monitor", "fala": "Certo. Note que a resposta é um único valor, e não um intervalo."}
+        ],
+        "erro": "Quem não completa quadrados iguala λ − 5 a zero e chega a 5. Quem subtrai os 14 chega a 19. Quem esquece o −5 usa λ + 14 = 0 e chega a −14. E há o erro de sinal ao passar o 9: de λ + 9 = 0 sai −9, e não 9.",
+        "confira": "Troque λ = −9 na equação original: x² + y² + z² − 6x − 2y − 4z = −14. No centro (3, 1, 2): 9 + 1 + 4 − 18 − 2 − 8 = −14. Bateu. Em outro ponto, como (4, 1, 2): 16 + 1 + 4 − 24 − 2 − 8 = −13, que não é −14. Só o centro serve.",
+        "atalho": "Ponto é fronteira: r² = 0. A soma 9 + 1 + 4 = 14 já está pronta nos coeficientes (3², 1² e 2²). Basta resolver λ − 5 + 14 = 0. Entre as alternativas, os valores positivos (5, 19 e 9) vêm de erro de sinal, e o −14 vem de esquecer o −5."
+      }
+    },
+    {
+      "id": "ga-s6-l11q9c",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Valores de λ que dão conjunto vazio",
+      "origem": "Lista 11 · Q9c",
+      "enunciado": "Determine o conjunto de valores reais de λ para que a equação x² + y² + z² − 6x − 2y − 4z = λ − 5 represente um conjunto vazio.",
+      "alternativas": [
+        {"t": "λ < 5", "certa": false, "erro": "Você usou λ − 5 < 0 sem completar os quadrados. O r² é λ − 5 + 14 = λ + 9, e ele só fica negativo abaixo de −9. Em λ = 0, por exemplo, ainda há uma esfera de raio 3."},
+        {"t": "λ < −9", "certa": true},
+        {"t": "λ ≤ −9", "certa": false, "erro": "Com λ = −9, o r² vale 0 e sobra um ponto, o centro (3, 1, 2). Um ponto não é conjunto vazio. A desigualdade tem de ser estrita."},
+        {"t": "λ < 19", "certa": false, "erro": "Você subtraiu os 14 em vez de somar: λ − 5 − 14 = λ − 19. Em λ = 0, o r² real é 9, e há uma esfera, então o conjunto não é vazio."},
+        {"t": "λ < −14", "certa": false, "erro": "Você esqueceu o −5 do lado direito e usou r² = λ + 14. Entre −14 e −9 o r² real, λ + 9, também é negativo, e esses valores deveriam estar no conjunto."}
+      ],
+      "dica": "Depois de completar os quadrados, o lado esquerdo é soma de quadrados, que nunca fica negativa. Veja quando o lado direito é negativo.",
+      "resposta": "r² = λ + 9. Vazio quando r² < 0: λ < −9. Soma de quadrados nunca é negativa, então nenhum ponto real satisfaz a equação.",
+      "jeitos": {
+        "visual": "Se o r² fica negativo, a equação diz que uma soma de quadrados é menor que zero, e nenhum ponto cumpre isso. A bola não encolhe até um ponto: ela deixa de existir. O mapa fica sem nenhuma marca.",
+        "receita": [
+          "Complete os quadrados: (x − 3)² + (y − 1)² + (z − 2)² = λ + 9.",
+          "O lado esquerdo é soma de quadrados, sempre maior ou igual a 0.",
+          "Se λ + 9 < 0, nenhum ponto cumpre a igualdade.",
+          "Logo, o conjunto é vazio quando λ < −9."
+        ],
+        "cotidiano": "Você pede a uma loja um corte de tecido com medida negativa. Não existe, e a loja devolve a mão vazia. Em λ menor que −9, a equação pede um raio ao quadrado negativo, e a resposta também é vazia: nenhum ponto no espaço.",
+        "trabalho": "É um filtro que não devolve nenhuma linha: `SELECT * FROM pontos WHERE soma_quadrados = lambda + 9` com lambda + 9 negativo. Soma de quadrados não desce abaixo de zero. Numa conciliação, é como procurar um lançamento negativo numa coluna que só aceita positivos: a busca volta vazia, e isso é um resultado, e não uma falha.",
+        "conversa": [
+          {"quem": "Você", "fala": "Se λ + 9 é negativo, a esfera fica com raio imaginário?"},
+          {"quem": "Monitor", "fala": "Em geometria real, não há ponto. O conjunto é vazio."},
+          {"quem": "Você", "fala": "Por quê?"},
+          {"quem": "Monitor", "fala": "Porque o lado esquerdo é soma de quadrados e nunca fica abaixo de zero."},
+          {"quem": "Você", "fala": "Então λ < −9."},
+          {"quem": "Monitor", "fala": "Isso. E λ = −9 deixa um ponto, que não é vazio."}
+        ],
+        "erro": "Quem esquece de completar os quadrados chega a λ < 5. Quem subtrai os 14 chega a λ < 19. Quem esquece o −5 chega a λ < −14. E quem usa ≤ inclui λ = −9, que dá o ponto (3, 1, 2) e portanto não é vazio.",
+        "confira": "Teste λ = −10: o lado direito é −15 e a equação completa fica (x − 3)² + (y − 1)² + (z − 2)² = −1, impossível. Teste λ = −9: lado direito 0, só um ponto. Teste λ = −8: lado direito 1, esfera. A mudança acontece exatamente em −9.",
+        "atalho": "As três partes da Q9 têm a mesma fronteira, λ = −9: acima dela, esfera; nela, ponto; abaixo dela, vazio. Para o vazio, escolha a que tem o sinal de menor e nenhum igual. Entre as alternativas com −9, só uma não inclui o igual."
+      }
+    },
+    {
+      "id": "ga-s6-l11q10a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Plano tangente à esfera num ponto",
+      "origem": "Lista 11 · Q10a",
+      "enunciado": "Ache uma equação geral do plano tangente à esfera S: x² + y² + z² + 4x − 4y − 2z = 0 no ponto T = (−4, 4, 2). Qual é a equação?",
+      "alternativas": [
+        {"t": "−2x + 2y + z + 18 = 0", "certa": false, "erro": "O sinal da constante está errado. A constante é −(n·T) = −18, e não +18. Em T, esse plano daria 8 + 8 + 2 + 18 = 36, e não 0, então ele nem passa por T."},
+        {"t": "−2x + 2y + z − 9 = 0", "certa": false, "erro": "Esse plano passa pelo centro (−2, 2, 1): 4 + 4 + 1 − 9 = 0. Um plano tangente só toca a esfera em T e fica longe do centro. Em T, esse plano dá 8 + 8 + 2 − 9 = 9, e não 0."},
+        {"t": "−2x + 2y + z − 16 = 0", "certa": false, "erro": "Você esqueceu a parcela do z na conta da constante: 8 + 8 = 16. A conta completa é (−2)(−4) + 2·4 + 1·2 = 18."},
+        {"t": "−2x + 2y + z − 18 = 0", "certa": true},
+        {"t": "−4x + 4y + 2z − 18 = 0", "certa": false, "erro": "Você dobrou a normal e esqueceu de dobrar a constante. Se a normal vira (−4, 4, 2), a constante vira −36. Em T, essa equação dá 16 + 16 + 4 − 18 = 18, e não 0."}
+      ],
+      "dica": "O plano tangente é perpendicular ao raio que vai do centro até T. Esse raio fornece a normal do plano.",
+      "resposta": "Centro (−2, 2, 1). Normal = T − centro = (−2, 2, 1). Plano por T: −2(x + 4) + 2(y − 4) + 1(z − 2) = 0, isto é, −2x − 8 + 2y − 8 + z − 2 = 0. Equação: −2x + 2y + z − 18 = 0.",
+      "jeitos": {
+        "visual": "Uma bola apoiada numa mesa toca a mesa num único ponto. A mesa é o plano tangente e T é o ponto de apoio. O raio da bola que vai do centro até T fica em pé sobre a mesa, a 90°. Então a direção T − centro = (−2, 2, 1) é a normal da mesa, e o plano é a mesa por T com essa normal.",
+        "receita": [
+          "Ache o centro de S: (−2, 2, 1), metade dos coeficientes com sinal trocado.",
+          "O vetor do centro até T é a normal: (−4 + 2, 4 − 2, 2 − 1) = (−2, 2, 1).",
+          "Monte o plano por T: −2(x + 4) + 2(y − 4) + 1(z − 2) = 0.",
+          "Desenvolva: −2x − 8 + 2y − 8 + z − 2 = 0, que dá −2x + 2y + z − 18 = 0."
+        ],
+        "cotidiano": "Uma bola de bilhar encostada na parede toca num ponto só. A parede é o plano tangente. A linha do centro da bola até o ponto de contato é o caminho mais curto até a parede e forma 90° com ela. Por isso o raio dá a normal da parede, e o ponto de contato é o único dado extra de que você precisa.",
+        "trabalho": "É a ideia da reta tangente a uma curva de gráfico, só que em 3D: ponto de contato mais direção. O ponto vem do enunciado, T, e a direção vem da diferença entre dois pontos já conhecidos. A constante final, −18, é o produto escalar n·T com sinal trocado, como o ajuste que fecha uma conta: confira se T zera a equação.",
+        "conversa": [
+          {"quem": "Você", "fala": "Posso passar o plano pelo centro (−2, 2, 1) com essa normal?"},
+          {"quem": "Monitor", "fala": "O plano tangente tem de passar por T, e não pelo centro. O centro só ajuda a achar a normal. Qual é o vetor do centro até T?"},
+          {"quem": "Você", "fala": "T menos o centro: (−2, 2, 1)."},
+          {"quem": "Monitor", "fala": "Essa é a normal. Escreva o plano por T."},
+          {"quem": "Você", "fala": "−2(x + 4) + 2(y − 4) + (z − 2) = 0."},
+          {"quem": "Monitor", "fala": "Desenvolva e confira com T."}
+        ],
+        "erro": "Quatro erros: pôr a constante com sinal errado (+18); passar o plano pelo centro e não por T (−9); esquecer uma parcela do produto escalar (−16); e dobrar a normal sem dobrar a constante. O teste de T no final pega todos eles.",
+        "confira": "Troque T = (−4, 4, 2) no plano: −2(−4) + 2(4) + 2 − 18 = 8 + 8 + 2 − 18 = 0. Agora a tangência: a distância do centro (−2, 2, 1) ao plano deve ser o raio. |4 + 4 + 1 − 18|/√9 = 9/3 = 3, e o raio é √(4 + 4 + 1) = 3. Bateu.",
+        "atalho": "Com T sobre a esfera, o plano tangente sai por desdobramento: troque x² por x·x₀, y² por y·y₀ e z² por z·z₀, e cada termo de primeiro grau pela média entre a variável e o ponto. Aqui: −4x + 4y + 2z + 2(x − 4) − 2(y + 4) − (z + 2) = 0. Simplificando, sai −2x + 2y + z − 18 = 0."
+      }
+    }
+  ]
+}

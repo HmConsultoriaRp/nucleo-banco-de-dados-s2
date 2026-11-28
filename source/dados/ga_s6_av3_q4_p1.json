@@ -1,0 +1,397 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-av3-t1-q4-01",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Focos da elipse de um corte",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q4 · Q01",
+      "enunciado": "Os focos da elipse interseção de −x²/25 + y²/3 + z²/8 = 1 com o plano x = 5 são:",
+      "alternativas": [
+        {
+          "t": "F₁ = (5, −√12, 0) e F₂ = (5, √12, 0)",
+          "certa": false,
+          "erro": "Erra o eixo e o valor. Os focos ficam no eixo da elipse mais comprido, que é z, e c² = 16 − 6 = 10, não 12."
+        },
+        {
+          "t": "F₁ = (5, −√10, 0) e F₂ = (5, √10, 0)",
+          "certa": false,
+          "erro": "O valor √10 está certo, mas o eixo não. A elipse é mais comprida em z (denominador 16) do que em y (denominador 6), então os focos ficam no eixo z, com y = 0."
+        },
+        {
+          "t": "F₁ = (5, 0, −√10) e F₂ = (5, 0, √10)",
+          "certa": true
+        },
+        {
+          "t": "F₁ = (5, 0, −√12) e F₂ = (5, 0, √12)",
+          "certa": false,
+          "erro": "O eixo está certo, mas o valor não. c² = a² − b² = 16 − 6 = 10, e não 12."
+        },
+        {
+          "t": "F₁ = (0, 5, −4) e F₂ = (0, 5, 4)",
+          "certa": false,
+          "erro": "Embaralha as coordenadas. O plano é x = 5, então o x dos focos é 5 e o y é 0. O 4 é o semieixo maior a, e não a posição do foco."
+        }
+      ],
+      "dica": "Faça x = 5 na equação. Passe tudo para a forma = 1 e leia os denominadores. O foco fica no eixo do maior denominador.",
+      "resposta": "Com x = 5, o termo −x²/25 vale −1. Sobra y²/3 + z²/8 = 2. Dividindo por 2: y²/6 + z²/16 = 1. O maior denominador é 16, no eixo z, então a² = 16 e b² = 6. Pela relação da elipse, c² = a² − b² = 10. Os focos ficam no eixo z, com x = 5 e y = 0: (5, 0, −√10) e (5, 0, √10).",
+      "ouro": "Depois do corte, ponha em = 1 antes de ler os denominadores. Foco: c² = a² − b².",
+      "jeitos": {
+        "visual": "O plano x = 5 corta o hiperboloide como uma faca e deixa uma elipse deitada naquele plano. O x vira constante, então só y e z mandam. A elipse é mais comprida na direção z (denominador 16) do que em y (denominador 6). Os dois focos ficam sobre o eixo mais comprido, com x = 5 e y = 0.",
+        "receita": [
+          "Faça x = 5: −25/25 = −1, e a equação vira y²/3 + z²/8 = 2.",
+          "Divida tudo por 2 para chegar a = 1: y²/6 + z²/16 = 1.",
+          "Leia: a² = 16 (eixo z) e b² = 6 (eixo y).",
+          "Use c² = a² − b² = 16 − 6 = 10.",
+          "Focos no eixo z: (5, 0, −√10) e (5, 0, √10)."
+        ],
+        "cotidiano": "Pense num canudo grosso sendo fatiado na diagonal: o corte mostra uma elipse. Os dois pregos do barbante ficam no eixo longo, entre o centro e as pontas. A distância do centro a cada prego é c = √10, um pouco mais que 3, pois 3² = 9, e menos que 4, que é o semieixo maior.",
+        "trabalho": "É um ajuste de base antes de comparar. Depois do filtro x = 5, o lado direito deixou de ser 1 e virou 2. Ler os denominadores antes de dividir é como somar valores em moedas diferentes. Primeiro ponha a equação na forma = 1, depois leia. Aqui os denominadores passam de 3 e 8 para 6 e 16.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Li os denominadores 3 e 8 e fiz c² = 8 − 3 = 5."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A equação está igual a 1 depois do corte?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não, está igual a 2."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então divida por 2 antes de ler. Quanto ficam os denominadores?"
+          },
+          {
+            "quem": "Você",
+            "fala": "6 e 16. Então c² = 16 − 6 = 10, e os focos ficam no eixo z."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Certo, com x = 5 e y = 0."
+          }
+        ],
+        "erro": "O erro mais comum é ler os denominadores antes de dividir por 2, usando 3 e 8, e calcular c² = 5. O segundo é colocar os focos no eixo y só porque ele aparece primeiro na equação. O foco vai no eixo do maior denominador, z. E o x dos focos continua sendo 5.",
+        "confira": "Verifique um vértice do eixo maior: (5, 0, 4). Na equação: −25/25 + 0 + 16/8 = −1 + 2 = 1. Confere. Agora a soma das distâncias de (5, 0, 4) aos focos (5, 0, ±√10): (4 − √10) + (4 + √10) = 8, que é 2a, como deve ser numa elipse.",
+        "atalho": "Corte, depois divida pelo lado direito. Com x = 5 o lado direito vale 2, então os denominadores dobram: de 3 e 8 para 6 e 16. O maior, 16, está no eixo z. c² = 16 − 6 = 10. Focos (5, 0, ±√10). Quatro contas curtas."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q4-02",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Elipsoide e esfera",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q4 · Q02",
+      "enunciado": "Verdadeiro ou falso? O elipsoide é um caso particular de esfera.",
+      "alternativas": [
+        {
+          "t": "Falso: é a esfera que é caso particular do elipsoide, quando os três semieixos são iguais.",
+          "certa": true
+        },
+        {
+          "t": "Verdadeiro: um elipsoide é uma esfera amassada, então continua sendo uma esfera.",
+          "certa": false,
+          "erro": "Amassar muda o objeto. Quando os três semieixos são diferentes, o elipsoide deixa de ser esfera. Só vira esfera quando a = b = c."
+        },
+        {
+          "t": "Verdadeiro: com a = b = c o elipsoide vira esfera, logo o elipsoide é caso particular da esfera.",
+          "certa": false,
+          "erro": "O fato está certo, mas a conclusão inverte o sentido. Se a esfera é o elipsoide com a = b = c, o caso particular é a esfera, e não o elipsoide."
+        },
+        {
+          "t": "Falso: elipsoide e esfera são superfícies sem nenhuma relação.",
+          "certa": false,
+          "erro": "O veredito está certo, mas o motivo não. As duas têm relação: a esfera é o elipsoide em que a = b = c."
+        },
+        {
+          "t": "Falso: a esfera é caso particular do hiperboloide de uma folha.",
+          "certa": false,
+          "erro": "O veredito está certo, mas o motivo não. O hiperboloide de uma folha tem um sinal de menos na equação, e a esfera não tem nenhum. A esfera pertence ao elipsoide."
+        }
+      ],
+      "dica": "O caso particular é o que tem a regra mais apertada. Compare as condições de cada superfície.",
+      "resposta": "Falso. O elipsoide é x²/a² + y²/b² + z²/c² = 1, com a, b e c quaisquer. A esfera é o caso em que a = b = c. Como a esfera tem uma condição a mais, ela é o caso particular. A frase troca os papéis.",
+      "ouro": "Caso particular tem uma condição a mais: a esfera é o elipsoide com a = b = c.",
+      "jeitos": {
+        "visual": "Pense num balão de festa. Enchido igual para todos os lados, é uma esfera. Apertado nas pontas, vira um elipsoide. A esfera é o caso especial, aquele em que os três semieixos são iguais. Todo balão redondo também é um balão ovalado, mas nem todo ovalado é redondo.",
+        "receita": [
+          "Escreva o elipsoide: x²/a² + y²/b² + z²/c² = 1.",
+          "A esfera é o caso a = b = c = R.",
+          "Toda esfera cabe na fórmula do elipsoide.",
+          "Nem todo elipsoide tem a = b = c.",
+          "Logo, a esfera é caso particular do elipsoide. A frase inverte: Falso."
+        ],
+        "cotidiano": "Todo quadrado é um retângulo, mas nem todo retângulo é um quadrado. A frase do enunciado diz o contrário: que o retângulo é um caso particular do quadrado. Com elipsoide e esfera vale o mesmo raciocínio: a esfera é o quadrado da família dos elipsoides.",
+        "trabalho": "É a relação entre um cadastro geral e um caso especial. Cliente é a tabela geral, e cliente com contrato único é o filtro especial dela. Todo registro especial está na tabela geral, mas a tabela geral tem registros que não são especiais. O elipsoide é a tabela geral, e a esfera é o filtro a = b = c.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Esfera e elipsoide parecem muito com uma bola. Verdadeiro?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual das duas tem mais condições na equação?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A esfera: exige a = b = c. O elipsoide aceita qualquer a, b, c."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o caso particular é o que tem mais ou menos condições?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Mais. Então a esfera é o caso particular, e a frase está invertida."
+          }
+        ],
+        "erro": "O erro é inverter o sentido da relação, lendo caso particular de como parecido com. O caso particular é o mais restrito, o que tem mais condições, no caso a = b = c. O elipsoide tem menos condições, é o mais amplo. A pergunta que resolve é: qual dos dois tem a regra mais apertada?",
+        "confira": "Teste com números. x²/4 + y²/9 + z²/16 = 1 é elipsoide e não é esfera, pois os semieixos são 2, 3 e 4. Já x²/9 + y²/9 + z²/9 = 1 é esfera de raio 3 e também é elipsoide. Se existe elipsoide que não é esfera, o elipsoide não pode ser caso particular da esfera.",
+        "atalho": "Pergunte qual exige mais. A esfera exige a = b = c. O elipsoide aceita a, b e c quaisquer. Quem exige mais é o caso particular. Logo, esfera é caso particular de elipsoide, e o enunciado, que troca os papéis, é falso. Serve para outros pares, em qualquer lista."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q4-03",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Corte horizontal do hiperboloide de 2 folhas",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q4 · Q03",
+      "enunciado": "A interseção do hiperboloide de 2 folhas −x²/4 − y²/9 + z²/16 = 1 com o plano z = 6 é:",
+      "alternativas": [
+        {
+          "t": "2 pontos",
+          "certa": false,
+          "erro": "Um corte horizontal não dá dois pontos separados. Com z = 6 sobra uma curva inteira. Pontos aparecem só quando o lado direito vira zero, e aí é um ponto só."
+        },
+        {
+          "t": "1 ponto",
+          "certa": false,
+          "erro": "Um ponto só aparece em z = 4 ou z = −4, onde o lado direito vale zero. Em z = 6 o lado direito vale 5/4, positivo."
+        },
+        {
+          "t": "Hipérbole",
+          "certa": false,
+          "erro": "A hipérbole aparece em cortes verticais, com x ou y fixo. O plano z = 6 é horizontal, e os dois termos que sobram têm o mesmo sinal."
+        },
+        {
+          "t": "Conjunto vazio",
+          "certa": false,
+          "erro": "O vazio ocorre com |z| < 4, onde o lado direito fica negativo. Em z = 6 ele é positivo (5/4), então há pontos."
+        },
+        {
+          "t": "Elipse",
+          "certa": true
+        }
+      ],
+      "dica": "Troque z por 6, passe o número para a direita e veja o sinal do que sobra.",
+      "resposta": "Elipse. Com z = 6, z²/16 = 36/16 = 9/4. A equação fica −x²/4 − y²/9 + 9/4 = 1, que vira x²/4 + y²/9 = 5/4. Os dois termos têm o mesmo sinal e o lado direito é positivo, então é uma elipse. Na forma padrão: x²/5 + 4y²/45 = 1.",
+      "ouro": "Corte horizontal em hiperboloide: elipse, ponto ou vazio, conforme o sinal do lado direito.",
+      "jeitos": {
+        "visual": "O hiperboloide de 2 folhas é um par de tigelas separadas, uma em cima e outra embaixo, com o fundo em z = 4 e z = −4. O plano z = 6 é um corte horizontal, acima do fundo da tigela de cima. Ele atravessa a tigela e mostra um anel, ou seja, uma elipse. Quanto mais alto o corte, maior o anel.",
+        "receita": [
+          "Troque z por 6: z²/16 = 36/16 = 9/4.",
+          "A equação fica −x²/4 − y²/9 + 9/4 = 1.",
+          "Isole: x²/4 + y²/9 = 5/4.",
+          "Lado direito positivo e termos de mesmo sinal: elipse.",
+          "Forma padrão, dividindo por 5/4: x²/5 + 4y²/45 = 1."
+        ],
+        "cotidiano": "Uma tigela de sopa virada para cima. Cortando na horizontal, acima do fundo, o corte é um círculo ou oval. No fundo, é um ponto. Abaixo do fundo, não há tigela e o corte é vazio. O plano z = 6 fica 2 unidades acima do fundo da tigela de cima, que está em z = 4.",
+        "trabalho": "É um teste de limite. A tigela só existe a partir de |z| = 4. Abaixo disso, é como um filtro que devolve zero linhas. No limite exato, z = 4, devolve uma linha só. Acima, devolve muitas, que formam a elipse. Antes de montar a curva, veja em que faixa o valor cai: z = 6 passa do limite 4.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O nome tem hiper, então o corte é hipérbole?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Esse corte é horizontal ou vertical?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Horizontal, z = 6."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então sobram x e y. Que sinais eles têm depois de passar o 9/4 para o outro lado?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Os dois positivos, igual a 5/4. É elipse."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Se desse zero seria ponto, e negativo seria vazio."
+          }
+        ],
+        "erro": "O erro mais comum é dizer hipérbole porque o nome da superfície começa com hiper. A hipérbole só aparece em cortes verticais. Cortes horizontais, com z constante, dão elipse, ponto ou vazio. Outro erro é esquecer de passar o 9/4 para o outro lado e ler o sinal errado.",
+        "confira": "Teste um ponto da elipse. Com z = 6 e x = 0, y² = 45/4. Na equação original: −0 − (45/4)/9 + 9/4 = −5/4 + 9/4 = 1. Passa. Confira também os limites: em z = 4 o lado direito é 0, um ponto, e em z = 3 vale −7/16, negativo, então vazio.",
+        "atalho": "Corte na direção do eixo que tem o sinal diferente. Aqui é o z, o único positivo. Fixando z, os outros dois termos têm o mesmo sinal. Para decidir entre elipse, ponto e vazio, calcule só o lado direito: positivo é elipse (5/4 aqui), zero é ponto, negativo é vazio."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q4-04",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Hiperboloides numa figura",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q4 · Q04",
+      "enunciado": "Verdadeiro ou falso? A figura a seguir é composta por um Hiperboloide de 1 folha e um Hiperboloide de 2 folhas. No Moodle havia uma figura em 3D: uma peça vermelha, inteira, com uma cintura estreita no meio, estendida ao longo do eixo x; e duas peças azuis, separadas uma da outra, uma em cima e outra embaixo, com as pontas viradas uma para a outra, em z = 5 e z = −5.",
+      "alternativas": [
+        {
+          "t": "Falso: as duas peças azuis, com pontas em z = 5 e z = −5, formam um cone.",
+          "certa": false,
+          "erro": "Um cone tem as duas pontas coladas na origem. Aqui as pontas ficam em z = 5 e z = −5, longe uma da outra, e há um vão entre elas. Isso é hiperboloide de 2 folhas."
+        },
+        {
+          "t": "Verdadeiro: a peça vermelha é inteira, com cintura (1 folha); as duas azuis são separadas, com pontas em z = 5 e z = −5 (2 folhas).",
+          "certa": true
+        },
+        {
+          "t": "Falso: a peça vermelha, com cintura, é um hiperboloide de 2 folhas.",
+          "certa": false,
+          "erro": "A peça com cintura é uma só, de uma peça inteira. Isso é hiperboloide de 1 folha. Duas folhas são duas peças separadas."
+        },
+        {
+          "t": "Verdadeiro: a vermelha é de 1 folha porque é maior que as azuis; o tamanho decide.",
+          "certa": false,
+          "erro": "O veredito está certo, mas o motivo não. Nem o tamanho nem a cor decidem. O que decide é a forma: uma peça inteira com cintura (1 folha) ou duas peças separadas (2 folhas)."
+        },
+        {
+          "t": "Falso: as duas peças azuis são um mesmo hiperboloide de 1 folha, cortado ao meio.",
+          "certa": false,
+          "erro": "O hiperboloide de 1 folha é uma peça inteira, ligada pela cintura. Duas peças com um vão no meio são as duas folhas do outro tipo."
+        }
+      ],
+      "dica": "Conte as peças e olhe se estão ligadas. Uma peça inteira com cintura é 1 folha. Duas peças separadas são 2 folhas.",
+      "resposta": "Verdadeiro. A peça vermelha é uma só, ligada, com uma cintura no meio e alongada ao longo do eixo x: hiperboloide de 1 folha. As duas azuis estão separadas, com pontas em z = 5 e z = −5 e um vão entre elas: hiperboloide de 2 folhas. A figura tem os dois tipos.",
+      "ouro": "Uma peça inteira com cintura é 1 folha. Duas peças separadas são 2 folhas.",
+      "jeitos": {
+        "visual": "Olhe a figura pela quantidade de peças. A vermelha é uma só, estreita no meio e larga nas pontas, como uma ampulheta deitada ao longo do eixo x. As azuis são duas, uma em cima e outra embaixo, e entre elas há um vão. Uma só peça é 1 folha. Duas peças separadas são 2 folhas.",
+        "receita": [
+          "Conte as peças da cor vermelha: é uma só, com cintura.",
+          "Uma peça inteira com cintura é hiperboloide de 1 folha.",
+          "Conte as peças azuis: são duas, com um vão entre elas.",
+          "Duas peças separadas, com pontas em z = 5 e z = −5, são hiperboloide de 2 folhas.",
+          "A figura tem um de cada. Resposta: Verdadeiro."
+        ],
+        "cotidiano": "Compare uma torre de refrigeração com duas tigelas viradas uma contra a outra. A torre é inteira, estreita no meio. As tigelas são duas, com ar entre elas. Se as tigelas se encostassem pelo fundo, viraria um cone duplo. Aqui há um vão de z = −5 a z = 5, então elas não se tocam.",
+        "trabalho": "É contar registros ligados e separados. Um bloco contínuo de linhas, como um período fechado sem buracos, é a 1 folha. Dois blocos separados por uma lacuna, como dois períodos sem lançamento no meio, são as 2 folhas. A lacuna entre z = −5 e z = 5 é o que diferencia os dois.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "As azuis parecem um cone. Será cone?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Onde estão as pontas, em relação à origem?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Em z = 5 e z = −5. Longe da origem e longe uma da outra."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Num cone as pontas se encontram. E aqui?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Há um vão. São duas folhas. A vermelha, inteira, é 1 folha."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então a frase é verdadeira."
+          }
+        ],
+        "erro": "O erro é decidir pelo tamanho ou pela cor, ou confundir as azuis com um cone. O cone tem as pontas coladas na origem, e as folhas ficam afastadas. Outro erro é achar que duas peças são uma superfície só cortada. A 1 folha é sempre uma peça ligada pela cintura.",
+        "confira": "Imagine as equações. Para a azul: −x²/4 − y²/9 + z²/25 = 1. Com x = 0 e y = 0, z² = 25, então z = ±5, dois pontos, as pontas. Com z = 0, sobra −x²/4 − y²/9 = 1, impossível: não há nada no meio. Isso confirma o vão e as duas folhas.",
+        "atalho": "Procure o vão. Se o centro está vazio, entre duas peças, é 2 folhas. Se o centro tem uma cintura estreita ligando tudo, é 1 folha. Se as pontas se tocam na origem, é cone. Três regras de olho, sem equação."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q4-05",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Gráfico do hiperboloide de 1 folha",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q4 · Q05",
+      "enunciado": "O gráfico da equação −x²/a² + y²/b² + z²/c² = 1 é: (No Moodle as opções eram figuras 3D; aqui estão descritas em palavras.)",
+      "alternativas": [
+        {
+          "t": "Dois cones encostados pela ponta, ao longo do eixo z.",
+          "certa": false,
+          "erro": "Cone é o caso em que o lado direito é 0. Aqui é 1, o que afasta a superfície da origem e abre uma cintura."
+        },
+        {
+          "t": "Duas peças separadas, em forma de tigela, ao longo do eixo x.",
+          "certa": false,
+          "erro": "Duas peças separadas pedem dois sinais de menos. Aqui há um só, então a superfície é uma peça inteira."
+        },
+        {
+          "t": "Uma peça única com cintura no meio, um tubo ao longo do eixo y.",
+          "certa": false,
+          "erro": "O tubo corre ao longo da letra que tem o sinal de menos, e essa letra é x, e não y."
+        },
+        {
+          "t": "Uma peça única com cintura no meio, um tubo ao longo do eixo x.",
+          "certa": true
+        },
+        {
+          "t": "Duas peças separadas, em forma de tigela, ao longo do eixo y.",
+          "certa": false,
+          "erro": "Duas peças separadas pedem dois sinais de menos. Com um só sinal de menos a superfície é de uma folha, inteira."
+        }
+      ],
+      "dica": "Conte os sinais de menos. Um sinal de menos e = 1 é hiperboloide de 1 folha, e o tubo corre ao longo da letra do menos.",
+      "resposta": "A equação tem um sinal de menos e lado direito 1: hiperboloide de 1 folha, uma peça inteira com cintura. O eixo do tubo é a letra do sinal de menos, x. A cintura fica em x = 0, onde sobra y²/b² + z²/c² = 1. Resposta: o tubo ao longo do eixo x.",
+      "ouro": "Um sinal de menos e = 1: 1 folha, com o tubo ao longo da letra do menos.",
+      "jeitos": {
+        "visual": "Conte os sinais de menos: há um só, no x. Com um menos e = 1, a superfície é um hiperboloide de uma folha, uma peça inteira, um tubo com cintura. O eixo do tubo é a letra que tem o sinal diferente, x. A cintura mais estreita fica no plano x = 0, onde sobra y²/b² + z²/c² = 1, uma elipse.",
+        "receita": [
+          "Conte os sinais de menos na equação: há 1.",
+          "Um menos e = 1 significa hiperboloide de 1 folha.",
+          "Veja qual letra tem o sinal diferente: x.",
+          "O eixo do tubo é o eixo dessa letra, x.",
+          "Escolha a figura inteira, com cintura, ao longo do eixo x."
+        ],
+        "cotidiano": "Uma torre de refrigeração de usina: um tubo com cintura no meio, de uma peça só. A torre fica em pé ao longo de uma direção, e aqui a direção é a letra do sinal diferente, x. Um cone teria duas pontas encostadas. Duas folhas seriam duas tigelas separadas, sem ligação no meio.",
+        "trabalho": "É ler o cabeçalho antes dos dados. O sinal de menos no x é o rótulo que identifica o eixo, e o = 1 diz o tipo da tabela. Mudando o rótulo, muda o gráfico: com 1 menos é tubo, com 2 menos são duas tigelas. Você classifica a figura sem desenhar, como classifica um lançamento só pelo código.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Tem um menos só. Isso é cone?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O lado direito é 0 ou 1?"
+          },
+          {
+            "quem": "Você",
+            "fala": "1. Então não é cone: é hiperboloide de 1 folha."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o tubo corre ao longo de qual letra?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A do menos. Então x."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Certo: uma peça inteira, com cintura, ao longo de x."
+          }
+        ],
+        "erro": "Dois deslizes. O primeiro é achar que o tubo corre ao longo de uma letra positiva. É o contrário: ele corre ao longo da letra que tem o sinal de menos, x. O segundo é confundir com cone: o cone é igual a 0, e aqui o 1 afasta a superfície da origem e abre a cintura.",
+        "confira": "Faça cortes. Com x = 0: y²/b² + z²/c² = 1, uma elipse, que é a cintura. Com x = k qualquer: y²/b² + z²/c² = 1 + k²/a², uma elipse maior. Existe corte para todo x, então o tubo não tem buraco no meio. Com y = 0 sai uma hipérbole. Elipses empilhadas ao longo de x: tubo ao longo de x.",
+        "atalho": "Regra de bolso: um sinal de menos e lado direito 1 dão um tubo com cintura. O tubo corre ao longo da letra do menos, aqui x. Dois sinais de menos dariam duas tigelas, ao longo da letra positiva que sobra. Com o lado direito 0 em vez de 1, seria um cone."
+      }
+    }
+  ]
+}

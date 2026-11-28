@@ -1,0 +1,48 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l13q9",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Lugar geométrico: equidista de um ponto e de um plano",
+      "origem": "Lista 13 · Q9",
+      "enunciado": "Determine uma equação da superfície consistindo em todos os pontos P(x, y, z) que estão equidistantes do ponto (0, 0, 1) e do plano z = −1. Identifique a superfície.",
+      "alternativas": [
+        {"t": "Paraboloide elíptico: z = x²/2 + y²/2", "certa": false, "erro": "Você dividiu por 2. Os dois termos 2z se somam: (z + 1)² − (z − 1)² = 4z, e não 2z. O certo é dividir por 4."},
+        {"t": "Paraboloide elíptico: z = x² + y²", "certa": false, "erro": "Depois de cancelar, sobra 4z = x² + y². Faltou dividir por 4. Teste o ponto (1, 0, 1), que satisfaz z = x² + y²: a distância dele ao foco (0, 0, 1) é 1 e ao plano z = −1 é 2, então não são iguais."},
+        {"t": "Cone circular: z² = x² + y²", "certa": false, "erro": "Ao elevar ao quadrado, o z² aparece dos dois lados e cancela. Sobra 4z = x² + y², com z sozinho. Cone teria os três termos ao quadrado."},
+        {"t": "Paraboloide elíptico: z = x²/4 + y²/4", "certa": true},
+        {"t": "Paraboloide elíptico: z = −x²/4 − y²/4", "certa": false, "erro": "O foco (0, 0, 1) está acima do plano z = −1, então a superfície abre para cima, e o z é positivo. O sinal de menos faria abrir para o lado do plano."}
+      ],
+      "dica": "Distância ao plano z = −1 é |z + 1|. Distância ao ponto é a raiz da soma de quadrados. Iguale e eleve ao quadrado.",
+      "resposta": "|z + 1| = √(x² + y² + (z − 1)²). Elevando ao quadrado: z² + 2z + 1 = x² + y² + z² − 2z + 1. Cancelando z² e 1: 4z = x² + y², ou z = x²/4 + y²/4. É um paraboloide elíptico, com vértice na origem, abrindo para cima.",
+      "jeitos": {
+        "visual": "É a mesma ideia da parábola, agora no espaço: um ponto (o foco) e um plano (a diretriz). O foco (0, 0, 1) está acima, o plano z = −1 está abaixo, e o vértice fica no meio, na origem. A superfície abre para o lado do foco, para cima, como uma tigela redonda.",
+        "receita": [
+          "Distância de (x, y, z) ao plano z = −1: |z + 1|.",
+          "Distância ao ponto (0, 0, 1): √(x² + y² + (z − 1)²).",
+          "Iguale e eleve ao quadrado: (z + 1)² = x² + y² + (z − 1)².",
+          "Desenvolva: z² + 2z + 1 = x² + y² + z² − 2z + 1.",
+          "Corte z² e 1 dos dois lados: 4z = x² + y².",
+          "Divida por 4: z = x²/4 + y²/4."
+        ],
+        "cotidiano": "Uma antena de TV com a régua de referência em z = −1 e o receptor em (0, 0, 1). Cada ponto do prato está à mesma distância do receptor e da régua. Como o receptor fica acima da régua, o prato abre para cima, na direção do receptor.",
+        "trabalho": "É um critério de empate: o ponto cujo custo até o foco é igual ao custo até o plano. Ao elevar ao quadrado, o z² aparece nos dois lados e cancela, e a conta que sobra é linear em z. Em planilha, `=(C1+1)^2-(A1^2+B1^2+(C1-1)^2)` vale 0 sobre a superfície. O cancelamento de z² é o que impede a superfície de ser um cone.",
+        "conversa": [
+          {"quem": "Você", "fala": "Depois de cancelar z² e 1, sobrou 2z = x² + y² − 2z. Posso dividir por 2?"},
+          {"quem": "Monitor", "fala": "Junte os z. Quanto dá 2z + 2z?"},
+          {"quem": "Você", "fala": "4z = x² + y²."},
+          {"quem": "Monitor", "fala": "Divida por 4."},
+          {"quem": "Você", "fala": "z = x²/4 + y²/4."},
+          {"quem": "Monitor", "fala": "Dois quadrados positivos e z sozinho: paraboloide elíptico, para cima."}
+        ],
+        "erro": "Os erros: dividir por 2 em vez de 4, por esquecer de somar os dois 2z; deixar de dividir e ficar com z = x² + y²; achar que o z² sobrou e dizer cone; e perder o sentido, escrevendo o sinal de menos.",
+        "confira": "O vértice (0, 0, 0) dista 1 do plano e 1 do foco. O ponto (2, 0, 1) está na superfície, pois z = 4/4 = 1. Sua distância ao plano é |1 + 1| = 2, e ao foco é √(4 + 0 + 0) = 2. As duas valem 2.",
+        "atalho": "O foco acima do plano manda a superfície para cima, com sinal +. O 4 vem de (z + 1)² − (z − 1)² = 4z, a soma de 2z com 2z. A alternativa com 1/2 usou 2z, a sem divisão ficou em z = x² + y², o cone esqueceu o cancelamento de z², e o sinal de menos abre para o lado do plano."
+      }
+    }
+  ]
+}

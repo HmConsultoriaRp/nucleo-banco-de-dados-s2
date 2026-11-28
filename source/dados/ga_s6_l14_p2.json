@@ -1,0 +1,248 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l14q1g",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Identificar a superfície: x − y² = 0",
+      "origem": "Lista 14 · Q1g",
+      "enunciado": "Identifique a superfície x − y² = 0 e escreva-a na forma reduzida.",
+      "alternativas": [
+        {"t": "Cilindro parabólico: x = y²", "certa": true},
+        {"t": "Parábola no plano xy: x = y²", "certa": false, "erro": "A parábola é só a curva do plano z = 0. Como o enunciado fala de superfície e z não aparece, a curva se repete ao longo de z, formando uma calha."},
+        {"t": "Cilindro parabólico: y = x²", "certa": false, "erro": "As letras estão trocadas. O quadrado está em y, então y entra elevado e x é o resultado: x = y²."},
+        {"t": "Cilindro parabólico: x = −y²", "certa": false, "erro": "O sinal virou. Passando y² para o outro lado, x − y² = 0 vira x = y², com sinal positivo."},
+        {"t": "Paraboloide elíptico: x = y² + z²", "certa": false, "erro": "Você criou um z² que não está na equação. Sem z, não há tigela: a parábola só corre ao longo do eixo z."}
+      ],
+      "dica": "Passe y² para o outro lado e veja qual letra não aparece.",
+      "resposta": "Cilindro parabólico, de eixo z: x = y².",
+      "jeitos": {
+        "visual": "Desenhe a parábola x = y² no plano xy: o vértice fica na origem e os braços abrem para o lado positivo de x. Agora arraste essa curva para cima e para baixo, ao longo de z. O resultado é uma calha de concreto comprida, aberta para o lado em que x cresce.",
+        "receita": [
+          "Passe y² para o outro lado: x = y².",
+          "Uma letra no grau 1 (x) e outra ao quadrado (y) formam uma parábola.",
+          "A letra z não aparece, então a curva corre ao longo de z.",
+          "Nomeie: cilindro parabólico, de eixo z.",
+          "A forma reduzida já é a própria x = y²."
+        ],
+        "cotidiano": "Uma rampa de skate longa, daquelas em meia-curva, tem o mesmo perfil de ponta a ponta. O corte em qualquer lugar do comprimento mostra a mesma parábola. A equação não menciona o comprimento, que é o eixo z, por isso ele é livre.",
+        "trabalho": "Numa planilha, x = y² é uma coluna calculada a partir de y. A coluna z não entra na fórmula, então a mesma relação vale para todo valor de z. A superfície é a lista completa de linhas (x, y, z) que respeitam essa regra, com z solto.",
+        "conversa": [
+          {"quem": "Você", "fala": "x = y² é uma parábola, então a resposta é parábola?"},
+          {"quem": "Monitor", "fala": "A parábola vive no plano. A pergunta é sobre superfície. Qual letra não aparece?"},
+          {"quem": "Você", "fala": "O z."},
+          {"quem": "Monitor", "fala": "Logo, a parábola corre ao longo de z. O que se forma?"},
+          {"quem": "Você", "fala": "Um cilindro parabólico."}
+        ],
+        "erro": "O deslize mais comum é chamar de parábola e parar. Outro é trocar as letras e escrever y = x², que abre para outro lado. A regra é simples: a letra que não está ao quadrado é a que fica isolada, aqui o x.",
+        "confira": "Teste y = 3: então x = 9. Na equação original: 9 − 9 = 0, serve. Teste o ponto (9, 3, 50): 9 − 9 = 0, serve também. Como o z não muda nada, a superfície é um cilindro paralelo ao eixo z. Bateu.",
+        "atalho": "Uma letra no grau 1, outra ao quadrado e uma terceira ausente: cilindro parabólico. A forma reduzida é a letra do grau 1 igual à outra ao quadrado, já com o coeficiente dividido."
+      }
+    },
+    {
+      "id": "ga-s6-l14q2",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 8,
+      "tema": "Achar a superfície pelos cortes",
+      "origem": "Lista 14 · Q2",
+      "enunciado": "Seja k ≠ 0. Encontre uma superfície tal que sua interseção com os planos da forma x = k dá a elipse z²/4 + y²/9 = k², com os planos da forma y = k dá a hipérbole 9x² − 9z²/4 = k² e com os planos da forma z = k dá a hipérbole 4x² − 4y²/9 = k². Qual é a superfície?",
+      "alternativas": [
+        {"t": "Paraboloide elíptico: x = y²/9 + z²/4", "certa": false, "erro": "Em x = k, essa equação dá y²/9 + z²/4 = k, e o enunciado pede k². O x teria de estar ao quadrado para o corte sair com k²."},
+        {"t": "Hiperboloide de uma folha: y²/9 + z²/4 − x² = 1", "certa": false, "erro": "Com o número 1 do outro lado, o corte em x = k dá y²/9 + z²/4 = 1 + k², não k². A superfície passa pela origem, então o lado direito é 0."},
+        {"t": "Cone elíptico: x² = 9y² + 4z²", "certa": false, "erro": "Você inverteu os denominadores. Em x = k, essa equação dá 9y² + 4z² = k², e o enunciado pede y²/9 + z²/4 = k²."},
+        {"t": "Cone elíptico: x² = y²/3 + z²/2", "certa": false, "erro": "Você tirou a raiz dos denominadores. Os denominadores 9 e 4 já aparecem na elipse do enunciado e devem ficar como estão."},
+        {"t": "Cone elíptico: x² = y²/9 + z²/4", "certa": true}
+      ],
+      "dica": "No corte x = k, o lado direito k² mostra que x aparece ao quadrado e sem constante. Monte x² = (o que sobra) e teste os três cortes.",
+      "resposta": "Cone elíptico de eixo x: x² = y²/9 + z²/4.",
+      "jeitos": {
+        "visual": "Imagine um funil duplo com o eixo no x e a ponta na origem. Cortando em x = k, aparece uma elipse que cresce com |k|. Cortando por um plano que passa de lado, y = k ou z = k, aparecem hipérboles. Cone cortado transversalmente dá elipse; cortado de lado, dá hipérbole.",
+        "receita": [
+          "Olhe o corte x = k: z²/4 + y²/9 = k². Se x = k entra no lugar de uma letra, o k² vem de x². Então a equação é x² = y²/9 + z²/4.",
+          "Teste y = k: x² = k²/9 + z²/4. Multiplique por 9: 9x² = k² + 9z²/4, ou 9x² − 9z²/4 = k². Confere.",
+          "Teste z = k: x² = y²/9 + k²/4. Multiplique por 4: 4x² = 4y²/9 + k², ou 4x² − 4y²/9 = k². Confere.",
+          "Os três cortes batem: a superfície é x² = y²/9 + z²/4.",
+          "Nomeie: cone elíptico de eixo x."
+        ],
+        "cotidiano": "Um cone de sinalização, cortado de três jeitos: de través dá um círculo ou uma elipse; de lado dá uma curva aberta. O truque da questão é caminhar ao contrário: dado o que aparece em cada corte, descobrir qual objeto produz aquilo. É como achar o formato de um molde pelas marcas.",
+        "trabalho": "Pense numa auditoria reversa: você tem três relatórios filtrados (por x, por y e por z) e precisa achar a tabela-mãe que os gerou. A conferência é rodar cada filtro sobre a tabela candidata e ver se o resultado bate nos três relatórios. Se um não bater, a candidata está errada.",
+        "conversa": [
+          {"quem": "Você", "fala": "No corte x = k sai k² no lado direito. O que isso diz?"},
+          {"quem": "Monitor", "fala": "Que x aparece ao quadrado, sozinho, sem constante. Como fica a equação?"},
+          {"quem": "Você", "fala": "x² = y²/9 + z²/4."},
+          {"quem": "Monitor", "fala": "Agora teste y = k."},
+          {"quem": "Você", "fala": "k²/9 + z²/4 = x². Multiplicando por 9: 9x² − 9z²/4 = k². Bateu."},
+          {"quem": "Monitor", "fala": "E z = k dá o terceiro corte do mesmo jeito. Então qual é o nome?"},
+          {"quem": "Você", "fala": "Cone elíptico de eixo x."}
+        ],
+        "erro": "O erro comum é achar que x = k só dá x no grau 1 e escolher paraboloide. Mas o k² no corte denuncia o quadrado. O outro erro é inverter denominadores (9y² em vez de y²/9) ou acrescentar um 1 do lado direito. Sem o 1, a figura passa pela origem: é cone.",
+        "confira": "Nos três cortes da superfície x² = y²/9 + z²/4: em x = k, y²/9 + z²/4 = k², elipse, como pede o enunciado. Em y = k, multiplicar por 9 dá 9x² − 9z²/4 = k², hipérbole. Em z = k, multiplicar por 4 dá 4x² − 4y²/9 = k², hipérbole. Os três batem.",
+        "atalho": "Quando o corte por x = k dá elipse com k² do lado direito e os outros dois cortes dão hipérbole, a candidata é um cone de eixo x. Se o lado direito fosse k, seria paraboloide, e se fosse 1 + k², seria hiperboloide de uma folha."
+      }
+    },
+    {
+      "id": "ga-s6-l14q3a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Cilindro elíptico cortado por x = 4",
+      "origem": "Lista 14 · Q3a",
+      "enunciado": "Seja S o cilindro elíptico S: x²/4 + y²/16 = 1. Determine, caso exista, a interseção com o plano x = 4.",
+      "alternativas": [
+        {"t": "Elipse: x²/4 + y²/16 = 1", "certa": false, "erro": "Essa elipse só aparece no plano z = 0. Para x = 4, você precisa substituir x na equação, e o resultado muda."},
+        {"t": "Conjunto vazio", "certa": true},
+        {"t": "Retas paralelas: X = (4, ±4√3, 0) + λ(0, 0, 1)", "certa": false, "erro": "Você errou o sinal: 4 + y²/16 = 1 dá y²/16 = −3, e não +3. Como y² não pode ser negativo, não existe y, e portanto não há reta."},
+        {"t": "Retas paralelas: X = (±2, 0, 0) + λ(0, 0, 1)", "certa": false, "erro": "Esse é o corte do plano y = 0, em que x² = 4. O plano pedido é x = 4, e outro caso."},
+        {"t": "Um ponto: (4, 0, 0)", "certa": false, "erro": "Em (4, 0, 0), a conta dá 16/4 + 0 = 4, e não 1. O ponto não está no cilindro."}
+      ],
+      "dica": "Troque x por 4 na equação e veja se sobra um y real.",
+      "resposta": "Substituindo x = 4: 16/4 + y²/16 = 1, então y²/16 = −3. Sem solução real: conjunto vazio.",
+      "jeitos": {
+        "visual": "O cilindro é um tubo oval que vai de x = −2 a x = 2. O plano x = 4 é uma parede de vidro parada em x = 4, fora do tubo, a dois passos da borda. A parede e o tubo não se encostam. Onde não há encontro, a interseção é vazia.",
+        "receita": [
+          "Substitua x = 4 na equação: 4²/4 + y²/16 = 1.",
+          "Calcule 16/4 = 4: 4 + y²/16 = 1.",
+          "Isole o termo em y: y²/16 = 1 − 4 = −3.",
+          "Um quadrado nunca é negativo, então não existe y real.",
+          "Conclua: conjunto vazio."
+        ],
+        "cotidiano": "O tubo oval é um duto de ar que ocupa de −2 a 2 no eixo x. O plano x = 4 é uma parede construída a 4 metros do centro, fora do duto. Cortar o duto com uma serra nessa parede não acerta nada, porque o duto nem chega lá.",
+        "trabalho": "É como filtrar uma tabela com uma condição fora do intervalo existente: WHERE x = 4, quando x só vai de −2 a 2. A consulta devolve zero linhas. Zero linhas não é erro, é o resultado correto: o filtro não encontra nada.",
+        "conversa": [
+          {"quem": "Você", "fala": "Substituí x = 4 e deu 4 + y²/16 = 1."},
+          {"quem": "Monitor", "fala": "Isole o y²/16."},
+          {"quem": "Você", "fala": "Dá −3. Então y² = −48."},
+          {"quem": "Monitor", "fala": "Algum número real elevado ao quadrado dá −48?"},
+          {"quem": "Você", "fala": "Não. A interseção é vazia."}
+        ],
+        "erro": "O erro mais comum é esquecer o sinal e tratar y² = −48 como 48, o que produziria duas retas. Outro é não substituir e repetir a elipse. Se o x pedido está fora do alcance de x²/4 ≤ 1, ou seja, |x| > 2, a resposta é vazia.",
+        "confira": "Teste o limite: o maior x² possível é 4, quando y = 0, porque x²/4 ≤ 1. Então |x| ≤ 2. Como 4 é maior que 2, o plano x = 4 está fora do tubo. Teste outro valor, x = 2: 4/4 + y²/16 = 1 dá y = 0, uma reta única, e esse é o caso-limite. Bateu.",
+        "atalho": "Num cilindro elíptico com x²/4, o x só vai de −2 a 2. Um plano x = k com |k| maior que 2 dá vazio; com |k| = 2, uma reta; com |k| menor que 2, duas retas paralelas."
+      }
+    },
+    {
+      "id": "ga-s6-l14q3b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Cilindro elíptico cortado por y = 0",
+      "origem": "Lista 14 · Q3b",
+      "enunciado": "Seja S o cilindro elíptico S: x²/4 + y²/16 = 1. Determine, caso exista, a interseção com o plano y = 0.",
+      "alternativas": [
+        {"t": "Conjunto vazio", "certa": false, "erro": "Com y = 0, a conta dá x²/4 = 1, que tem solução real (x = ±2). O vazio só aparece quando o resultado pede um quadrado negativo."},
+        {"t": "Elipse: x²/4 + y²/16 = 1", "certa": false, "erro": "Essa elipse é o corte do plano z = 0. No plano y = 0, a letra y deixa de variar e a curva se reduz a retas."},
+        {"t": "Dois pontos: (±2, 0, 0)", "certa": false, "erro": "Você esqueceu que z é livre. A equação não tem z, então cada ponto (±2, 0) vira uma reta inteira ao longo de z."},
+        {"t": "Retas paralelas: X = (±2, 0, 0) + λ(0, 0, 1)", "certa": true},
+        {"t": "Retas paralelas: X = (±4, 0, 0) + λ(0, 0, 1)", "certa": false, "erro": "Você tirou x² = 4 e respondeu 4 sem a raiz. A raiz de 4 é 2, não 4."}
+      ],
+      "dica": "Troque y por 0 e resolva para x. Lembre que z não aparece.",
+      "resposta": "Com y = 0: x²/4 = 1, então x = ±2. Como z é livre: duas retas paralelas, X = (±2, 0, 0) + λ(0, 0, 1).",
+      "jeitos": {
+        "visual": "O tubo oval vai de −2 a 2 em x e de −4 a 4 em y. O plano y = 0 é uma parede que passa pelo meio do tubo, no sentido do comprimento. Ela encontra o tubo em duas linhas verticais compridas, uma de cada lado, em x = −2 e x = 2.",
+        "receita": [
+          "Substitua y = 0: x²/4 + 0 = 1.",
+          "Multiplique por 4: x² = 4.",
+          "Tire a raiz: x = 2 ou x = −2.",
+          "A letra z não aparece, então z é livre: cada ponto vira uma reta na direção (0, 0, 1).",
+          "Resposta: X = (±2, 0, 0) + λ(0, 0, 1)."
+        ],
+        "cotidiano": "Fatie um salame comprido pelo meio, no sentido do comprimento. A fatia mostra duas linhas de casca, uma de cada lado, paralelas entre si. O tubo oval da questão é o salame, e as duas retas são a casca que aparece no corte.",
+        "trabalho": "Num filtro WHERE y = 0 sobre uma tabela cujas linhas dependem de x e de y, sobram só os valores de x que satisfazem a regra: dois valores, −2 e 2. O z é uma coluna sem regra, então cada um dos dois valores se repete para todo z. São duas linhas verticais, não dois pontos.",
+        "conversa": [
+          {"quem": "Você", "fala": "Com y = 0 sobra x²/4 = 1, então x = ±2. São dois pontos?"},
+          {"quem": "Monitor", "fala": "A equação tem z?"},
+          {"quem": "Você", "fala": "Não."},
+          {"quem": "Monitor", "fala": "Então o z passeia livre. O que cada ponto vira?"},
+          {"quem": "Você", "fala": "Uma reta na direção (0, 0, 1). São duas retas paralelas."}
+        ],
+        "erro": "O erro mais comum é parar em x = ±2 e responder dois pontos. Em três eixos, a letra ausente é livre, e cada ponto vira uma reta. O segundo erro é a raiz: x² = 4 dá 2, e não 4.",
+        "confira": "Teste (2, 0, 7): 4/4 + 0 = 1, serve. Teste (−2, 0, −3): 4/4 + 0 = 1, serve. Teste (0, 0, 0): 0 + 0 = 0, não é 1, então fica de fora. As retas estão nos pontos extremos de x. Bateu.",
+        "atalho": "Nos cilindros de eixo z, o corte por plano que contém o eixo (x = k ou y = k) dá retas paralelas, uma reta, ou nada. O corte por plano perpendicular ao eixo (z = k) repete a curva-base."
+      }
+    },
+    {
+      "id": "ga-s6-l14q3c",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Cilindro elíptico cortado por z = 0",
+      "origem": "Lista 14 · Q3c",
+      "enunciado": "Seja S o cilindro elíptico S: x²/4 + y²/16 = 1. Determine, caso exista, a interseção com o plano z = 0.",
+      "alternativas": [
+        {"t": "Elipse: x²/4 + y²/16 = 1", "certa": true},
+        {"t": "Conjunto vazio", "certa": false, "erro": "A letra z não aparece na equação, então fixar z = 0 não muda nada: todos os pontos (x, y) da curva continuam valendo."},
+        {"t": "Retas paralelas: X = (±2, 0, 0) + λ(0, 0, 1)", "certa": false, "erro": "Essas retas são o corte do plano y = 0. Aqui o plano é z = 0, perpendicular ao eixo do cilindro."},
+        {"t": "Hipérbole: x²/4 − y²/16 = 1", "certa": false, "erro": "Você trocou o sinal. A equação do cilindro tem soma, e o corte por z = 0 herda a soma: continua sendo elipse."},
+        {"t": "Um ponto: (0, 0, 0)", "certa": false, "erro": "A origem não satisfaz a equação: 0 + 0 = 0, e o lado direito pede 1. O corte é a elipse inteira, não um ponto."}
+      ],
+      "dica": "A letra z não aparece. O que acontece com a equação ao fixar z = 0?",
+      "resposta": "Como z não aparece, o corte é a própria base: elipse x²/4 + y²/16 = 1 no plano z = 0.",
+      "jeitos": {
+        "visual": "O cilindro é um tubo oval em pé. O plano z = 0 é o chão, que corta o tubo na horizontal. A marca do corte é um anel oval: a elipse com semieixo 2 em x e 4 em y. Qualquer outro plano horizontal, z = 5 ou z = −3, deixaria o mesmo anel.",
+        "receita": [
+          "Observe que z não aparece na equação.",
+          "Fixar z = 0 não altera nenhum termo.",
+          "A equação continua x²/4 + y²/16 = 1.",
+          "Identifique: a = 4 no eixo y (semieixo maior) e b = 2 no eixo x.",
+          "Resposta: elipse x²/4 + y²/16 = 1, no plano z = 0."
+        ],
+        "cotidiano": "Um cano de água cortado de través mostra sempre o mesmo contorno, esteja o corte perto da ponta ou no meio. O corte horizontal do tubo oval repete o desenho que serve de base. É o princípio do cilindro: a base se repete.",
+        "trabalho": "Num filtro WHERE z = 0 sobre uma tabela em que z não entra na regra, nenhuma linha é descartada. O resultado é igual ao da tabela completa, só que visto num plano. Aqui, todos os pares (x, y) válidos aparecem, e eles formam a elipse.",
+        "conversa": [
+          {"quem": "Você", "fala": "O plano z = 0 é um corte. O que sobra da equação?"},
+          {"quem": "Monitor", "fala": "Veja se z está na equação."},
+          {"quem": "Você", "fala": "Não está."},
+          {"quem": "Monitor", "fala": "Então fixar z muda alguma coisa?"},
+          {"quem": "Você", "fala": "Nada. Sai a própria elipse."}
+        ],
+        "erro": "O deslize mais comum é fazer conta à toa e achar vazio ou ponto, como se z = 0 anulasse algo. Ele só anula termos que tenham z. Outro erro é confundir com o corte por y = 0, que dá duas retas.",
+        "confira": "Teste (2, 0, 0): 4/4 + 0 = 1, serve. Teste (0, 4, 0): 0 + 16/16 = 1, serve. Teste (0, 0, 0): 0 ≠ 1, fora. Os pontos extremos da elipse ficam em x = ±2 e y = ±4. Bateu.",
+        "atalho": "Em cilindro com eixo z, o plano z = k, qualquer que seja o k, mostra a curva-base sem mudança. Em x = k ou y = k, o corte pode virar retas, uma reta ou vazio."
+      }
+    },
+    {
+      "id": "ga-s6-l14q4a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Cilindro hiperbólico cortado por x = 0",
+      "origem": "Lista 14 · Q4a",
+      "enunciado": "Seja S o cilindro hiperbólico S: x²/4 − y²/16 = 1. Determine, caso exista, a interseção com o plano x = 0.",
+      "alternativas": [
+        {"t": "Hipérbole: x²/4 − y²/16 = 1", "certa": false, "erro": "Essa hipérbole é o corte do plano z = 0. Com x = 0, o termo em x some e a forma da curva muda."},
+        {"t": "Retas paralelas: X = (0, ±4, 0) + λ(0, 0, 1)", "certa": false, "erro": "Você perdeu o sinal. Com x = 0, −y²/16 = 1 dá y² = −16, e não +16. Não há y real."},
+        {"t": "Conjunto vazio", "certa": true},
+        {"t": "Retas paralelas: X = (±2, 0, 0) + λ(0, 0, 1)", "certa": false, "erro": "Esse é o corte por y = 0. Aqui o plano é x = 0, e o x some da conta."},
+        {"t": "Um ponto: (0, 0, 0)", "certa": false, "erro": "A origem não serve: 0 − 0 = 0, e o lado direito pede 1. O ponto não está no cilindro."}
+      ],
+      "dica": "Troque x por 0 e isole y². Pergunte se o resultado pode ser real.",
+      "resposta": "Com x = 0: −y²/16 = 1, então y² = −16. Sem solução real: conjunto vazio.",
+      "jeitos": {
+        "visual": "O cilindro hiperbólico são duas paredes curvas, uma em x ≥ 2 e outra em x ≤ −2, abertas para os lados. No meio, entre x = −2 e x = 2, há um corredor vazio. O plano x = 0 passa bem no meio desse corredor e não toca nenhuma parede.",
+        "receita": [
+          "Substitua x = 0: 0²/4 − y²/16 = 1.",
+          "Simplifique: −y²/16 = 1.",
+          "Multiplique por −16: y² = −16.",
+          "Nenhum número real ao quadrado é negativo.",
+          "Conclua: conjunto vazio."
+        ],
+        "cotidiano": "Duas paredes curvas de um corredor, longas, uma de cada lado. Quem anda pelo meio do corredor não esbarra em nenhuma. O plano x = 0 é uma linha de pessoas andando pelo centro: nunca tocam as paredes, que ficam a pelo menos 2 de distância.",
+        "trabalho": "A regra x²/4 − y²/16 = 1 só admite linhas com |x| de pelo menos 2, porque o x²/4 precisa chegar a 1. Um filtro WHERE x = 0 pede uma linha que a regra proíbe. O banco devolve zero linhas, e isso é a resposta certa.",
+        "conversa": [
+          {"quem": "Você", "fala": "Com x = 0 sobrou −y²/16 = 1."},
+          {"quem": "Monitor", "fala": "Qual é o y² então?"},
+          {"quem": "Você", "fala": "−16."},
+          {"quem": "Monitor", "fala": "Quadrado real pode ser negativo?"},
+          {"quem": "Você", "fala": "Não. Então não existe interseção."}
+        ],
+        "erro": "O erro mais comum é esquecer o sinal de menos e escrever y² = 16, o que daria retas em y = ±4. O sinal aqui é de menos na frente do y², e isso vira −16. Outro erro é repetir a hipérbole sem substituir.",
+        "confira": "O x²/4 é no mínimo 1, porque x²/4 = 1 + y²/16 é pelo menos 1. Logo x² é no mínimo 4 e |x| é no mínimo 2. Como 0 é menor que 2, o plano x = 0 não encontra a superfície. Bateu.",
+        "atalho": "Na hipérbole x²/4 − y²/16 = 1, os vértices ficam em x = ±2. Planos x = k com |k| menor que 2 dão vazio; com |k| = 2, uma reta; com |k| maior que 2, duas retas paralelas."
+      }
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l12q4",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Vértices e focos de um corte",
+      "origem": "Lista 12 · Q4",
+      "enunciado": "Determine os vértices e os focos da elipse obtida cortando x²/2 + y²/8 − z²/9 = 1 com o plano z = 3.",
+      "alternativas": [
+        {
+          "t": "Vértices (0, ±4, 3) e (±2, 0, 3); focos (0, ±√20, 3)",
+          "certa": false,
+          "erro": "Você usou c² = a² + b² = 16 + 4 = 20, que é a regra da hipérbole. Na elipse vale a² = b² + c², então c² = 16 − 4 = 12."
+        },
+        {
+          "t": "Vértices (0, ±√8, 3) e (±√2, 0, 3); focos (0, ±√6, 3)",
+          "certa": false,
+          "erro": "Você esqueceu que z = 3 entra na conta: −9/9 = −1 vai para o lado direito e o 1 vira 2. Sem isso, o corte parece x²/2 + y²/8 = 1, que é o corte em z = 0."
+        },
+        {
+          "t": "Vértices (0, ±4, 3) e (±2, 0, 3); focos (±√12, 0, 3)",
+          "certa": false,
+          "erro": "Os focos ficam no eixo maior. Aqui o maior denominador está em y (16 contra 4), então os focos são (0, ±√12, 3) e não no eixo x."
+        },
+        {
+          "t": "Vértices (0, ±4, 3) e (±2, 0, 3); focos (0, ±√12, 3)",
+          "certa": true
+        },
+        {
+          "t": "Vértices (0, ±16, 3) e (±4, 0, 3); focos (0, ±√240, 3)",
+          "certa": false,
+          "erro": "Você usou os denominadores 16 e 4 como se fossem a e b. São a² e b²: tire a raiz antes de marcar os vértices, a = 4 e b = 2."
+        }
+      ],
+      "dica": "Troque z por 3, passe o −1 para a direita e divida tudo por 2 para obter a forma reduzida da elipse.",
+      "resposta": "Em z = 3: x²/2 + y²/8 = 2, isto é, x²/4 + y²/16 = 1. Então a² = 16 (em y), b² = 4 (em x), c² = 12. Vértices (0, ±4, 3) e (±2, 0, 3); focos (0, ±√12, 3).",
+      "jeitos": {
+        "visual": "Corte a superfície com um plano horizontal na altura 3, como uma fatia de bolo. O hiperboloide de uma folha tem cintura apertada em z = 0 e se alarga para cima. Na altura 3 a fatia é uma elipse deitada ao longo do eixo y, com 4 em y e 2 em x, a cerca de 3,46 de cada foco ao centro.",
+        "receita": [
+          "Substitua z = 3: x²/2 + y²/8 − 9/9 = 1, ou seja, x²/2 + y²/8 = 2.",
+          "Divida tudo por 2 para ter = 1: x²/4 + y²/16 = 1.",
+          "O maior denominador é 16, em y: a² = 16, então a = 4. O outro é b² = 4, então b = 2.",
+          "Vértices: (0, ±4, 3) e (±2, 0, 3), sempre com z = 3.",
+          "Distância focal: c² = a² − b² = 16 − 4 = 12, então c = √12. Focos no eixo maior: (0, ±√12, 3)."
+        ],
+        "cotidiano": "Uma fatia de bolo-de-rolo com o corte na mesma altura da mesa. O prato tem a forma da elipse. O barbante preso em dois pregos desenha essa elipse: a soma das distâncias aos pregos é a mesma em todo ponto. Os pregos são os focos, e ficam sempre no eixo mais comprido, que é o y.",
+        "trabalho": "Pense num relatório filtrado por um mês: fixar z = 3 é aplicar o filtro, e o que sobra é uma tabela de duas colunas, x e y. Depois você normaliza (divide por 2) para ler os denominadores. É um passo de limpeza antes de analisar, como tratar uma coluna de datas antes de calcular a idade.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Quando z vale 3, o termo z²/9 some?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Não some. Ele vira 9/9 = 1. Para onde ele vai, com o sinal?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O −1 passa para a direita. Fica x²/2 + y²/8 = 2."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Agora divida por 2 para ter = 1."
+          },
+          {
+            "quem": "Você",
+            "fala": "x²/4 + y²/16 = 1. O maior denominador é o de y, então a = 4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso, e b = 2. Os focos ficam em y a √(16 − 4) = √12 do centro."
+          }
+        ],
+        "erro": "O deslize mais comum é calcular c² = 16 + 4 = 20. Isso é da hipérbole. Para a elipse, c² = a² − b² = 12. Outro engano é esquecer o z = 3 nas coordenadas: todos os pontos ficam no plano z = 3, e por isso levam o 3 na terceira coordenada.",
+        "confira": "Cheque um vértice: (0, 4, 3) na equação original dá 0 + 16/8 − 9/9 = 2 − 1 = 1. Cheque o outro: (2, 0, 3) dá 4/2 + 0 − 1 = 1. Os dois estão na superfície. E c² = 12 vem do a² − b², como pede a elipse.",
+        "atalho": "Fixar z, passar o −1 para a direita e dividir pelo valor que sobrou (2). Depois, a² = maior denominador, b² = menor e c² = a² − b². Se a opção tiver √20 ou focos em x, ela erra na regra da elipse ou no eixo."
+      }
+    },
+    {
+      "id": "ga-s6-l12q5",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Elipsoide com c dobrado",
+      "origem": "Lista 12 · Q5",
+      "enunciado": "O elipsoide E1 passa pelos pontos (2, 0, 0), (0, 3, 0) e (0, 0, −4). Determine o elipsoide E2, em que a e b são iguais aos de E1 e c é o dobro do de E1.",
+      "alternativas": [
+        {
+          "t": "x²/2² + y²/3² + z²/8² = 1, isto é, x²/4 + y²/9 + z²/64 = 1",
+          "certa": true
+        },
+        {
+          "t": "x²/4 + y²/9 + z²/32 = 1",
+          "certa": false,
+          "erro": "Você dobrou o denominador 16 em vez de dobrar o semieixo c = 4. O semieixo vai a 8, e o denominador é 8² = 64."
+        },
+        {
+          "t": "x²/8 + y²/18 + z²/16 = 1",
+          "certa": false,
+          "erro": "Você dobrou os denominadores de x e y, mas o enunciado pede a e b iguais e só c dobrado."
+        },
+        {
+          "t": "x²/4 + y²/9 + z²/8 = 1",
+          "certa": false,
+          "erro": "Você tomou a metade de 16 em vez de dobrar o semieixo. O dobro de c = 4 é 8, e o denominador é 8² = 64."
+        },
+        {
+          "t": "x²/2 + y²/3 + z²/8 = 1",
+          "certa": false,
+          "erro": "Você pôs a, b e c nos denominadores sem elevar ao quadrado. A forma reduzida usa a², b² e c²."
+        }
+      ],
+      "dica": "Os pontos nos eixos dão a, b e c direto: leia o valor de cada coordenada, sem o sinal.",
+      "resposta": "E1: a = 2, b = 3, c = 4, ou seja, x²/4 + y²/9 + z²/16 = 1. E2: c = 8, ou seja, x²/2² + y²/3² + z²/8² = 1.",
+      "jeitos": {
+        "visual": "O elipsoide corta os eixos exatamente nos pontos dados: em x a 2, em y a 3, em z a 4 (o sinal de −4 não importa, porque ele passa por +4 também). Para fazer E2, estique só a altura, de 4 para 8, deixando a largura e a profundidade como estão.",
+        "receita": [
+          "Os pontos estão nos eixos, então dão os semieixos: a = 2, b = 3, c = |−4| = 4.",
+          "E1 é x²/2² + y²/3² + z²/4² = 1, ou x²/4 + y²/9 + z²/16 = 1.",
+          "Em E2, a e b ficam iguais: a = 2 e b = 3.",
+          "c dobra: c = 2 · 4 = 8.",
+          "Equação de E2: x²/2² + y²/3² + z²/8² = 1, ou x²/4 + y²/9 + z²/64 = 1."
+        ],
+        "cotidiano": "Imagine uma bola de massa de modelar. Para dobrar só a altura, você a estica na vertical e deixa as medidas laterais como estão. A largura e a profundidade seguem iguais. Quando a altura vai de 4 para 8, o denominador de z², que guarda a altura ao quadrado, vai de 16 para 64.",
+        "trabalho": "Dobrar o semieixo muda o denominador em 4 vezes, não em 2. É como o erro de escala em planilha: duplicar o lado de um quadrado multiplica a área por 4. Se um indicador depende do quadrado de uma medida, dobrar a medida quadruplica o valor. Confira sempre qual coluna é a medida e qual é o seu quadrado.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O dobro de c = 4 dá 8. O denominador então é 8?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Quase. O denominador é c², o quadrado do semieixo. Quanto é 8²?"
+          },
+          {
+            "quem": "Você",
+            "fala": "64. Então z²/64."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o que acontece com x e y?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Nada: a e b são iguais, então ficam x²/4 e y²/9."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Certo. E2: x²/4 + y²/9 + z²/64 = 1."
+          }
+        ],
+        "erro": "Cai muito na tentação de dobrar o 16 e escrever 32. Esse 16 é o c², e o dobro de c leva a 64. Outro deslize é dobrar a e b junto. Leia o enunciado: só c muda.",
+        "confira": "Teste (0, 0, 8): 0 + 0 + 64/64 = 1, então ele está em E2. Teste (2, 0, 0): 4/4 = 1 e (0, 3, 0): 9/9 = 1. Os pontos dos eixos x e y ainda estão em E2, como pede o enunciado, e o do eixo z foi esticado para 8.",
+        "atalho": "Semieixos 2, 3 e 8: os denominadores são 4, 9 e 64. A opção com 32 dobrou o quadrado, a com 8 e 18 mexeu em a e b, a com 8 ao pé do z² tomou a metade e a com 2, 3 e 8 não elevou ao quadrado."
+      }
+    },
+    {
+      "id": "ga-s6-l12q6",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Hiperboloide de uma folha a partir de dois cortes",
+      "origem": "Lista 12 · Q6",
+      "enunciado": "A interseção de um hiperboloide de uma folha com o plano x = 0 é a elipse y²/4 + z²/2 = 1. A interseção com o plano x = √6 é a elipse y²/8 + z²/4 = 1. Dê a sua equação reduzida.",
+      "alternativas": [
+        {
+          "t": "−x²/6 + y²/8 + z²/4 = 1",
+          "certa": false,
+          "erro": "Você copiou a elipse de x = √6, que é um corte afastado da cintura. A cintura é o corte x = 0, e é dela que saem os denominadores de y e z."
+        },
+        {
+          "t": "x²/6 + y²/4 + z²/2 = 1",
+          "certa": false,
+          "erro": "Sem o menos, o x² fecharia a superfície em um elipsoide. O corte x = 0 é a menor elipse e a de x = √6 é maior, o que só acontece com o menos em x²."
+        },
+        {
+          "t": "−x²/3 + y²/4 + z²/2 = 1",
+          "certa": false,
+          "erro": "Você resolveu 6/a² = 2, esquecendo o 1 da cintura. A conta certa é 1 + 6/a² = 2, que dá a² = 6."
+        },
+        {
+          "t": "−x²/6 + y²/2 + z²/4 = 1",
+          "certa": false,
+          "erro": "Você trocou os denominadores de y e z. A cintura y²/4 + z²/2 = 1 tem 4 em y e 2 em z."
+        },
+        {
+          "t": "−x²/6 + y²/4 + z²/2 = 1",
+          "certa": true
+        }
+      ],
+      "dica": "A elipse menor mostra a cintura. A razão entre as duas elipses diz quanto vale a² no termo −x²/a².",
+      "resposta": "Cintura em x = 0: y²/4 + z²/2 = 1. Em x = √6: y²/(4k) + z²/(2k) = 1 com k = 1 + 6/a² = 2 (de 4k = 8), então a² = 6. Equação: −x²/6 + y²/4 + z²/2 = 1.",
+      "jeitos": {
+        "visual": "Um tubo com cintura apertada em x = 0 que se abre ao longo do eixo x. A elipse da cintura é a menor (semieixos 2 e √2). Quando o plano anda até x = √6, a elipse dobrou de área em escala: os denominadores passaram de 4 e 2 para 8 e 4, isto é, multiplicaram por 2.",
+        "receita": [
+          "Escreva a forma geral com o eixo x: −x²/a² + y²/b² + z²/c² = 1.",
+          "Em x = 0 sobra y²/b² + z²/c² = 1. Compare com y²/4 + z²/2 = 1: b² = 4 e c² = 2.",
+          "Em x = √6, o lado direito vira 1 + 6/a²: y²/4 + z²/2 = 1 + 6/a².",
+          "Divida tudo por esse valor k: os denominadores viram 4k e 2k. Compare com 8 e 4: k = 2.",
+          "Resolva 1 + 6/a² = 2: a² = 6. Equação: −x²/6 + y²/4 + z²/2 = 1."
+        ],
+        "cotidiano": "Imagine um tubo de papelão com cintura. O corte na cintura é a menor boca. Quanto mais longe da cintura, maior fica a boca, e a regra de crescimento é dada pelo a² do eixo. Se em x = √6 a boca ficou com o dobro dos denominadores, é porque 6/a² vale 1.",
+        "trabalho": "Dois cortes em datas diferentes e uma regra de crescimento: é como estimar a taxa de crescimento de um indicador entre dois meses. O corte de x = 0 é a base, e o de x = √6 mostra o fator de crescimento (2). A partir do fator, volta-se para o parâmetro que o gera, a².",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Qual das duas elipses é a cintura?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A menor, a de x = 0. Dela saem b² = 4 e c² = 2."
+          },
+          {
+            "quem": "Você",
+            "fala": "E a de x = √6 serve para quê?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Para achar a². Os denominadores dela dobraram: de 4 e 2 para 8 e 4."
+          },
+          {
+            "quem": "Você",
+            "fala": "Então 1 + 6/a² = 2?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Logo 6/a² = 1 e a² = 6. A equação fica −x²/6 + y²/4 + z²/2 = 1."
+          }
+        ],
+        "erro": "O tropeço mais comum é igualar 6/a² = 2 e achar a² = 3, esquecendo o 1 da cintura. Outro é copiar a elipse maior como se fosse a cintura. Antes de aceitar, teste x = √6 na equação final: 6/6 + 1 = 2, e y²/8 + z²/4 = 1 volta.",
+        "confira": "Substitua x = 0 na resposta: y²/4 + z²/2 = 1, igual ao primeiro corte. Substitua x = √6: −6/6 + y²/4 + z²/2 = 1, ou y²/4 + z²/2 = 2, que dividido por 2 vira y²/8 + z²/4 = 1. Os dois cortes batem.",
+        "atalho": "Cintura em x = 0 dá b² e c²; o corte afastado dá o fator k. Com k = 2 e x² = 6, a² = 6/(k − 1) = 6. Qualquer opção com a² = 3 ou com denominadores 8 e 4 sem o fator foi montada sem essa conta."
+      }
+    },
+    {
+      "id": "ga-s6-l12q7",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 7,
+      "tema": "Hiperboloide de uma folha com cortes e ponto",
+      "origem": "Lista 12 · Q7",
+      "enunciado": "A interseção de um hiperboloide de uma folha com o plano z = 4 é a hipérbole −x²/24 + y²/6 = 1. A interseção com o plano y = 2 é a elipse x²/24 + z²/12 = 1. O ponto (4, 2, 2) pertence ao hiperboloide. Determine a equação.",
+      "alternativas": [
+        {
+          "t": "x²/24 − y²/6 + z²/12 = 1",
+          "certa": false,
+          "erro": "Você copiou os denominadores dos cortes. Eles foram multiplicados por um fator (3), e por isso valem 24, 6 e 12 só dentro daquele corte. No ponto (4, 2, 2), 16/24 − 4/6 + 4/12 = 1/3, e não 1."
+        },
+        {
+          "t": "x²/8 − y²/2 + z²/4 = 1",
+          "certa": true
+        },
+        {
+          "t": "−x²/24 + y²/6 + z²/12 = 1",
+          "certa": false,
+          "erro": "O menos ficou no x, mas a elipse em y = 2 mostra que x² e z² têm sinal igual. O menos está em y², o eixo."
+        },
+        {
+          "t": "x²/8 + y²/2 − z²/4 = 1",
+          "certa": false,
+          "erro": "O menos está em z, mas o corte y = 2 é uma elipse com x² e z² positivos. Se o menos estivesse em z², esse corte seria uma hipérbole."
+        },
+        {
+          "t": "x²/8 − y²/2 + z²/12 = 1",
+          "certa": false,
+          "erro": "Você acertou o x e o y, mas copiou o 12 do corte. Nele, c² · 3 = 12, então c² = 4."
+        }
+      ],
+      "dica": "O corte em y = 2 é uma elipse com mais em x² e z², então o menos está em y². Use a forma x²/a² − y²/b² + z²/c² = 1.",
+      "resposta": "Forma x²/a² − y²/b² + z²/c² = 1. Corte y = 2 dá a²·k = 24 e c²·k = 12 com k = 1 + 4/b². Corte z = 4 dá a²·m = 24 e b²·m = 6 com m = 16/c² − 1. Resolvendo: a² = 8, b² = 2, c² = 4.",
+      "jeitos": {
+        "visual": "Um tubo em torno do eixo y, com cintura no plano y = 0. Cortar em y = 2 dá uma elipse (parte larga do tubo), e cortar em z = 4 dá uma hipérbole, um corte no lado do tubo. As duas curvas medem, de dois lados, os mesmos três parâmetros a², b² e c², e o ponto serve de conferência.",
+        "receita": [
+          "Pela elipse em y = 2, x² e z² têm sinal igual e o menos está em y: x²/a² − y²/b² + z²/c² = 1.",
+          "Em y = 2: x²/a² + z²/c² = 1 + 4/b². Chame k = 1 + 4/b²: a²k = 24 e c²k = 12.",
+          "Em z = 4: x²/a² − y²/b² = 1 − 16/c² = −m, com m = 16/c² − 1: a²m = 24 e b²m = 6.",
+          "Daí a² = 2c² e a² = 4b². Em a²k = 24, com a² = 4b² e k = 1 + 4/b², sai 4b² + 16 = 24, então b² = 2.",
+          "Resultado: a² = 8, b² = 2, c² = 4. Conferência com o ponto (4, 2, 2): 2 − 2 + 1 = 1."
+        ],
+        "cotidiano": "Dois cortes em lados diferentes de um tubo dão duas curvas diferentes, e cada uma carrega parte da informação. O corte horizontal mostra a largura, o corte de lado mostra o estreitamento. Juntando as duas e o ponto de conferência, o tubo fica totalmente determinado.",
+        "trabalho": "Há três incógnitas, a², b² e c², e os dois cortes já bastam para achá-las. O ponto é uma terceira fonte. Numa conciliação, é o mesmo que usar duas fontes para calcular e a terceira para conferir. Se alguma errar, o ponto é o que denuncia.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Tenho três incógnitas. De onde vêm as equações?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Dos dois cortes. O corte em y = 2 é elipse. O que isso diz dos sinais?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Que x² e z² são positivos e o menos está em y²."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Certo. Agora iguale os denominadores do corte, lembrando que eles foram multiplicados por um fator."
+          },
+          {
+            "quem": "Você",
+            "fala": "Chego em a² = 2c² e a² = 4b². Daí 4b² + 16 = 24, então b² = 2, a² = 8 e c² = 4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o ponto (4, 2, 2)? Ele sobrou, serve de conferência: 16/8 − 4/2 + 4/4 = 1. Fecha."
+          }
+        ],
+        "erro": "Quem copia 24, 6 e 12 como denominadores ignora que cada corte soma um valor ao lado direito. O teste do ponto (4, 2, 2) pega o erro: dá 1/3. Outro deslize é trocar o eixo. A elipse em y = 2 mostra que o menos é de y².",
+        "confira": "Confira os dois cortes na resposta. Em y = 2: x²/8 + z²/4 = 1 + 4/2 = 3, ou x²/24 + z²/12 = 1. Em z = 4: x²/8 − y²/2 = 1 − 4 = −3, ou −x²/24 + y²/6 = 1. Ambos batem com o enunciado, e o ponto (4, 2, 2) também.",
+        "atalho": "O ponto é o teste mais rápido. Em x²/8 − y²/2 + z²/4: 2 − 2 + 1 = 1. Nas outras opções o resultado sai 1/3, 1/3, 3 e 1/3. Só a primeira passa, e é a que tem o menos em y² e denominadores 8, 2 e 4."
+      }
+    },
+    {
+      "id": "ga-s6-l12q8",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 8,
+      "tema": "Hiperboloide de uma folha por três pontos",
+      "origem": "Lista 12 · Q8",
+      "enunciado": "Determine a equação do hiperboloide de uma folha −x²/a² + y²/b² + z²/c² = 1 que passa pelos pontos (2, 2, −3), (3, 4, √6) e (−3, 2, √24).",
+      "alternativas": [
+        {
+          "t": "−x² + y²/4 + z²/9 = 1",
+          "certa": false,
+          "erro": "Você tomou 2 e 3 como b e c e elevou ao quadrado. Mas 1/b² = 1/2 e 1/c² = 1/3 saem do sistema, então b² = 2 e c² = 3. Teste (2, 2, −3): −4 + 1 + 1 = −2."
+        },
+        {
+          "t": "−x²/1 + y²/3 + z²/2 = 1",
+          "certa": false,
+          "erro": "Você trocou b² e c². No ponto (2, 2, −3): −4 + 4/3 + 9/2 = 11/6, diferente de 1."
+        },
+        {
+          "t": "−x²/1 + y²/2 + z²/3 = 1",
+          "certa": true
+        },
+        {
+          "t": "x² + y²/2 + z²/3 = 1",
+          "certa": false,
+          "erro": "Você perdeu o menos do x². No ponto (2, 2, −3): 4 + 2 + 3 = 9, bem acima de 1."
+        },
+        {
+          "t": "−x²/2 + y² + z²/3 = 1",
+          "certa": false,
+          "erro": "Você trocou a² e b². No ponto (2, 2, −3): −2 + 4 + 3 = 5, e não 1."
+        }
+      ],
+      "dica": "Chame 1/a², 1/b² e 1/c² de A, B e C. Cada ponto dá uma equação linear nesses três números.",
+      "resposta": "Com A = 1/a², B = 1/b², C = 1/c²: −4A + 4B + 9C = 1; −9A + 16B + 6C = 1; −9A + 4B + 24C = 1. Solução A = 1, B = 1/2, C = 1/3, logo a² = 1, b² = 2, c² = 3.",
+      "jeitos": {
+        "visual": "A forma geral é um tubo ao longo do eixo x. Cada ponto dado é um lugar onde o tubo precisa passar. Três pontos, três parâmetros: o tubo fica fixo. Em cada ponto as coordenadas elevadas ao quadrado entram como pesos nos três números A, B e C.",
+        "receita": [
+          "Defina A = 1/a², B = 1/b², C = 1/c². A equação vira −A x² + B y² + C z² = 1.",
+          "Ponto (2, 2, −3): −4A + 4B + 9C = 1. Ponto (3, 4, √6): −9A + 16B + 6C = 1.",
+          "Ponto (−3, 2, √24): −9A + 4B + 24C = 1.",
+          "Subtraia a segunda da terceira: −12B + 18C = 0, logo B = (3/2) C. Resolva o resto por substituição.",
+          "Solução: A = 1, B = 1/2, C = 1/3. Então a² = 1, b² = 2 e c² = 3."
+        ],
+        "cotidiano": "É como pregar um tecido esticado em três pontos fixos: três pontos determinam as três medidas do tubo. As coordenadas ao quadrado são os pesos: 4, 4 e 9 no primeiro ponto; 9, 16 e 6 no segundo; 9, 4 e 24 no terceiro. As medidas que satisfazem as três equações são 1, 1/2 e 1/3.",
+        "trabalho": "É um sistema linear, daqueles que a planilha resolve com MATRIZ.INVERSA e MATRIZ.MULT. As incógnitas são A, B e C. Nada de misterioso: três lançamentos com valores diferentes dão três equações, e a solução é única. A conferência é voltar cada ponto na equação.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Posso montar o sistema com a, b, c direto?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "É mais fácil com A = 1/a², B = 1/b², C = 1/c². As equações ficam lineares."
+          },
+          {
+            "quem": "Você",
+            "fala": "Primeiro ponto: −4A + 4B + 9C = 1. Mesma ideia para os outros dois."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Resolva o sistema. O que sai?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A = 1, B = 1/2, C = 1/3."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então a² = 1, b² = 2, c² = 3. Equação: −x² + y²/2 + z²/3 = 1."
+          }
+        ],
+        "erro": "É fácil errar na hora de passar de A, B, C para a, b, c: lembre que A = 1/a², então a² = 1/A. Outra falha é perder o sinal de menos do x² ao montar as equações. O teste nos três pontos denuncia qualquer troca.",
+        "confira": "Ponto 1: −4 + 4/2 + 9/3 = −4 + 2 + 3 = 1. Ponto 2: −9 + 16/2 + 6/3 = −9 + 8 + 2 = 1. Ponto 3: −9 + 4/2 + 24/3 = −9 + 2 + 8 = 1. Os três pontos fecham em 1.",
+        "atalho": "Teste o primeiro ponto em cada opção: −4 + 4B + 9C. Com B = 1/2 e C = 1/3 dá 1. Nas outras, sai −2, 11/6, 9 e 5. Só a certa passa nos três pontos, mas o primeiro ponto já elimina as outras."
+      }
+    }
+  ]
+}

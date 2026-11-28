@@ -1,0 +1,172 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l11q10b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Plano tangente à esfera num ponto",
+      "origem": "Lista 11 · Q10b",
+      "enunciado": "Ache uma equação geral do plano tangente à esfera S: x² + y² + z² − 2x − 4z − 6 = 0 no ponto T = (2, 1, 5). Qual é a equação?",
+      "alternativas": [
+        {"t": "x + y + 3z − 18 = 0", "certa": true},
+        {"t": "x + y + 3z + 18 = 0", "certa": false, "erro": "O sinal da constante está errado. A constante é −(n·T) = −18. Com +18, o plano daria 2 + 1 + 15 + 18 = 36 em T, e não 0, então ele nem passa por T."},
+        {"t": "x + y + 3z − 7 = 0", "certa": false, "erro": "Esse plano passa pelo centro (1, 0, 2): 1 + 0 + 6 − 7 = 0. Um plano tangente toca a esfera só em T e fica longe do centro. Em T, essa equação dá 2 + 1 + 15 − 7 = 11, e não 0."},
+        {"t": "2x + 2y + 6z − 18 = 0", "certa": false, "erro": "Você dobrou a normal e esqueceu de dobrar a constante. Com a normal (2, 2, 6), a constante passa a −36. Em T, essa equação dá 4 + 2 + 30 − 18 = 18, e não 0."},
+        {"t": "−2x − 4z + 24 = 0", "certa": false, "erro": "Você usou os coeficientes −2 e −4 da equação da esfera como normal. Esse plano passa por T, mas a normal (−2, 0, −4) não aponta para o centro, então ele corta a esfera em vez de tocá-la. A normal é T − centro = (1, 1, 3)."}
+      ],
+      "dica": "Confira primeiro que T está na esfera. Depois use o raio do centro até T como normal do plano.",
+      "resposta": "Centro (1, 0, 2). T está na esfera: 4 + 1 + 25 − 4 − 20 − 6 = 0. Normal = T − centro = (1, 1, 3). Plano por T: 1(x − 2) + 1(y − 1) + 3(z − 5) = 0, isto é, x + y + 3z − 18 = 0.",
+      "jeitos": {
+        "visual": "Outra bola apoiada numa mesa, agora com centro (1, 0, 2) e ponto de apoio T = (2, 1, 5). O raio que liga o centro a T é a seta (1, 1, 3), e ela fica em pé sobre a mesa. Essa seta mede √11, o mesmo valor de √r², e por isso T está de fato na casca. A mesa é o plano que passa por T com essa seta de normal.",
+        "receita": [
+          "Ache o centro de S: (1, 0, 2), metade dos coeficientes com sinal trocado.",
+          "Confira que T está na esfera, senão não há plano tangente nesse ponto.",
+          "A normal é o vetor do centro até T: (2 − 1, 1 − 0, 5 − 2) = (1, 1, 3).",
+          "Monte o plano por T: 1(x − 2) + 1(y − 1) + 3(z − 5) = 0.",
+          "Desenvolva: x − 2 + y − 1 + 3z − 15 = 0, que dá x + y + 3z − 18 = 0."
+        ],
+        "cotidiano": "Um prato de papelão encostado numa laranja. O prato só toca a casca num ponto, e a linha do miolo até esse ponto é reta e forma 90° com o prato. Para posicionar o prato, você precisa de dois dados: onde ele encosta e para onde aponta o miolo. Aqui, os dois vêm dos números dados.",
+        "trabalho": "Antes de montar o plano, valide a entrada: T precisa estar na esfera. Em planilha, `=B1^2+B2^2+B3^2-2*B1-4*B3-6` com T nas células deve dar 0. É a checagem de integridade que evita construir um resultado sobre um dado inconsistente, como conferir se o título existe antes de baixar.",
+        "conversa": [
+          {"quem": "Você", "fala": "Usei a normal (−2, 0, −4), dos coeficientes da esfera, e passei o plano por T."},
+          {"quem": "Monitor", "fala": "Esse plano passa por T, mas essa seta não aponta para o centro. Qual é o centro?"},
+          {"quem": "Você", "fala": "(1, 0, 2)."},
+          {"quem": "Monitor", "fala": "O vetor do centro até T é a normal. Calcule."},
+          {"quem": "Você", "fala": "(1, 1, 3). O plano fica x + y + 3z − 18 = 0."},
+          {"quem": "Monitor", "fala": "Confira com T."}
+        ],
+        "erro": "Quatro armadilhas: a constante com sinal errado (+18); o plano pelo centro (−7); a normal dobrada sem dobrar a constante; e a normal tirada dos coeficientes da esfera. A conta de T no plano pega todas. A tangência só acontece quando a normal é o raio até T.",
+        "confira": "T no plano: 2 + 1 + 15 − 18 = 0. Tangência: a distância do centro (1, 0, 2) ao plano deve ser o raio. |1 + 0 + 6 − 18|/√11 = 11/√11 = √11, e o raio é √(1 + 0 + 4 + 6) = √11. Bateu.",
+        "atalho": "Por desdobramento: troque x² por 2x, y² por 1·y, z² por 5z e cada termo de primeiro grau pela média com o ponto. Fica 2x + y + 5z − (x + 2) − 2(z + 5) − 6 = 0, que simplifica para x + y + 3z − 18 = 0. Se o ponto T não estivesse na esfera, essa regra não valeria."
+      }
+    },
+    {
+      "id": "ga-s6-l11q11",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Esfera tangente a um plano",
+      "origem": "Lista 11 · Q11",
+      "enunciado": "Ache uma equação da superfície esférica de centro C = (1, 2, −2) tangente ao plano x + 2y − 2z + 3 = 0. Qual é a equação?",
+      "alternativas": [
+        {"t": "(x − 1)² + (y − 2)² + (z + 2)² = 4", "certa": false, "erro": "O raio é 4, mas a equação leva o r². O lado direito é 4² = 16. Com 4 do lado direito, a esfera teria raio 2 e não tocaria o plano."},
+        {"t": "(x − 1)² + (y − 2)² + (z + 2)² = 12", "certa": false, "erro": "O 12 é o numerador |1 + 4 + 4 + 3| sem dividir por √(1 + 4 + 4) = 3. A distância do centro ao plano é 12/3 = 4, e o r² é 16."},
+        {"t": "(x − 1)² + (y − 2)² + (z + 2)² = 144", "certa": false, "erro": "O 144 é 12², o numerador ao quadrado, sem dividir pela norma da normal. Primeiro divida: 12/3 = 4. Só depois eleve ao quadrado: 16."},
+        {"t": "(x + 1)² + (y + 2)² + (z − 2)² = 16", "certa": false, "erro": "O r² está certo, mas os sinais do centro estão trocados. O centro (1, 2, −2) pede (x − 1)², (y − 2)² e (z + 2)². Essa esfera é a de centro (−1, −2, 2)."},
+        {"t": "(x − 1)² + (y − 2)² + (z + 2)² = 16", "certa": true}
+      ],
+      "dica": "Esfera tangente ao plano: o raio é a distância do centro ao plano.",
+      "resposta": "r = |1·1 + 2·2 − 2·(−2) + 3|/√(1 + 4 + 4) = (1 + 4 + 4 + 3)/3 = 12/3 = 4. Logo r² = 16. Equação: (x − 1)² + (y − 2)² + (z + 2)² = 16.",
+      "jeitos": {
+        "visual": "A bola encosta no teto sem atravessá-lo, tocando-o num ponto só. O raio é a distância em linha reta do centro até o teto, a 90°. Essa distância é 4. A casca fica a 4 do centro em todas as direções, e a direção que bate no plano é a da normal, (1, 2, −2). O contato acontece no pé dessa perpendicular.",
+        "receita": [
+          "Tangente ao plano quer dizer que o raio é a distância do centro ao plano.",
+          "Use a fórmula |a·x₀ + b·y₀ + c·z₀ + d|/√(a² + b² + c²), com o plano x + 2y − 2z + 3 = 0.",
+          "Numerador: 1 + 4 + 4 + 3 = 12. Denominador: √(1 + 4 + 4) = 3.",
+          "O raio é 12/3 = 4, e o r² é 16.",
+          "Escreva (x − 1)² + (y − 2)² + (z + 2)² = 16."
+        ],
+        "cotidiano": "Um balão sendo enchido embaixo de uma mesa. Ele cresce até encostar no tampo e para. Nesse instante, o raio é a altura do centro do balão até o tampo, e essa altura é uma distância de 90°, e não uma medida inclinada. O raio já está determinado pelo plano; o centro é o dado que posiciona o balão.",
+        "trabalho": "A fórmula cabe numa célula: `=ABS(1*1+2*2-2*(-2)+3)/RAIZ(1+4+4)`, que dá 4. O denominador é uma normalização: divide pelo tamanho do vetor (1, 2, −2) para a distância sair em unidades reais, e não em múltiplos da normal. É como converter para a mesma moeda antes de comparar duas colunas.",
+        "conversa": [
+          {"quem": "Você", "fala": "O numerador deu 12. O raio é 12?"},
+          {"quem": "Monitor", "fala": "Falta dividir pela norma da normal. Quanto vale √(1 + 4 + 4)?"},
+          {"quem": "Você", "fala": "3. Então o raio é 4."},
+          {"quem": "Monitor", "fala": "E o que entra na equação reduzida?"},
+          {"quem": "Você", "fala": "O r², que é 16."},
+          {"quem": "Monitor", "fala": "Isso. Escreva com o centro (1, 2, −2)."}
+        ],
+        "erro": "Quatro erros: escrever o raio 4 no lado direito, sem elevar ao quadrado; deixar o 12 sem dividir por 3; elevar o 12 ao quadrado e ficar com 144; e trocar os sinais do centro. A fórmula da distância sempre termina com uma divisão pela norma, e só depois se eleva ao quadrado.",
+        "confira": "Ache o ponto de contato: C − (12/9)(1, 2, −2) = (−1/3, −2/3, 2/3). Ele está no plano: −1/3 − 4/3 − 4/3 + 3 = 0. A distância² dele ao centro é (4/3)² + (8/3)² + (8/3)² = 144/9 = 16, igual ao r². A esfera toca o plano nesse único ponto.",
+        "atalho": "A norma da normal é √9 = 3, um inteiro, o que facilita: 12/3 = 4. Em qualquer alternativa com 12 ou 144, a divisão por 3 foi esquecida. Em qualquer uma com 4, falta elevar ao quadrado. Entre as que têm 16, só uma mantém o centro (1, 2, −2) com sinais certos."
+      }
+    },
+    {
+      "id": "ga-s6-l11q12",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 8,
+      "tema": "Circunferência da interseção de esfera e plano",
+      "origem": "Lista 11 · Q12",
+      "enunciado": "Determine o centro P e o raio ρ da circunferência α = S ∩ π, onde S: x² + y² + z² − 2x + 2y − 6z + 2 = 0 e π: x + 2y − z = 0. Qual é o par (centro P; raio ρ)?",
+      "alternativas": [
+        {"t": "P = (5/3, 1/3, 7/3); ρ = 3", "certa": false, "erro": "O centro está certo, mas o ρ = 3 é o raio da esfera, e não o da circunferência. O plano corta a bola longe do centro, então a circunferência é menor: ρ² = 9 − 8/3 = 19/3."},
+        {"t": "P = (1, −1, 3); ρ = √57/3", "certa": false, "erro": "O ponto (1, −1, 3) é o centro da esfera, e não da circunferência. Ele não está no plano: 1 − 2 − 3 = −4, e não 0. O centro da circunferência é o pé da perpendicular até o plano."},
+        {"t": "P = (5/3, 1/3, 7/3); ρ = √57/3", "certa": true},
+        {"t": "P = (1/3, −7/3, 11/3); ρ = √57/3", "certa": false, "erro": "Você andou no sentido contrário ao longo da normal. O ponto (1/3, −7/3, 11/3) não está no plano: 1/3 − 14/3 − 11/3 = −8. O sinal do valor do plano no centro (−4) manda andar a favor da normal."},
+        {"t": "P = (5/3, 1/3, 7/3); ρ = √5", "certa": false, "erro": "Você usou a distância 4 sem dividir por √6, norma da normal. A distância correta é 4/√6, com d² = 16/6 = 8/3. Então ρ² = 9 − 8/3 = 19/3, e não 9 − 4 = 5."}
+      ],
+      "dica": "O centro da circunferência é o pé da perpendicular do centro da esfera ao plano. O raio sai por Pitágoras: r² = d² + ρ².",
+      "resposta": "Centro de S: C = (1, −1, 3), r² = 1 + 1 + 9 − 2 = 9. Normal de π: n = (1, 2, −1), |n|² = 6. Valor do plano em C: 1 − 2 − 3 = −4, então d² = 16/6 = 8/3. P = C − (−4/6)n = (1, −1, 3) + (2/3)(1, 2, −1) = (5/3, 1/3, 7/3). ρ² = 9 − 8/3 = 19/3, e ρ = √(19/3) = √57/3 ≈ 2,52.",
+      "jeitos": {
+        "visual": "Uma faca reta corta uma laranja e deixa um círculo na fatia. O centro do círculo é o ponto da fatia mais perto do miolo da laranja, o pé da perpendicular. O miolo está a 4/√6 ≈ 1,63 da fatia. A laranja tem raio 3, e o círculo é o que sobra: ρ² = 3² − (4/√6)², ou seja, 19/3. Quanto mais longe do miolo, menor a fatia.",
+        "receita": [
+          "Ache o centro e o r² de S: C = (1, −1, 3) e r² = 1 + 1 + 9 − 2 = 9.",
+          "Calcule o valor do plano em C: 1 − 2 − 3 = −4. A normal é n = (1, 2, −1), com |n|² = 6.",
+          "O centro da circunferência é P = C − (−4/6)n = (1, −1, 3) + (2/3)(1, 2, −1) = (5/3, 1/3, 7/3).",
+          "Distância do centro da esfera ao plano: d² = 16/6 = 8/3.",
+          "Pitágoras: ρ² = r² − d² = 9 − 8/3 = 19/3.",
+          "ρ = √(19/3). Multiplicando por √3 em cima e embaixo: √57/3."
+        ],
+        "cotidiano": "Cortar uma melancia com uma faca reta. Perto do meio, a fatia é grande. Perto da casca, é pequena. O tamanho da fatia só depende de quão longe do miolo você corta. Se alguém lhe contasse só o tamanho da melancia, você não saberia o tamanho da fatia: falta saber a que distância do miolo a faca passou.",
+        "trabalho": "Pitágoras funciona como uma conciliação: o total (r² = 9) é igual à parte visível (ρ²) mais a parte oculta (d²). Se uma das partes foi medida, a outra sai por diferença: 9 − 8/3. Em planilha: `=RAIZ(9-16/6)` dá cerca de 2,52. Se o total não fecha, algum componente foi lançado errado.",
+        "conversa": [
+          {"quem": "Você", "fala": "O centro da circunferência é o centro da esfera?"},
+          {"quem": "Monitor", "fala": "Só se o plano passar por ele. Calcule o valor do plano em (1, −1, 3)."},
+          {"quem": "Você", "fala": "1 − 2 − 3 = −4. Não é zero."},
+          {"quem": "Monitor", "fala": "Então o plano está afastado. O centro do círculo é o pé da perpendicular."},
+          {"quem": "Você", "fala": "P = (1, −1, 3) + (4/6)(1, 2, −1) = (5/3, 1/3, 7/3)."},
+          {"quem": "Monitor", "fala": "Agora o raio, por Pitágoras com d² = 8/3."}
+        ],
+        "erro": "Quatro erros: dizer que ρ = 3, o raio da esfera, ignorando a distância; usar o centro da esfera como centro da circunferência; andar no sentido contrário e cair num ponto fora do plano; e usar d = 4 sem dividir por √6, o que leva a √5. O ponto P precisa estar no plano, e o ρ precisa ser menor que 3.",
+        "confira": "P está no plano: 5/3 + 2/3 − 7/3 = 0. P − C = (2/3, 4/3, −2/3) é múltiplo da normal (1, 2, −1), fator 2/3. O quadrado do tamanho é 4/9 + 16/9 + 4/9 = 8/3. Soma de Pitágoras: 8/3 + 19/3 = 27/3 = 9 = r². Os três testes fecham.",
+        "atalho": "A fórmula do raio é ρ² = r² − f²/|n|², com f = −4 e |n|² = 6: 9 − 16/6 = 19/3. Entre as alternativas, o centro precisa estar no plano x + 2y − z = 0, e só (5/3, 1/3, 7/3) cumpre. Depois, ρ = 3 e ρ = √5 caem na conta de Pitágoras."
+      }
+    },
+    {
+      "id": "ga-s6-l11q13",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 9,
+      "tema": "Esferas de raio dado com centro num plano e por dois pontos",
+      "origem": "Lista 11 · Q13",
+      "enunciado": "Determine as equações das esferas de raio √17, com centro pertencente ao plano π: 2x + y + z = 3, que contêm os pontos A = (2, 3, 1) e B = (4, 1, 3). Quais são elas?",
+      "alternativas": [
+        {"t": "x² + y² + (z − 3)² = 17 e (x − 2)² + (y + 1)² + z² = 17", "certa": true},
+        {"t": "Uma só esfera: x² + y² + (z − 3)² = 17", "certa": false, "erro": "Você parou numa raiz. A conta final é 14b(b + 1) = 0, com duas raízes, b = 0 e b = −1. A segunda dá o centro (2, −1, 0), que também está no plano e a distância² 17 de A e de B."},
+        {"t": "x² + y² + (z + 3)² = 17 e (x + 2)² + (y − 1)² + z² = 17", "certa": false, "erro": "Os sinais dos centros estão trocados. Os centros (0, 0, −3) e (−2, 1, 0) não estão no plano 2x + y + z = 3: dão −3, e não 3."},
+        {"t": "x² + y² + (z − 3)² = 17 e (x + 2)² + (y − 1)² + (z − 6)² = 17", "certa": false, "erro": "Na segunda esfera, você usou b = +1 em vez de −1. O centro (−2, 1, 6) está no plano e é equidistante de A e B, mas a distância² até eles é 45, e não 17."},
+        {"t": "x² + y² + (z − 3)² = √17 e (x − 2)² + (y + 1)² + z² = √17", "certa": false, "erro": "Os centros estão certos, mas o lado direito deve ser o r². O raio é √17, então o r² é 17. Com √17 do lado direito, as esferas teriam r² ≈ 4,12 e não conteriam A nem B."}
+      ],
+      "dica": "O centro está no plano dado e é equidistante de A e B. Isso dá uma reta de candidatos. Depois imponha a distância² a A igual a 17.",
+      "resposta": "Centro (a, b, c) com 2a + b + c = 3. Igualar as distâncias² a A e B dá a − b + c = 3. Subtraindo, a + 2b = 0, então a = −2b e c = 3 + 3b. Impondo |centro − A|² = 17: (−2b − 2)² + (b − 3)² + (3b + 2)² = 14b² + 14b + 17 = 17, que dá b = 0 ou b = −1. Centros (0, 0, 3) e (2, −1, 0). Esferas: x² + y² + (z − 3)² = 17 e (x − 2)² + (y + 1)² + z² = 17.",
+      "jeitos": {
+        "visual": "Os centros possíveis formam uma reta: o plano dado cruzado com o plano que fica no meio de A e B, onde todo ponto está à mesma distância dos dois. Sobre essa reta, a distância até A varia, como um carrinho que anda numa trilha. Só em dois pontos da trilha ela vale √17, e por isso a resposta tem duas esferas, e não uma.",
+        "receita": [
+          "Chame o centro de (a, b, c). Ele está no plano: 2a + b + c = 3.",
+          "Ele é equidistante de A e B. Igualando as distâncias², sobra a − b + c = 3.",
+          "Subtraia as duas equações: a + 2b = 0. Logo a = −2b e c = 3 + 3b.",
+          "Imponha a distância² a A igual a 17: (−2b − 2)² + (b − 3)² + (3b + 2)² = 14b² + 14b + 17 = 17.",
+          "Fatore: 14b(b + 1) = 0, então b = 0 ou b = −1.",
+          "Os centros são (0, 0, 3) e (2, −1, 0). Cada um dá uma esfera de r² = 17."
+        ],
+        "cotidiano": "Você quer um ponto de encontro à mesma distância de duas casas e que fique numa certa rua. Isso dá uma lista de pontos ao longo da rua. Pedir uma distância exata, 17, escolhe pontos nessa lista. Como uma reta cruza uma bola em até dois pontos, há até duas respostas, e nesta conta há duas.",
+        "trabalho": "São dois filtros e um limite. As duas condições lineares reduzem as opções a uma linha, e a exigência de distância² igual a 17 devolve duas ocorrências. Em SQL, seria uma consulta que retorna 2 registros: se a sua retorna um só, falta um. Equação do segundo grau tem até duas raízes, então a contagem de resultados é um teste de conferência.",
+        "conversa": [
+          {"quem": "Você", "fala": "Achei b = 0 e parei. Já tenho a esfera?"},
+          {"quem": "Monitor", "fala": "A equação 14b² + 14b = 0 tem duas raízes. Fatore."},
+          {"quem": "Você", "fala": "14b(b + 1) = 0, então b = 0 ou b = −1."},
+          {"quem": "Monitor", "fala": "Cada raiz dá um centro. Substitua em a = −2b e c = 3 + 3b."},
+          {"quem": "Você", "fala": "(0, 0, 3) e (2, −1, 0)."},
+          {"quem": "Monitor", "fala": "Duas esferas, as duas com r² = 17."}
+        ],
+        "erro": "Quatro erros: ficar com uma só raiz de b; trocar os sinais dos centros e sair do plano; usar b = +1 em vez de −1, o que dá o centro (−2, 1, 6) com distância² 45; e escrever √17 no lado direito, quando a equação leva r² = 17.",
+        "confira": "Centro (0, 0, 3): no plano 0 + 0 + 3 = 3. Distância² até A: 4 + 9 + 4 = 17. Até B: 16 + 1 + 0 = 17. Centro (2, −1, 0): no plano 4 − 1 + 0 = 3. Até A: 0 + 16 + 1 = 17. Até B: 4 + 4 + 9 = 17. As seis conferências deram o esperado.",
+        "atalho": "Teste os centros das alternativas no plano 2a + b + c = 3. Os de sinais trocados, (0, 0, −3) e (−2, 1, 0), dão −3 e caem. Sobram as alternativas com os centros (0, 0, 3) e (2, −1, 0), e a que traz o √17 no lado direito cai porque a equação leva r² = 17."
+      }
+    }
+  ]
+}

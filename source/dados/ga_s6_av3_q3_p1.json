@@ -1,0 +1,401 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-av3-t1-q3-01",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Esfera cortada pelo plano xy",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q3 · Q01",
+      "enunciado": "Verdadeiro ou falso? O plano xy, ao interceptar a esfera de equação x² + y² + z² − 2x + 2y + 2z − 1 = 0, determina uma circunferência de raio r = √2 e centro (1, −1, 0).",
+      "alternativas": [
+        {
+          "t": "Verdadeiro: o centro (1, −1, 0) confere, então o raio √2 também confere.",
+          "certa": false,
+          "erro": "O centro realmente está certo, mas isso não prova o raio. O raio precisa de conta própria: com z = 0 sobra (x − 1)² + (y + 1)² = 3, e o raio é √3."
+        },
+        {
+          "t": "Falso: com z = 0 sobra (x − 1)² + (y + 1)² = 3, então o raio é √3, não √2.",
+          "certa": true
+        },
+        {
+          "t": "Falso: o plano xy não corta a esfera, e por isso não existe circunferência.",
+          "certa": false,
+          "erro": "O centro da esfera é (1, −1, −1), a 1 unidade do plano z = 0, e o raio da esfera é 2. Como 1 < 2, o plano corta a esfera."
+        },
+        {
+          "t": "Verdadeiro: com z = 0 sobra (x − 1)² + (y + 1)² = 2.",
+          "certa": false,
+          "erro": "Na conta, o −1 da equação passa para o outro lado como +1, e os dois quadrados completados somam mais 1 + 1. O lado direito fica 1 + 1 + 1 = 3, não 2."
+        },
+        {
+          "t": "Falso: o raio é √3, mas o centro da circunferência é (1, −1, −1).",
+          "certa": false,
+          "erro": "O veredito e o raio estão certos, mas o centro não. (1, −1, −1) é o centro da esfera. A circunferência fica no plano z = 0, e seu centro é (1, −1, 0)."
+        }
+      ],
+      "dica": "Complete os quadrados para achar centro e raio da esfera. Depois faça z = 0 e veja quanto sobra do lado direito.",
+      "resposta": "Falso. Completando os quadrados: (x − 1)² + (y + 1)² + (z + 1)² = 4, centro (1, −1, −1) e R = 2. O plano xy é z = 0, a 1 unidade do centro. Então r² = R² − d² = 4 − 1 = 3, e r = √3. O centro da circunferência, (1, −1, 0), está certo; o raio √2 do enunciado é que está errado.",
+      "ouro": "Esfera cortada por plano: r² = R² − d², com d a distância do centro ao plano.",
+      "jeitos": {
+        "visual": "Imagine uma bola de raio 2 com centro em (1, −1, −1), flutuando 1 unidade abaixo do chão. O chão é o plano xy, z = 0. O chão corta a bola num círculo. Esse círculo é menor que o maior círculo da bola, porque o corte não passa pelo centro. Pitágoras mostra isso: 2² = 1² + r², então r² = 3.",
+        "receita": [
+          "Complete os quadrados: (x − 1)² + (y + 1)² + (z + 1)² = 4. Centro (1, −1, −1) e R = 2.",
+          "O plano xy é z = 0. A distância do centro ao plano é |−1| = 1.",
+          "Pitágoras no corte: r² = R² − d² = 4 − 1 = 3.",
+          "Logo r = √3. O enunciado diz √2.",
+          "O raio não bate. Resposta: Falso."
+        ],
+        "cotidiano": "Pense numa laranja cortada com uma faca. Se a faca passa pelo meio, o corte é o maior círculo possível. Se passa mais perto da casca, o círculo encolhe. Aqui o plano fica a 1 do centro, numa bola de raio 2: o corte é grande, mas não é o máximo. Dar √2 exigiria uma faca a √2 do centro, mais para o lado.",
+        "trabalho": "É conferir um total pelas partes. A esfera é o total e o plano z = 0 é o filtro que você aplica na base. O que sobra depois do filtro não é o que existia antes: o 4 virou 3, porque 1 saiu. Quem confere só o centro e dá o ok sem refazer o raio faz a auditoria pela metade. O centro bateu, o valor não.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O centro (1, −1, 0) bate. Posso marcar Verdadeiro?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O centro é só metade da afirmação. Qual é o raio da esfera?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Completei os quadrados e deu R = 2."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o plano z = 0 passa a que distância do centro?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O centro tem z = −1, então a distância é 1. Daí r² = 4 − 1 = 3."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então r = √3. O enunciado diz √2, e a frase é falsa."
+          }
+        ],
+        "erro": "O deslize clássico é achar que o raio da circunferência é o raio da esfera, 2. Outro é errar a soma ao completar os quadrados: em x² − 2x + y² + 2y = 1, entram +1 e +1 dos dois lados, e o lado direito vira 1 + 1 + 1 = 3. Quem esquece um dos termos chega a 2 e cai na armadilha do √2.",
+        "confira": "Teste um ponto da circunferência: (1 + √3, −1, 0), com z = 0. Na equação original: (4 + 2√3) + 1 + 0 − 2 − 2√3 − 2 + 0 − 1 = 0. Confere. Agora (1 + √2, −1, 0): dá −1, não zero. Esse ponto não está na esfera, então √2 não é o raio do corte.",
+        "atalho": "Use a fórmula direta r² = R² − d². O R² é a soma dos quadrados dos meio-coeficientes menos o termo livre: 1 + 1 + 1 + 1 = 4. A distância d é o módulo do z do centro: 1. Fica 4 − 1 = 3. Três contas curtas, sem montar o desenho do corte."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q3-02",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Condição para existir esfera",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q3 · Q02",
+      "enunciado": "Para que valores reais de λ a equação x² + y² + z² − 2x + 4y − 6z = −λ − 15 representa uma esfera?",
+      "alternativas": [
+        {
+          "t": "λ < −2",
+          "certa": false,
+          "erro": "Esse limite deixa valores bons de fora. Com λ = −1,5 o raio ao quadrado é −λ − 1 = 0,5, positivo, e já é esfera. O limite certo é −1, não −2."
+        },
+        {
+          "t": "λ > −1",
+          "certa": false,
+          "erro": "O sinal ficou trocado. Com λ = 0, o raio ao quadrado vale −λ − 1 = −1, negativo. Não existe nenhum ponto, então não há esfera."
+        },
+        {
+          "t": "λ < −3",
+          "certa": false,
+          "erro": "Exige mais do que o necessário. Com λ = −2 o raio ao quadrado é 1, positivo, e a esfera existe, mas essa resposta deixaria λ = −2 de fora."
+        },
+        {
+          "t": "λ < −1",
+          "certa": true
+        },
+        {
+          "t": "λ > −3",
+          "certa": false,
+          "erro": "Inclui λ = 0, que dá raio ao quadrado −1 (impossível), e inclui λ = −1, que dá raio zero (só um ponto, não uma esfera)."
+        }
+      ],
+      "dica": "Complete os quadrados dos três termos. O lado direito vira o raio ao quadrado, e ele precisa ser positivo.",
+      "resposta": "Completando os quadrados, entram 1, 4 e 9 do lado direito: (x − 1)² + (y + 2)² + (z − 3)² = −λ − 15 + 14 = −λ − 1. Para ser esfera, o raio ao quadrado precisa ser positivo: −λ − 1 > 0, ou seja, λ < −1. Com λ = −1 sobra só o centro, e com λ > −1 o conjunto é vazio.",
+      "ouro": "Esfera exige raio² > 0: zero é ponto, negativo é vazio.",
+      "jeitos": {
+        "visual": "A equação é um molde de bola. Depois de completar os quadrados, ela diz: a distância ao quadrado até o ponto (1, −2, 3) é igual a −λ − 1. Esse lado direito é o raio ao quadrado. Se for positivo, a bola existe. Se for zero, sobra um ponto, o centro. Se for negativo, nada existe, porque distância ao quadrado nunca é negativa.",
+        "receita": [
+          "Complete os quadrados: (x − 1)², (y + 2)² e (z − 3)². Você somou 1 + 4 + 9 = 14 ao lado esquerdo.",
+          "Some 14 também ao lado direito: −λ − 15 + 14 = −λ − 1.",
+          "Esfera pede raio² > 0, ou seja, −λ − 1 > 0.",
+          "Isole λ: λ < −1. O sinal da desigualdade vira ao multiplicar por −1.",
+          "Marque a alternativa λ < −1."
+        ],
+        "cotidiano": "Pense num balde com um nível de água. O raio ao quadrado é esse nível. Positivo: tem água e a bola existe. Zero: o balde está seco e só sobra uma gota, o ponto. Negativo: o balde está no vermelho e não há nada para mostrar. A pergunta é só para que λ o nível fica acima de zero.",
+        "trabalho": "É o saldo de uma conta. O raio ao quadrado é o saldo, −λ − 1. Para a conta existir, o saldo precisa ser positivo. Em λ = −1 o saldo é zero e sobra só um ponto. Acima disso o saldo fica negativo e a esfera vira um registro sem valor. Na planilha, é uma coluna com a condição −λ − 1 > 0 e um filtro.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Completei os quadrados e sobrou −λ − 15 do lado direito. Já é a resposta?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Falta somar o que você acrescentou do lado esquerdo. Quanto foi?"
+          },
+          {
+            "quem": "Você",
+            "fala": "1 + 4 + 9 = 14. Então o lado direito vira −λ − 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E esse número é o quê?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O raio ao quadrado. Tem de ser maior que zero: −λ − 1 > 0, então λ < −1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Com λ = −1 sobra um ponto, e acima disso o conjunto é vazio."
+          }
+        ],
+        "erro": "Dois tropeços. O primeiro é esquecer de somar os quadrados dos dois lados: 1 + 4 + 9 entram no lado direito, e quem erra essa soma chega a limites como −2 ou −3. O segundo é o sinal: de −λ − 1 > 0 sai λ < −1, e não λ > −1. A desigualdade vira quando você troca o sinal.",
+        "confira": "Teste três valores. λ = −3: o raio ao quadrado é 3 − 1 = 2, positivo, esfera. λ = −1: o raio ao quadrado é 0, só um ponto. λ = 0: o raio ao quadrado é −1, nada existe. Só o primeiro vale, e −3 está abaixo de −1. Bate com a resposta.",
+        "atalho": "Pule o desenho. Some os quadrados dos meio-coeficientes: 1 + 4 + 9 = 14. O raio ao quadrado é 14 + (−λ − 15) = −λ − 1. Para ser positivo, λ < −1. Qualquer equação desse tipo se resolve assim: meio-coeficientes ao quadrado, soma, e compare o resultado com zero."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q3-03",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Reta perpendicular ao plano pelo centro",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q3 · Q03",
+      "enunciado": "Dê uma equação vetorial da reta r perpendicular ao plano π de equação π: x − 2y − 4z − 20 = 0, e que contém um diâmetro da superfície esférica S de equação S: x² + y² + z² + 2x − 4y + 8z + 9 = 0.",
+      "alternativas": [
+        {
+          "t": "X = (−1, 2, −4) + λ(1, −2, −4), com λ ∈ ℝ",
+          "certa": true
+        },
+        {
+          "t": "X = (1, 2, −4) + λ(1, −2, −4), com λ ∈ ℝ",
+          "certa": false,
+          "erro": "A direção está certa, mas o ponto não: o centro da esfera é (−1, 2, −4), e não (1, 2, −4). Essa reta é paralela à certa, não passa pelo centro e por isso não contém um diâmetro."
+        },
+        {
+          "t": "X = (−1, −2, −4) + λ(1, −2, −4), com λ ∈ ℝ",
+          "certa": false,
+          "erro": "A direção está certa, mas o y do ponto saiu com sinal trocado. De −4y vem y = +2 no centro. A reta passa ao lado do centro e não contém diâmetro."
+        },
+        {
+          "t": "X = (−1, 2, −4) + λ(1, 2, −4), com λ ∈ ℝ",
+          "certa": false,
+          "erro": "O ponto é o centro certo, mas a direção (1, 2, −4) não é a normal do plano. A normal é (1, −2, −4). Essa reta passa pelo centro, mas não é perpendicular a π."
+        },
+        {
+          "t": "X = (−1, −2, −4) + λ(1, 2, −4), com λ ∈ ℝ",
+          "certa": false,
+          "erro": "Erra o ponto e erra a direção. O centro é (−1, 2, −4) e a direção deve ser a normal (1, −2, −4)."
+        }
+      ],
+      "dica": "A reta passa pelo centro da esfera e tem a direção da normal do plano. A normal vem dos coeficientes de x, y e z do plano.",
+      "resposta": "Completando os quadrados de S: (x + 1)² + (y − 2)² + (z + 4)² = 12, centro (−1, 2, −4). O plano π tem normal (1, −2, −4). A reta perpendicular a π tem essa direção e, para conter um diâmetro, passa pelo centro: X = (−1, 2, −4) + λ(1, −2, −4), com λ ∈ ℝ.",
+      "ouro": "Reta = centro como ponto + normal do plano como direção.",
+      "jeitos": {
+        "visual": "Imagine o plano como um piso e a esfera como uma bola. Uma reta perpendicular ao piso é um fio de prumo: reto para cima e para baixo. Para conter um diâmetro, o fio tem de passar pelo centro da bola. Então a reta pede duas coisas: passar por (−1, 2, −4) e ter a direção da normal do plano, (1, −2, −4).",
+        "receita": [
+          "Complete os quadrados de S: (x + 1)² + (y − 2)² + (z + 4)² = 12. Centro (−1, 2, −4).",
+          "Leia a normal de π nos coeficientes: (1, −2, −4).",
+          "Perpendicular a π significa direção igual à normal.",
+          "Conter um diâmetro significa passar pelo centro.",
+          "Monte X = (−1, 2, −4) + λ(1, −2, −4), com λ ∈ ℝ."
+        ],
+        "cotidiano": "Um espeto de churrasco atravessando uma bola de isopor. Para ser um diâmetro, o espeto tem de passar pelo meio da bola. Para ficar perpendicular à mesa, que é o plano, ele tem de apontar reto para cima. Posição: o centro. Direção: a perpendicular à mesa. Só essas duas informações escrevem a reta.",
+        "trabalho": "É uma chave composta de tabela: duas colunas identificam a linha. Aqui são o ponto de partida e a direção. Trocar um sinal no ponto leva a outro registro. Trocar um sinal na direção gira a reta. As alternativas erradas têm exatamente esse tipo de deslize, e só a conferência coluna a coluna pega todos.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O centro da esfera é (1, −2, 4), porque os coeficientes são 2, −4 e 8?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O centro usa metade do coeficiente com o sinal trocado. Refaça."
+          },
+          {
+            "quem": "Você",
+            "fala": "2x dá −1, −4y dá +2, 8z dá −4. Centro (−1, 2, −4)."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Certo. E a direção da reta?"
+          },
+          {
+            "quem": "Você",
+            "fala": "É a normal do plano, (1, −2, −4), copiada dos coeficientes."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então já tem ponto e direção. É só montar a equação."
+          }
+        ],
+        "erro": "O erro típico é copiar o sinal do coeficiente como se fosse o centro. Em x² + 2x, o centro é −1, não +1: o sinal é o contrário. Em −4y vem +2, e em 8z vem −4. O segundo erro é mexer no sinal da direção: a normal usa os coeficientes do plano como estão, (1, −2, −4).",
+        "confira": "Duas provas. A direção deve ser a normal: (1, −2, −4) é igual aos coeficientes do plano. O ponto deve ser o centro: no centro (−1, 2, −4), o lado esquerdo da esfera vale 1 + 4 + 16 − 2 − 8 − 32 + 9 = −12, que é o oposto de R² = 12. É o que deve acontecer no centro.",
+        "atalho": "Leia direto das equações. Centro: metade do coeficiente de cada letra, com sinal trocado: −1, 2, −4. Direção: copie os coeficientes do plano: 1, −2, −4. Monte centro + λ vezes direção. Não precisa do raio, que a pergunta nem usa."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q3-04",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Plano tangente à esfera",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q3 · Q04",
+      "enunciado": "Determine a equação do plano tangente à superfície esférica de equação x² + y² + z² − 2x + 8y − 4z + 9 = 0 no ponto T = (3, −6, 4). No Moodle eram 4 opções; aqui entra uma quinta, também errada.",
+      "alternativas": [
+        {
+          "t": "π: x − y + z − 1 = 0",
+          "certa": false,
+          "erro": "A direção do plano está certa, mas a constante não. O ponto T dá 3 + 6 + 4 − 1 = 12, e não zero, então o plano não passa por T."
+        },
+        {
+          "t": "π: x + y + z − 5 = 0",
+          "certa": false,
+          "erro": "A normal (1, 1, 1) não é a certa. O ponto T dá 3 − 6 + 4 − 5 = −4, e não zero: o plano nem passa por T."
+        },
+        {
+          "t": "π: x + y + z + 7 = 0",
+          "certa": false,
+          "erro": "A normal (1, 1, 1) está errada, com o sinal do y trocado. O ponto T dá 3 − 6 + 4 + 7 = 8, e não zero."
+        },
+        {
+          "t": "π: 2x − 2y + 2z − 13 = 0",
+          "certa": false,
+          "erro": "A normal está certa, mas a constante não acompanhou o dobro. O ponto T dá 6 + 12 + 8 − 13 = 13, e não zero. A forma certa, dobrada, seria 2x − 2y + 2z − 26 = 0."
+        },
+        {
+          "t": "π: x − y + z − 13 = 0",
+          "certa": true
+        }
+      ],
+      "dica": "A normal do plano tangente é o vetor do centro até T. Depois, use T para achar a constante.",
+      "resposta": "Completando os quadrados: (x − 1)² + (y + 4)² + (z − 2)² = 12, centro C = (1, −4, 2). O vetor CT = (2, −2, 2) é normal ao plano, e (1, −1, 1) é uma forma menor dele. O plano é x − y + z + k = 0. Em T: 3 + 6 + 4 + k = 0, então k = −13. O plano é x − y + z − 13 = 0.",
+      "ouro": "O raio até o ponto de contato é perpendicular ao plano tangente: normal = T − C.",
+      "jeitos": {
+        "visual": "O plano tangente encosta na esfera num único ponto, T, como uma folha de papel apoiada numa bola. Ligue o centro C = (1, −4, 2) a T: o segmento CT sai reto, perpendicular à folha. Então CT = (2, −2, 2) é o vetor normal do plano. Falta só fixar o plano em T.",
+        "receita": [
+          "Complete os quadrados: centro C = (1, −4, 2).",
+          "Normal = T − C = (2, −2, 2), ou (1, −1, 1) dividindo por 2.",
+          "O plano é x − y + z + k = 0.",
+          "Use T: 3 + 6 + 4 + k = 0, então k = −13.",
+          "Plano: x − y + z − 13 = 0."
+        ],
+        "cotidiano": "Uma bola de futebol parada no chão. O ponto de contato é T. A linha do centro da bola até o chão cai reta, a 90 graus. O chão é o plano tangente. Se você conhece o contato e o centro, a inclinação do chão fica definida: é perpendicular àquela linha.",
+        "trabalho": "É uma chave de conciliação em duas colunas. O vetor normal fixa a inclinação, ou seja, os coeficientes de x, y e z. O ponto T fixa a constante. Duas das alternativas erradas acertam a inclinação e erram só a constante. Para testar cada uma, substitua T e veja se zera, como numa auditoria por amostra.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Usei os coeficientes da esfera, (−2, 8, −4), como normal. Está certo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Esses são coeficientes da esfera, não do plano tangente. Qual vetor liga o centro a T?"
+          },
+          {
+            "quem": "Você",
+            "fala": "T − C = (3 − 1, −6 + 4, 4 − 2) = (2, −2, 2)."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Esse é a normal. Qual é a constante?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Com x − y + z em T dá 13, então o plano é x − y + z − 13 = 0."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso, e ele passa por T."
+          }
+        ],
+        "erro": "Dois erros comuns. Um é usar os coeficientes da esfera ou o próprio centro como normal. A normal é o vetor CT. O outro é acertar a normal e esquecer de usar T na constante: o plano tem de dar zero em T. As alternativas com x + y + z têm normal (1, 1, 1), com o sinal do y trocado.",
+        "confira": "Substitua T em x − y + z − 13: 3 − (−6) + 4 − 13 = 0. Passa por T. Agora a distância do centro ao plano deve ser igual ao raio: |1 + 4 + 2 − 13| dividido por √3 dá 6/√3 = 2√3, e o raio é √12 = 2√3. Os dois batem.",
+        "atalho": "Ache a normal por subtração, T − C = (2, −2, 2), e divida por 2: (1, −1, 1). Já tem os coeficientes. Para a constante, substitua T em x − y + z: 3 + 6 + 4 = 13, então a constante é −13. Duas contas curtas e o plano está pronto."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q3-05",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 3,
+      "tema": "Equação geral da esfera",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q3 · Q05",
+      "enunciado": "A equação geral da esfera de raio 2 e centro (1, 2, 3) é:",
+      "alternativas": [
+        {
+          "t": "x² + y² + z² + 2x − 4y − 6z + 10 = 0",
+          "certa": false,
+          "erro": "O sinal do x está trocado. O centro tem x = 1, então o termo é −2x, e não +2x."
+        },
+        {
+          "t": "x² + y² + z² − 2x − 4y − 6z + 5 = 0",
+          "certa": false,
+          "erro": "Os termos lineares estão certos, mas a constante não. Ela vale 1 + 4 + 9 − 2² = 10. O 5 só apareceria com raio 3, pois 14 − 9 = 5."
+        },
+        {
+          "t": "x² + y² + z² − 2x − 4y − 6z + 10 = 0",
+          "certa": true
+        },
+        {
+          "t": "x² + y² + z² + 2x + 4y − 6z + 10 = 0",
+          "certa": false,
+          "erro": "Os sinais de x e de y estão trocados. Com centro (1, 2, 3), os três termos lineares são negativos: −2x, −4y, −6z."
+        },
+        {
+          "t": "x² + y² + z² + 2x + 4y − 6z + 5 = 0",
+          "certa": false,
+          "erro": "Erra os sinais de x e y e também a constante. O certo é −2x, −4y, −6z e constante 10."
+        }
+      ],
+      "dica": "Escreva (x − 1)² + (y − 2)² + (z − 3)² = 4 e abra os parênteses.",
+      "resposta": "A forma reduzida é (x − 1)² + (y − 2)² + (z − 3)² = 4. Abrindo: x² − 2x + 1 + y² − 4y + 4 + z² − 6z + 9 = 4. Passando o 4 para a esquerda, a constante é 1 + 4 + 9 − 4 = 10. A equação geral é x² + y² + z² − 2x − 4y − 6z + 10 = 0.",
+      "ouro": "Constante = soma dos quadrados do centro menos o raio ao quadrado.",
+      "jeitos": {
+        "visual": "A esfera é o conjunto dos pontos a distância 2 do centro (1, 2, 3). Escreva isso como (x − 1)² + (y − 2)² + (z − 3)² = 4. Agora abra os parênteses. Os termos −2x, −4y e −6z vêm dos duplos produtos. Os números 1, 4 e 9 vão para a constante, junto com o −4 do raio ao quadrado.",
+        "receita": [
+          "Escreva a forma reduzida: (x − 1)² + (y − 2)² + (z − 3)² = 4.",
+          "Abra cada quadrado: x² − 2x + 1, y² − 4y + 4 e z² − 6z + 9.",
+          "Junte tudo e passe o 4 para a esquerda.",
+          "A constante fica 1 + 4 + 9 − 4 = 10.",
+          "Resultado: x² + y² + z² − 2x − 4y − 6z + 10 = 0."
+        ],
+        "cotidiano": "É como o alcance de um sinal de wifi de 2 metros a partir de um ponto. A definição curta é: distância ao ponto igual a 2. Para entregar a forma geral, você desembrulha o pacote: o que estava dentro de (x − 1)² sai em pedaços, x², −2x e 1.",
+        "trabalho": "É a diferença entre o resumo e o lançamento aberto. A forma reduzida é o resumo. A geral é o detalhe linha a linha. Ao abrir, a constante é a soma dos ajustes, 1 + 4 + 9 = 14, menos o raio ao quadrado, 4. Quem usa só o 14, ou só o 4, erra a constante. Uma coluna por parte e a soma no fim evitam o deslize.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Pus +2x no meio porque o centro tem x = 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Abra (x − 1)². O que aparece no meio?"
+          },
+          {
+            "quem": "Você",
+            "fala": "x² − 2x + 1. O sinal do meio é negativo."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. E a constante, depois de passar o raio ao quadrado?"
+          },
+          {
+            "quem": "Você",
+            "fala": "1 + 4 + 9 − 4 = 10."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então só uma alternativa fecha: −2x, −4y, −6z e +10."
+          }
+        ],
+        "erro": "Três tropeços. O primeiro é o sinal dos termos lineares: centro positivo gera coeficiente negativo, −2x e não +2x. O segundo é esquecer que a constante é 14 − 4, e não só 14 nem só 4. O terceiro é subtrair o raio em vez do raio ao quadrado, 14 − 2 = 12.",
+        "confira": "Teste um ponto que fique a 2 do centro, como (3, 2, 3), que difere só em x. Na equação: 9 + 4 + 9 − 6 − 8 − 18 + 10. A soma 22 − 32 + 10 dá 0. O ponto está na esfera, como deveria.",
+        "atalho": "Use o molde: x² + y² + z² − 2ax − 2by − 2cz + (a² + b² + c² − r²) = 0. Com centro (1, 2, 3) e r = 2, os coeficientes são −2, −4 e −6, e a constante é 14 − 4 = 10. Basta ler e montar, sem abrir parênteses."
+      }
+    }
+  ]
+}

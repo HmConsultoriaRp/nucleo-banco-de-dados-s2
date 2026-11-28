@@ -1,0 +1,405 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-av3-t1-q4-06",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Valores de k que dão elipsoide",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q4 · Q06",
+      "enunciado": "Para quais valores de k na equação x²/(−2k + 6) + y²/(−2k − 10) + z²/(−2k + 20) = 1, teremos um elipsoide?",
+      "alternativas": [
+        {
+          "t": "k < −5",
+          "certa": true
+        },
+        {
+          "t": "−5 < k < 3",
+          "certa": false,
+          "erro": "Nessa faixa o segundo denominador, −2k − 10, fica negativo. Com k = 0 os denominadores são 6, −10 e 20: um sinal de menos, que dá hiperboloide de 1 folha."
+        },
+        {
+          "t": "3 < k < 10",
+          "certa": false,
+          "erro": "Nessa faixa dois denominadores ficam negativos. Com k = 5 eles são −4, −20 e 10: dois sinais de menos, que dá hiperboloide de 2 folhas."
+        },
+        {
+          "t": "k > 10",
+          "certa": false,
+          "erro": "Nessa faixa os três denominadores ficam negativos. Com k = 11 eles são −16, −32 e −2, e o lado esquerdo nunca chega a 1. Não existe superfície."
+        },
+        {
+          "t": "Não é possível",
+          "certa": false,
+          "erro": "É possível. Com k = −6 os denominadores são 18, 2 e 32, todos positivos, e a equação é de um elipsoide."
+        }
+      ],
+      "dica": "Elipsoide pede os três denominadores positivos. Resolva cada desigualdade e fique com o que vale para as três.",
+      "resposta": "Elipsoide exige os três denominadores positivos. −2k + 6 > 0 dá k < 3. −2k − 10 > 0 dá k < −5. −2k + 20 > 0 dá k < 10. Para valerem juntas, k < −5. Entre −5 e 3 a superfície é de 1 folha, entre 3 e 10 é de 2 folhas, e acima de 10 não existe.",
+      "ouro": "Elipsoide: os três denominadores positivos. O mais apertado manda: k < −5.",
+      "jeitos": {
+        "visual": "Elipsoide é uma bola achatada, x²/A + y²/B + z²/C = 1, com A, B e C positivos. Se um denominador fica negativo, o termo vira um sinal de menos e a superfície deixa de ser fechada. Se todos ficam negativos, o lado esquerdo nunca chega a 1 e não existe superfície. A pergunta é: quando os três denominadores são positivos?",
+        "receita": [
+          "Elipsoide pede os três denominadores maiores que zero.",
+          "−2k + 6 > 0 dá k < 3.",
+          "−2k − 10 > 0 dá k < −5.",
+          "−2k + 20 > 0 dá k < 10.",
+          "As três têm de valer juntas: k < −5, o mais apertado."
+        ],
+        "cotidiano": "Três portas de segurança em fila: você só passa se passar nas três. A primeira abre para k < 3, a segunda para k < −5 e a terceira para k < 10. Quem passa na mais apertada, k < −5, passa também nas outras duas. A porta do meio é a que decide.",
+        "trabalho": "É um filtro com três condições ao mesmo tempo, um E lógico. Na planilha são três colunas de teste e uma coluna final que exige as três verdadeiras. O resultado é a condição mais restritiva, e as outras duas ficam redundantes. A mais estreita manda no resultado, e as demais só confirmam.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Resolvi −2k + 6 > 0 e deu k < 3. É isso?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Esse é só o primeiro denominador. E os outros dois?"
+          },
+          {
+            "quem": "Você",
+            "fala": "−2k − 10 > 0 dá k < −5, e −2k + 20 > 0 dá k < 10."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Os três têm de valer juntos. Qual é o mais apertado?"
+          },
+          {
+            "quem": "Você",
+            "fala": "k < −5."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Entre −5 e 3 já aparece um sinal de menos, e vira hiperboloide."
+          }
+        ],
+        "erro": "Dois tropeços. O primeiro é resolver só a primeira desigualdade, k < 3, e parar. O segundo é o sentido ao dividir por −2: de −2k − 10 > 0 sai k < −5, e não k > −5. Quem inverte cai nas faixas de 1 e 2 folhas, que são as outras alternativas.",
+        "confira": "Teste k = −6: os denominadores são 18, 2 e 32, todos positivos, elipsoide. Teste k = −4: são 14, −2 e 28, um negativo, hiperboloide de 1 folha. O valor k = −5 zera o segundo denominador, e a equação nem existe. Só o primeiro teste dá elipsoide.",
+        "atalho": "Resolva cada denominador positivo e fique com o mais apertado. Divida por −2 trocando o sinal: k < 3, k < −5 e k < 10. O menor limite é −5, então k < −5. As outras faixas vêm de graça: entre −5 e 3, 1 folha; entre 3 e 10, 2 folhas; acima de 10, vazio."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q4-07",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Interseção de hiperboloide e elipsoide",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q4 · Q07",
+      "enunciado": "Verdadeiro ou falso? Ao se fazer a interseção das superfícies −x²/2 − y²/10 + z²/4 = 1 e x²/2 + y²/3 + z²/4 = 1, obtemos 2 (dois) pontos.",
+      "alternativas": [
+        {
+          "t": "Falso: duas superfícies diferentes se cortam numa curva, nunca em pontos isolados.",
+          "certa": false,
+          "erro": "Duas superfícies podem se tocar só em pontos isolados. Aqui é o que acontece, como mostra a subtração das equações."
+        },
+        {
+          "t": "Falso: x² + (13/30)y² = 0 não tem solução.",
+          "certa": false,
+          "erro": "Tem solução. Os dois termos são não negativos, então a soma só zera com x = 0 e y = 0. É uma solução, e leva a z = ±2."
+        },
+        {
+          "t": "Verdadeiro: subtraindo, sobra x² + (13/30)y² = 0, então x = y = 0 e z = ±2.",
+          "certa": true
+        },
+        {
+          "t": "Falso: sobra um ponto só, (0, 0, 2).",
+          "certa": false,
+          "erro": "Com x = y = 0, a equação dá z²/4 = 1, ou z² = 4. Isso tem duas soluções, z = 2 e z = −2, e não uma."
+        },
+        {
+          "t": "Verdadeiro: um hiperboloide e um elipsoide sempre se cortam em 2 pontos.",
+          "certa": false,
+          "erro": "O veredito está certo, mas o motivo não. Não existe regra geral: dois desses sólidos podem se cortar numa curva, em pontos ou em nada. Aqui os 2 pontos saem da conta."
+        }
+      ],
+      "dica": "Subtraia uma equação da outra. O termo em z² some, e sobra uma equação só em x e y.",
+      "resposta": "Verdadeiro. Subtraindo a primeira da segunda: x²/2 + x²/2 + y²/3 + y²/10 + z²/4 − z²/4 = 0, ou seja, x² + (13/30)y² = 0. Soma de termos não negativos só dá zero com x = 0 e y = 0. Voltando a z²/4 = 1: z = 2 ou z = −2. São 2 pontos, (0, 0, 2) e (0, 0, −2).",
+      "ouro": "Subtraindo, a soma de quadrados igual a zero fixa x = y = 0. Depois volte a uma das equações.",
+      "jeitos": {
+        "visual": "Imagine um elipsoide e um hiperboloide de 2 folhas, o par de tigelas, com o mesmo centro. As folhas ficam em cima e embaixo, nas pontas z = 2 e z = −2. O elipsoide encosta nessas pontas por dentro. Eles se tocam só nos dois bicos, e em mais nenhum lugar. Por isso a interseção é 2 pontos, e não uma curva.",
+        "receita": [
+          "Subtraia a primeira equação da segunda. Os termos em z² se cancelam.",
+          "Sobra x²/2 + x²/2 + y²/3 + y²/10 = 0, ou seja, x² + (13/30)y² = 0.",
+          "Dois termos não negativos só somam zero se ambos forem zero: x = 0 e y = 0.",
+          "Volte a z²/4 = 1: z = 2 ou z = −2.",
+          "São dois pontos: (0, 0, 2) e (0, 0, −2). Verdadeiro."
+        ],
+        "cotidiano": "Duas peças de encaixe que só se tocam em dois cantinhos. Se você soma duas quantidades que nunca são negativas e o total dá zero, as duas são zero, sem opção. Aqui, x² e (13/30)y² somam zero, então os dois são zero. Daí sobra apenas a altura, que tem dois valores.",
+        "trabalho": "É um cruzamento entre duas tabelas por diferença. Subtrair uma da outra deixa só o que as separa, e o total precisa ser zero, como numa conciliação em que o saldo diferencial deve zerar. Quando a diferença é uma soma de parcelas positivas, a única forma de zerar é cada parcela zerar. Depois volta-se a uma das tabelas para achar o valor de z.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Subtraí e sobrou x² + (13/30)y² = 0. Tem solução?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Esses dois termos podem ser negativos?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. Então só zeram juntos: x = 0 e y = 0."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o z?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Na segunda equação, z²/4 = 1, então z = 2 ou z = −2."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Dois pontos. A frase é verdadeira."
+          }
+        ],
+        "erro": "O erro comum é parar em z = 2 e esquecer o z = −2: z² = 4 tem duas raízes. Outro é concluir que a equação x² + (13/30)y² = 0 não tem solução, ou que dá uma curva. Ela só tem a solução x = y = 0. Um terceiro é errar a soma 1/3 + 1/10, que vale 13/30.",
+        "confira": "Teste os dois pontos nas duas equações. (0, 0, 2): na primeira, 0 − 0 + 4/4 = 1; na segunda, 0 + 0 + 4/4 = 1. (0, 0, −2): mesmo resultado. Teste outro candidato, como x = 1 e y = 0: x² + (13/30)y² dá 1, e não zero, então não serve.",
+        "atalho": "Quando as duas equações têm o mesmo z²/4, subtraia: o z some. Sobra uma soma de quadrados positivos igual a zero, que só vale com x = y = 0. Depois, uma única conta: z²/4 = 1. Três linhas e a resposta, sem montar curva."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q4-08",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Classificar sete quádricas pelos sinais",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q4 · Q08",
+      "enunciado": "Classifique as superfícies a seguir em Elipsoide, Hiperboloide de uma folha ou Hiperboloide de duas folhas. Linhas numeradas, na ordem do Moodle: (1) x²/a² − y²/b² + z²/c² = 1; (2) x²/a² − y²/b² − z²/c² = 1; (3) −x²/a² + y²/b² + z²/c² = 1; (4) −x²/a² + y²/b² − z²/c² = 1; (5) x²/a² + y²/b² − z²/c² = 1; (6) −x²/a² − y²/b² + z²/c² = 1; (7) x²/a² + y²/b² + z²/c² = 1.",
+      "alternativas": [
+        {
+          "t": "Elipsoide: 7; Hiperboloide de uma folha: 2, 4, 6; Hiperboloide de duas folhas: 1, 3, 5",
+          "certa": false,
+          "erro": "Está invertido. As linhas 1, 3 e 5 têm um só sinal de menos, e isso é 1 folha. As linhas 2, 4 e 6 têm dois sinais de menos, e isso é 2 folhas."
+        },
+        {
+          "t": "Elipsoide: 7; Hiperboloide de uma folha: 1, 2, 3; Hiperboloide de duas folhas: 4, 5, 6",
+          "certa": false,
+          "erro": "Agrupou pela ordem da lista, e não pelos sinais. A linha 2 tem dois sinais de menos (2 folhas), e a linha 5 tem um só (1 folha)."
+        },
+        {
+          "t": "Elipsoide: 7; Hiperboloide de uma folha: 1, 3, 6; Hiperboloide de duas folhas: 2, 4, 5",
+          "certa": false,
+          "erro": "Trocou as linhas 5 e 6. A linha 5 tem um só sinal de menos (1 folha). A linha 6 tem dois, −x² e −y² (2 folhas)."
+        },
+        {
+          "t": "Elipsoide: 7; Hiperboloide de uma folha: 1, 4, 5; Hiperboloide de duas folhas: 2, 3, 6",
+          "certa": false,
+          "erro": "Trocou as linhas 3 e 4. A linha 3 tem só −x² (1 folha). A linha 4 tem −x² e −z² (2 folhas)."
+        },
+        {
+          "t": "Elipsoide: 7; Hiperboloide de uma folha: 1, 3, 5; Hiperboloide de duas folhas: 2, 4, 6",
+          "certa": true
+        }
+      ],
+      "dica": "Conte os sinais de menos. Nenhum é elipsoide, um é hiperboloide de uma folha e dois são hiperboloide de duas folhas.",
+      "resposta": "Zero sinais de menos: elipsoide, linha 7. Um sinal de menos: hiperboloide de 1 folha, linhas 1, 3 e 5. Dois sinais de menos: hiperboloide de 2 folhas, linhas 2, 4 e 6. Resposta: Elipsoide: 7; Hiperboloide de uma folha: 1, 3, 5; Hiperboloide de duas folhas: 2, 4, 6.",
+      "ouro": "Com = 1, conte os menos: 0 é elipsoide, 1 é uma folha, 2 é duas folhas.",
+      "jeitos": {
+        "visual": "Pense em cada sinal de menos como um furo na bola. Sem furo, a bola é fechada: elipsoide. Com um furo, o tubo se abre e vira uma peça inteira com cintura: 1 folha. Com dois furos, as duas pontas se separam em duas tigelas: 2 folhas. A posição do menos só diz para onde aponta o eixo, não muda o tipo.",
+        "receita": [
+          "Confirme que o lado direito é 1 em todas as sete linhas.",
+          "Conte os sinais de menos na linha.",
+          "Zero menos: elipsoide. Um menos: 1 folha. Dois menos: 2 folhas.",
+          "Aplique linha a linha: uma, duas, uma, duas, uma, duas, elipsoide.",
+          "Agrupe: Elipsoide: 7; uma folha: 1, 3, 5; duas folhas: 2, 4, 6."
+        ],
+        "cotidiano": "É como contar passageiros contra o sentido numa fila: ninguém contra é um fluxo normal, um contra abre uma passagem inteira, dois contra separam a fila em dois grupos. Só importa quantos estão contra, e não quem são. Nas linhas, só importa quantos menos aparecem, e não em qual letra.",
+        "trabalho": "É uma tabela de decisão com uma regra só, a contagem de sinais negativos. Uma coluna calcula o número de menos, outra devolve o tipo. É o caso clássico de uma coluna auxiliar que classifica todas as linhas sem olhar o conteúdo delas: 0, 1 e 2 mapeiam três categorias, e a conferência final é contar quantas linhas caem em cada uma.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A linha 5 tem x² positivo, y² positivo e um menos no z. O que é?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Quantos sinais de menos?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Um. Então 1 folha."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a linha 6, com −x² e −y²?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Dois menos. 2 folhas."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Certo. Qual agrupamento fica no fim?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Elipsoide: 7; uma folha: 1, 3, 5; duas folhas: 2, 4, 6."
+          }
+        ],
+        "erro": "O erro típico é decidir pela posição do menos, ou pela ordem da lista. A posição só indica o eixo do tubo ou das tigelas. O tipo vem só da contagem. Outro erro é errar a contagem na linha 6 e na linha 4, que têm dois menos, e tratá-las como se tivessem um.",
+        "confira": "Conte quantas linhas caem em cada grupo: 1 elipsoide, 3 de uma folha, 3 de duas folhas. Total 7, o número de linhas. Teste duas linhas. Na linha 6, com x = y = 0, sobra z²/c² = 1, dois pontos: as pontas das duas tigelas. Na linha 5, com z = 0, sobra uma elipse: a cintura do tubo de 1 folha.",
+        "atalho": "Passe o lápis só pelos menos. Linha 1: um. Linha 2: dois. Linha 3: um. Linha 4: dois. Linha 5: um. Linha 6: dois. Linha 7: zero. Ficam 1, 3 e 5 com um menos, 2, 4 e 6 com dois, e 7 sem nenhum. Leva menos de um minuto."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q4-09",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Esfera circunscrita ao elipsoide",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q4 · Q09",
+      "enunciado": "Dê a equação reduzida da esfera circunscrita no elipsoide x²/144 + y²/169 + z²/196 = 1.",
+      "alternativas": [
+        {
+          "t": "x² + y² + z² = 169",
+          "certa": false,
+          "erro": "169 é o quadrado do semieixo do meio, 13. Uma esfera de raio 13 deixaria as pontas do eixo z, que vão até 14, para fora dela. Não é circunscrita."
+        },
+        {
+          "t": "x² + y² + z² = 196",
+          "certa": true
+        },
+        {
+          "t": "x² + y² + z² = 144",
+          "certa": false,
+          "erro": "144 é o quadrado do menor semieixo, 12. Essa é a esfera inscrita, que fica dentro do elipsoide. A circunscrita envolve o elipsoide por fora."
+        },
+        {
+          "t": "x² + y² + z² = 225",
+          "certa": false,
+          "erro": "225 é 15², e 15 não é semieixo nenhum. Essa esfera envolve o elipsoide, mas com folga, sem encostar nas pontas. A circunscrita encosta."
+        },
+        {
+          "t": "x² + y² + z² = 121",
+          "certa": false,
+          "erro": "121 é 11², menor que todos os semieixos (12, 13 e 14). Essa esfera fica inteira dentro do elipsoide."
+        }
+      ],
+      "dica": "Os semieixos são as raízes dos denominadores. A circunscrita tem o raio do maior semieixo.",
+      "resposta": "Os semieixos são √144 = 12, √169 = 13 e √196 = 14. A esfera circunscrita envolve o elipsoide e encosta nas pontas do eixo maior, então seu raio é 14. A equação é x² + y² + z² = 196.",
+      "ouro": "Circunscrita: raio do maior semieixo. Inscrita: raio do menor.",
+      "jeitos": {
+        "visual": "Pense num ovo dentro de uma caixa redonda. O ovo tem três meias-larguras: 12, 13 e 14. Para o ovo caber inteiro, a bola precisa chegar até a ponta mais distante, a de 14. Se tivesse raio 13, a ponta do eixo z ultrapassaria a bola. Com raio 14, a bola encosta na ponta e envolve o resto.",
+        "receita": [
+          "Leia os semieixos: √144 = 12, √169 = 13 e √196 = 14.",
+          "Circunscrita é a esfera que envolve o elipsoide e o encosta nas pontas.",
+          "O raio é o maior semieixo: 14.",
+          "Eleve ao quadrado: 14² = 196.",
+          "Equação: x² + y² + z² = 196."
+        ],
+        "cotidiano": "É a embalagem sob medida. Para enviar uma peça comprida e oval numa caixa redonda, a caixa precisa ter o diâmetro da maior dimensão da peça. Se a caixa for pelo meio da peça, a ponta não cabe. Aqui a maior dimensão é a de 14, e a caixa redonda é a esfera de raio 14.",
+        "trabalho": "É o limite máximo de uma faixa. Se você quer um teto que cubra todos os valores, usa o maior. Aqui, três valores, 12, 13 e 14, e o teto é 14. Quem escolhe a média ou o menor deixa registros de fora. Em compensação, o menor serve de piso, e a inscrita usa 12.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Usei 144, o primeiro denominador. Está certo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual é o semieixo desse denominador, e qual esfera dá?"
+          },
+          {
+            "quem": "Você",
+            "fala": "12, a inscrita, que fica dentro do elipsoide."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a circunscrita?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Precisa envolver tudo. Usa o maior: 14, que dá 196."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. E conferir: 12, 13 e 14 cabem dentro de 14?"
+          }
+        ],
+        "erro": "O erro comum é pegar o primeiro denominador, 144, só por ser o primeiro. Isso dá a esfera inscrita. Outro é usar o do meio, 169. E há quem some ou faça média dos raios. A circunscrita pede o maior semieixo, que é a raiz do maior denominador, 196.",
+        "confira": "Teste a ponta do eixo z, (0, 0, 14). No elipsoide: 196/196 = 1. Na esfera: 196 = 196. Os dois passam, então a esfera encosta ali. Teste a ponta de y, (0, 13, 0): 169 < 196, está dentro da esfera. Tudo do elipsoide fica dentro ou sobre a esfera.",
+        "atalho": "Olhe só o maior denominador, 196. Esse número já é o raio ao quadrado da circunscrita. Escreva x² + y² + z² = 196 direto. Para a inscrita, o menor: 144. Sem tirar raiz, sem conta."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q4-10",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Corte do hiperboloide de 1 folha por x = 4",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q4 · Q10",
+      "enunciado": "Fazendo a interseção do Hiperboloide de 1 folha −x²/16 + y²/9 + z²/25 = 1 com o plano x = 4, obtemos:",
+      "alternativas": [
+        {
+          "t": "Uma elipse de equação y²/45 + z²/125 = 1",
+          "certa": false,
+          "erro": "O tipo está certo, mas os denominadores não. Depois do corte, y²/9 + z²/25 = 2, e dividir por 2 dá 9 × 2 = 18 e 25 × 2 = 50. Os números 45 e 125 são 9 × 5 e 25 × 5."
+        },
+        {
+          "t": "Uma hipérbole de equação x²/16 − z²/25 = 1",
+          "certa": false,
+          "erro": "Com x = 4 a letra x deixa de ser variável. A equação do corte só pode ter y e z, e não x. Além disso, o corte perpendicular ao eixo do tubo é elipse."
+        },
+        {
+          "t": "Retas concorrentes de equação X = (0, 0, −5) + t(1, ±3/4, 0)",
+          "certa": false,
+          "erro": "Retas concorrentes aparecem quando o lado direito vira zero, como no cone. Aqui o lado direito do corte vale 2, e dá elipse."
+        },
+        {
+          "t": "Uma elipse de equação y²/18 + z²/50 = 1",
+          "certa": true
+        },
+        {
+          "t": "Uma hipérbole de equação x²/48 − y²/27 = 1",
+          "certa": false,
+          "erro": "Com x = 4 a letra x deixa de ser variável, então o corte não tem x² na equação. Perpendicular ao eixo do tubo, o corte é uma elipse."
+        }
+      ],
+      "dica": "Troque x por 4. O termo do x vira um número, e sobra uma equação em y e z. Divida pelo lado direito para chegar a 1.",
+      "resposta": "Com x = 4, o termo −x²/16 vale −1. Sobra y²/9 + z²/25 = 2. Dividindo por 2: y²/18 + z²/50 = 1. É uma elipse no plano x = 4.",
+      "ouro": "Plano x = k: troque x por k, passe o número para a direita e divida para voltar a 1.",
+      "jeitos": {
+        "visual": "O hiperboloide de 1 folha é um tubo com cintura, estendido ao longo do eixo x, a letra do menos. O plano x = 4 corta o tubo de lado a lado, perpendicular ao seu eixo. O corte é um anel, uma elipse. Como x = 4 está longe da cintura, que fica em x = 0, a elipse é maior que a da cintura.",
+        "receita": [
+          "Troque x por 4: −16/16 = −1.",
+          "A equação fica y²/9 + z²/25 = 2.",
+          "Divida tudo por 2 para o lado direito voltar a 1.",
+          "Os denominadores viram 18 e 50.",
+          "Resultado: elipse y²/18 + z²/50 = 1."
+        ],
+        "cotidiano": "Uma fatia de salame cortada reta, de lado a lado do tubo. A fatia é uma oval. Quanto mais longe da cintura do tubo, maior a fatia. Na cintura, x = 0, a oval tem y²/9 + z²/25 = 1. Em x = 4 os semieixos crescem √2 vezes: de 3 e 5 para √18 e √50.",
+        "trabalho": "É o ajuste de base depois do filtro. O filtro x = 4 deixa o total em 2, e não em 1, então é preciso reescalar antes de ler os denominadores. É como converter para a mesma moeda antes de somar. Os dois denominadores dobram, 9 e 25 viram 18 e 50, e a conferência é substituir um ponto.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Fiz x = 4 e sobrou y²/9 + z²/25 = 2. Já é a elipse?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O lado direito precisa ser 1 para ler os denominadores. O que fazer?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Dividir tudo por 2. Os denominadores viram 18 e 50."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Esse corte pode ter x² na equação?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não, o x virou número. Só y e z."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então é a elipse y²/18 + z²/50 = 1."
+          }
+        ],
+        "erro": "Dois erros. O primeiro é multiplicar pelo número em vez de dividir: 9 × 5 e 25 × 5 saem de uma conta que não existe aqui. O correto é 9 × 2 e 25 × 2. O segundo é deixar x² na equação do corte: se x vale 4, o x² some, e a equação fica só em y e z.",
+        "confira": "Pegue o ponto (4, 3, 5) e teste. Na superfície: −16/16 + 9/9 + 25/25 = −1 + 1 + 1 = 1. Na elipse: 9/18 + 25/50 = 1/2 + 1/2 = 1. Mais um, (4, 0, √50): superfície −1 + 0 + 50/25 = 1, e elipse 0 + 50/50 = 1. Os dois testes passam.",
+        "atalho": "Com x = 4 o termo do x vale −1. Passe para a direita: o lado direito vira 1 + 1 = 2. Divida: cada denominador dobra, de 9 e 25 para 18 e 50. Escreva a elipse sem refazer nada. Dois passos curtos."
+      }
+    }
+  ]
+}

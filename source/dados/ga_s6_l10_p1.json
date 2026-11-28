@@ -1,0 +1,497 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l10q1a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Hipérbole a partir dos focos e do eixo real",
+      "origem": "Lista 10 · Q1a",
+      "enunciado": "Determine a equação reduzida da hipérbole com focos F1 = (−13, 0) e F2 = (13, 0) e eixo real de comprimento 24.",
+      "alternativas": [
+        {
+          "t": "x²/144 + y²/25 = 1",
+          "certa": false,
+          "erro": "Sinal de mais é elipse. Na hipérbole um dos termos é negativo, porque os focos ficam além dos vértices e vale c² = a² + b²."
+        },
+        {
+          "t": "x²/144 − y²/169 = 1",
+          "certa": false,
+          "erro": "Você pôs c² = 169 embaixo do y². O c só diz onde ficam os focos. O que entra na equação é b² = c² − a² = 169 − 144 = 25."
+        },
+        {
+          "t": "x²/144 − y²/25 = 1",
+          "certa": true
+        },
+        {
+          "t": "x²/144 − y²/313 = 1",
+          "certa": false,
+          "erro": "Você somou 169 + 144 = 313, como se b² = c² + a². Na hipérbole o c é o maior, então b² = c² − a² = 25."
+        },
+        {
+          "t": "y²/144 − x²/25 = 1",
+          "certa": false,
+          "erro": "Focos em (±13, 0) estão no eixo x, então o termo positivo é o do x. Aqui o eixo real ficou em pé."
+        }
+      ],
+      "dica": "O eixo real é 2a, não a. Os focos dão c. Com a e c em mãos, o b² sai de c² − a².",
+      "resposta": "Centro (0, 0), a = 12, c = 13, b² = 169 − 144 = 25. Equação: x²/144 − y²/25 = 1.",
+      "jeitos": {
+        "visual": "Marque os dois focos, (−13, 0) e (13, 0), sobre o eixo x. A hipérbole tem dois ramos, cada um virado para um foco e abraçando-o. Os vértices ficam em (−12, 0) e (12, 0), entre o centro e os focos. Como os focos estão no eixo x, os ramos abrem para a direita e para a esquerda, nunca para cima.",
+        "receita": [
+          "Centro: ponto médio dos focos, (0, 0). Focos no eixo x: a forma é x²/a² − y²/b² = 1.",
+          "Eixo real 24 é 2a. Logo a = 12 e a² = 144.",
+          "O foco está a 13 do centro, então c = 13 e c² = 169.",
+          "Na hipérbole, c² = a² + b². Então b² = 169 − 144 = 25.",
+          "Monte a equação: x²/144 − y²/25 = 1."
+        ],
+        "cotidiano": "Imagine duas antenas a 26 metros uma da outra. A hipérbole reúne os pontos em que a diferença entre as distâncias às duas antenas é sempre a mesma, aqui 24 metros. Quanto mais perto essa diferença fica do espaço entre as antenas, mais estreitos são os ramos. Com 24 contra 26, o b² = 25 é pequeno perto de a² = 144.",
+        "trabalho": "Na conciliação você compara duas fontes e olha só a diferença. A hipérbole é isso: a diferença entre as distâncias aos focos fica travada em 24. Teste no vértice (12, 0) com `=ABS(12+13)-ABS(12-13)`: dá 25 − 1 = 24. Se a diferença bate com o eixo real, a equação está de pé.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O eixo real é 24, então a = 24?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O eixo real é o segmento entre os dois vértices, ou seja, 2a. Quanto vale a?"
+          },
+          {
+            "quem": "Você",
+            "fala": "a = 12, e a² = 144."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Os focos estão em ±13. Quanto vale c?"
+          },
+          {
+            "quem": "Você",
+            "fala": "c = 13. Então b² = c² − a² = 169 − 144 = 25?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Na hipérbole o c é o maior dos três, e o b² sai da diferença. Como fica a equação?"
+          },
+          {
+            "quem": "Você",
+            "fala": "x²/144 − y²/25 = 1."
+          }
+        ],
+        "erro": "O tropeço clássico é usar a conta da elipse, a² = b² + c², e chegar a b² = 144 − 169, que dá negativo. Número negativo onde deveria haver um quadrado avisa que a fórmula é de outra curva. Outro erro é colocar 169 direto embaixo do y², tratando c² como se fosse b².",
+        "confira": "Teste o vértice (12, 0): 144/144 − 0 = 1, confere. Teste a relação dos três números: a² + b² = 144 + 25 = 169 = 13², igual a c². Teste a definição: do vértice (12, 0), a distância ao foco da direita é 1 e ao da esquerda é 25. A diferença é 24, o eixo real.",
+        "atalho": "O termo positivo é o do x, porque os focos estão no eixo x. Para o b², faça 'foco ao quadrado menos a ao quadrado': 13² − 12² = (13 − 12)(13 + 12) = 1 · 25 = 25. A diferença de quadrados poupa a multiplicação 13 · 13."
+      }
+    },
+    {
+      "id": "ga-s6-l10q1b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Hipérbole a partir dos vértices real e imaginário",
+      "origem": "Lista 10 · Q1b",
+      "enunciado": "Determine a equação reduzida da hipérbole cujos vértices imaginários são B1 = (−2, 0) e B2 = (2, 0) e cujos vértices reais são A1 = (0, −3) e A2 = (0, 3).",
+      "alternativas": [
+        {
+          "t": "x²/4 − y²/9 = 1",
+          "certa": false,
+          "erro": "Este tem o eixo real no x. Aqui os vértices reais estão em (0, ±3), sobre o eixo y, então o termo positivo é o do y."
+        },
+        {
+          "t": "−x²/9 + y²/4 = 1",
+          "certa": false,
+          "erro": "Você trocou os números. O a² = 9 (vértice real em 3) vai embaixo do termo positivo, y². O b² = 4 vai embaixo do x²."
+        },
+        {
+          "t": "−x²/2 + y²/3 = 1",
+          "certa": false,
+          "erro": "Você escreveu a = 3 e b = 2 sem elevar ao quadrado. A equação pede a² = 9 e b² = 4."
+        },
+        {
+          "t": "x²/4 + y²/9 = 1",
+          "certa": false,
+          "erro": "Sinal de mais nos dois termos é elipse. Na hipérbole um dos termos é negativo."
+        },
+        {
+          "t": "−x²/4 + y²/9 = 1",
+          "certa": true
+        }
+      ],
+      "dica": "Os vértices reais mandam: eles dizem em qual eixo está o termo positivo e quanto vale a.",
+      "resposta": "Centro (0, 0), eixo real em y com a = 3, b = 2. Equação: −x²/4 + y²/9 = 1.",
+      "jeitos": {
+        "visual": "Desenhe os quatro pontos: (0, 3) e (0, −3) em cima e embaixo, (2, 0) e (−2, 0) nos lados. Os de cima e de baixo são os vértices reais, onde os ramos de fato passam. Os dos lados só ajudam a desenhar a caixa de apoio: a curva não os toca. Os ramos abrem para cima e para baixo.",
+        "receita": [
+          "Os vértices reais (0, ±3) estão no eixo y, então o termo positivo é o do y: −x²/b² + y²/a² = 1.",
+          "A distância do centro (0, 0) ao vértice real é a = 3, então a² = 9.",
+          "A distância do centro ao vértice imaginário é b = 2, então b² = 4.",
+          "Coloque a² embaixo de y² e b² embaixo de x²: −x²/4 + y²/9 = 1."
+        ],
+        "cotidiano": "Pense em duas pontes sobre um rio: uma passa mesmo por cima da água, e a outra só existe no projeto, para marcar a largura da caixa. Os vértices reais são a ponte construída, onde a curva de fato passa. Os imaginários são a marca de projeto. O número da ponte construída vai embaixo do termo positivo.",
+        "trabalho": "Em SQL, pense em duas colunas de uma tabela: uma tem dados reais, a outra serve só de chave auxiliar. Os vértices reais correspondem à coluna com dados, e os imaginários só ajudam a montar o retângulo de referência. Na hora de escrever a equação, associe o 9 ao y² e o 4 ao x², sem inverter o cabeçalho.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Os vértices que o enunciado dá primeiro são os imaginários, (±2, 0). Então o x é positivo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Releia: os reais são A1 e A2, em (0, ±3). Em qual eixo eles estão?"
+          },
+          {
+            "quem": "Você",
+            "fala": "No eixo y. Então o termo positivo é o do y."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Quanto vale a, a distância do centro ao vértice real?"
+          },
+          {
+            "quem": "Você",
+            "fala": "a = 3, então y²/9. E b = 2, então x²/4 com sinal de menos."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Como fica a equação completa?"
+          },
+          {
+            "quem": "Você",
+            "fala": "−x²/4 + y²/9 = 1."
+          }
+        ],
+        "erro": "O erro mais comum é pegar o primeiro par de pontos do enunciado como se fosse o real. Aqui o enunciado começa pelos imaginários, e quem lê rápido põe o 4 no x² com sinal positivo. Outro erro é escrever a = 3 e b = 2 nos denominadores, sem elevar ao quadrado.",
+        "confira": "Teste o vértice real (0, 3): −0/4 + 9/9 = 1, confere. Teste um vértice imaginário (2, 0): −4/4 + 0 = −1, que não é 1. Isso é esperado: o ponto imaginário não está na curva. Se a conta desse 1, a equação estaria errada, porque a curva não cruza o eixo x.",
+        "atalho": "Regra de bolso: quem aparece como vértice real vai sozinho no termo positivo, e o número é o quadrado da distância até ele. Aqui 3² = 9, no y². O que sobra, 2² = 4, vai no x² com sinal de menos. Sem usar c, o problema fecha em duas contas."
+      }
+    },
+    {
+      "id": "ga-s6-l10q1c",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Hipérbole com centro deslocado",
+      "origem": "Lista 10 · Q1c",
+      "enunciado": "Determine a equação reduzida da hipérbole com focos F1 = (1, 2) e F2 = (5, 2) e eixo transverso de comprimento 2.",
+      "alternativas": [
+        {
+          "t": "(x − 3)²/1 − (y − 2)²/3 = 1",
+          "certa": true
+        },
+        {
+          "t": "(x − 3)²/3 − (y − 2)²/1 = 1",
+          "certa": false,
+          "erro": "Você trocou a² e b². O eixo transverso 2 dá a = 1, e o a² = 1 fica embaixo do termo positivo. O b² = 3 fica no outro."
+        },
+        {
+          "t": "(x − 1)²/1 − (y − 2)²/3 = 1",
+          "certa": false,
+          "erro": "O centro (1, 2) é um dos focos. O centro é o ponto médio dos focos: (3, 2)."
+        },
+        {
+          "t": "(x − 3)²/1 − (y − 2)²/5 = 1",
+          "certa": false,
+          "erro": "Você fez b² = c² + a² = 4 + 1 = 5. Na hipérbole c² = a² + b², então b² = 4 − 1 = 3."
+        },
+        {
+          "t": "(x − 3)²/2 − (y − 2)²/2 = 1",
+          "certa": false,
+          "erro": "Você tomou o eixo transverso 2 como a². O 2 é o comprimento inteiro, igual a 2a, então a = 1 e a² = 1."
+        }
+      ],
+      "dica": "Primeiro ache o centro, no meio dos focos. Depois use 2a para o a e a distância do centro ao foco para o c.",
+      "resposta": "Centro (3, 2), a = 1, c = 2, b² = 4 − 1 = 3. Equação: (x − 3)²/1 − (y − 2)²/3 = 1.",
+      "jeitos": {
+        "visual": "Os focos (1, 2) e (5, 2) estão na mesma altura, y = 2, então a hipérbole é deitada. O centro fica entre eles, em (3, 2). Os vértices estão a 1 do centro, em (2, 2) e (4, 2), bem perto do centro. Os ramos saem desses vértices e abrem para os lados, em direção aos focos.",
+        "receita": [
+          "Centro: ponto médio dos focos, ((1 + 5)/2, (2 + 2)/2) = (3, 2). Focos na mesma altura: forma (x − h)²/a² − (y − k)²/b² = 1.",
+          "O eixo transverso 2 é igual a 2a, então a = 1 e a² = 1.",
+          "O foco (5, 2) está a 2 do centro, então c = 2 e c² = 4.",
+          "Na hipérbole, b² = c² − a² = 4 − 1 = 3.",
+          "Escreva: (x − 3)²/1 − (y − 2)²/3 = 1."
+        ],
+        "cotidiano": "Dois postes de luz a 4 metros um do outro, e o ponto de encontro das pessoas é o meio exato, a 2 metros de cada um. O ponto médio é o centro. Se você anda do centro até o poste, andou c = 2. O vértice está na metade desse caminho, a 1 metro: é o a. A conta de b² usa a sobra dos quadrados.",
+        "trabalho": "Numa planilha com os dois focos em linhas, o centro é uma média: `=MÉDIA(B2:B3)` para o x e `=MÉDIA(C2:C3)` para o y. É o mesmo cuidado de uma conciliação: antes de comparar valores, alinhe a referência. Depois, `=2^2-1^2` dá b² = 3, pronto para entrar na equação.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Os focos são (1, 2) e (5, 2). O centro é (1, 2)?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Um foco não é o centro. O centro fica no meio dos dois. Qual é o ponto médio?"
+          },
+          {
+            "quem": "Você",
+            "fala": "(3, 2). Então h = 3 e k = 2."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O eixo transverso tem comprimento 2. Quanto vale a?"
+          },
+          {
+            "quem": "Você",
+            "fala": "a = 1, já que o eixo é 2a. E c = 2, a distância do centro ao foco."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então b² vale quanto?"
+          },
+          {
+            "quem": "Você",
+            "fala": "b² = c² − a² = 4 − 1 = 3. Equação (x − 3)² − (y − 2)²/3 = 1."
+          }
+        ],
+        "erro": "Há duas armadilhas. A primeira é usar um dos focos como centro. A segunda é ler 'eixo transverso 2' como a² = 2 ou a = 2, esquecendo que esse comprimento é 2a. Com a = 2 o b² daria 4 − 4 = 0, e uma hipérbole não tem b² nulo: é a pista de que algo saiu torto.",
+        "confira": "Teste o vértice (4, 2): (4 − 3)²/1 − 0 = 1, confere. Teste os focos: c² = a² + b² = 1 + 3 = 4, e a distância do centro (3, 2) ao foco (5, 2) é 2, com 2² = 4. Teste a diferença das distâncias no vértice (4, 2): ao foco (5, 2) é 1, ao (1, 2) é 3, diferença 2, igual ao eixo.",
+        "atalho": "Dá para deixar o denominador do primeiro termo como 1, porque o professor dá a resposta com /1. A conta mais curta: a = 1, c = 2, então b² = (c − a)(c + a) = 1 · 3 = 3. O centro vem de uma média de dois números pequenos: 3 e 2."
+      }
+    },
+    {
+      "id": "ga-s6-l10q1d",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Hipérbole com eixo vertical e centro deslocado",
+      "origem": "Lista 10 · Q1d",
+      "enunciado": "Determine a equação reduzida da hipérbole com centro C = (−3, 3), um dos vértices do eixo real em D = (−3, 4) e distância focal 6.",
+      "alternativas": [
+        {
+          "t": "(x + 3)²/1 − (y − 3)²/8 = 1",
+          "certa": false,
+          "erro": "Aqui o eixo real ficou na horizontal. O vértice (−3, 4) está um passo acima do centro (−3, 3), na mesma vertical, então o termo positivo é o do y."
+        },
+        {
+          "t": "−(x + 3)²/1 + (y − 3)²/8 = 1",
+          "certa": false,
+          "erro": "Você trocou os denominadores. A distância do centro ao vértice real é a = 1, e o a² = 1 vai embaixo do termo positivo. O b² = 8 vai embaixo do outro."
+        },
+        {
+          "t": "−(x − 3)²/8 + (y + 3)²/1 = 1",
+          "certa": false,
+          "erro": "Os sinais do centro estão invertidos. Com C = (−3, 3) aparecem (x + 3) e (y − 3)."
+        },
+        {
+          "t": "−(x + 3)²/8 + (y − 3)²/1 = 1",
+          "certa": true
+        },
+        {
+          "t": "−(x + 3)²/10 + (y − 3)²/1 = 1",
+          "certa": false,
+          "erro": "Você fez b² = c² + a² = 9 + 1 = 10. Na hipérbole c² = a² + b², então b² = 9 − 1 = 8."
+        }
+      ],
+      "dica": "Distância focal é 2c, não c. E o vértice na mesma vertical do centro significa eixo real em pé.",
+      "resposta": "Centro (−3, 3), a = 1, c = 3, b² = 9 − 1 = 8. Equação: −(x + 3)²/8 + (y − 3)²/1 = 1.",
+      "jeitos": {
+        "visual": "Ponha o centro em (−3, 3). O vértice D = (−3, 4) está 1 acima, então o eixo real é vertical e os ramos abrem para cima e para baixo. O outro vértice real fica em (−3, 2). Os focos estão a 3 do centro, em (−3, 6) e (−3, 0), mais longe que os vértices. Os ramos se abrem na direção deles.",
+        "receita": [
+          "O vértice D = (−3, 4) está na mesma vertical do centro (−3, 3), então o eixo real é vertical. Forma: (y − k)²/a² − (x − h)²/b² = 1.",
+          "A distância do centro a D é a = 1, então a² = 1.",
+          "Distância focal 6 é 2c, então c = 3 e c² = 9.",
+          "Na hipérbole, b² = c² − a² = 9 − 1 = 8.",
+          "Com h = −3 e k = 3: −(x + 3)²/8 + (y − 3)²/1 = 1."
+        ],
+        "cotidiano": "Pense num elevador num prédio: o poço fica numa vertical, e o ponto de partida é o térreo, o centro. O vértice está um andar acima e os focos, três andares acima e três abaixo. A curva se abre ao longo do poço, para cima e para baixo. A largura lateral, b, só entra pelo b² = 8.",
+        "trabalho": "Parece o ajuste de um relatório por faixa. A distância focal 6 é o total da faixa, e o c é a metade dela, 3. É o cuidado de não usar um total onde se pede a metade: usar 6 como c faria b² = 36 − 1 = 35, e o resultado sairia enorme e sem sentido, bem longe de 8.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A distância focal é 6, então c = 6 e b² = 36 − 1 = 35?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Distância focal é a distância entre os dois focos, ou seja, 2c. Quanto vale c?"
+          },
+          {
+            "quem": "Você",
+            "fala": "c = 3. Então b² = 9 − 1 = 8."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o eixo real: vertical ou horizontal? Compare o vértice D com o centro."
+          },
+          {
+            "quem": "Você",
+            "fala": "Os dois têm x = −3, então é vertical. O termo positivo é o do y."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Escreva, sem esquecer os sinais do centro."
+          },
+          {
+            "quem": "Você",
+            "fala": "−(x + 3)²/8 + (y − 3)²/1 = 1."
+          }
+        ],
+        "erro": "Dois erros dominam. O primeiro é usar 6 como c, quando ele é a distância entre os dois focos. O segundo é errar o eixo: o vértice acima do centro manda o termo positivo para o y. Quem esquece isso escreve (x + 3)²/1 − (y − 3)²/8 = 1 e inverte a curva inteira.",
+        "confira": "Teste o vértice D = (−3, 4): −0/8 + (4 − 3)²/1 = 1, confere. Teste o outro vértice real (−3, 2): (2 − 3)²/1 = 1, confere. Teste os focos: a² + b² = 1 + 8 = 9 = c², e o foco (−3, 6) está a 3 do centro. Confere.",
+        "atalho": "Quando o enunciado dá centro, vértice e distância focal, tudo vira três números: a = 1, c = 3, e b² = 8 pela diferença de quadrados (3 − 1)(3 + 1) = 2 · 4. A pergunta 'em pé ou deitado?' se resolve olhando qual coordenada do vértice difere da do centro: o y, então em pé."
+      }
+    },
+    {
+      "id": "ga-s6-l10q2",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Esboço da hipérbole (descrever o gráfico)",
+      "origem": "Lista 10 · Q2",
+      "enunciado": "Faça o esboço da hipérbole do item 1c, (x − 3)²/1 − (y − 2)²/3 = 1, com focos em (1, 2) e (5, 2). Qual descrição do gráfico está certa?",
+      "alternativas": [
+        {
+          "t": "Centro (3, 2); eixo real em pé (vertical); vértices (3, 1) e (3, 3); focos (3, 0) e (3, 4); dois ramos, um abrindo para cima e outro para baixo.",
+          "certa": false,
+          "erro": "O termo positivo é o do x, e os focos dados, (1, 2) e (5, 2), estão na mesma altura. O eixo real é horizontal, não vertical."
+        },
+        {
+          "t": "Centro (3, 2); eixo real deitado (horizontal); vértices (2, 2) e (4, 2); focos (1, 2) e (5, 2); dois ramos, um abrindo para cada lado, com assíntotas de inclinação ±√3 passando pelo centro.",
+          "certa": true
+        },
+        {
+          "t": "Centro (0, 0); eixo real deitado; vértices (−1, 0) e (1, 0); focos (−2, 0) e (2, 0); dois ramos, um para cada lado.",
+          "certa": false,
+          "erro": "O centro ficou na origem: faltou deslocar. Os termos (x − 3) e (y − 2) levam o centro para (3, 2)."
+        },
+        {
+          "t": "Centro (3, 2); eixo maior deitado; curva fechada (oval) passando por (1, 2) e (5, 2), com 4 vértices.",
+          "certa": false,
+          "erro": "Oval fechada é elipse. Com o sinal de menos entre os termos a curva tem dois ramos abertos. Além disso, (1, 2) e (5, 2) são os focos, que não ficam na curva."
+        },
+        {
+          "t": "Centro (3, 2); eixo real deitado; vértices (1, 2) e (5, 2); focos (2, 2) e (4, 2); dois ramos, um para cada lado.",
+          "certa": false,
+          "erro": "Vértices e focos trocados. Os vértices ficam a a = 1 do centro, e os focos, mais longe, a c = 2. O foco é sempre mais afastado do centro do que o vértice."
+        }
+      ],
+      "dica": "Marque o centro, depois os vértices a a de distância, os focos a c, e trace a caixa b × a com as assíntotas pelas diagonais.",
+      "resposta": "Centro (3, 2), vértices (2, 2) e (4, 2), focos (1, 2) e (5, 2), assíntotas y − 2 = ±√3(x − 3).",
+      "jeitos": {
+        "visual": "Comece pelo centro (3, 2). Marque os vértices 1 para a esquerda e 1 para a direita: (2, 2) e (4, 2). Marque os focos 2 para cada lado: (1, 2) e (5, 2). Desenhe uma caixa de meia-largura 1 e meia-altura √3 em volta do centro e trace as diagonais: são as assíntotas. Os ramos saem dos vértices e se aproximam das diagonais.",
+        "receita": [
+          "Leia o sinal: x positivo e y negativo, então o eixo real é horizontal e os ramos abrem para os lados.",
+          "Marque o centro (3, 2), lido de (x − 3) e (y − 2).",
+          "Marque os vértices a = 1 para cada lado do centro e os focos c = 2 para cada lado.",
+          "Desenhe a caixa de meia-largura a = 1 e meia-altura b = √3 ≈ 1,73, e trace as diagonais.",
+          "Desenhe os dois ramos saindo dos vértices, abrindo para os lados e se aproximando das diagonais."
+        ],
+        "cotidiano": "Pense numa ampulheta deitada, partida ao meio: cada metade é um ramo, e o gargalo no meio é a região entre os vértices. Os focos ficam dentro de cada ramo, na boca da peça. As diagonais da caixa funcionam como guias, os trilhos que a curva segue de longe sem nunca tocar.",
+        "trabalho": "Esboçar uma curva é montar uma tabela de pontos de apoio, como num rascunho de dashboard antes de ligar os dados: centro, vértices, focos e inclinação. São quatro linhas. Depois de preenchidas, desenhar vira ligar os pontos. Se faltar o centro na tabela, o desenho inteiro fica deslocado, como um gráfico sem a origem certa.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Já tenho o centro (3, 2). Os vértices ficam nos focos, (1, 2) e (5, 2)?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Não. Os focos ficam mais longe que os vértices. Qual é a distância do centro ao vértice?"
+          },
+          {
+            "quem": "Você",
+            "fala": "a = 1, então os vértices são (2, 2) e (4, 2)."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Certo. E o formato: os ramos abrem para os lados ou para cima?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Para os lados, porque o x é positivo."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Para guiar o desenho, qual a inclinação das assíntotas?"
+          },
+          {
+            "quem": "Você",
+            "fala": "b/a = √3/1 = √3, passando pelo centro."
+          }
+        ],
+        "erro": "O erro de desenho mais comum é ligar os ramos em volta dos focos, como se os focos fossem vértices. Outro é desenhar uma oval fechada ao ver os dois quadrados, esquecendo o sinal de menos. E o terceiro é esquecer de deslocar o centro e desenhar tudo em volta da origem.",
+        "confira": "Confira o esboço com três pontos. O vértice (4, 2) está na curva: 1 − 0 = 1. O ponto (5, 5) também: (5 − 3)² − (5 − 2)²/3 = 4 − 3 = 1. Já o centro (3, 2) não está: 0 − 0 = 0, e não 1. Isso confirma que entre os dois ramos há um vazio.",
+        "atalho": "Para assíntotas rápidas, não resolva sistema: a inclinação é raiz do número do y sobre raiz do número do x, √3/√1. E a reta passa sempre pelo centro. Se uma alternativa fala em inclinação ±1/√3, é a razão invertida."
+      }
+    },
+    {
+      "id": "ga-s6-l10q3a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Hipérbole na forma canônica: elementos (centrada na origem)",
+      "origem": "Lista 10 · Q3a",
+      "enunciado": "Para a hipérbole 4x² − y² − 16 = 0, encontre a equação canônica, o centro, os vértices (reais e imaginários), os focos e as assíntotas. Qual conjunto está certo?",
+      "alternativas": [
+        {
+          "t": "x²/4 − y²/16 = 1; centro (0, 0); vértices reais (±2, 0); vértices imaginários (0, ±4); focos (±√12, 0); assíntotas y = ±2x",
+          "certa": false,
+          "erro": "Você fez c² = b² − a² = 12. Na hipérbole c² = a² + b² = 4 + 16 = 20, e os focos ficam em (±√20, 0)."
+        },
+        {
+          "t": "x²/4 − y²/16 = 1; centro (0, 0); vértices reais (±2, 0); vértices imaginários (0, ±4); focos (±√20, 0); assíntotas y = ±x/2",
+          "certa": false,
+          "erro": "Inclinação invertida. Com eixo real no x a inclinação é b/a = 4/2 = 2, não a/b."
+        },
+        {
+          "t": "x²/16 − y²/4 = 1; centro (0, 0); vértices reais (±4, 0); vértices imaginários (0, ±2); focos (±√20, 0); assíntotas y = ±x/2",
+          "certa": false,
+          "erro": "Você pôs o 16 no x². Dividindo 4x² − y² = 16 por 16, o termo 4x²/16 vira x²/4, e o y² fica com y²/16."
+        },
+        {
+          "t": "x²/4 − y²/16 = 1; centro (0, 0); vértices reais (0, ±4); vértices imaginários (±2, 0); focos (±√20, 0); assíntotas y = ±2x",
+          "certa": false,
+          "erro": "A equação está certa, mas você trocou vértices reais e imaginários. O termo positivo é o do x, então o eixo real está no x: os reais são (±2, 0)."
+        },
+        {
+          "t": "x²/4 − y²/16 = 1; centro (0, 0); vértices reais (±2, 0); vértices imaginários (0, ±4); focos (±√20, 0); assíntotas y = ±2x",
+          "certa": true
+        }
+      ],
+      "dica": "Passe o 16 para o outro lado e divida tudo por 16 para ter 1 no lado direito. Depois leia a, b e c.",
+      "resposta": "x²/4 − y²/16 = 1; centro (0, 0); vértices reais (±2, 0); imaginários (0, ±4); focos (±√20, 0); assíntotas y = ±2x.",
+      "jeitos": {
+        "visual": "Imagine a curva com o x² positivo: os ramos abrem para a direita e para a esquerda, e passam pelos vértices reais (2, 0) e (−2, 0). A caixa de apoio tem meia-largura 2 e meia-altura 4, e suas diagonais, de inclinação 4/2 = 2, são as assíntotas. Os focos ficam em x = ±√20 ≈ ±4,47, fora dos vértices.",
+        "receita": [
+          "Isole o termo constante: 4x² − y² = 16. Divida por 16: 4x²/16 − y²/16 = 1, ou x²/4 − y²/16 = 1.",
+          "Leia: a² = 4 (a = 2) e b² = 16 (b = 4). O termo positivo é o do x: eixo real horizontal, centro (0, 0).",
+          "Vértices reais: (±a, 0) = (±2, 0). Imaginários: (0, ±b) = (0, ±4).",
+          "Focos: c² = a² + b² = 20, então (±√20, 0).",
+          "Assíntotas: y = ±(b/a)x = ±(4/2)x = ±2x."
+        ],
+        "cotidiano": "Pense em ajustar uma receita: a equação 4x² − y² = 16 está 'em escala 16', e dividir por 16 devolve a receita para a escala 1. É como converter uma tabela de preços em reais para um índice de base 1. Depois da conversão, os números dos denominadores, 4 e 16, dizem direto o tamanho de cada semieixo ao quadrado.",
+        "trabalho": "Normalizar é conhecido de quem trabalha com dados: dividir tudo pelo total para que a soma vire 1. Aqui você divide por 16 para o lado direito virar 1. Numa planilha, `=4/16` dá 0,25, que é o 1/4 do x². Sem normalizar, os coeficientes enganam: quem lê 4x² como a² = 4 acerta o x por sorte, mas erra o y.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Tenho 4x² − y² = 16. Posso ler a² = 4 e b² = 1?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Ainda não: o lado direito precisa ser 1. Divida tudo por 16."
+          },
+          {
+            "quem": "Você",
+            "fala": "Fica x²/4 − y²/16 = 1. Então a² = 4 e b² = 16."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Onde ficam os vértices reais?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O positivo é o x, então em (±2, 0). Os imaginários em (0, ±4)."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E os focos e as assíntotas?"
+          },
+          {
+            "quem": "Você",
+            "fala": "c² = 4 + 16 = 20, focos (±√20, 0). Assíntotas y = ±2x."
+          }
+        ],
+        "erro": "O erro mais frequente é ler os números direto da equação sem dividir por 16, ou dividir o x² mas esquecer o y². Outro é calcular c² = b² − a² por hábito de elipse. E há quem inverta a inclinação, pondo y = ±x/2: a inclinação é b sobre a, 4 sobre 2.",
+        "confira": "Teste o vértice (2, 0) na equação original: 4 · 4 − 0 − 16 = 0, confere. Teste o ponto (1, 2), que está na assíntota: 4 · 1 − 4 − 16 = −16, não é zero, como esperado, pois a assíntota não toca a curva. Teste o foco: 4 + 16 = 20, e (√20)² = 20, confere.",
+        "atalho": "Depois de normalizar, cada número aparece uma vez: 4 e 16 são a² e b². As assíntotas têm um atalho que vale sem normalizar: troque o 16 por 0, 4x² − y² = 0, e fatore: y = ±2x. Isso confere a inclinação direto da equação original."
+      }
+    }
+  ]
+}

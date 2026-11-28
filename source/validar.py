@@ -111,8 +111,9 @@ def checa_semana(arq, s):
     for k in ["semana", "titulo", "chamada", "fonte", "previa", "blocos", "formulas", "jeitos", "lab"]:
         if k not in s:
             erros.append(f"{onde}: falta '{k}'")
-    if not isinstance(s.get("blocos"), list) or not (3 <= len(s.get("blocos", [])) <= 6):
-        erros.append(f"{onde}: blocos deve ter 3 a 6")
+    # 7 desde 28/11/2026: a semana 6 de GA ganhou o bloco "Dicas do professor" (pedido do aluno).
+    if not isinstance(s.get("blocos"), list) or not (3 <= len(s.get("blocos", [])) <= 7):
+        erros.append(f"{onde}: blocos deve ter 3 a 7")
     for i, b in enumerate(s.get("blocos", []) or []):
         checa_texto(f"{onde}.blocos[{i}].texto", b.get("texto", ""))
     for i, f in enumerate(s.get("formulas", []) or []):
@@ -144,7 +145,7 @@ def checa_questao(arq, q, disc):
     if not isinstance(q.get("minutos"), int) or not 1 <= q.get("minutos", 0) <= 10:
         erros.append(f"{onde}: minutos inválido")
     org = q.get("origem", "")
-    if not (re.fullmatch(r"Lista [1-8] · Q\d+[a-z]?", org) or
+    if not (re.fullmatch(r"Lista (?:[1-9]|1[0-4]) · Q\d+[a-z]?", org) or
             re.fullmatch(r"Avaliação semanal \d+ · T\d+(?:-Q\d+)? · Q\d+", org) or
             re.fullmatch(r"Avaliação · Semana \d+(?: e \d+)? · T\d+(?:-Q\d+)? · Q\d+", org) or
             org in ("Construída · conferida", "Prévia · ementa")):

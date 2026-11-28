@@ -1,0 +1,219 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-av3-t1-q5-06",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Elipsoide ou hiperboloide pelos coeficientes",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q5 · Q06",
+      "enunciado": "Verdadeiro ou falso? Considerando a equação Ax² + By² + Cz² + Dxy + Exz + Fyz + Gx + Hy + Iz + J = 0, com A = 8, B = 18, C = 9, J = −72 e D = E = F = G = H = I = 0, temos um Hiperboloide de 1 folha.",
+      "alternativas": [
+        {"t": "Verdadeiro: J é negativo e os outros coeficientes são positivos, então há um sinal de menos e sai 1 folha.", "certa": false, "erro": "O J passa para o outro lado e vira +72: 8x² + 18y² + 9z² = 72. O sinal que conta é o dos quadrados depois de dividir por 72, e os três ficam positivos."},
+        {"t": "Falso: dividindo por 72 sai x²/9 + y²/4 + z²/8 = 1, sem nenhum sinal de menos, e isso é um elipsoide.", "certa": true},
+        {"t": "Falso: sem termo de primeira potência a superfície é um paraboloide elíptico.", "certa": false, "erro": "Paraboloide precisa de uma letra sem quadrado e com termo de primeira potência. Aqui I = 0 e as três letras têm quadrado, então não é paraboloide."},
+        {"t": "Falso: é um hiperboloide de 2 folhas.", "certa": false, "erro": "Duas folhas pedem dois sinais de menos depois de deixar a equação igual a 1. Aqui há zero sinais de menos, então não são nem 1 folha nem 2 folhas."},
+        {"t": "Falso: é um cone elíptico.", "certa": false, "erro": "Cone pede J = 0 e quadrados com sinais diferentes. Aqui J = −72 e os três quadrados têm o mesmo sinal. Com J = 0 e todos positivos, só sobraria a origem."}
+      ],
+      "dica": "Passe o J para o outro lado, divida tudo por 72 e conte os sinais de menos entre os três termos.",
+      "resposta": "Falso. 8x² + 18y² + 9z² = 72. Dividindo por 72: x²/9 + y²/4 + z²/8 = 1. Há zero sinais de menos, então é um elipsoide, e não um hiperboloide de 1 folha.",
+      "ouro": "Com a equação igual a 1, **conte os sinais de menos**: zero é elipsoide, um é 1 folha, dois é 2 folhas. O J só passa de lado.",
+      "jeitos": {
+        "visual": "Os três semieixos saem dos denominadores: 3 em x (da raiz de 9), 2 em y (da raiz de 4) e uma raiz de 8, cerca de 2,83, em z. Como todos os termos somam, a superfície fecha em todas as direções: um ovo. Um hiperboloide de 1 folha seria um tubo com cintura, aberto nas pontas, e aqui não há tubo.",
+        "receita": [
+          "Escreva o que sobra: 8x² + 18y² + 9z² − 72 = 0.",
+          "Passe o 72 para o outro lado: 8x² + 18y² + 9z² = 72.",
+          "Divida tudo por 72: x²/9 + y²/4 + z²/8 = 1.",
+          "Conte os sinais de menos entre os três termos: nenhum.",
+          "Zero sinais de menos é elipsoide. A afirmação é Falsa."
+        ],
+        "cotidiano": "Pense numa bola de rúgbi, esticada, mas fechada. Ela tem comprimento diferente em cada direção, 3, 2 e cerca de 2,83, e mesmo assim cada medida só soma ao volume total. Um hiperboloide de 1 folha parece uma ampulheta aberta, de tubo, e nada disso aparece quando todos os sinais são de mais.",
+        "trabalho": "É conferir o sinal de cada coluna antes de totalizar. Se três despesas e nenhuma receita compõem o total de 72, o total só cresce. Com um estorno no meio, o total poderia estourar para cima ou para baixo. Aqui os três termos somam a 72 sem estorno, então nada abre: o resultado é uma superfície fechada.",
+        "conversa": [
+          {"quem": "Você", "fala": "O J é negativo. Isso não conta como sinal de menos?"},
+          {"quem": "Monitor", "fala": "Passe o J para o outro lado. Quanto fica o lado direito?"},
+          {"quem": "Você", "fala": "72, positivo."},
+          {"quem": "Monitor", "fala": "Divida tudo por 72. Como ficam os três termos?"},
+          {"quem": "Você", "fala": "x²/9, y²/4 e z²/8, todos de mais."},
+          {"quem": "Monitor", "fala": "Zero menos: elipsoide. A frase é Falsa."}
+        ],
+        "erro": "O deslize clássico é olhar o J = −72 e contar como sinal de menos da classificação. Quem conta os sinais é a equação já igual a 1, com os três quadrados de um lado. Outro erro é dividir por um número só em um termo. Todos os termos recebem a mesma divisão.",
+        "confira": "Teste um vértice. Em (3, 0, 0): 8·9 = 72. Em (0, 2, 0): 18·4 = 72. Em (0, 0, z) com z² = 8: 9·8 = 72. Os três cruzam o lado direito, 72, sem ponto negativo escondido. Se a questão tivesse z² com sinal de menos, a conta em (0, 0, z) daria impossível.",
+        "atalho": "Procure sinais diferentes entre A, B e C. Se os três têm o mesmo sinal e J tem o sinal contrário, a superfície é um elipsoide. Se um tem sinal diferente, é hiperboloide. Aqui A, B e C são positivos e J é negativo: elipsoide, sem precisar dividir."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q5-07",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Corte do paraboloide elíptico",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q5 · Q07",
+      "enunciado": "Fazendo a interseção do Paraboloide Elíptico x = −y²/4 − z²/9 com o plano y = 2, obtemos:",
+      "alternativas": [
+        {"t": "Conjunto Vazio", "certa": false, "erro": "O plano y = 2 cruza a superfície: x = −1 − z²/9 tem solução para todo z. Vazio aconteceria com um plano x = k positivo, porque x nunca passa de 0."},
+        {"t": "Uma elipse de equação y²/8 + z²/18 = 1", "certa": false, "erro": "Essa elipse é o corte do plano x = −2: 2 = y²/4 + z²/9, e dividir por 2 dá y²/8 + z²/18 = 1. O plano pedido trava y, não x."},
+        {"t": "Ponto: (0, 0, 0)", "certa": false, "erro": "O ponto aparece no corte do plano x = 0, a ponta do paraboloide. O plano y = 2 não passa pela ponta, então o corte é uma curva."},
+        {"t": "Uma parábola de equação x + 1 = −y²/4", "certa": false, "erro": "Essa parábola é o corte do plano z = 3, em que z²/9 vale 1. Aqui a letra travada é y, e o que sobra no corte é o z."},
+        {"t": "Uma parábola de equação x + 1 = −z²/9", "certa": true}
+      ],
+      "dica": "Troque y por 2. O termo y²/4 vira um número. Depois arrume o que sobra com x e z.",
+      "resposta": "Uma parábola x + 1 = −z²/9. Com y = 2, y²/4 = 4/4 = 1, então x = −1 − z²/9, ou seja, x + 1 = −z²/9. É uma parábola com vértice em (−1, 2, 0), aberta para o lado negativo de x.",
+      "ouro": "Travar **uma** letra ao quadrado deixa a outra no corte: com **y = 2** sobra o termo em **z**. A curva é uma **parábola**.",
+      "jeitos": {
+        "visual": "O paraboloide é uma tigela que abre para o lado negativo do eixo x, com a ponta na origem. O plano y = 2 corta a tigela de lado, longe da ponta. A fatia é uma curva em U, também aberta para o lado negativo de x, só que mais baixa: o vértice cai em x = −1, e não em 0.",
+        "receita": [
+          "Troque y por 2: x = −2²/4 − z²/9.",
+          "Calcule 2²/4 = 4/4 = 1, então x = −1 − z²/9.",
+          "Passe o −1 para o outro lado: x + 1 = −z²/9.",
+          "Só z está ao quadrado: parábola, com vértice em x = −1.",
+          "Sinal de menos: ela abre para o lado negativo de x."
+        ],
+        "cotidiano": "É a regra de um aluguel que desconta por metragem em dois cômodos. Se você fixa o cômodo y em 2 metros, o desconto dele vira um valor fixo, 1. Só o outro cômodo continua variando. O resultado é uma regra de um desconto só, que varia com o quadrado de z.",
+        "trabalho": "Fixar y = 2 é como travar o filtro de uma tabela dinâmica na linha do mês 2. A coluna y deixa de variar e vira constante. O que continua mudando é o z. Na planilha, a fórmula que antes dependia de duas células passa a depender de uma, e a outra vira um número digitado.",
+        "conversa": [
+          {"quem": "Você", "fala": "O plano é y = 2. Quem some da equação?"},
+          {"quem": "Monitor", "fala": "O y, que vira 2. Quanto vale y²/4?"},
+          {"quem": "Você", "fala": "4 dividido por 4, que dá 1."},
+          {"quem": "Monitor", "fala": "E o que sobra?"},
+          {"quem": "Você", "fala": "x = −1 − z²/9, ou x + 1 = −z²/9."},
+          {"quem": "Monitor", "fala": "Um quadrado e uma primeira potência: parábola. Esta é a certa."}
+        ],
+        "erro": "Cada alternativa errada é a resposta de outro corte. A parábola com y² é o corte z = 3. A elipse é x = −2. O ponto é x = 0. Quem mistura qual letra foi travada escolhe a resposta de outro plano. Marque no enunciado a letra do plano e só troque essa.",
+        "confira": "Pegue um ponto do corte. Com z = 3: x + 1 = −9/9 = −1, então x = −2. O ponto (−2, 2, 3) na superfície original dá −4/4 − 9/9 = −1 − 1 = −2. Bateu. O vértice (−1, 2, 0) também confere: −1 − 0 = −1.",
+        "atalho": "Regra de bolso: no paraboloide elíptico, plano que fixa a letra elevada ao quadrado, y ou z, dá parábola. Plano que fixa a letra da primeira potência, x = k, dá elipse se k tem o sinal certo, ponto se k = 0 e vazio no resto. Aqui a letra fixada é y: parábola."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q5-08",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Focos da elipse de um corte",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q5 · Q08",
+      "enunciado": "Os focos da elipse interseção de y = x²/25 + z²/9 com o plano y = 1 são:",
+      "alternativas": [
+        {"t": "F1 = (−3, 1, 0) e F2 = (3, 1, 0)", "certa": false, "erro": "O 3 é a raiz do denominador 9, o semieixo menor. O foco usa c = √(25 − 9) = 4, e não 3."},
+        {"t": "F1 = (0, 1, −3) e F2 = (0, 1, 3)", "certa": false, "erro": "Dois erros juntos: usou o 3, o semieixo menor, como se fosse c, e colocou os focos no eixo z. O correto é c = 4 e eixo x."},
+        {"t": "F1 = (−4, 1, 0) e F2 = (4, 1, 0)", "certa": true},
+        {"t": "F1 = (0, 1, −4) e F2 = (0, 1, 4)", "certa": false, "erro": "O valor c = 4 está certo, mas o eixo não. Os focos ficam no eixo do maior denominador, e o 25 é de x. No eixo z fica o 9, o menor."},
+        {"t": "F1 = (0, 5, −4) e F2 = (0, 5, 4)", "certa": false, "erro": "Aqui y = 5, que é o semieixo maior, e não o plano de corte. O plano manda y = 1, e os focos ficam no eixo x, não no z."}
+      ],
+      "dica": "Com y = 1, a equação vira x²/25 + z²/9 = 1. Ache a² e b², depois c² = a² − b², e olhe em qual eixo está o maior denominador.",
+      "resposta": "F1 = (−4, 1, 0) e F2 = (4, 1, 0). Com y = 1: x²/25 + z²/9 = 1, então a² = 25 e b² = 9. Daí c² = 25 − 9 = 16 e c = 4. O maior denominador é de x, então os focos ficam no eixo x, no plano y = 1.",
+      "ouro": "Elipse: **c² = a² − b²**, com a² o **maior** denominador. Os focos ficam no eixo do **maior** denominador, com a coordenada do plano fixa.",
+      "jeitos": {
+        "visual": "Pense na elipse como uma pista oval deitada no plano y = 1. Ela é mais comprida no sentido de x, 5 para cada lado, e mais curta no de z, 3 para cada lado. Os dois focos são os pregos do barbante, e ficam sobre o eixo comprido, a 4 do centro. Como a pista está na altura y = 1, o y dos pregos é 1.",
+        "receita": [
+          "Troque y por 1: x²/25 + z²/9 = 1.",
+          "Leia a² = 25, o maior denominador, e b² = 9.",
+          "Calcule c² = a² − b² = 25 − 9 = 16, então c = 4.",
+          "O maior denominador é o de x, então os focos ficam sobre o eixo x.",
+          "Coloque o y do plano: F1 = (−4, 1, 0) e F2 = (4, 1, 0)."
+        ],
+        "cotidiano": "Pense numa quadra de futebol de salão, mais comprida que larga. O comprimento tem 25 de um lado e a largura, 9, em quadrados. As posições especiais ficam sempre ao longo do lado comprido. Se alguém marcar a posição no lado curto, ela estará no lugar errado, mesmo que a distância esteja certa.",
+        "trabalho": "É a reconciliação entre duas medidas, a maior e a menor, e o que sobra entre elas. c² = 25 − 9 funciona como a diferença que explica a distância dos pregos ao centro. E o plano y = 1 é a data de corte: ela entra em todas as coordenadas dos focos, assim como o período entra em cada linha do relatório.",
+        "conversa": [
+          {"quem": "Você", "fala": "Depois de trocar y por 1, qual é o a²?"},
+          {"quem": "Monitor", "fala": "O maior denominador de x²/25 + z²/9 = 1."},
+          {"quem": "Você", "fala": "25. E o b² é 9. Então c² = 16 e c = 4."},
+          {"quem": "Monitor", "fala": "Os focos ficam em qual eixo?"},
+          {"quem": "Você", "fala": "No x, que tem o 25."},
+          {"quem": "Monitor", "fala": "E o y deles? É o do plano. Qual?"},
+          {"quem": "Você", "fala": "1. Então (−4, 1, 0) e (4, 1, 0)."}
+        ],
+        "erro": "Dois erros cobrem quase todas as alternativas. O primeiro é tomar o 3, a raiz de 9, como se fosse c, esquecendo de subtrair 25 − 9. O segundo é pôr os focos no eixo errado, o do menor denominador. E o terceiro é esquecer a coordenada do plano, que aqui é y = 1.",
+        "confira": "Use a definição: a soma das distâncias aos focos é 2a = 10. Tome um ponto fora do eixo, (0, 1, 3), que está na elipse: 0 + 9/9 = 1. A distância a (4, 1, 0) é √(16 + 9) = 5, e a (−4, 1, 0) também é 5. Soma: 10. Bateu. Com focos em (±3, 1, 0), cada distância seria √18, cerca de 4,24, e a soma daria 8,49: não fecha.",
+        "atalho": "Faça a conta de cabeça: 25 − 9 = 16, raiz 4. O 4 vai sempre no eixo da letra do 25, que é x, e as outras duas coordenadas vêm do plano e do zero. Se você chegar a 3, trocou o c pelo semieixo menor. Se chegar a 5, trocou pelo semieixo maior."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q5-09",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Classificar quádricas pela equação",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q5 · Q09",
+      "enunciado": "Classifique, na ordem, as superfícies a seguir (no Moodle, cada linha tinha uma lista com os nomes): 1) y = x²/a² − z²/c²; 2) y = x²/a² + z²/c²; 3) −x²/a² − y²/b² + z²/c² = 1; 4) x²/a² + y²/b² + z²/c² = 1; 5) x²/a² − y²/b² + z²/c² = 1.",
+      "alternativas": [
+        {"t": "1 → Paraboloide Hiperbólico; 2 → Paraboloide Elíptico; 3 → Hiperboloide de 2 folhas; 4 → Elipsoide; 5 → Hiperboloide de 1 folha", "certa": true},
+        {"t": "1 → Paraboloide Elíptico; 2 → Paraboloide Hiperbólico; 3 → Hiperboloide de 2 folhas; 4 → Elipsoide; 5 → Hiperboloide de 1 folha", "certa": false, "erro": "Trocou as duas primeiras. Na linha 1 há um sinal de menos entre x² e z², que dá a sela (hiperbólico). Na linha 2 os dois são de mais, que dá a tigela (elíptico)."},
+        {"t": "1 → Paraboloide Hiperbólico; 2 → Paraboloide Elíptico; 3 → Hiperboloide de 1 folha; 4 → Elipsoide; 5 → Hiperboloide de 2 folhas", "certa": false, "erro": "Trocou as linhas 3 e 5. A linha 3 tem dois sinais de menos e a 5 tem um. Dois sinais de menos dão 2 folhas, e um sinal dá 1 folha."},
+        {"t": "1 → Paraboloide Hiperbólico; 2 → Paraboloide Elíptico; 3 → Hiperboloide de 2 folhas; 4 → Hiperboloide de 1 folha; 5 → Elipsoide", "certa": false, "erro": "Trocou as linhas 4 e 5. A linha 4 não tem nenhum sinal de menos, e isso é elipsoide. A linha 5 tem um sinal de menos, e isso é 1 folha."},
+        {"t": "1 → Paraboloide Hiperbólico; 2 → Elipsoide; 3 → Hiperboloide de 2 folhas; 4 → Paraboloide Elíptico; 5 → Hiperboloide de 1 folha", "certa": false, "erro": "Trocou as linhas 2 e 4. A linha 2 tem y sozinho e sem quadrado, que é paraboloide. A linha 4 tem os três quadrados e = 1, que é elipsoide."}
+      ],
+      "dica": "Primeiro olhe se alguma letra está sem quadrado e sozinha: é paraboloide. Senão, com = 1, conte os sinais de menos.",
+      "resposta": "1 → Paraboloide Hiperbólico; 2 → Paraboloide Elíptico; 3 → Hiperboloide de 2 folhas; 4 → Elipsoide; 5 → Hiperboloide de 1 folha. As linhas 1 e 2 têm y sem quadrado. Nas linhas 3, 4 e 5, com = 1, os sinais de menos são 2, 0 e 1.",
+      "ouro": "Letra **sem quadrado** é paraboloide: sinais iguais, elíptico; diferentes, hiperbólico. Com **= 1**, conte os menos: **0, 1, 2**.",
+      "jeitos": {
+        "visual": "Duas famílias. As linhas 1 e 2 têm uma letra solta, y, e formam as superfícies de ponta: a sela (linha 1) e a tigela (linha 2). As linhas 3, 4 e 5 têm = 1 e formam as superfícies fechadas ou duplas: duas tigelas separadas (3), um ovo (4) e um tubo com cintura (5).",
+        "receita": [
+          "Olhe cada linha e ache a que tem uma letra sem quadrado: linhas 1 e 2.",
+          "Linha 1 tem sinal de menos entre os dois termos: paraboloide hiperbólico. Linha 2 só tem mais: elíptico.",
+          "Nas linhas 3, 4 e 5, conte os sinais de menos antes dos quadrados.",
+          "Linha 3 tem 2: 2 folhas. Linha 4 tem 0: elipsoide. Linha 5 tem 1: 1 folha.",
+          "Monte a resposta na ordem: 1, 2, 3, 4, 5."
+        ],
+        "cotidiano": "Pense em separar objetos por forma. A sela de cavalo e a tigela de sopa têm ponta. O ovo é fechado. O tubo com cintura é aberto nas duas pontas. As duas tigelas viradas uma para a outra, separadas, são o último formato. Cinco formas, cinco nomes, e o que separa um do outro é só o sinal.",
+        "trabalho": "É um caso de classificação em duas etapas, como um plano de contas. Primeiro, o grupo: tem letra sem quadrado ou não. Depois, a conta: quantos sinais de menos. Na planilha, dois filtros em sequência geram os cinco rótulos. Se um sinal for lido errado, a linha vai para a conta errada, e o total de acertos cai.",
+        "conversa": [
+          {"quem": "Você", "fala": "Por onde começo?"},
+          {"quem": "Monitor", "fala": "Veja qual linha tem uma letra sem quadrado."},
+          {"quem": "Você", "fala": "As linhas 1 e 2, com y sozinho."},
+          {"quem": "Monitor", "fala": "E como separa uma da outra?"},
+          {"quem": "Você", "fala": "Linha 1 tem menos, é hiperbólico. Linha 2 só tem mais, é elíptico."},
+          {"quem": "Monitor", "fala": "Agora as três com = 1. Conte os menos."},
+          {"quem": "Você", "fala": "Linha 3 tem dois, linha 4 nenhum, linha 5 um."}
+        ],
+        "erro": "O tropeço é trocar linhas vizinhas. As quatro alternativas erradas são trocas assim: 1 com 2, 3 com 5, 4 com 5 e 2 com 4. Cada troca vem de contar errado um sinal ou de esquecer que y sem quadrado é sinal de paraboloide. Confira a contagem linha por linha antes de marcar.",
+        "confira": "Teste a linha 3 com números: com x = 0, y = 0, z = 1 dá 0 + 0 + 1 = 1, que serve. Com z = 0 e x = y = 0 dá 0 = 1, impossível: não há ponto na cintura, só duas peças separadas. Na linha 5, com y = 0 sai x² + z² = 1, um círculo: a cintura existe, então é 1 folha.",
+        "atalho": "Decore o trio: zero menos, elipsoide; um menos, 1 folha; dois menos, 2 folhas. E o par: letra sozinha com sinais iguais, elíptico; com sinais diferentes, hiperbólico. Com isso, as cinco linhas saem em dez segundos, uma olhada por linha."
+      }
+    },
+    {
+      "id": "ga-s6-av3-t1-q5-10",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Elipsoide como lugar geométrico",
+      "origem": "Avaliação · Semana 4 e 5 · T1-Q5 · Q10",
+      "enunciado": "Verdadeiro ou falso? O lugar geométrico dos pontos P = (x, y, z) tais que a soma das distâncias de P aos pontos (0, 0, 5) e (0, 0, −5) é igual a 12 é um elipsoide de equação 36x² + 36y² + 11z² − 395 = 0.",
+      "alternativas": [
+        {"t": "Verdadeiro: 2a = 12 e c = 5 dão a = 6 e b² = 11, então tudo bate.", "certa": false, "erro": "Os valores a = 6, c = 5 e b² = 11 estão certos. Mas ao multiplicar x²/11 + y²/11 + z²/36 = 1 por 396, o termo final é 396, e não 395."},
+        {"t": "Falso: o lugar geométrico é um hiperboloide, porque aparece uma diferença de distâncias.", "certa": false, "erro": "O enunciado fala de soma, e soma constante dá elipsoide. Diferença constante daria hiperboloide, e com diferença 12 e focos a 10 de distância nem existiria ponto."},
+        {"t": "Verdadeiro: 395 e 396 diferem de 1 e essa diferença some no arredondamento.", "certa": false, "erro": "Equação não tem arredondamento. O ponto (0, 0, 6) tem soma 12 e dá 11·36 − 396 = 0, mas 11·36 − 395 = 1. Com 395 ele sai do gráfico."},
+        {"t": "Falso: o termo constante correto é 396, porque 36 · 11 = 396.", "certa": true},
+        {"t": "Falso: os coeficientes de x² e y² deveriam ser 11 e o de z² deveria ser 36.", "certa": false, "erro": "Na forma x²/11 + y²/11 + z²/36 = 1 os denominadores são esses, mas ao multiplicar por 396 eles se invertem: 396 ÷ 11 = 36 e 396 ÷ 36 = 11. Os coeficientes dados estão certos."}
+      ],
+      "dica": "Soma constante é 2a. Ache a, c e b² = a² − c², monte x²/b² + y²/b² + z²/a² = 1 e multiplique tudo pelo número que limpa as frações.",
+      "resposta": "Falso. A soma 12 dá 2a = 12, a = 6. Os pontos (0, 0, ±5) dão c = 5. Então b² = 36 − 25 = 11 e x²/11 + y²/11 + z²/36 = 1. Multiplicando por 396: 36x² + 36y² + 11z² = 396. O termo certo é 396, e não 395.",
+      "ouro": "Soma constante das distâncias é **elipsoide**, com **2a = soma**. Quando o enunciado diz 395, **confira o último número**: o certo é 396.",
+      "jeitos": {
+        "visual": "Prenda um barbante de comprimento 12 em dois pregos, (0, 0, 5) e (0, 0, −5), e gire a ponta ao redor do eixo z. A ponta desenha uma bola esticada para cima e para baixo: o semieixo em z é 6 e, nos lados, √11, cerca de 3,32. Essa bola esticada tem a equação com 396. Com 395 a bola mudaria de tamanho, ainda que por pouco.",
+        "receita": [
+          "A soma das distâncias é 12, então 2a = 12 e a = 6.",
+          "Os focos (0, 0, ±5) dão c = 5.",
+          "Calcule b² = a² − c² = 36 − 25 = 11.",
+          "Monte: x²/11 + y²/11 + z²/36 = 1 (o 36, maior, fica em z).",
+          "Multiplique por 396: 36x² + 36y² + 11z² = 396. O enunciado diz 395: Falso."
+        ],
+        "cotidiano": "É como acertar o troco. Com a conta feita, o total é 396. Se alguém escreve 395, falta 1, e o caixa não fecha, por mais que o resto da conta esteja certo. Aqui o resto está certo: os coeficientes 36, 36 e 11 vêm da mesma conta. O defeito é só o último número, e um número errado já derruba a afirmação.",
+        "trabalho": "É a conciliação em que tudo bate menos o saldo final: diferença de 1 e o fechamento falha. No SQL seria um SUM que dá 396 contra um registro de 395. Auditoria não aceita arredondar: acha-se o lançamento. Aqui o lançamento é 36 · 11 = 396. Quando um número diverge, você não argumenta, você refaz a conta.",
+        "conversa": [
+          {"quem": "Você", "fala": "A soma é 12. Então a = 6?"},
+          {"quem": "Monitor", "fala": "Sim, porque 2a = 12. E o c?"},
+          {"quem": "Você", "fala": "Os focos estão em 5 e −5, então c = 5."},
+          {"quem": "Monitor", "fala": "Então b² vale quanto?"},
+          {"quem": "Você", "fala": "36 menos 25, que é 11."},
+          {"quem": "Monitor", "fala": "Monte a equação e multiplique por 396. Qual é o termo final?"},
+          {"quem": "Você", "fala": "396, não 395. Então é Falso."}
+        ],
+        "erro": "Quem acerta a, c e b² e vê coeficientes 36, 36 e 11 tende a marcar Verdadeiro sem olhar o fim. O professor costuma trocar um número só, e aqui foi o 396 por 395. Outro tropeço é achar que 1 de diferença é arredondamento. Em equação de superfície, 1 de diferença muda o gráfico.",
+        "confira": "Teste o ponto (0, 0, 6): as distâncias aos focos são 1 e 11, e a soma é 12. Na equação com 396: 11 · 36 − 396 = 0, o ponto serve. Com 395: 396 − 395 = 1, e o ponto não serve. Faça o mesmo com (√11, 0, 0): 36 · 11 − 396 = 0 e 36 · 11 − 395 = 1.",
+        "atalho": "Não refaça tudo. Os coeficientes 36, 36 e 11 batem com a = 6, c = 5. Multiplique os dois denominadores: 11 · 36 = 396. O termo final é esse produto. Se o enunciado traz 395, está um número fora: Falso. Esta checagem leva dez segundos e basta."
+      }
+    }
+  ]
+}

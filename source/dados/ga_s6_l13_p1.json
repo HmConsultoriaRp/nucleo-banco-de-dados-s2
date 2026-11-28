@@ -1,0 +1,249 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l13q1a",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Identificar a superfície x² + y² + z² = 25",
+      "origem": "Lista 13 · Q1a",
+      "enunciado": "Identifique a superfície x² + y² + z² = 25 e escreva-a na forma reduzida.",
+      "alternativas": [
+        {"t": "Circunferência de raio 5: x² + y² = 25", "certa": false, "erro": "Circunferência é uma curva plana, com duas variáveis. A equação tem x², y² e z² juntos, o que descreve uma superfície, a casca de uma bola."},
+        {"t": "Esfera de raio 25: x²/25 + y²/25 + z²/25 = 1", "certa": false, "erro": "O 25 do denominador é o raio ao quadrado. O raio é a raiz: √25 = 5. Chamar de raio 25 é esquecer a raiz."},
+        {"t": "Esfera de raio 5: x² + y² + z² = 25, ou elipsoide x²/25 + y²/25 + z²/25 = 1", "certa": true},
+        {"t": "Elipsoide alongado: x²/25 + y²/25 + z²/625 = 1", "certa": false, "erro": "Os três coeficientes da equação valem 1, então os três denominadores valem 25. O 625 não tem origem: nada na equação estica o eixo z."},
+        {"t": "Hiperboloide de uma folha: x²/25 + y²/25 − z²/25 = 1", "certa": false, "erro": "Os três quadrados têm sinal positivo. Sem nenhum sinal de menos, com = 1, a superfície é um elipsoide. Hiperboloide de uma folha exige um menos."}
+      ],
+      "dica": "Conte os sinais de menos. Depois divida pelo lado direito para ter 1 e compare os três denominadores.",
+      "resposta": "Zero sinais de menos e constante positiva: elipsoide. Os três denominadores são iguais (25), logo é uma esfera de raio 5: x² + y² + z² = 25, ou x²/25 + y²/25 + z²/25 = 1.",
+      "jeitos": {
+        "visual": "Imagine uma bola de basquete com centro na origem. Todo ponto da casca tem x² + y² + z² = 25, isto é, fica a 5 do centro. Os três eixos são iguais, então a superfície não é achatada nem esticada em nenhuma direção. Na forma de elipsoide, os três semieixos são 5, 5 e 5, e é essa igualdade que deixa a bola redonda.",
+        "receita": [
+          "Conte os sinais de menos. Aqui são zero, e a constante 25 é positiva: elipsoide.",
+          "Divida tudo por 25 para ter 1 do lado direito: x²/25 + y²/25 + z²/25 = 1.",
+          "Os três denominadores são iguais a 25, então os três semieixos valem √25 = 5.",
+          "Semieixos todos iguais: é uma esfera de raio 5."
+        ],
+        "cotidiano": "Uma bola de futebol inflada tem o mesmo tamanho de qualquer lado que você olhe. Se alguém a esmagasse em cima e embaixo, ela viraria um elipsoide, com semieixos diferentes. Aqui ninguém esmagou, então os três semieixos são 5.",
+        "trabalho": "Pense em três colunas da mesma planilha, x², y² e z², todas com o mesmo peso 1. Peso igual para as três quer dizer que nenhuma variável domina, e o resultado é simétrico. A constante 25 é o teto da soma, e a raiz do teto, 5, é o raio. Em SQL: `WHERE x*x + y*y + z*z = 25`.",
+        "conversa": [
+          {"quem": "Você", "fala": "Tem x², y² e z² e nenhum sinal de menos. É elipsoide?"},
+          {"quem": "Monitor", "fala": "Sim, com constante positiva. Olhe os denominadores depois de dividir por 25."},
+          {"quem": "Você", "fala": "Os três são 25."},
+          {"quem": "Monitor", "fala": "Então os semieixos são iguais, todos 5. Que nome especial isso tem?"},
+          {"quem": "Você", "fala": "Esfera de raio 5."},
+          {"quem": "Monitor", "fala": "Isso. A esfera é um caso particular do elipsoide."}
+        ],
+        "erro": "Quem lê x² + y² + z² = 25 e escreve circunferência confundiu curva com superfície: com três variáveis é uma bola. Outros erros: dizer que o raio é 25, esquecendo a raiz, ou inventar denominadores diferentes. O denominador da forma reduzida é o raio ao quadrado, e aqui vale 25 nos três.",
+        "confira": "Teste o ponto (5, 0, 0): 25 + 0 + 0 = 25, está na superfície. Teste (0, 3, 4): 0 + 9 + 16 = 25, também está, e fica a 5 da origem. Teste (4, 4, 4): 48, que passa de 25, e o ponto está fora. A superfície reúne todos os pontos a 5 do centro.",
+        "atalho": "Três quadrados somados, nenhum menos e nenhum coeficiente: é esfera, e o lado direito é o r². Basta tirar a raiz de 25 para achar o raio 5. A alternativa com raio 25 esquece a raiz, a sem z² é curva, e a com sinal trocado vira hiperboloide."
+      }
+    },
+    {
+      "id": "ga-s6-l13q1b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Identificar a superfície 36x² + 16y² − 9z² − 144 = 0",
+      "origem": "Lista 13 · Q1b",
+      "enunciado": "Identifique a superfície 36x² + 16y² − 9z² − 144 = 0 e escreva-a na forma reduzida.",
+      "alternativas": [
+        {"t": "Hiperboloide de uma folha: x²/36 + y²/16 − z²/9 = 1", "certa": false, "erro": "Você copiou os coeficientes 36, 16 e 9 como denominadores. Para ter 1 do lado direito, divida por 144: 36/144 = 1/4, 16/144 = 1/9 e 9/144 = 1/16. Os denominadores são 4, 9 e 16."},
+        {"t": "Elipsoide: x²/4 + y²/9 + z²/16 = 1", "certa": false, "erro": "O termo em z² tem sinal negativo na equação. Um menos, com = 1, é hiperboloide de uma folha. Elipsoide é só para quando os três quadrados são positivos."},
+        {"t": "Hiperboloide de duas folhas: −x²/4 − y²/9 + z²/16 = 1", "certa": false, "erro": "Os sinais estão trocados. Aqui há um único menos, no z², e não dois. Dois menos com = 1 seria duas folhas; um menos é uma folha só."},
+        {"t": "Cone elíptico: x²/4 + y²/9 − z²/16 = 0", "certa": false, "erro": "O 144 passa para o lado direito e, dividido, vira 1. Cone tem 0 do lado direito. Com = 1, a superfície é um hiperboloide, e não um cone."},
+        {"t": "Hiperboloide de uma folha: x²/4 + y²/9 − z²/16 = 1", "certa": true}
+      ],
+      "dica": "Passe o 144 para o lado direito e divida tudo por 144. Depois conte os sinais de menos.",
+      "resposta": "36x² + 16y² − 9z² = 144. Dividindo por 144: x²/4 + y²/9 − z²/16 = 1. Um sinal de menos e = 1: hiperboloide de uma folha, com eixo em z.",
+      "jeitos": {
+        "visual": "Pense num tubo com cintura: fino no meio e abrindo nas pontas. A equação tem um sinal de menos, e ele marca o eixo do tubo, o z. Cortando perpendicular a z, sai uma elipse. No meio, em z = 0, ela tem semieixos 2 e 3. Subindo ou descendo em z, a elipse cresce. É o hiperboloide de uma folha.",
+        "receita": [
+          "Passe o 144 para a direita e divida tudo por 144: 36x²/144 + 16y²/144 − 9z²/144 = 1.",
+          "Simplifique cada fração: 36/144 = 1/4, 16/144 = 1/9 e 9/144 = 1/16.",
+          "Fica x²/4 + y²/9 − z²/16 = 1.",
+          "Conte os sinais de menos: um. Com = 1 e um menos, é hiperboloide de uma folha.",
+          "O eixo é a letra do termo com menos: z."
+        ],
+        "cotidiano": "Uma torre de resfriamento de usina é larga embaixo, estreita no meio e larga em cima. Esse é o formato de uma folha só: uma peça contínua, com cintura. O menos aparece no z², por isso a torre é vertical, ao longo de z. Os termos positivos desenham a seção redonda ou oval em cada altura.",
+        "trabalho": "Dividir por 144 é normalizar a equação, como pôr uma coluna em base 100 para comparar. Cada coeficiente vira um denominador pela conta 144 dividido pelo coeficiente: 144/36 = 4, 144/16 = 9 e 144/9 = 16. Em planilha, `=144/36`, `=144/16` e `=144/9` dão 4, 9 e 16. Quem copia os coeficientes erra os três.",
+        "conversa": [
+          {"quem": "Você", "fala": "Os denominadores são 36, 16 e 9?"},
+          {"quem": "Monitor", "fala": "Esses são os coeficientes. Para o denominador, divida os dois lados por 144. Quanto dá 144/36?"},
+          {"quem": "Você", "fala": "4. E 144/16 dá 9, e 144/9 dá 16."},
+          {"quem": "Monitor", "fala": "Agora escreva e conte os sinais de menos."},
+          {"quem": "Você", "fala": "x²/4 + y²/9 − z²/16 = 1. Um menos."},
+          {"quem": "Monitor", "fala": "Um menos com 1 do lado direito: uma folha."}
+        ],
+        "erro": "O erro clássico é copiar os coeficientes 36, 16 e 9 como denominadores, sem dividir 144 por eles. O segundo é errar o sinal e dizer elipsoide ou duas folhas. O terceiro é esquecer o 144: sem a forma = 1, a leitura dos sinais e dos semieixos não funciona.",
+        "confira": "Teste (2, 0, 0): 36·4 = 144, na superfície. Teste (0, 3, 0): 16·9 = 144, também. Teste (2√2, 0, 4): 36·8 − 9·16 = 288 − 144 = 144, também. No eixo z, o ponto (0, 0, 4) dá −144, e não 144: a superfície nunca cruza o eixo z, que é o centro do tubo.",
+        "atalho": "Divida pelo 144 e a pergunta passa a ser contar menos: um. Com = 1, um menos é hiperboloide de uma folha. Entre as alternativas, a de denominadores 36, 16 e 9 pulou a divisão, a com três mais é elipsoide, a com dois menos é duas folhas, e a com 0 do lado direito é cone."
+      }
+    },
+    {
+      "id": "ga-s6-l13q1c",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Identificar a superfície 4x² − y² + 2z² + 4 = 0",
+      "origem": "Lista 13 · Q1c",
+      "enunciado": "Identifique a superfície 4x² − y² + 2z² + 4 = 0 e escreva-a na forma reduzida.",
+      "alternativas": [
+        {"t": "Hiperboloide de duas folhas: −x² + y²/4 − z²/2 = 1, com eixo y", "certa": true},
+        {"t": "Hiperboloide de uma folha: x² − y²/4 + z²/2 = 1", "certa": false, "erro": "O +4 passa para a direita como −4, e não como +4. Com 4x² − y² + 2z² = −4, a divisão por −4 inverte os sinais: −x² + y²/4 − z²/2 = 1, com dois menos. A sua versão tem um menos só."},
+        {"t": "Hiperboloide de duas folhas: −x²/4 + y² − z²/2 = 1", "certa": false, "erro": "Os denominadores estão trocados. Dividindo por −4: 4x²/(−4) = −x², sem denominador, e −y²/(−4) = y²/4. O denominador 4 pertence ao y², e não ao x²."},
+        {"t": "Elipsoide: x² + y²/4 + z²/2 = 1", "certa": false, "erro": "Depois de dividir por −4, os sinais são −, + e −, e não +, + e +. Dois menos com = 1 dão duas folhas. Elipsoide só existe com os três quadrados positivos."},
+        {"t": "Cone: −x² + y²/4 − z²/2 = 0", "certa": false, "erro": "A constante da equação é 4, e não 0. Ao dividir por −4, ela vira 1. Cone tem 0 do lado direito. Com = 1 e dois menos, é hiperboloide de duas folhas."}
+      ],
+      "dica": "Passe o +4 para a direita, onde ele vira −4, e divida tudo por −4. Dividir por número negativo troca todos os sinais.",
+      "resposta": "4x² − y² + 2z² = −4. Dividindo por −4: −x² + y²/4 − z²/2 = 1. Dois sinais de menos e = 1: hiperboloide de duas folhas, com eixo y, a letra positiva.",
+      "jeitos": {
+        "visual": "Duas tigelas viradas uma para a outra, uma de cada lado, separadas por um vazio. Essa é a de duas folhas. A letra com sinal positivo, y, diz qual é o eixo: as tigelas se afastam ao longo de y, e o plano y = 0 passa pelo vazio entre elas. Os pontos mais próximos do centro ficam em y = ±2.",
+        "receita": [
+          "Isole os termos de um lado: 4x² − y² + 2z² = −4.",
+          "Divida por −4 para ter +1 do lado direito: −x² + y²/4 − z²/2 = 1. Dividir por negativo troca todos os sinais.",
+          "Conte os sinais de menos: dois (x² e z²). Com = 1 e dois menos, são duas folhas.",
+          "O eixo é a letra positiva: y."
+        ],
+        "cotidiano": "Duas cúpulas de abajur de frente uma para a outra, sem se encostar, com um espaço entre elas. Cada cúpula é uma folha, e o espaço é onde a equação não tem solução. Para saber o sentido do abajur, olhe a letra sem menos: só o y é positivo.",
+        "trabalho": "Dividir por −4 inverte o sinal de cada parcela: 4x² vira −x², −y² vira +y²/4 e 2z² vira −z²/2. É o mesmo cuidado de inverter o sinal de uma coluna de saídas para sair tudo positivo no relatório: se esquecer, a coluna inteira muda de significado.",
+        "conversa": [
+          {"quem": "Você", "fala": "Passei o 4 para o outro lado e deu 4x² − y² + 2z² = 4. Pode dividir por 4?"},
+          {"quem": "Monitor", "fala": "O +4 da equação vai para o outro lado como −4. Reescreva."},
+          {"quem": "Você", "fala": "4x² − y² + 2z² = −4."},
+          {"quem": "Monitor", "fala": "Agora divida por −4. O que acontece com os sinais?"},
+          {"quem": "Você", "fala": "Todos invertem: −x² + y²/4 − z²/2 = 1."},
+          {"quem": "Monitor", "fala": "Dois menos e = 1: duas folhas, com eixo y."}
+        ],
+        "erro": "O erro mais comum é passar o +4 para o outro lado sem trocar o sinal e ficar com 4x² − y² + 2z² = 4. Isso muda tudo: sai um menos só e uma folha só. Outros erros: dividir pelo número errado e escrever os denominadores trocados, como x²/4 no lugar de x².",
+        "confira": "Teste (0, 2, 0) na equação original: 0 − 4 + 0 + 4 = 0, está na superfície. Teste (0, 0, 0): dá 4, e não 0, então a origem está fora, o que combina com o vazio entre as folhas. Teste (0, 4, √6): −16 + 12 + 4 = 0, também está.",
+        "atalho": "Conte os menos depois de pôr = 1. Aqui saem dois menos e um mais, e o mais fica no y. A alternativa que não troca o sinal ao passar o 4 fica com um menos só e é de uma folha. A com = 0 é cone, e a sem menos é elipsoide."
+      }
+    },
+    {
+      "id": "ga-s6-l13q1d",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Identificar a superfície y² + 4z² − x = 0",
+      "origem": "Lista 13 · Q1d",
+      "enunciado": "Identifique a superfície y² + 4z² − x = 0 e escreva-a na forma reduzida.",
+      "alternativas": [
+        {"t": "Paraboloide elíptico: x = y² + z²/4", "certa": false, "erro": "4z² não é z²/4. Teste z = 1: 4z² vale 4 e z²/4 vale 1/4. Para escrever na forma z²/b², use 4z² = z²/(1/4)."},
+        {"t": "Paraboloide hiperbólico: x = y² − z²/(1/4)", "certa": false, "erro": "Na equação, y² e 4z² têm o mesmo sinal, os dois positivos depois de isolar o x. Sinais iguais dão paraboloide elíptico. Hiperbólico exige sinais opostos."},
+        {"t": "Cone elíptico: x² = y² + z²/(1/4)", "certa": false, "erro": "O x aparece com expoente 1, e não 2. Cone tem os três quadrados. Aqui, uma letra sem quadrado e duas ao quadrado é paraboloide."},
+        {"t": "Paraboloide elíptico: x = y² + z²/(1/4), com eixo x", "certa": true},
+        {"t": "Paraboloide elíptico: z = y² + x²/(1/4)", "certa": false, "erro": "O eixo é a letra de expoente 1, que aqui é o x. Você trocou os papéis de x e z. A equação certa tem x sozinho de um lado e y² com z² do outro."}
+      ],
+      "dica": "Isole a letra de expoente 1. Ela é o eixo. Depois compare os sinais dos dois quadrados.",
+      "resposta": "x = y² + 4z² = y²/1 + z²/(1/4). Dois quadrados positivos: paraboloide elíptico, com eixo x.",
+      "jeitos": {
+        "visual": "Uma tigela deitada de lado, com a boca virada para o lado positivo do eixo x. A letra de expoente 1 é o eixo da tigela, aqui o x, enquanto y e z estão ao quadrado. Cortando perpendicular a x, em x = 1, aparece uma elipse: y² + 4z² = 1, com semieixos 1 em y e 1/2 em z.",
+        "receita": [
+          "Isole a letra de expoente 1: x = y² + 4z².",
+          "Escreva na forma padrão x = y²/a² + z²/b². O termo 4z² vira z²/(1/4).",
+          "Fica x = y² + z²/(1/4).",
+          "Os dois quadrados são positivos: paraboloide elíptico.",
+          "O eixo é o x."
+        ],
+        "cotidiano": "Uma antena parabólica de TV apontada para o lado: a letra de expoente 1 diz para onde ela aponta. Como y² e z² têm sinais iguais, o prato é redondo ou oval. Se tivessem sinais diferentes, seria uma sela de cavalo. Aqui o prato é oval, por causa do 4 na frente de z².",
+        "trabalho": "É um campo calculado: a letra com expoente 1 é o resultado, e as outras são insumos elevados ao quadrado. Em planilha, `=B1^2+4*C1^2` calcula x a partir de y e z. Trocar a ordem, pondo z como resultado, muda toda a superfície. Aqui quem recebe o resultado é o x.",
+        "conversa": [
+          {"quem": "Você", "fala": "Posso escrever z²/4 no lugar de 4z²?"},
+          {"quem": "Monitor", "fala": "Teste com z = 1: 4z² vale 4 e z²/4 vale 1/4. São diferentes. Como pôr 4z² na forma z²/b²?"},
+          {"quem": "Você", "fala": "4z² = z²/(1/4)."},
+          {"quem": "Monitor", "fala": "Isso. E qual é a letra de expoente 1?"},
+          {"quem": "Você", "fala": "x. Então o eixo é x."},
+          {"quem": "Monitor", "fala": "Sinais iguais nos dois quadrados: elíptico."}
+        ],
+        "erro": "Quatro erros: escrever 4z² como z²/4, o que muda a superfície; dizer hiperbólico por ler mal os sinais; chamar de cone porque a equação tem quadrados; e pôr o eixo na letra errada, em vez de na que não está elevada ao quadrado.",
+        "confira": "Pontos da superfície: (1, 1, 0) dá 1 + 0 − 1 = 0, e (1, 0, 1/2) dá 0 + 4·(1/4) − 1 = 0. O ponto (0, 0, 0), o vértice, dá 0. Se a forma z²/4 estivesse certa, o ponto (1, 0, 1/2) daria 1/16 − 1, e não 0, e não estaria na superfície.",
+        "atalho": "Letra de expoente 1 é o eixo: x. Sinais dos quadrados, ambos +, então elíptico. O detalhe final é o 4 em 4z², que vai para o denominador como 1/4. A alternativa com eixo z cai pela primeira regra, e a que escreve z²/4 cai pelo teste z = 1."
+      }
+    },
+    {
+      "id": "ga-s6-l13q1e",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Identificar a superfície y² − x² − z = 0",
+      "origem": "Lista 13 · Q1e",
+      "enunciado": "Identifique a superfície y² − x² − z = 0 e escreva-a na forma reduzida.",
+      "alternativas": [
+        {"t": "Paraboloide elíptico: z = y² + x²", "certa": false, "erro": "Na equação, os quadrados têm sinais diferentes: +y² e −x². Isolando o z, fica z = y² − x². Sinais diferentes dão paraboloide hiperbólico, e não elíptico."},
+        {"t": "Paraboloide hiperbólico: z = y² − x²", "certa": true},
+        {"t": "Paraboloide hiperbólico: y = z² − x²", "certa": false, "erro": "O eixo é a letra de expoente 1, e aqui é o z. Na equação, y está ao quadrado. Você trocou a letra isolada, e isso muda a superfície."},
+        {"t": "Cone: z² = y² − x²", "certa": false, "erro": "O z aparece com expoente 1, e não 2. Cone tem os três termos ao quadrado. Com uma letra sem quadrado, a superfície é um paraboloide."},
+        {"t": "Cilindro parabólico: z = y²", "certa": false, "erro": "Cilindro é equação sem uma das letras, e aqui aparecem x, y e z. O termo −x² faz parte da superfície. Sem ele, seria cilindro, mas ele está na equação."}
+      ],
+      "dica": "Ache a letra de expoente 1 e compare os sinais dos dois quadrados.",
+      "resposta": "Isolando z: z = y² − x². Sinais opostos nos dois quadrados: paraboloide hiperbólico, a sela, com eixo z.",
+      "jeitos": {
+        "visual": "Uma sela de cavalo: sobe de um lado e desce do outro. Seguindo o eixo y, a superfície sobe (z = y²). Seguindo o eixo x, desce (z = −x²). No meio, na origem, fica o ponto da sela. O eixo é o z, a letra de expoente 1.",
+        "receita": [
+          "Ache a letra de expoente 1: z. Ela é o eixo.",
+          "Olhe os sinais dos dois quadrados: +y² e −x², sinais diferentes.",
+          "Sinais diferentes: paraboloide hiperbólico.",
+          "A forma já está reduzida: z = y² − x²."
+        ],
+        "cotidiano": "Uma sela de montaria ou uma batata Pringles. Para a frente e para trás ela sobe, para os lados ela desce. Esse sobe e desce ao mesmo tempo só aparece quando os dois quadrados têm sinais opostos. Com sinais iguais, seria uma tigela, que sobe para todos os lados.",
+        "trabalho": "É um saldo com dois fatores de pesos opostos: z = y² − x². Aumentar y melhora o resultado e aumentar x piora. Em planilha, `=C1^2-B1^2`. Quando os sinais são iguais, os fatores empurram para o mesmo lado. O sinal oposto é o que cria o ponto de sela, em que nenhum fator domina.",
+        "conversa": [
+          {"quem": "Você", "fala": "É paraboloide, porque o z tem expoente 1. Elíptico?"},
+          {"quem": "Monitor", "fala": "Compare os sinais dos quadrados."},
+          {"quem": "Você", "fala": "+y² e −x²."},
+          {"quem": "Monitor", "fala": "Diferentes. O que isso dá?"},
+          {"quem": "Você", "fala": "Hiperbólico."},
+          {"quem": "Monitor", "fala": "Certo, e o eixo é z, a letra que não está ao quadrado."}
+        ],
+        "erro": "Os tropeços: dizer elíptico, ignorando o menos em −x²; trocar o eixo para y ou x; chamar de cone por lembrar a forma com z², quando aqui o z não tem quadrado; e dizer cilindro, quando as duas letras x e y aparecem.",
+        "confira": "Corte z = 0: 0 = y² − x², isto é, y = ±x, duas retas que se cruzam, típicas da sela. Corte z = 1: y² − x² = 1, uma hipérbole. Corte z = −1: y² − x² = −1, outra hipérbole, girada. Os cortes horizontais dão hipérboles, e daí vem o nome hiperbólico.",
+        "atalho": "Letra de expoente 1: z. Sinais dos quadrados: um + e um −. Combinação certa: hiperbólico, com eixo z. Entre as alternativas, a de sinais iguais é elíptica, a com y isolado tem o eixo errado, a com z² é cone, e a sem x² é cilindro."
+      }
+    },
+    {
+      "id": "ga-s6-l13q1f",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Identificar a superfície z = −x² − y²",
+      "origem": "Lista 13 · Q1f",
+      "enunciado": "Identifique a superfície z = −x² − y² e escreva-a na forma reduzida.",
+      "alternativas": [
+        {"t": "Paraboloide elíptico: z = x² + y², abrindo para cima", "certa": false, "erro": "Os dois quadrados têm sinal de menos na equação. Com o menos, a superfície abre para baixo, e não para cima. A equação z = x² + y² seria a tigela normal."},
+        {"t": "Paraboloide hiperbólico: z = y² − x²", "certa": false, "erro": "Hiperbólico exige quadrados com sinais opostos. Aqui os dois são negativos, ou seja, iguais. Sinais iguais dão paraboloide elíptico."},
+        {"t": "Cone circular: z² = x² + y²", "certa": false, "erro": "O z tem expoente 1, e não 2. Cone tem os três termos ao quadrado. Aqui o z aparece sozinho, e a superfície é um paraboloide."},
+        {"t": "Paraboloide elíptico: x = −y² − z², com eixo x", "certa": false, "erro": "O eixo é a letra de expoente 1, e aqui é o z. Você trocou x por z. Na equação dada, x e y estão ao quadrado."},
+        {"t": "Paraboloide elíptico: z = −x² − y², abrindo para baixo, com eixo z", "certa": true}
+      ],
+      "dica": "Letra de expoente 1 é o eixo. Quadrados com o mesmo sinal dão elíptico. O sinal diz para onde abre.",
+      "resposta": "O z tem expoente 1: eixo z. Os dois quadrados têm o mesmo sinal (−): paraboloide elíptico. Com o menos, abre para baixo. Forma reduzida: z = −x² − y².",
+      "jeitos": {
+        "visual": "Uma tigela de cabeça para baixo, como um chapéu. O vértice fica na origem e a superfície desce a partir dela. Os dois quadrados têm sinal de menos, então o z só pode ser zero ou negativo. Cortando horizontalmente em z = −1, aparece a circunferência x² + y² = 1.",
+        "receita": [
+          "A letra de expoente 1 é z, então o eixo é z.",
+          "Sinais dos quadrados: −x² e −y², iguais.",
+          "Sinais iguais: paraboloide elíptico.",
+          "Como o sinal é negativo, o paraboloide abre para baixo.",
+          "Forma reduzida: z = −x² − y²."
+        ],
+        "cotidiano": "Uma taça de champanhe virada de boca para baixo sobre a mesa: o pé toca o ponto mais alto e as bordas descem. O menos na frente dos quadrados é o que vira a taça. Sem o menos, a taça estaria com a boca para cima.",
+        "trabalho": "Dois custos que só diminuem o resultado: z = −x² − y². Quanto mais longe de (0, 0), menor o z. É a lógica de um prejuízo que cresce com o quadrado do afastamento de uma meta. O máximo é zero, na origem: o melhor resultado acontece quando x e y são zero.",
+        "conversa": [
+          {"quem": "Você", "fala": "Os dois quadrados têm menos. Isso é hiperbólico?"},
+          {"quem": "Monitor", "fala": "Hiperbólico exige sinais diferentes. Aqui são iguais."},
+          {"quem": "Você", "fala": "Então elíptico. E o menos?"},
+          {"quem": "Monitor", "fala": "O menos diz que abre para baixo, e não muda o nome."},
+          {"quem": "Você", "fala": "Eixo z, abrindo para baixo."},
+          {"quem": "Monitor", "fala": "Isso."}
+        ],
+        "erro": "Os erros: achar que menos nos dois quadrados significa hiperbólico; ignorar o menos e dizer que abre para cima; trocar o eixo para x; e confundir com cone, que tem z². O menos nos dois quadrados só inverte a direção.",
+        "confira": "O ponto (1, 0, −1) dá −1 − 0 = −1, e está na superfície. O ponto (0, 0, 1) daria −0 − 0 = 0, e 0 não é 1, então não está. A superfície nunca passa de z = 0. O corte z = −4 dá x² + y² = 4, uma circunferência de raio 2.",
+        "atalho": "Letra de expoente 1: z. Quadrados com o mesmo sinal: elíptico. Sinal negativo: abre para baixo. Pronto. A alternativa z = x² + y² abre para cima, a hiperbólica exige sinais opostos, a com x isolado tem o eixo errado, e a com z² é cone."
+      }
+    }
+  ]
+}

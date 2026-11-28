@@ -1,0 +1,396 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l12q9",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Retas dentro do hiperboloide",
+      "origem": "Lista 12 · Q9",
+      "enunciado": "Determine a equação vetorial das retas que são a interseção do hiperboloide de uma folha x²/3² + y²/4² − z²/5² = 1 com o plano x = 3.",
+      "alternativas": [
+        {
+          "t": "X = (3, 0, 0) + λ(0, 1, ±5/4), λ ∈ R",
+          "certa": true
+        },
+        {
+          "t": "X = (3, 0, 0) + λ(0, 1, ±4/5), λ ∈ R",
+          "certa": false,
+          "erro": "Você inverteu a inclinação. De y²/16 = z²/25 sai z² = (25/16)y², então z = ±(5/4)y, e a direção é (0, 1, ±5/4)."
+        },
+        {
+          "t": "X = (0, 0, 0) + λ(0, 1, ±5/4), λ ∈ R",
+          "certa": false,
+          "erro": "As retas ficam no plano x = 3, então o ponto de partida precisa ter x = 3. O ponto (0, 0, 0) está em x = 0."
+        },
+        {
+          "t": "X = (3, 0, 0) + λ(1, 1, ±5/4), λ ∈ R",
+          "certa": false,
+          "erro": "Dentro do plano x = 3 a coordenada x não varia. A direção precisa ter 0 na primeira componente."
+        },
+        {
+          "t": "Não há retas: a interseção é uma hipérbole y²/16 − z²/25 = 1",
+          "certa": false,
+          "erro": "Você esqueceu que 3²/3² = 1 passa para a direita. Fica 1 − 1 = 0, o que dá y²/16 − z²/25 = 0, um par de retas, e não uma hipérbole."
+        }
+      ],
+      "dica": "Substitua x = 3. O 9/9 vale 1 e se cancela com o 1 do lado direito, deixando = 0.",
+      "resposta": "Em x = 3: 9/9 + y²/16 − z²/25 = 1, então y²/16 − z²/25 = 0, ou z = ±(5/4)y. Retas: X = (3, 0, 0) + λ(0, 1, ±5/4).",
+      "jeitos": {
+        "visual": "O hiperboloide de uma folha tem retas dentro da própria superfície: um tecido torcido de fios retos. O plano x = 3 passa tangente à cintura e corta a superfície em duas retas que se cruzam no ponto (3, 0, 0). Elas se afastam subindo com inclinação 5/4 em z para cada 1 em y.",
+        "receita": [
+          "Substitua x = 3: 3²/3² + y²/16 − z²/25 = 1.",
+          "Como 9/9 = 1, o 1 se cancela: y²/16 − z²/25 = 0.",
+          "Isole: z²/25 = y²/16, então z² = (25/16) y² e z = ±(5/4) y.",
+          "Escolha y = λ como parâmetro: o ponto é (3, λ, ±(5/4)λ).",
+          "Separe: X = (3, 0, 0) + λ(0, 1, ±5/4). São duas retas, uma com + e outra com −."
+        ],
+        "cotidiano": "Os fios retos de um cesto de vime são retas que ficam coladas na superfície curva do cesto. O plano x = 3 é uma lâmina que corta justamente num ponto onde dois fios se cruzam: um subindo, outro descendo. O resultado do corte é um X.",
+        "trabalho": "Quando o lado direito zera, a hipérbole degenera. Na planilha seria o caso em que o resultado de um filtro vira zero e o gráfico, em vez de curva, vira duas linhas retas. O 1 do lado direito era o que dava a curva, e ele foi consumido pelo 9/9.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Substituí x = 3 e deu y²/16 − z²/25 = 1 − 1. Isso é hipérbole?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Não. O lado direito agora é 0. O que acontece com uma diferença de quadrados igual a zero?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Dá y²/16 = z²/25, então z = ±(5/4)y."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Duas retas, uma para cada sinal. E o ponto de passagem?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Com y = 0, z = 0. O ponto é (3, 0, 0)."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Direção (0, 1, ±5/4), porque o x fica fixo em 3."
+          }
+        ],
+        "erro": "É natural esperar uma hipérbole, como no corte da questão anterior. Aqui o plano x = 3 coincide com o ponto em que 9/9 = 1, e o lado direito zera. Outro erro é inverter a inclinação, 4/5 em lugar de 5/4. A regra: o denominador do z (25) vai para cima.",
+        "confira": "Teste um ponto da reta, por exemplo λ = 4: (3, 4, 5). Substitua: 9/9 + 16/16 − 25/25 = 1 + 1 − 1 = 1. Está na superfície. Teste (3, 4, −5): também dá 1. As duas retas estão dentro do hiperboloide.",
+        "atalho": "Lado direito zerou: par de retas que se cruzam num ponto (aqui, em (3, 0, 0)). O 5/4 vem da razão entre as raízes dos denominadores: √25/√16 = 5/4. Direção com x = 0 e ponto com x = 3 eliminam as duas opções com o plano errado."
+      }
+    },
+    {
+      "id": "ga-s6-l12q10",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 7,
+      "tema": "Hiperboloide de duas folhas por propriedades",
+      "origem": "Lista 12 · Q10",
+      "enunciado": "Um hiperboloide de duas folhas tem as propriedades: (i) as interseções com os planos x = k são circunferências e só ocorrem para |k| ≥ 3; (ii) para y = 4, a interseção é x²/18 − z²/32 = 1. Determine a equação.",
+      "alternativas": [
+        {
+          "t": "x²/3 − y²/4 − z²/4 = 1",
+          "certa": false,
+          "erro": "Você tomou 3 e 4 como denominadores. Eles são os semieixos: a = 3 e b = 4, e os denominadores são 9 e 16."
+        },
+        {
+          "t": "x²/9 − y²/32 − z²/32 = 1",
+          "certa": false,
+          "erro": "Você copiou o 32 do corte. No corte y = 4, o denominador foi multiplicado por 1 + 16/b² = 2, então b² = 16, não 32."
+        },
+        {
+          "t": "x²/18 − y²/16 − z²/32 = 1",
+          "certa": false,
+          "erro": "Você copiou 18 e 32 do corte. Esses números só valem em y = 4. Além disso, com 16 e 32 diferentes, os cortes x = k seriam elipses, e a propriedade (i) diz circunferências."
+        },
+        {
+          "t": "x²/3² − y²/4² − z²/4² = 1, isto é, x²/9 − y²/16 − z²/16 = 1",
+          "certa": true
+        },
+        {
+          "t": "x²/9 − y²/16 + z²/16 = 1",
+          "certa": false,
+          "erro": "Com um só menos, o hiperboloide seria de uma folha, e os cortes x = k existiriam para qualquer k. A propriedade (i) pede só |k| ≥ 3, característica de duas folhas."
+        }
+      ],
+      "dica": "O eixo é o x. Circunferência pede os denominadores de y e z iguais. O 3 dá os vértices e o corte y = 4 dá o b².",
+      "resposta": "Forma x²/a² − y²/b² − z²/b² = 1 (eixo x, y e z iguais). De |k| ≥ 3: a = 3, a² = 9. Em y = 4: x²/(9k) − z²/(b²k) = 1 com k = 1 + 16/b². De 9k = 18: k = 2, b² = 16. Equação: x²/9 − y²/16 − z²/16 = 1.",
+      "jeitos": {
+        "visual": "Duas tigelas ao longo do eixo x, uma partindo de x = 3 e outra de x = −3. Em cada plano x = k com |k| > 3 o corte é uma circunferência, porque a tigela é redonda (uma cuia de revolução). Ao cortar a tigela de lado em y = 4, sai uma hipérbole.",
+        "receita": [
+          "Planos x = k só tocam a superfície para |k| ≥ 3: duas folhas, eixo x, vértices em x = ±3. Logo a² = 9.",
+          "Cortes x = k são circunferências: os denominadores de y² e z² são iguais, b² = c².",
+          "Forma: x²/9 − y²/b² − z²/b² = 1.",
+          "Em y = 4: x²/9 − z²/b² = 1 + 16/b². Divida por k = 1 + 16/b²: denominadores 9k e b²k.",
+          "9k = 18 dá k = 2 e 1 + 16/b² = 2, então b² = 16. Equação: x²/9 − y²/16 − z²/16 = 1."
+        ],
+        "cotidiano": "Uma tigela de salada redonda, de revolução em torno do eixo x. Duas tigelas, uma de cada lado, separadas por 6 unidades. O corte horizontal de qualquer uma delas é um círculo. O corte vertical em y = 4 é uma hipérbole, que foi dada, e dela se tira o raio da tigela.",
+        "trabalho": "Duas pistas e um parâmetro oculto. A primeira pista (vértices em ±3) dá a². A segunda (circunferência) diz que y e z têm o mesmo peso. O corte em y = 4 é a evidência numérica, como um relatório que traz o valor já multiplicado por um fator. É preciso dividir o fator para chegar ao b².",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A propriedade (i) diz que os cortes são circunferências só para |k| ≥ 3. O que isso mostra?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Que o eixo é x, as folhas começam em x = ±3, e y² e z² têm o mesmo denominador."
+          },
+          {
+            "quem": "Você",
+            "fala": "Então a² = 9 e b² = c²."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Certo. Agora use y = 4 na equação com b² desconhecido."
+          },
+          {
+            "quem": "Você",
+            "fala": "Fica x²/9 − z²/b² = 1 + 16/b². Dividindo por k, os denominadores são 9k = 18 e b²k = 32."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então k = 2 e b² = 16. Confira: 16 · 2 = 32. Fecha."
+          }
+        ],
+        "erro": "O erro tentador é copiar 18 e 32 do corte como se fossem os parâmetros. Eles incluem o fator k = 2. Outro é pôr 3 e 4 como denominadores, sem elevar ao quadrado. E há quem use um só sinal de menos, o que seria de uma folha.",
+        "confira": "Substitua y = 4 na resposta: x²/9 − 16/16 − z²/16 = 1, então x²/9 − z²/16 = 2. Divida por 2: x²/18 − z²/32 = 1, igual ao enunciado. Em x = 3: 1 − y²/16 − z²/16 = 1, só (3, 0, 0), vértice como pedido.",
+        "atalho": "Faça o teste com y = 4 nas opções: só x²/9 − y²/16 − z²/16 reproduz x²/18 − z²/32 = 1. Ela também cumpre as duas propriedades (i) e (ii): vértices em x = ±3 e cortes circulares, porque y e z têm o mesmo denominador."
+      }
+    },
+    {
+      "id": "ga-s6-l12q11",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Corte pelo vértice",
+      "origem": "Lista 12 · Q11",
+      "enunciado": "O que resulta a interseção do hiperboloide de duas folhas x²/3² − y²/4² − z²/5² = 1 com o plano x = −3?",
+      "alternativas": [
+        {
+          "t": "Uma elipse y²/16 + z²/25 = 1",
+          "certa": false,
+          "erro": "Você esqueceu que (−3)²/3² = 1 cancela o 1 do lado direito. Sobram y²/16 + z²/25 = 0, que só vale para y = z = 0."
+        },
+        {
+          "t": "Conjunto vazio: o plano não toca a superfície",
+          "certa": false,
+          "erro": "O vazio só ocorre para |x| < 3. Em x = ±3, que é o vértice, o plano toca a superfície em um ponto."
+        },
+        {
+          "t": "Um par de retas que se cruzam em (−3, 0, 0)",
+          "certa": false,
+          "erro": "Par de retas aparece no hiperboloide de uma folha, quando o corte zera os dois lados da hipérbole. Aqui os dois termos têm menos, e uma soma de quadrados zerar só dá o ponto."
+        },
+        {
+          "t": "Uma circunferência de raio 3 no plano x = −3",
+          "certa": false,
+          "erro": "Você confundiu a coordenada x = −3 com o raio. A equação não depende desse número como raio: os quadrados de y e z somam zero."
+        },
+        {
+          "t": "Um único ponto: (−3, 0, 0), o vértice da folha esquerda",
+          "certa": true
+        }
+      ],
+      "dica": "Substitua x = −3. O 9/9 vale 1 e passa a cancelar o 1 do lado direito.",
+      "resposta": "Em x = −3: 9/9 − y²/16 − z²/25 = 1, então y²/16 + z²/25 = 0. Soma de quadrados igual a zero só para y = 0 e z = 0: o ponto (−3, 0, 0).",
+      "jeitos": {
+        "visual": "A folha da esquerda é uma tigela que começa em x = −3. O plano x = −3 passa exatamente na ponta dessa tigela, só tocando o fundo. Por isso o corte é um único ponto, o vértice. Se o plano estivesse em x = −4, cortaria a tigela e daria uma elipse.",
+        "receita": [
+          "Substitua x = −3: (−3)²/3² − y²/4² − z²/5² = 1.",
+          "(−3)² = 9, e 9/9 = 1. Fica 1 − y²/16 − z²/25 = 1.",
+          "Passe o 1: −y²/16 − z²/25 = 0, ou y²/16 + z²/25 = 0.",
+          "Soma de dois quadrados é zero só se os dois forem zero: y = 0 e z = 0.",
+          "Resposta: o ponto (−3, 0, 0), o vértice."
+        ],
+        "cotidiano": "Imagine encostar uma régua no fundo de uma tigela. Só um ponto toca. Mais perto do centro, nada toca; mais para fora, a régua corta a borda em um aro. A régua em x = −3 está encostada no fundo da tigela da esquerda.",
+        "trabalho": "É um valor-limite, como o ponto de equilíbrio de uma conta: acima dele há resultado, abaixo dele não. Aqui o limite é |x| = 3. Em x = −3 o resultado é um ponto, para |x| > 3 é uma elipse e para |x| < 3 não há nada. Testar a fronteira é o jeito mais seguro de conferir uma regra.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Eu devo trocar x por −3 e achar uma curva, certo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Troque, mas veja o que sobra. Quanto é (−3)²/3²?"
+          },
+          {
+            "quem": "Você",
+            "fala": "É 9/9 = 1. Então a equação vira 1 − y²/16 − z²/25 = 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o que sobra depois de cancelar o 1?"
+          },
+          {
+            "quem": "Você",
+            "fala": "−y²/16 − z²/25 = 0. Os dois termos são negativos e somam zero, então os dois valem zero."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. y = 0 e z = 0: só o ponto (−3, 0, 0)."
+          }
+        ],
+        "erro": "A tentação é responder elipse, porque o corte vem escrito como y²/16 + z²/25 = algo. O algo aqui é 0, não 1. Outra armadilha é dizer vazio: o plano x = −3 toca, não corta além. Vale lembrar que os vértices ficam em x = ±3.",
+        "confira": "Compare com planos próximos. Em x = −4: 16/9 − 1 = 7/9, e y²/16 + z²/25 = 7/9, uma elipse. Em x = −2: 4/9 − 1 = −5/9, que dá y²/16 + z²/25 = −5/9, impossível. Só em x = −3 o valor é 0, o ponto.",
+        "atalho": "Plano em x = k: lado direito vira k²/9 − 1. Se der positivo, elipse; se der zero, ponto; se der negativo, vazio. Em k = −3, k²/9 − 1 = 0: ponto (−3, 0, 0), sem precisar desenhar nada."
+      }
+    },
+    {
+      "id": "ga-s6-l12q12",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Vértices e focos de um corte",
+      "origem": "Lista 12 · Q12",
+      "enunciado": "Determine os vértices e os focos da elipse obtida pela interseção de −x²/1 − y²/2 + z²/4 = 1 com o plano z = 6.",
+      "alternativas": [
+        {
+          "t": "Vértices (0, ±4, 6) e (±√8, 0, 6); focos (0, ±√24, 6)",
+          "certa": false,
+          "erro": "Você usou c² = a² + b² = 16 + 8 = 24, que é a regra da hipérbole. Na elipse, c² = a² − b² = 16 − 8 = 8."
+        },
+        {
+          "t": "Vértices (0, ±4, 6) e (±√8, 0, 6); focos (0, ±√8, 6)",
+          "certa": true
+        },
+        {
+          "t": "Vértices (0, ±16, 6) e (±8, 0, 6); focos (0, ±√192, 6)",
+          "certa": false,
+          "erro": "Você usou os denominadores 16 e 8 como se fossem a e b. São a² e b², então a = 4 e b = √8."
+        },
+        {
+          "t": "Vértices (0, ±4, 6) e (±√8, 0, 6); focos (±√8, 0, 6)",
+          "certa": false,
+          "erro": "Os focos ficam no eixo maior, aqui o y (denominador 16). Em (±√8, 0, 6) estão os vértices do eixo menor, e não os focos."
+        },
+        {
+          "t": "Não há interseção: −x² − y²/2 = 1 não tem solução",
+          "certa": false,
+          "erro": "Você esqueceu que z = 6 entra no termo z²/4 = 36/4 = 9. Isso leva 9 − 1 = 8 para o outro lado e dá uma elipse real."
+        }
+      ],
+      "dica": "Troque z por 6: z²/4 vale 9. Passe o 9 para a direita e inverta os sinais.",
+      "resposta": "Em z = 6: −x² − y²/2 + 9 = 1, então x² + y²/2 = 8, isto é, x²/8 + y²/16 = 1. a² = 16, b² = 8, c² = 8. Vértices (0, ±4, 6) e (±√8, 0, 6); focos (0, ±√8, 6).",
+      "jeitos": {
+        "visual": "Um hiperboloide de duas folhas ao longo do eixo z. A folha de cima começa em z = 2 e abre para cima. Cortar em z = 6, bem acima do vértice, dá uma elipse horizontal. Ela é mais longa em y (a = 4) do que em x (b = √8 ≈ 2,83), e os focos ficam no eixo y.",
+        "receita": [
+          "Substitua z = 6: −x² − y²/2 + 36/4 = 1, ou −x² − y²/2 + 9 = 1.",
+          "Passe o 9: −x² − y²/2 = −8. Multiplique por −1: x² + y²/2 = 8.",
+          "Divida por 8: x²/8 + y²/16 = 1.",
+          "a² = 16 (em y), b² = 8 (em x), c² = a² − b² = 8.",
+          "Vértices: (0, ±4, 6) e (±√8, 0, 6). Focos no eixo y: (0, ±√8, 6)."
+        ],
+        "cotidiano": "Uma tigela virada para cima, vista de cima: em cada altura há um aro. Na altura 6 o aro é uma elipse, mais comprida em y do que em x. Os dois pregos do barbante ficam no eixo comprido, 2,83 do centro para cada lado, e todos os pontos do aro somam a mesma distância até os dois.",
+        "trabalho": "Fixar z = 6 é filtrar a base por uma única data. O que sobra é uma tabela de duas colunas. A etapa seguinte é arrumá-la na forma reduzida, dividindo por 8, como padronizar a escala para comparar. Só depois se leem os parâmetros: a, b e c.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Substituí z = 6 e o z²/4 ficou 9. O que faço com ele?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Passe-o para a direita: vira 1 − 9 = −8. Depois o que se faz com os sinais?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Multiplico por −1: x² + y²/2 = 8."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Divida por 8 para chegar ao 1. Como fica?"
+          },
+          {
+            "quem": "Você",
+            "fala": "x²/8 + y²/16 = 1. Então a² = 16, em y, e b² = 8."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E c² = 16 − 8 = 8. Focos em (0, ±√8, 6), no eixo y."
+          }
+        ],
+        "erro": "Primeiro engano: dizer que não há interseção, por esquecer o +9. Segundo: c² = 16 + 8, a conta da hipérbole. Terceiro: pôr os focos em x. Repare em um detalhe curioso: aqui c² = 8 = b², e c = √8 é igual ao vértice (±√8, 0, 6). É coincidência, não uma regra.",
+        "confira": "Teste os vértices: (0, 4, 6) dá −0 − 16/2 + 36/4 = −8 + 9 = 1. (√8, 0, 6) dá −8 − 0 + 9 = 1. Os dois estão na superfície. Os focos não estão na superfície, e isso é normal: eles são pontos de referência da elipse do corte.",
+        "atalho": "Em z = 6, o lado direito vira 1 − 9 = −8, que se inverte para 8. Depois, a² é o maior denominador (16, em y) e c² = a² − b² = 8. Opções com √24 ou focos em x ficam fora ao primeiro olhar."
+      }
+    },
+    {
+      "id": "ga-s6-l12q13",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Esferas inscrita e circunscrita",
+      "origem": "Lista 12 · Q13",
+      "enunciado": "Dê as equações reduzidas das esferas inscrita e circunscrita no elipsoide x²/1 + y²/4 + z²/9 = 1.",
+      "alternativas": [
+        {
+          "t": "Inscrita: x² + y² + z² = 1²; circunscrita: x² + y² + z² = 3²",
+          "certa": true
+        },
+        {
+          "t": "Inscrita: x² + y² + z² = 3²; circunscrita: x² + y² + z² = 1²",
+          "certa": false,
+          "erro": "Você trocou. A esfera inscrita fica dentro, com o menor semieixo (1); a circunscrita envolve tudo, com o maior (3)."
+        },
+        {
+          "t": "Inscrita: x² + y² + z² = 1; circunscrita: x² + y² + z² = 3",
+          "certa": false,
+          "erro": "O número do lado direito é o raio ao quadrado, não o raio. Com raio 3, a equação é x² + y² + z² = 9."
+        },
+        {
+          "t": "Inscrita: x² + y² + z² = 2²; circunscrita: x² + y² + z² = 3²",
+          "certa": false,
+          "erro": "Você tomou o semieixo do meio (2) para a inscrita. A inscrita precisa caber em todas as direções, e o limite é o menor, 1."
+        },
+        {
+          "t": "Inscrita: x² + y² + z² = 1; circunscrita: x² + y² + z² = 14",
+          "certa": false,
+          "erro": "Você somou os denominadores 1 + 4 + 9. O raio da circunscrita é o maior semieixo, 3, e o raio ao quadrado é 9."
+        }
+      ],
+      "dica": "Leia os semieixos: 1, 2 e 3. A inscrita usa o menor; a circunscrita, o maior.",
+      "resposta": "Semieixos a = 1, b = 2, c = 3. Inscrita (raio 1): x² + y² + z² = 1². Circunscrita (raio 3): x² + y² + z² = 3².",
+      "jeitos": {
+        "visual": "Um ovo de avestruz esticado: curto em uma direção (1), médio em outra (2) e longo na terceira (3). A maior bola que cabe lá dentro tem raio 1, para não furar nos lados curtos. A menor bola que contém o ovo inteiro tem raio 3, para alcançar as pontas.",
+        "receita": [
+          "Escreva os denominadores: 1, 4 e 9.",
+          "Tire a raiz: semieixos 1, 2 e 3.",
+          "Esfera inscrita: raio igual ao menor semieixo, 1. Equação x² + y² + z² = 1².",
+          "Esfera circunscrita: raio igual ao maior semieixo, 3. Equação x² + y² + z² = 3².",
+          "Confira se está certa a ordem: a inscrita é a menor das duas."
+        ],
+        "cotidiano": "Uma bola de futebol dentro de uma caixa de sapatos: a bola cabe até onde a menor dimensão da caixa permitir. Do outro lado, uma bola grande que embrulha a caixa precisa ir até o canto mais distante. Aqui, o menor é 1 e o maior é 3.",
+        "trabalho": "Inscrita e circunscrita são o piso e o teto de uma faixa de variação: a esfera de dentro marca o mínimo e a de fora marca o máximo. Para auditar, você registra os dois limites. Se os limites trocarem de lugar, o intervalo fica ao contrário e a conferência acusa.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Qual é o raio da esfera que cabe dentro do elipsoide?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O menor semieixo. Quanto são os semieixos?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Os denominadores são 1, 4 e 9, então 1, 2 e 3."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Certo. Então a inscrita tem raio 1 e a circunscrita tem raio 3."
+          },
+          {
+            "quem": "Você",
+            "fala": "E as equações?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "x² + y² + z² = 1² e x² + y² + z² = 3², isto é, 1 e 9."
+          }
+        ],
+        "erro": "É fácil trocar inscrita com circunscrita. Lembre: inscrita fica dentro, então o raio é o menor. Outro deslize é escrever = 3 no lugar de = 9: o lado direito é o raio ao quadrado. E o 14 vem de somar denominadores, sem sentido geométrico.",
+        "confira": "Teste o ponto (0, 0, 3) do elipsoide: ele está na circunscrita (9 = 3²), na pontinha. Teste (1, 0, 0), também do elipsoide: está na inscrita (1 = 1²). Pontos como (0, 2, 0) estão em 4, entre as duas esferas, como deve ser.",
+        "atalho": "Semieixos 1, 2, 3. Inscrita: menor semieixo, 1, então = 1². Circunscrita: maior, 3, então = 3² = 9. Opção com 14, com = 3 sem quadrado ou com as duas invertidas cai logo."
+      }
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l9q2c",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Centro e raio a partir da equação geral",
+      "origem": "Lista 9 · Q2c",
+      "enunciado": "Determine o centro e o raio da circunferência de equação x² + y² + 16x − 8y − 64 = 0.",
+      "alternativas": [
+        {"t": "Centro (−8, 4) e raio 12", "certa": true},
+        {"t": "Centro (8, −4) e raio 12", "certa": false, "erro": "Você pegou o centro com o sinal dos coeficientes. Com +16x e −8y, as metades são 8 e −4, e o centro é o oposto delas: (−8, 4)."},
+        {"t": "Centro (−8, 4) e raio 4", "certa": false, "erro": "Você tratou o −64 como +64 na hora de subtrair. A conta é r² = 64 + 16 − (−64) = 144. Subtrair um termo negativo soma."},
+        {"t": "Centro (−8, 4) e raio 144", "certa": false, "erro": "O centro e o r² = 144 estão certos. Faltou tirar a raiz: o raio é √144 = 12."},
+        {"t": "Centro (−16, 8) e raio 8√6", "certa": false, "erro": "Você não dividiu os coeficientes por 2. O centro é metade de 16 e de 8, com sinal trocado: (−8, 4). Os quadrados de 16 e 8 dariam 256 + 64 + 64 = 384, e √384 = 8√6."}
+      ],
+      "dica": "Centro = (−D/2, −E/2). O raio ao quadrado é (D/2)² + (E/2)² − F, e F aqui é negativo.",
+      "resposta": "Centro (−8, 4) e raio 12.",
+      "ouro": "Termo solto negativo aumenta o raio: r² = 64 + 16 + 64 = 144.",
+      "jeitos": {
+        "visual": "O coeficiente +16x joga o centro 8 para a esquerda da origem, e −8y o joga 4 para cima. O centro fica em (−8, 4). O raio é grande, 12, maior que a distância da origem ao centro, que é √80, uns 8,9. Por isso a origem fica dentro da circunferência. Isso combina com o termo solto negativo, −64.",
+        "receita": [
+          "Metade de 16 é 8, com sinal trocado: a = −8. Metade de −8 é −4, com sinal trocado: b = 4.",
+          "Centro (−8, 4).",
+          "Complete os quadrados: (x + 8)² + (y − 4)² = 64 + 16 + 64.",
+          "O +64 vem de passar o −64 para o outro lado.",
+          "Some: r² = 144.",
+          "Tire a raiz: r = 12."
+        ],
+        "cotidiano": "Você tem um tanque cujo volume depende de duas medidas e de um desconto. Quando o desconto é negativo, ele soma capacidade em vez de tirar. Aqui o termo −64 é esse desconto negativo: em vez de diminuir o raio, ele o aumenta. Por isso o raio sai grande, 12, mesmo com centro perto da origem.",
+        "trabalho": "Na conciliação, um lançamento com sinal negativo no lado que estava sendo subtraído vira soma. É a mesma troca de sinal que acontece ao passar um termo de um lado para o outro. Na planilha: `=RAIZ(8^2+4^2-(-64))` devolve 12. O duplo sinal de menos é o ponto que mais derruba quem faz a conta de cabeça.",
+        "conversa": [
+          {"quem": "Você", "fala": "O termo solto é −64. Ele diminui o raio?"},
+          {"quem": "Monitor", "fala": "A fórmula é r² = a² + b² − F. Qual é o F aqui?"},
+          {"quem": "Você", "fala": "F = −64. Então r² = 64 + 16 − (−64)."},
+          {"quem": "Monitor", "fala": "E menos com menos dá?"},
+          {"quem": "Você", "fala": "Mais. 64 + 16 + 64 = 144."},
+          {"quem": "Monitor", "fala": "E o raio?"},
+          {"quem": "Você", "fala": "√144 = 12, e o centro é (−8, 4)."}
+        ],
+        "erro": "Dois erros dominam. O primeiro é errar o sinal do centro: +16x dá a = −8. O segundo é a dupla negação, escrever 64 + 16 − 64 = 16 e chegar a raio 4. Um sinal de alerta: se o termo solto é negativo, o raio fica maior do que a distância entre a origem e o centro, e a origem fica dentro da curva.",
+        "confira": "Teste o ponto (4, 4), que fica 12 à direita do centro (−8, 4): 16 + 16 + 64 − 32 − 64 = 0. Bate. Teste a origem: 0 + 0 + 0 − 0 − 64 = −64, negativo, ou seja, dentro. O sinal negativo na origem confirma que a origem está no interior, como a conta de r² = 144 previa.",
+        "atalho": "Com D = 16, E = −8, F = −64: centro (−8, 4) e r² = 64 + 16 + 64 = 144. Antes de tirar a raiz, repare que 144 é quadrado perfeito. Quando o enunciado de lista é montado para dar número redondo, esse é um bom sinal de que você acertou as contas."
+      }
+    },
+    {
+      "id": "ga-s6-l9q2d",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Centro e raio a partir da equação reduzida",
+      "origem": "Lista 9 · Q2d",
+      "enunciado": "Determine o centro e o raio da circunferência de equação (x + 1)² + (y − 3)² = 5.",
+      "alternativas": [
+        {"t": "Centro (1, −3) e raio √5", "certa": false, "erro": "Você leu o sinal dos parênteses como o do centro. Na forma (x − a)², (x + 1) é (x − (−1)), então a = −1. O centro é (−1, 3)."},
+        {"t": "Centro (−1, 3) e raio 5", "certa": false, "erro": "O centro está certo, mas o lado direito é r², e não r. Se r² = 5, o raio é √5 ≈ 2,24."},
+        {"t": "Centro (1, −3) e raio 5", "certa": false, "erro": "Dois erros juntos: sinal do centro trocado ao contrário e r² tomado como r. O certo é (−1, 3) e √5."},
+        {"t": "Centro (3, −1) e raio √5", "certa": false, "erro": "Você trocou as posições: o primeiro número do centro é o de x, e o x está no primeiro parêntese. O centro é (−1, 3), não (3, −1)."},
+        {"t": "Centro (−1, 3) e raio √5", "certa": true}
+      ],
+      "dica": "Compare com (x − a)² + (y − b)² = r². O sinal do parêntese é o contrário do centro, e o lado direito é r².",
+      "resposta": "Centro (−1, 3) e raio √5.",
+      "ouro": "Na forma reduzida o centro está à vista: troque o sinal dos parênteses e tire a raiz do lado direito.",
+      "jeitos": {
+        "visual": "A equação já vem na forma do compasso. O primeiro parêntese, (x + 1), diz que o centro está 1 para a esquerda do zero em x. O segundo, (y − 3), diz que está 3 para cima. O centro é (−1, 3). O 5 do lado direito é a área do quadrado do raio, então o raio é √5, entre 2 e 3, perto de 2,24.",
+        "receita": [
+          "Escreva o modelo (x − a)² + (y − b)² = r² ao lado da equação.",
+          "Alinhe: (x + 1) = (x − (−1)), então a = −1.",
+          "Alinhe: (y − 3), então b = 3.",
+          "O lado direito é r² = 5.",
+          "Tire a raiz: r = √5.",
+          "Centro (−1, 3) e raio √5."
+        ],
+        "cotidiano": "É como ler o endereço de um ponto de táxi: avenida 1 para a esquerda, rua 3 para cima. O valor 5 é o alcance de atendimento ao quadrado, não o alcance em si. Quem lê o 5 como alcance anuncia uma cobertura maior do que a real. O alcance verdadeiro é a raiz: 2,24 quarteirões.",
+        "trabalho": "A reduzida é uma tabela já pronta, sem cálculo para o centro. Na planilha, o centro é só trocar o sinal de duas células. O raio é `=RAIZ(5)`. É o caso em que o enunciado entrega o centro de bandeja, e o erro costuma estar em ler o 5 como raio, como se o número do lado direito fosse o valor final.",
+        "conversa": [
+          {"quem": "Você", "fala": "Os parênteses dizem (x + 1). Então o centro tem x = 1?"},
+          {"quem": "Monitor", "fala": "Compare com (x − a). Se x + 1 = x − a, quanto vale a?"},
+          {"quem": "Você", "fala": "a = −1."},
+          {"quem": "Monitor", "fala": "E o y?"},
+          {"quem": "Você", "fala": "(y − 3) já está na forma, então b = 3."},
+          {"quem": "Monitor", "fala": "Falta o raio. O 5 é o raio?"},
+          {"quem": "Você", "fala": "Não. O 5 é r², então r = √5."}
+        ],
+        "erro": "O erro quase universal é copiar os sinais do centro como estão nos parênteses. O outro é dar 5 como raio. Teste simples: o ponto (−1 + √5, 3) deve estar na curva. Se você usar o raio 5, ele cai muito longe. Raio e r² são números diferentes, e o enunciado dá sempre o r².",
+        "confira": "O ponto mais à direita da circunferência é (−1 + √5, 3). Na equação: (√5)² + 0 = 5. Bate. E o centro (−1, 3) dá 0 + 0 = 0, que é o ponto mais interno possível. Se testar o centro (1, −3), obtém 4 + 36 = 40, que não é 0.",
+        "atalho": "Olhe só os parênteses e troque o sinal: (x + 1) vira −1, (y − 3) vira 3. Depois, olhe o lado direito: o número é r², e sua raiz é o raio. Não existe conta. Se aparecer fração ou raiz no lado direito, a regra é a mesma."
+      }
+    },
+    {
+      "id": "ga-s6-l9q2e",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Centro e raio a partir da equação reduzida",
+      "origem": "Lista 9 · Q2e",
+      "enunciado": "Determine o centro e o raio da circunferência de equação (x − 3)² + (y + 3)² = 16.",
+      "alternativas": [
+        {"t": "Centro (−3, 3) e raio 4", "certa": false, "erro": "Você inverteu os dois sinais do centro. Em (x − 3), a = 3, sem trocar nada. Em (y + 3), b = −3. O centro é (3, −3)."},
+        {"t": "Centro (3, −3) e raio 16", "certa": false, "erro": "O centro está certo, mas o 16 é r², e não o raio. O raio é √16 = 4."},
+        {"t": "Centro (3, −3) e raio 4", "certa": true},
+        {"t": "Centro (−3, 3) e raio 16", "certa": false, "erro": "Dois erros ao mesmo tempo: o sinal do centro e o r² tomado como raio. O correto é (3, −3) e raio 4."},
+        {"t": "Centro (3, −3) e raio 8", "certa": false, "erro": "Você dividiu 16 por 2 como se o raio fosse a metade de r². A relação é r = √16 = 4. A metade só aparece na conta do centro."}
+      ],
+      "dica": "(x − 3) dá a = 3; (y + 3) dá b = −3. O 16 é r².",
+      "resposta": "Centro (3, −3) e raio 4.",
+      "ouro": "Parêntese com menos: o número é o próprio centro; parêntese com mais: o centro é o oposto.",
+      "jeitos": {
+        "visual": "Com raio 4 e centro (3, −3), a circunferência cruza os eixos em lugares conhecidos. Ela vai de x = −1 até x = 7 e de y = −7 até y = 1. Olhando o lado direito, 16 é um quadrado de lado 4, como um azulejo de 4 por 4. O raio é a lateral desse azulejo.",
+        "receita": [
+          "Compare com (x − a)² + (y − b)² = r².",
+          "Em (x − 3): a = 3.",
+          "Em (y + 3): b = −3, pois y + 3 = y − (−3).",
+          "O lado direito é 16 = r².",
+          "Tire a raiz: r = 4.",
+          "Centro (3, −3) e raio 4."
+        ],
+        "cotidiano": "Num mapa, 3 quadras a leste e 3 ao sul da praça central marcam uma farmácia que atende num círculo de 4 quadras. A farmácia é o centro, e a praça central é a origem. O 16 é o espaço de atendimento medido em quadras quadradas, e não o número de quadras do alcance.",
+        "trabalho": "No Excel, uma coluna com o centro do contrato (3, −3) e outra com a tolerância 4. O teste de cada lançamento é `=(A2-3)^2+(B2+3)^2<=16`. O 16 é a tolerância ao quadrado: comparar quadrado com quadrado evita tirar raiz em cada linha. Em milhares de linhas, isso também deixa o filtro mais rápido.",
+        "conversa": [
+          {"quem": "Você", "fala": "Aqui tem (x − 3) e (y + 3). Os sinais do centro trocam nos dois?"},
+          {"quem": "Monitor", "fala": "Depende do parêntese. O primeiro já está na forma (x − a). Quanto vale a?"},
+          {"quem": "Você", "fala": "a = 3, sem trocar."},
+          {"quem": "Monitor", "fala": "E (y + 3)?"},
+          {"quem": "Você", "fala": "É y − (−3), então b = −3."},
+          {"quem": "Monitor", "fala": "Agora o raio, com o 16."},
+          {"quem": "Você", "fala": "r² = 16, então r = 4. Centro (3, −3)."}
+        ],
+        "erro": "Quem decora a regra de trocar sempre o sinal erra o primeiro parêntese, porque (x − 3) já está na forma certa. A regra correta é comparar com (x − a). O outro erro é parar no 16. O raio é 4, e 16 é a área do quadrado de lado igual ao raio.",
+        "confira": "Pontos da curva: (3 + 4, −3) = (7, −3) e (3, −3 + 4) = (3, 1). Em (7, −3): 16 + 0 = 16. Em (3, 1): 0 + 16 = 16. Os dois fecham. Os quatro pontos extremos formam uma cruz centrada em (3, −3), e isso reproduz o centro lido nos parênteses.",
+        "atalho": "Leia na ordem: primeiro parêntese dá x do centro com o sinal oposto ao que aparece depois do x. Aqui, x − 3 dá 3. Segundo parêntese, y + 3 dá −3. Raiz do 16 dá 4. Três leituras, nenhuma conta longa."
+      }
+    },
+    {
+      "id": "ga-s6-l9q3",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Circunferência por centro e ponto",
+      "origem": "Lista 9 · Q3",
+      "enunciado": "Determine a equação geral e a equação reduzida da circunferência de centro C₀ = (1, 2) que passa pelo ponto (3, 3).",
+      "alternativas": [
+        {"t": "Reduzida: (x − 1)² + (y − 2)² = 5; geral: x² + y² − 2x − 4y + 10 = 0", "certa": false, "erro": "A reduzida está certa. Na geral, você somou o r²: 1 + 4 + 5 = 10. O número solto é a² + b² − r² = 1 + 4 − 5 = 0."},
+        {"t": "Reduzida: (x + 1)² + (y + 2)² = 5; geral: x² + y² + 2x + 4y = 0", "certa": false, "erro": "Você trocou os sinais do centro sem necessidade. O centro (1, 2) dá os parênteses (x − 1) e (y − 2). A troca de sinal já está dentro do menos."},
+        {"t": "Reduzida: (x − 1)² + (y − 2)² = 9; geral: x² + y² − 2x − 4y − 4 = 0", "certa": false, "erro": "Você calculou o raio somando as diferenças, (3 − 1) + (3 − 2) = 3. A distância elevada ao quadrado é 2² + 1² = 5, e não (2 + 1)² = 9."},
+        {"t": "Reduzida: (x − 1)² + (y − 2)² = 5; geral: x² + y² − 2x − 4y = 0", "certa": true},
+        {"t": "Reduzida: (x − 3)² + (y − 3)² = 5; geral: x² + y² − 6x − 6y + 13 = 0", "certa": false, "erro": "Você usou o ponto (3, 3) como centro. O centro é dado, (1, 2), e o ponto só serve para medir o raio."}
+      ],
+      "dica": "O raio é a distância do centro ao ponto. Eleve ao quadrado e ponha do lado direito.",
+      "resposta": "Reduzida: (x − 1)² + (y − 2)² = 5. Geral: x² + y² − 2x − 4y = 0.",
+      "ouro": "O ponto que a circunferência atravessa só serve para medir r²: some os quadrados das diferenças.",
+      "jeitos": {
+        "visual": "Prenda uma ponta do compasso em (1, 2) e leve a outra até (3, 3). Essa abertura é o raio, e o lápis gira com ela. O trecho vai 2 para a direita e 1 para cima, formando o triângulo retângulo de catetos 2 e 1. A hipotenusa é √5, e é o raio. Ao quadrado, vale 5.",
+        "receita": [
+          "Raio ao quadrado: distância do centro ao ponto, (3 − 1)² + (3 − 2)² = 4 + 1 = 5.",
+          "Reduzida: (x − 1)² + (y − 2)² = 5.",
+          "Desenvolva: x² − 2x + 1 + y² − 4y + 4 = 5.",
+          "Passe o 5 para a esquerda: x² + y² − 2x − 4y + 1 + 4 − 5 = 0.",
+          "Some os números soltos: 1 + 4 − 5 = 0.",
+          "Geral: x² + y² − 2x − 4y = 0."
+        ],
+        "cotidiano": "Um raio de ação de uma antena é a distância até o ponto mais afastado que ela alcança. Se você sabe onde está a antena e onde a última casa recebe sinal, o raio é essa distância. Não precisa de mais dado. O ponto serve de régua e depois deixa de ser necessário.",
+        "trabalho": "É um problema de calibração: você tem um valor de referência (o centro) e um caso-limite (o ponto). A tolerância sai desse caso. Em SQL, `SELECT POWER(3-1,2)+POWER(3-2,2)` devolve 5. Esse 5 já é o r², pronto para o lado direito. Não precisa tirar a raiz para montar a equação.",
+        "conversa": [
+          {"quem": "Você", "fala": "Tenho o centro e um ponto. Falta o raio."},
+          {"quem": "Monitor", "fala": "Mede-se a distância do centro ao ponto. Como fica a conta ao quadrado?"},
+          {"quem": "Você", "fala": "(3 − 1)² + (3 − 2)² = 4 + 1 = 5."},
+          {"quem": "Monitor", "fala": "Esse 5 já é o r². Monte a reduzida."},
+          {"quem": "Você", "fala": "(x − 1)² + (y − 2)² = 5."},
+          {"quem": "Monitor", "fala": "Agora a geral: 1 + 4 − 5?"},
+          {"quem": "Você", "fala": "Zero. A geral é x² + y² − 2x − 4y = 0, e passa pela origem."}
+        ],
+        "erro": "O erro mais comum é tomar o ponto como centro. Outro é somar as diferenças sem elevar ao quadrado, chegando a r = 3. Há ainda o erro de somar o 5 na geral. O sinal de que algo foi errado: a geral certa não tem termo solto, e isso quer dizer que a curva passa pela origem.",
+        "confira": "Substitua o ponto (3, 3) na geral: 9 + 9 − 6 − 12 = 0. Bate. A origem também resolve: 0 = 0. Isso quer dizer que (0, 0) está na curva, o que é verdade, já que a distância de (1, 2) à origem é √5, igual ao raio.",
+        "atalho": "Distância ao quadrado: diferenças de x e y, cada uma ao quadrado, somadas. Aqui 4 + 1 = 5. Para a geral, o termo solto é a² + b² − r² = 1 + 4 − 5 = 0. Quando o termo solto dá zero, a curva passa pela origem, o que serve de conferência rápida."
+      }
+    },
+    {
+      "id": "ga-s6-l9q4",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 6,
+      "tema": "Circunferência concêntrica com o dobro do raio",
+      "origem": "Lista 9 · Q4",
+      "enunciado": "Determine a equação reduzida da circunferência α, sabendo que ela é concêntrica (mesmo centro) com a circunferência de equação x² + y² − 10x + 2y + 13 = 0 e tem o dobro do raio da circunferência de equação x² + y² + 12x + 4y + 36 = 0.",
+      "alternativas": [
+        {"t": "(x − 5)² + (y + 1)² = 4", "certa": false, "erro": "Você usou o r² da segunda circunferência sem dobrar. Aquela tem r² = 36 + 4 − 36 = 4, e r = 2. O dobro é r = 4 e r² = 16."},
+        {"t": "(x − 5)² + (y + 1)² = 16", "certa": true},
+        {"t": "(x − 5)² + (y + 1)² = 8", "certa": false, "erro": "Você dobrou o r² (4 vira 8). O dobro vale para o raio: r passa de 2 para 4, e só depois se eleva ao quadrado, 16."},
+        {"t": "(x − 5)² + (y + 1)² = 13", "certa": false, "erro": "Você usou o raio da própria circunferência concêntrica. Aquele r² = 25 + 1 − 13 = 13 só diz do outro círculo. Quem manda no raio de α é a segunda equação."},
+        {"t": "(x + 6)² + (y + 2)² = 16", "certa": false, "erro": "O raio está certo, mas você usou o centro da segunda circunferência. O centro de α é o da primeira: (5, −1)."}
+      ],
+      "dica": "O centro vem da primeira equação, o raio vem da segunda. Ache o raio da segunda, dobre, e só depois eleve ao quadrado.",
+      "resposta": "(x − 5)² + (y + 1)² = 16.",
+      "ouro": "Dobrar o raio é multiplicar r por 2, e r² fica multiplicado por 4.",
+      "jeitos": {
+        "visual": "Duas informações em duas equações. A primeira dá o centro (5, −1), e o raio dela não interessa. A segunda dá só o tamanho: centro (−6, −2) e raio 2, e o centro dela também não interessa. Pegue o centro da primeira, o raio da segunda dobrado, 4, e desenhe: um círculo grande em torno de (5, −1).",
+        "receita": [
+          "Centro da primeira equação: metade dos coeficientes, sinal trocado. De −10x e +2y sai (5, −1).",
+          "Raio da segunda: r² = 36 + 4 − 36 = 4, então r = 2.",
+          "O dobro: r = 2 · 2 = 4, e r² = 16.",
+          "Monte a reduzida com centro (5, −1) e r² = 16.",
+          "(x − 5)² + (y + 1)² = 16."
+        ],
+        "cotidiano": "É como pedir um aro do mesmo eixo de um pneu existente, mas com o dobro do diâmetro de outro modelo. O eixo (o centro) vem de uma peça, e a medida (o raio) vem de outra. Misturar os dois é fácil de errar quando as duas peças vêm descritas do mesmo jeito.",
+        "trabalho": "É um cruzamento de duas tabelas: você pega a coluna do centro de uma e a coluna do raio da outra. Num JOIN, você não mistura as chaves. Aqui, o centro (5, −1) vem de α₁ e o raio dobrado vem de α₂. Na planilha: `=2*RAIZ((12/2)^2+(4/2)^2-36)` devolve 4.",
+        "conversa": [
+          {"quem": "Você", "fala": "Tenho duas equações. De qual tiro o centro?"},
+          {"quem": "Monitor", "fala": "Concêntrica quer dizer mesmo centro que a primeira. Qual é esse centro?"},
+          {"quem": "Você", "fala": "Metade de −10 e de 2, com sinal trocado: (5, −1)."},
+          {"quem": "Monitor", "fala": "O raio, de onde vem?"},
+          {"quem": "Você", "fala": "Da segunda. r² = 36 + 4 − 36 = 4, então r = 2."},
+          {"quem": "Monitor", "fala": "O dobro de quê?"},
+          {"quem": "Você", "fala": "Do raio. 4, e ao quadrado 16. A reduzida é (x − 5)² + (y + 1)² = 16."}
+        ],
+        "erro": "Três erros possíveis. Dobrar o r² em vez do r, o que dá 8. Trocar de onde vêm centro e raio. Ou parar em r = 4 e escrever 4 no lado direito, em vez de 16. O melhor teste é o do dobro: o r² deve ficar quatro vezes maior, 4 vezes 4 é 16.",
+        "confira": "Calcule o raio de α pela outra via. O ponto (9, −1) fica 4 à direita do centro (5, −1): (9 − 5)² + 0 = 16. Bate. E o raio da segunda circunferência, 2, vem do ponto (−4, −2), que fica 2 à direita do centro (−6, −2). Na segunda equação: 16 + 4 − 48 − 8 + 36 = 0. Bate, e confirma o raio 2 que foi dobrado.",
+        "atalho": "Centro da primeira: (5, −1). r² da segunda: 4. Dobrar o raio multiplica o r² por 4: 16. Não precisa tirar a raiz nem refazer a segunda circunferência. Basta lembrar da propriedade: dobra o raio, quadruplica o r²."
+      }
+    }
+  ]
+}

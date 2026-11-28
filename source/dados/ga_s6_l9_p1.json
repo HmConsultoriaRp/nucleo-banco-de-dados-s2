@@ -1,0 +1,226 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l9q1a",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 3,
+      "tema": "Circunferência: equação reduzida e geral",
+      "origem": "Lista 9 · Q1a",
+      "enunciado": "Determine a equação reduzida e a equação geral da circunferência de centro C₀ = (−1, −2) e raio r = 3.",
+      "alternativas": [
+        {"t": "Reduzida: (x − 1)² + (y − 2)² = 9; geral: x² + y² − 2x − 4y − 4 = 0", "certa": false, "erro": "Você copiou o centro com o sinal dele. Na forma (x − a)² + (y − b)² = r², o centro (−1, −2) vira (x − (−1)) = (x + 1) e (y + 2). O sinal dentro do parêntese é o contrário do sinal do centro."},
+        {"t": "Reduzida: (x + 1)² + (y + 2)² = 3; geral: x² + y² + 2x + 4y + 2 = 0", "certa": false, "erro": "Você pôs o raio, 3, no lado direito. Ali entra o raio ao quadrado: 3² = 9. Com 3 o desenvolvimento dá 1 + 4 − 3 = 2, e a circunferência ficaria menor do que a pedida."},
+        {"t": "Reduzida: (x + 1)² + (y + 2)² = 9; geral: x² + y² + 2x + 4y − 4 = 0", "certa": true},
+        {"t": "Reduzida: (x + 1)² + (y + 2)² = 9; geral: x² + y² + 2x + 4y + 14 = 0", "certa": false, "erro": "A reduzida está certa, mas na passagem para a geral você somou o 9 em vez de subtrair. A conta é 1 + 4 − 9 = −4. Passar o r² para o lado esquerdo troca o sinal dele."},
+        {"t": "Reduzida: (x + 1)² + (y + 2)² = 9; geral: x² + y² + x + 2y − 4 = 0", "certa": false, "erro": "Você esqueceu o termo do meio ao desenvolver. (x + 1)² = x² + 2x + 1, e não x² + x + 1. O mesmo vale para (y + 2)² = y² + 4y + 4."}
+      ],
+      "dica": "Monte (x − a)² + (y − b)² = r² trocando o sinal do centro, e depois desenvolva os dois quadrados.",
+      "resposta": "Reduzida: (x + 1)² + (y + 2)² = 9. Geral: x² + y² + 2x + 4y − 4 = 0.",
+      "ouro": "Reduzida = centro com sinal trocado e r² do outro lado; geral = desenvolver os quadrados e passar tudo para a esquerda.",
+      "jeitos": {
+        "visual": "Pense num compasso com a ponta seca em (−1, −2) e abertura 3. O lápis risca todos os pontos que ficam a 3 do centro. A equação reduzida diz exatamente isso: (x − a)² + (y − b)² = r². Aqui a = −1 e b = −2, então os parênteses ficam (x + 1) e (y + 2). O sinal dentro do parêntese é o contrário do sinal do centro.",
+        "receita": [
+          "Anote centro e raio: a = −1, b = −2, r = 3.",
+          "Escreva (x − a)² + (y − b)² = r², isto é, (x − (−1))² + (y − (−2))² = 3².",
+          "Limpe os sinais e calcule o quadrado: (x + 1)² + (y + 2)² = 9. Essa é a reduzida.",
+          "Desenvolva: x² + 2x + 1 + y² + 4y + 4 = 9.",
+          "Passe o 9 para a esquerda: x² + y² + 2x + 4y + 1 + 4 − 9 = 0.",
+          "Some os números soltos: 1 + 4 − 9 = −4. A geral é x² + y² + 2x + 4y − 4 = 0."
+        ],
+        "cotidiano": "Um aspersor de jardim fica cravado num ponto e molha tudo até 3 metros dele. O ponto do aspersor é o centro, os 3 metros são o raio. Para dizer se uma planta está molhada, você mede a distância até o aspersor e compara com 3. Medir a distância ao quadrado e comparar com 9 dá o mesmo resultado e dispensa a raiz.",
+        "trabalho": "É como uma regra de conciliação com tolerância. O centro é o valor esperado, o raio é a folga aceita. Uma linha cai dentro da regra se a distância ao valor esperado, ao quadrado, não passa de r². Na planilha: `=(A2+1)^2+(B2+2)^2<=9` marca os pontos que ficam dentro. Com `=9` no lugar de `<=9` você pega só os que estão na borda.",
+        "conversa": [
+          {"quem": "Você", "fala": "O centro é (−1, −2). Então escrevo (x − 1)² + (y − 2)² = 9?"},
+          {"quem": "Monitor", "fala": "Confira o sinal. A fórmula é (x − a)², com a = −1. Quanto dá x − (−1)?"},
+          {"quem": "Você", "fala": "x + 1. E no y, y + 2."},
+          {"quem": "Monitor", "fala": "Certo. E no lado direito, entra o 3 ou o 3²?"},
+          {"quem": "Você", "fala": "O 3², que é 9. Depois desenvolvo e passo o 9 para a esquerda."},
+          {"quem": "Monitor", "fala": "Some os números soltos: 1 + 4 − 9. Quanto sobra?"},
+          {"quem": "Você", "fala": "−4. A geral fica x² + y² + 2x + 4y − 4 = 0."}
+        ],
+        "erro": "Dois tropeços aparecem. O primeiro é copiar o centro sem trocar o sinal e escrever (x − 1)² + (y − 2)². O segundo é colocar r em vez de r² no lado direito. Para testar, ponha o centro na equação: o lado esquerdo tem de dar 0, e o lado direito tem de ser o quadrado de um raio que você consegue ver na figura.",
+        "confira": "Teste um ponto a 3 do centro, como (2, −2): vai 3 para a direita, sem mexer no y. Na reduzida: (2 + 1)² + (−2 + 2)² = 9 + 0 = 9. Bate. Na geral: 4 + 4 + 4 − 8 − 4 = 0. Também bate. O centro (−1, −2) dá 1 + 4 − 2 − 8 − 4 = −9, que é −r²: ficou dentro, como deve.",
+        "atalho": "Na geral, o termo de x é 2 vezes o oposto do centro em x: 2 · 1 = 2. O de y é 2 · 2 = 4. O número solto é a² + b² − r² = 1 + 4 − 9 = −4. Com essa regra você escreve a geral sem desenvolver nada, só conferindo cada pedaço."
+      }
+    },
+    {
+      "id": "ga-s6-l9q1b",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 3,
+      "tema": "Circunferência: equação reduzida e geral",
+      "origem": "Lista 9 · Q1b",
+      "enunciado": "Determine a equação reduzida e a equação geral da circunferência de centro C₀ = (−5, 2) e raio r = 2.",
+      "alternativas": [
+        {"t": "Reduzida: (x + 5)² + (y − 2)² = 4; geral: x² + y² + 10x − 4y + 25 = 0", "certa": true},
+        {"t": "Reduzida: (x − 5)² + (y + 2)² = 4; geral: x² + y² − 10x + 4y + 25 = 0", "certa": false, "erro": "Você usou o centro (5, −2), com os dois sinais trocados ao contrário. Como o centro é (−5, 2), o parêntese de x fica (x + 5) e o de y fica (y − 2)."},
+        {"t": "Reduzida: (x + 5)² + (y − 2)² = 2; geral: x² + y² + 10x − 4y + 27 = 0", "certa": false, "erro": "No lado direito entra r², que é 2² = 4, e não o raio 2. Com 2 a constante da geral sairia 25 + 4 − 2 = 27, errada."},
+        {"t": "Reduzida: (x + 5)² + (y − 2)² = 4; geral: x² + y² + 10x − 4y + 33 = 0", "certa": false, "erro": "A reduzida está certa. Na geral você somou o 4 em vez de subtrair: 25 + 4 + 4 = 33. O certo é 25 + 4 − 4 = 25."},
+        {"t": "Reduzida: (x + 5)² + (y − 2)² = 4; geral: x² + y² + 5x − 2y + 25 = 0", "certa": false, "erro": "Ao desenvolver (x + 5)² você tomou 5x. O termo do meio é 2 · 5 · x = 10x, e em y é 2 · 2 · y = 4y."}
+      ],
+      "dica": "Troque o sinal das coordenadas do centro dentro dos parênteses, ponha r² = 4 à direita e desenvolva.",
+      "resposta": "Reduzida: (x + 5)² + (y − 2)² = 4. Geral: x² + y² + 10x − 4y + 25 = 0.",
+      "ouro": "O número solto da geral é a² + b² − r²; aqui, 25 + 4 − 4 = 25.",
+      "jeitos": {
+        "visual": "Marque o ponto (−5, 2) no plano: cinco casas para a esquerda e duas para cima. Agora abra o compasso em 2 e gire. A curva passa por (−3, 2), (−7, 2), (−5, 4) e (−5, 0). Esses quatro pontos são o topo, o fundo e as laterais, e a reduzida os descreve com (x + 5)² + (y − 2)² = 4.",
+        "receita": [
+          "Leia o centro: a = −5 e b = 2. O raio é r = 2.",
+          "Escreva (x − (−5))² + (y − 2)² = 2², que limpa para (x + 5)² + (y − 2)² = 4.",
+          "Desenvolva (x + 5)²: x² + 10x + 25.",
+          "Desenvolva (y − 2)²: y² − 4y + 4.",
+          "Some os dois e passe o 4 do lado direito: x² + y² + 10x − 4y + 25 + 4 − 4 = 0.",
+          "A geral é x² + y² + 10x − 4y + 25 = 0."
+        ],
+        "cotidiano": "Um poço artesiano fica a 5 metros a oeste da esquina e 2 metros ao norte dela. O pátio que ele regou vai até 2 metros em volta. Você precisa dizer, para qualquer ponto do terreno, se ele entra no círculo regado. Basta medir o quadrado da distância até o poço e ver se é no máximo 4.",
+        "trabalho": "Pense num filtro de SQL com dois critérios próximos: o valor X perto de −5 e o valor Y perto de 2. Em vez de dois intervalos, a circunferência pede um único teste: `WHERE (x + 5)*(x + 5) + (y − 2)*(y − 2) <= 4`. A condição junta os dois eixos numa só medida de distância, e é por isso que o termo ao quadrado aparece nos dois.",
+        "conversa": [
+          {"quem": "Você", "fala": "O centro é (−5, 2). Ponho (x − 5) e (y + 2)?"},
+          {"quem": "Monitor", "fala": "Esses são os sinais de um centro em (5, −2). Qual é a regra para o sinal?"},
+          {"quem": "Você", "fala": "É trocar o sinal do centro. Então (x + 5) e (y − 2)."},
+          {"quem": "Monitor", "fala": "Isso. E o raio 2, entra como 2 ou como 4?"},
+          {"quem": "Você", "fala": "Como 4, porque é r²."},
+          {"quem": "Monitor", "fala": "Desenvolva e some os números soltos com o sinal certo. Quanto dá?"},
+          {"quem": "Você", "fala": "25 + 4 − 4 = 25. A geral é x² + y² + 10x − 4y + 25 = 0."}
+        ],
+        "erro": "O erro mais comum nesta questão é pegar o centro com os sinais invertidos, (5, −2), e acertar o resto. O segundo é esquecer que o raio entra ao quadrado. Teste simples: a geral deve dar 0 no ponto do topo, (−5, 4). Na geral errada com 5x e −2y isso não acontece.",
+        "confira": "Confira com o ponto (−3, 2), que fica 2 à direita do centro. Na reduzida: (−3 + 5)² + (2 − 2)² = 4 + 0 = 4. Na geral: 9 + 4 − 30 − 8 + 25 = 0. As duas fecham. Se você tivesse usado x² + y² − 10x, o ponto daria 9 + 4 + 30 − 8 + 25 = 60, bem longe de zero.",
+        "atalho": "Na geral, o coeficiente de x é o dobro do oposto de a: 2 · 5 = 10. O de y é o dobro do oposto de b: −2 · 2 = −4. O termo solto é 25 + 4 − 4 = 25, que é 25 porque o 4 do centro e o 4 do raio se cancelam. Aqui, ver isso evita o desenvolvimento."
+      }
+    },
+    {
+      "id": "ga-s6-l9q1c",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Circunferência com centro fracionário",
+      "origem": "Lista 9 · Q1c",
+      "enunciado": "Determine a equação reduzida e a equação geral da circunferência de centro C₀ = (1/2, −1/3) e raio r = √3.",
+      "alternativas": [
+        {"t": "Reduzida: (x + 1/2)² + (y − 1/3)² = 3; geral: x² + y² + x − (2/3)y − 95/36 = 0", "certa": false, "erro": "Você usou os sinais do centro como estão escritos nos parênteses. O centro é (1/2, −1/3), então os parênteses são (x − 1/2) e (y + 1/3), com sinal trocado."},
+        {"t": "Reduzida: (x − 1/2)² + (y + 1/3)² = √3; geral: x² + y² − x + (2/3)y + 13/36 − √3 = 0", "certa": false, "erro": "No lado direito entra r² = (√3)² = 3, e não o √3. Com raiz ali, a curva teria raio 3^(1/4), bem menor do que o pedido."},
+        {"t": "Reduzida: (x − 1/2)² + (y + 1/3)² = 3; geral: x² + y² − x + (2/3)y + 121/36 = 0", "certa": false, "erro": "A reduzida está certa. Na geral você somou o 3 (13/36 + 108/36 = 121/36). Era para subtrair: 13/36 − 108/36 = −95/36."},
+        {"t": "Reduzida: (x − 1/2)² + (y + 1/3)² = 3; geral: x² + y² − x + (2/3)y − 3 = 0", "certa": false, "erro": "Você só subtraiu o 3 e esqueceu de somar os quadrados do centro, (1/2)² = 1/4 e (1/3)² = 1/9. O termo solto é 1/4 + 1/9 − 3."},
+        {"t": "Reduzida: (x − 1/2)² + (y + 1/3)² = 3; geral: x² + y² − x + (2/3)y − 95/36 = 0", "certa": true}
+      ],
+      "dica": "O termo solto da geral é a² + b² − r². Some 1/4 e 1/9 com denominador 36 e subtraia 3.",
+      "resposta": "Reduzida: (x − 1/2)² + (y + 1/3)² = 3. Geral: x² + y² − x + (2/3)y − 95/36 = 0.",
+      "ouro": "Frações no centro seguem a mesma regra: troque o sinal, eleve ao quadrado e some com denominador comum.",
+      "jeitos": {
+        "visual": "O centro fica numa posição quebrada: meio passo à direita da origem e um terço de passo para baixo. Não precisa desenhar com régua. Basta saber que o compasso gira em torno desse ponto com abertura √3, que é um pouco menos que 2. O raio ao quadrado vale 3, e é ele que fica sozinho no lado direito da reduzida.",
+        "receita": [
+          "Leia o centro: a = 1/2, b = −1/3. O raio é r = √3, então r² = 3.",
+          "Escreva a reduzida trocando o sinal do centro: (x − 1/2)² + (y + 1/3)² = 3.",
+          "Desenvolva (x − 1/2)²: x² − x + 1/4.",
+          "Desenvolva (y + 1/3)²: y² + (2/3)y + 1/9.",
+          "Passe o 3 para a esquerda e some os números soltos: 1/4 + 1/9 − 3 = 9/36 + 4/36 − 108/36 = −95/36.",
+          "A geral é x² + y² − x + (2/3)y − 95/36 = 0."
+        ],
+        "cotidiano": "Pense em dividir uma conta de restaurante com centavos que não fecham. Você sempre leva tudo ao mesmo denominador antes de somar. Aqui é igual: 1/4 e 1/9 só somam quando viram 9/36 e 4/36. O 3 do raio também vira 108/36. Só depois dá para fazer 9 + 4 − 108 e obter −95 sobre 36.",
+        "trabalho": "É a mesma disciplina de uma planilha com parcelas em frações: leve tudo ao mesmo denominador antes de somar. Na célula, `=1/4+1/9-3` dá −2,6389, e −95/36 dá o mesmo valor. A conferência no Excel confirma que a fração está certa, mas a resposta de prova continua sendo −95/36, sem arredondar.",
+        "conversa": [
+          {"quem": "Você", "fala": "O centro tem fração. A regra do sinal muda?"},
+          {"quem": "Monitor", "fala": "Não. Continua sendo trocar o sinal. Como fica o parêntese do y?"},
+          {"quem": "Você", "fala": "O centro em y é −1/3, então (y + 1/3)."},
+          {"quem": "Monitor", "fala": "Certo. Para a geral, quanto vale a² + b²?"},
+          {"quem": "Você", "fala": "1/4 + 1/9. Com 36 embaixo, 9/36 + 4/36 = 13/36."},
+          {"quem": "Monitor", "fala": "E o raio? r² vale quanto, sendo r = √3?"},
+          {"quem": "Você", "fala": "3, que é 108/36. A constante é 13/36 − 108/36 = −95/36."}
+        ],
+        "erro": "Os erros mais comuns: usar √3 no lado direito em vez de 3, e esquecer de somar os quadrados das coordenadas do centro. O segundo leva a x² + y² − x + (2/3)y − 3, que não passa por nenhum ponto da circunferência certa. Outro erro é errar a soma das frações: 1/4 + 1/9 não é 2/13.",
+        "confira": "Verifique um ponto: (1/2, −1/3 + √3) fica a √3 acima do centro. Na reduzida: 0 + (√3)² = 3. Na geral, os termos são mais longos. Por isso prefira conferir o centro na geral: 1/4 + 1/9 − 1/2 − 2/9 − 95/36 = 9/36 + 4/36 − 18/36 − 8/36 − 95/36 = −108/36 = −3, que é −r². Fecha.",
+        "atalho": "Na geral, o coeficiente de x é −2a = −1 e o de y é −2b = 2/3. O termo solto é a² + b² − r². Leve os três números para 36 avos antes de somar: 9 + 4 − 108 = −95. O denominador comum de 4, 9 e 1 é 36, e fazer isso primeiro evita errar o sinal."
+      }
+    },
+    {
+      "id": "ga-s6-l9q2a",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 3,
+      "tema": "Centro e raio a partir da equação geral",
+      "origem": "Lista 9 · Q2a",
+      "enunciado": "Determine o centro e o raio da circunferência de equação x² + y² − 8x + 12 = 0.",
+      "alternativas": [
+        {"t": "Centro (−4, 0) e raio 2", "certa": false, "erro": "Você pegou o sinal do termo −8x como está. O centro tem o sinal oposto da metade: −8x = −2ax, então a = 4. O centro é (4, 0)."},
+        {"t": "Centro (4, 0) e raio 2", "certa": true},
+        {"t": "Centro (4, 0) e raio 4", "certa": false, "erro": "Você completou o quadrado e parou em (x − 4)² + y² = 16, esquecendo de usar o 12. O 12 tem de ser passado: (x − 4)² − 16 + y² + 12 = 0, e r² = 16 − 12 = 4."},
+        {"t": "Centro (8, 0) e raio 2√13", "certa": false, "erro": "Você usou −8 como se fosse a coordenada do centro, sem dividir por 2. O coeficiente de x é −2a, então a = 4. Daí r² = 16 − 12 = 4, não 64 − 12 = 52."},
+        {"t": "Centro (4, 0) e raio 2√7", "certa": false, "erro": "O centro está certo. No raio você somou o 12: 16 + 12 = 28. Como o 12 está na equação com sinal positivo, ele sai do 16: r² = a² + b² − 12 = 4."}
+      ],
+      "dica": "Divida o coeficiente de x por −2 para achar a. Depois r² = a² + b² − (termo solto).",
+      "resposta": "Centro (4, 0) e raio 2.",
+      "ouro": "Completar quadrado: metade do coeficiente, elevada ao quadrado, e depois subtrai o termo solto.",
+      "jeitos": {
+        "visual": "A equação x² + y² − 8x + 12 = 0 descreve uma circunferência que não está centrada na origem. O termo −8x puxa o centro para a direita: a metade de 8 é 4. Não há termo em y, então o centro está no eixo x, em (4, 0). A circunferência toca o eixo x em 2 e 6, que ficam a 2 de cada lado do centro.",
+        "receita": [
+          "Junte os termos de x: x² − 8x. Para virar quadrado, falta (8/2)² = 16.",
+          "Some 16 nos dois lados: x² − 8x + 16 + y² + 12 = 16.",
+          "Fatore o quadrado: (x − 4)² + y² + 12 = 16.",
+          "Passe o 12: (x − 4)² + y² = 16 − 12 = 4.",
+          "Compare com (x − a)² + (y − b)² = r²: a = 4, b = 0, r² = 4.",
+          "Centro (4, 0) e raio r = √4 = 2."
+        ],
+        "cotidiano": "É como achar o meio de uma sala medindo as duas paredes. A equação dá a soma de dois quadrados e te deixa a pergunta: em torno de que ponto? Você corrige a descentralização dividindo por 2 o coeficiente de x, que diz quanto a sala está deslocada. Depois confere se sobra espaço: 16 de ocupação menos 12 já usados deixa 4.",
+        "trabalho": "Pense num balancete com uma conta que só fecha depois de um ajuste. Você leva 16 para os dois lados, como ajuste de contrapartida, e o saldo se mantém. Na planilha, com o coeficiente na célula A1 e o termo solto em A2: `=RAIZ((A1/2)^2 - A2)` dá o raio 2, e `=-A1/2` dá o centro 4. Usar a própria fórmula evita repetir a conta.",
+        "conversa": [
+          {"quem": "Você", "fala": "Tem −8x. O centro é −4 ou 4?"},
+          {"quem": "Monitor", "fala": "Compare com −2ax. Se −2a = −8, quanto vale a?"},
+          {"quem": "Você", "fala": "a = 4. E como não tem y, b = 0."},
+          {"quem": "Monitor", "fala": "Certo. Agora o raio: elevo a ao quadrado e tiro o termo solto."},
+          {"quem": "Você", "fala": "16 − 12 = 4. Então r² = 4 e r = 2."},
+          {"quem": "Monitor", "fala": "Se tivesse dado 28, o que isso diria?"},
+          {"quem": "Você", "fala": "Que eu somei o 12 em vez de subtrair."}
+        ],
+        "erro": "O erro típico é dizer que o centro é (−4, 0) porque vê o sinal de menos na frente do 8x. A conta é o contrário: o centro tem o sinal oposto do coeficiente, dividido por 2. O segundo erro é parar em r² = 16, esquecendo o 12. Se r² der negativo ou zero, a equação não é circunferência.",
+        "confira": "Teste o ponto (6, 0), que deve estar na curva: 36 + 0 − 48 + 12 = 0. Bate. Teste (2, 0): 4 − 16 + 12 = 0. Também bate. Os dois ficam a 2 do centro (4, 0), na horizontal. Isso confirma centro e raio sem refazer a conta de completar quadrados.",
+        "atalho": "Para x² + y² + Dx + Ey + F = 0, o centro é (−D/2, −E/2) e r² = (D/2)² + (E/2)² − F. Aqui D = −8, E = 0, F = 12: centro (4, 0) e r² = 16 + 0 − 12 = 4. Vale a pena decorar, mas entenda de onde vem: é só completar quadrados."
+      }
+    },
+    {
+      "id": "ga-s6-l9q2b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Centro e raio a partir da equação geral",
+      "origem": "Lista 9 · Q2b",
+      "enunciado": "Determine o centro e o raio da circunferência de equação x² + y² − 16x − 8y + 67 = 0.",
+      "alternativas": [
+        {"t": "Centro (−8, −4) e raio √13", "certa": false, "erro": "Você leu o sinal dos coeficientes como o do centro. Com −16x e −8y, as metades são −8 e −4, e o centro é o oposto: (8, 4)."},
+        {"t": "Centro (8, 4) e raio 7√3", "certa": false, "erro": "Você somou o 67: 64 + 16 + 67 = 147, e √147 = 7√3. O termo solto sai: r² = 64 + 16 − 67 = 13."},
+        {"t": "Centro (16, 8) e raio √253", "certa": false, "erro": "Você não dividiu os coeficientes por 2. O centro é metade de 16 e de 8, ou seja, (8, 4). O raio sai de 64 + 16 − 67 = 13."},
+        {"t": "Centro (8, 4) e raio √13", "certa": true},
+        {"t": "Centro (8, 4) e raio 13", "certa": false, "erro": "O centro está certo. Você parou em r² = 13 e deixou o 13 como raio. O raio é a raiz: √13 ≈ 3,61."}
+      ],
+      "dica": "Metade dos coeficientes, com sinal trocado, dá o centro. O raio ao quadrado é 8² + 4² − 67.",
+      "resposta": "Centro (8, 4) e raio √13.",
+      "ouro": "r² = a² + b² − termo solto; o raio é a raiz desse número, e o r² nunca é o raio.",
+      "jeitos": {
+        "visual": "Duas coordenadas deslocadas: −16x empurra o centro 8 para a direita e −8y o empurra 4 para cima. O centro está em (8, 4). O raio é bem menor que o deslocamento, √13, uns 3,6. A curva fica longe da origem: da origem ao centro são √80, mais de 8, e o raio é pequeno, então ela não passa pela origem.",
+        "receita": [
+          "Metade de cada coeficiente, com sinal trocado: a = 16/2 = 8 e b = 8/2 = 4.",
+          "Centro (8, 4).",
+          "Complete os quadrados: (x − 8)² + (y − 4)² = 64 + 16 − 67.",
+          "Calcule r² = 80 − 67 = 13.",
+          "Tire a raiz: r = √13.",
+          "Resposta: centro (8, 4) e raio √13."
+        ],
+        "cotidiano": "Um terreno com muro tem pontos de referência apontados por duas medidas, 16 e 8. Para achar o centro, você mede a metade de cada uma, como quando dobra uma folha ao meio. O raio é o que sobra do espaço total (64 + 16 = 80) depois de descontar o custo fixo de 67.",
+        "trabalho": "Na conciliação, o termo solto é o ajuste que falta para fechar o saldo. Aqui, 80 é o total e 67 é o ajuste. O resíduo de 13 é o que dá o raio. Na planilha: `=RAIZ((16/2)^2+(8/2)^2-67)` devolve 3,6056. Esse número só serve de conferência: na prova, a resposta é √13, sem arredondar.",
+        "conversa": [
+          {"quem": "Você", "fala": "Os coeficientes são −16 e −8. O centro é (−8, −4)?"},
+          {"quem": "Monitor", "fala": "Compare com −2a e −2b. Quanto valem a e b?"},
+          {"quem": "Você", "fala": "a = 8 e b = 4. O centro é (8, 4)."},
+          {"quem": "Monitor", "fala": "Agora o raio. Some os quadrados e tire o termo solto."},
+          {"quem": "Você", "fala": "64 + 16 − 67 = 13."},
+          {"quem": "Monitor", "fala": "E esse 13 é o raio?"},
+          {"quem": "Você", "fala": "Não, é o r². O raio é √13."}
+        ],
+        "erro": "Três tropeços possíveis. Trocar o sinal do centro, dar o raio como 13 em vez de √13, ou somar o termo solto. Para pegar o terceiro, lembre que 67 é maior que 64 e menor que 80: o raio precisa ser real, e r² = 80 − 67 = 13 é positivo. Se desse negativo, a equação não seria circunferência.",
+        "confira": "Teste um ponto a √13 do centro. Por exemplo, (8 + 2, 4 + 3) = (10, 7), pois 2² + 3² = 13. Na equação: 100 + 49 − 160 − 56 + 67 = 0. Bate. Isso confirma o centro (8, 4) e r² = 13 sem depender de nenhuma regra decorada.",
+        "atalho": "Use D = −16, E = −8, F = 67. Centro (−D/2, −E/2) = (8, 4). r² = (D/2)² + (E/2)² − F = 64 + 16 − 67 = 13. O número final é pequeno e positivo, o que já é bom sinal: se desse algo gigante ou negativo, você teria errado o sinal do F."
+      }
+    }
+  ]
+}

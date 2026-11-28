@@ -19,6 +19,17 @@ ESPERADO = {
     "Lista 7": ["1" + c for c in "abcdef"] + ["2", "3", "4", "5", "6", "7", "8"],
     "Lista 8": ["1" + c for c in "abcdefghi"] + ["2", "3a", "3b", "4", "5", "6", "7", "8"] +
                ["9" + c for c in "abcdefghij"] + ["10" + c for c in "abcdefghij"] + ["11"],
+    # Listas 9 a 14: bloco "Semana 4 e 5 - Conicas e Quadricas" (semana 6 do site), entraram em 28/11/2026.
+    "Lista 9": ["1a", "1b", "1c"] + ["2" + c for c in "abcde"] + ["3", "4", "5", "6", "7", "8"] +
+               ["9" + c for c in "abcde"] + ["10"] + ["11" + c for c in "abcd"] + ["12"],
+    "Lista 10": ["1" + c for c in "abcd"] + ["2"] + ["3" + c for c in "abcd"] + ["4", "5"] +
+                ["6" + c for c in "abcdef"] + ["7", "8", "9"] + ["10" + c for c in "abc"] +
+                ["11" + c for c in "abcde"] + ["12", "13", "14"],
+    "Lista 11": ["1", "2", "3", "4", "5", "6", "7", "8", "9a", "9b", "9c", "10a", "10b", "11", "12", "13"],
+    "Lista 12": ["1" + c for c in "abcdefg"] + ["2a", "2b", "2c"] + [str(n) for n in range(3, 14)],
+    "Lista 13": ["1" + c for c in "abcdefg"] + ["2a", "2b", "2c", "3a", "3b", "3c", "4", "5", "6", "7", "8", "9"],
+    "Lista 14": ["1" + c for c in "abcdefg"] + ["2", "3a", "3b", "3c", "4a", "4b", "4c", "5a", "5b", "5c"] +
+                ["6" + c for c in "abcdef"] + ["7", "8"] + ["9" + c for c in "abcde"],
 }
 
 

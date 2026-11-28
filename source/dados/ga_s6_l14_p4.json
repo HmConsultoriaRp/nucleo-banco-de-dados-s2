@@ -1,0 +1,246 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-l14q6b",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Cone elíptico cortado por x = 4",
+      "origem": "Lista 14 · Q6b",
+      "enunciado": "Seja S o cone elíptico S: x²/4 + y²/16 = z². Determine, caso exista, a interseção com o plano x = 4.",
+      "alternativas": [
+        {"t": "Hipérbole: z² − y²/16 = 1", "certa": false, "erro": "Você usou x = 4 em vez de x² = 16. Em x²/4, o x vai ao quadrado: 16/4 = 4, e não 4/4 = 1."},
+        {"t": "Hipérbole: z²/4 − y²/64 = 1", "certa": true},
+        {"t": "Hipérbole: z²/4 − y²/16 = 1", "certa": false, "erro": "Você dividiu só o z² por 4. Para chegar ao 1, divida tudo por 4: 4/4 = 1, y²/16 ÷ 4 = y²/64."},
+        {"t": "Hipérbole: y²/64 − z²/4 = 1", "certa": false, "erro": "Os sinais estão trocados. Passando y²/16 para o outro lado, sobra z² positivo e y² negativo, então z² fica à frente."},
+        {"t": "Elipse: x²/16 + y²/64 = 1", "certa": false, "erro": "Essa elipse é o corte do plano z = 2. Em x = 4, o x some e z e y ficam ligados por uma hipérbole."}
+      ],
+      "dica": "Troque x por 4 e leve tudo para a forma com 1 do lado direito. Preste atenção em x² = 16.",
+      "resposta": "Com x = 4: 16/4 + y²/16 = z², então z² − y²/16 = 4. Dividindo por 4: z²/4 − y²/64 = 1, uma hipérbole.",
+      "jeitos": {
+        "visual": "O cone abre ao longo do eixo z. O plano x = 4 é uma parede em pé, longe do eixo, que corta o cone de lado sem passar pela ponta. Cortar de lado, fora do eixo, mostra uma hipérbole: dois ramos, um em z > 0 e outro em z < 0, com os vértices em z = ±2.",
+        "receita": [
+          "Substitua x = 4: 4²/4 + y²/16 = z².",
+          "Calcule 16/4 = 4: 4 + y²/16 = z².",
+          "Passe y²/16 para o outro lado: z² − y²/16 = 4.",
+          "Divida tudo por 4 para o lado direito virar 1: z²/4 − y²/64 = 1.",
+          "Com sinal de menos e termo positivo em z, é hipérbole com ramos ao longo de z."
+        ],
+        "cotidiano": "Uma ampulheta de areia cortada por uma faca vertical que passa afastada do eixo, a uns passos do gargalo. A superfície do corte não é um X, porque a faca não passa pela ponta. Mostra duas curvas abertas, uma em cima e outra embaixo, sem se encontrar.",
+        "trabalho": "Normalizar para 1 é como dividir uma coluna pelo total para virar proporção. Depois de dividir por 4, os denominadores 4 e 64 aparecem diretamente: a² = 4 e b² = 64. É o mesmo gesto de padronizar uma planilha antes de comparar, e a leitura dos semieixos fica imediata.",
+        "conversa": [
+          {"quem": "Você", "fala": "Com x = 4, x²/4 vale 4/4 = 1, certo?"},
+          {"quem": "Monitor", "fala": "O x vai ao quadrado. Quanto é 4²?"},
+          {"quem": "Você", "fala": "16. Então 16/4 = 4."},
+          {"quem": "Monitor", "fala": "Sobrou 4 + y²/16 = z². Como deixar o lado direito igual a 1?"},
+          {"quem": "Você", "fala": "Passo y²/16 para lá e divido tudo por 4. Dá z²/4 − y²/64 = 1."}
+        ],
+        "erro": "O erro mais comum é esquecer de elevar: x²/4 com x = 4 vale 16/4 = 4, e não 1. O segundo é dividir só um termo por 4, deixando z²/4 − y²/16. Para normalizar, todos os termos são divididos, inclusive o y²/16, que vira y²/64.",
+        "confira": "Teste o vértice z = 2, y = 0, x = 4: x²/4 = 4 e z² = 4, serve. Na forma reduzida: 4/4 − 0 = 1, serve. Teste y = 8: y²/64 = 1, então z²/4 = 2 e z² = 8; no original, 4 + 64/16 = 8. Bateu.",
+        "atalho": "Em x = k, o x²/4 vira uma constante k²/4. Se for positiva, o corte é hipérbole com ramos ao longo de z; se for zero (k = 0), são retas. A forma reduzida divide tudo por essa constante."
+      }
+    },
+    {
+      "id": "ga-s6-l14q6c",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Cone elíptico cortado por y = 0",
+      "origem": "Lista 14 · Q6c",
+      "enunciado": "Seja S o cone elíptico S: x²/4 + y²/16 = z². Determine, caso exista, a interseção com o plano y = 0.",
+      "alternativas": [
+        {"t": "Retas concorrentes: X = (0, 0, 0) + λ(±4, 0, 1)", "certa": false, "erro": "Você usou o denominador errado. De x²/4 = z² sai x² = 4z², então x = ±2z, e a direção é (±2, 0, 1)."},
+        {"t": "Hipérbole: x²/4 − z² = 1", "certa": false, "erro": "Você pôs 1 no lado direito. Com y = 0, sobra x²/4 = z², com 0 do outro lado: o resultado são retas."},
+        {"t": "Um ponto: (0, 0, 0)", "certa": false, "erro": "O ponto só aparece em z = 0. Em y = 0, x e z estão ligados por x = ±2z, que são duas retas inteiras."},
+        {"t": "Retas concorrentes: X = (0, 0, 0) + λ(±2, 0, 1)", "certa": true},
+        {"t": "Retas paralelas: X = (±2, 0, 0) + λ(0, 0, 1)", "certa": false, "erro": "Essas retas paralelas são de cilindros. O cone passa pela origem, e as retas do corte se cruzam nela."}
+      ],
+      "dica": "Com y = 0, sobra x²/4 = z². Tire a raiz dos dois lados, com os dois sinais.",
+      "resposta": "Com y = 0: x²/4 = z², então x = ±2z. Duas retas que se cruzam na origem: X = (0, 0, 0) + λ(±2, 0, 1).",
+      "jeitos": {
+        "visual": "O plano y = 0 passa pelo eixo do cone, assim como x = 0, e o corta ao meio. No plano xz, aparece um X: duas retas que se cruzam na origem. Cada reta anda 2 em x para cada 1 em z, mais fechada que as do corte x = 0, que andam 4 em y para cada 1 em z.",
+        "receita": [
+          "Substitua y = 0: x²/4 = z².",
+          "Multiplique por 4: x² = 4z².",
+          "Tire a raiz dos dois lados: x = 2z ou x = −2z.",
+          "Cada equação descreve uma reta pela origem, com direção (2, 0, 1) e (−2, 0, 1).",
+          "Resposta: X = (0, 0, 0) + λ(±2, 0, 1)."
+        ],
+        "cotidiano": "O mesmo funil duplo da ampulheta, agora cortado por uma faca que passa pelo gargalo, num sentido diferente do corte anterior. Aparece de novo um X, mas com outra inclinação: neste corte, as retas são mais fechadas, porque o semieixo em x (2) é menor que o de y (4).",
+        "trabalho": "Um filtro WHERE y = 0 reduz a regra a x² = 4z². Sai x = 2z ou x = −2z: duas relações proporcionais, como duas taxas fixas. Em planilha, é como ter duas colunas calculadas, uma com fator 2 e outra com fator −2, que se encontram em zero.",
+        "conversa": [
+          {"quem": "Você", "fala": "Com y = 0 sobrou x²/4 = z². Direção (±4, 0, 1)?"},
+          {"quem": "Monitor", "fala": "Multiplique por 4 dos dois lados. O que fica?"},
+          {"quem": "Você", "fala": "x² = 4z²."},
+          {"quem": "Monitor", "fala": "Tire a raiz."},
+          {"quem": "Você", "fala": "x = ±2z. A direção é (±2, 0, 1)."}
+        ],
+        "erro": "O erro comum é misturar com o corte x = 0, que usa 16 e dá direção (0, ±4, 1). Aqui o denominador de x é 4, e a raiz é 2. Outro é responder hipérbole: sem o 1, o resultado é zero, e zero dá retas.",
+        "confira": "Teste (2, 0, 1): 4/4 + 0 = 1 = 1², serve. Teste (−2, 0, 1): serve. Teste (4, 0, 1): 16/4 = 4 ≠ 1, fora. Os pontos andam em x = ±2z. Bateu.",
+        "atalho": "Em y = 0 ou x = 0, o corte do cone passa pelo eixo e dá retas concorrentes. A direção sai da raiz do denominador que sobrou: 4 dá 2 em x, 16 dá 4 em y."
+      }
+    },
+    {
+      "id": "ga-s6-l14q6d",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Cone elíptico cortado por y = 4",
+      "origem": "Lista 14 · Q6d",
+      "enunciado": "Seja S o cone elíptico S: x²/4 + y²/16 = z². Determine, caso exista, a interseção com o plano y = 4.",
+      "alternativas": [
+        {"t": "Hipérbole: z² − x²/4 = 1", "certa": true},
+        {"t": "Hipérbole: x²/4 − z² = 1", "certa": false, "erro": "Os sinais estão trocados. Em y = 4, sobra 1 + x²/4 = z², com z² positivo. Os ramos abrem ao longo de z, e não de x."},
+        {"t": "Hipérbole: z² − x²/4 = 16", "certa": false, "erro": "Você usou y = 4 e esqueceu de dividir por 16. O termo em y é y²/16 = 16/16 = 1, e não 16."},
+        {"t": "Retas concorrentes: x = ±2z", "certa": false, "erro": "Você ignorou o termo do y. Em y = 4, ele vale 1, e a conta fica z² − x²/4 = 1. Sem o 1, seria o corte por y = 0."},
+        {"t": "Elipse: x²/4 + z² = 1", "certa": false, "erro": "Você trocou o sinal. Passando x²/4 para o outro lado, ele fica negativo, e a elipse só aparece quando os dois quadrados têm o mesmo sinal."}
+      ],
+      "dica": "Troque y por 4, calcule 16/16 e leve x²/4 para o lado de z².",
+      "resposta": "Com y = 4: x²/4 + 16/16 = z², então z² − x²/4 = 1, uma hipérbole.",
+      "jeitos": {
+        "visual": "O plano y = 4 é uma parede em pé, deslocada do eixo, que corta o cone de lado sem passar pela ponta. Mostra uma hipérbole com dois ramos: um em z ≥ 1 e outro em z ≤ −1. O 1 é a altura em que cada ramo começa, em x = 0.",
+        "receita": [
+          "Substitua y = 4: x²/4 + 4²/16 = z².",
+          "Calcule: 16/16 = 1, então x²/4 + 1 = z².",
+          "Passe x²/4 para o outro lado: z² − x²/4 = 1.",
+          "O lado direito já é 1, então a forma reduzida está pronta: a² = 1 e b² = 4.",
+          "Resposta: hipérbole com ramos abrindo ao longo de z."
+        ],
+        "cotidiano": "A ampulheta cortada por uma faca vertical que passa a meio caminho entre o gargalo e a borda. Em vez de um X, a faca mostra duas curvas abertas, que se afastam do centro. Quanto mais distante do gargalo a faca passa, mais afastados os dois ramos ficam um do outro.",
+        "trabalho": "O 1 que aparece é um custo fixo: mesmo com x = 0, o z² já vale 1. É como uma tarifa mínima numa planilha de preços, e o resto cresce com x²/4 por cima. O ponto de partida dos ramos (z = ±1) é essa tarifa mínima.",
+        "conversa": [
+          {"quem": "Você", "fala": "Com y = 4, y²/16 vale 4/16?"},
+          {"quem": "Monitor", "fala": "O y vai ao quadrado: 16. E 16 dividido por 16 dá?"},
+          {"quem": "Você", "fala": "1. Então x²/4 + 1 = z²."},
+          {"quem": "Monitor", "fala": "Leve x²/4 para o lado de z²."},
+          {"quem": "Você", "fala": "z² − x²/4 = 1. Hipérbole."}
+        ],
+        "erro": "O erro mais comum é usar y = 4 sem elevar ao quadrado, o que daria 4/16. Outro é parar em x²/4 + 1 = z² sem reorganizar, ou deixar o sinal do x²/4 positivo e achar uma elipse. Para identificar a curva, ponha os dois quadrados do mesmo lado e confira o sinal.",
+        "confira": "Teste x = 0: z² = 1, então z = ±1. No original: 0 + 16/16 = 1 = 1², serve. Teste x = 2√3: x²/4 = 3, então z² = 4. No original: 12/4 + 1 = 4 = 2², serve. Bateu.",
+        "atalho": "Em y = k, o termo k²/16 vira constante positiva c. O corte é z² − x²/4 = c; dividindo por c, tem-se a hipérbole padrão. Em k = 4, c = 1, e a forma reduzida sai pronta."
+      }
+    },
+    {
+      "id": "ga-s6-l14q6e",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Cone elíptico cortado por z = 0",
+      "origem": "Lista 14 · Q6e",
+      "enunciado": "Seja S o cone elíptico S: x²/4 + y²/16 = z². Determine, caso exista, a interseção com o plano z = 0.",
+      "alternativas": [
+        {"t": "Elipse: x²/4 + y²/16 = 1", "certa": false, "erro": "Você pôs 1 no lado direito. Com z = 0, o z² vale 0, e a equação fica x²/4 + y²/16 = 0."},
+        {"t": "Retas concorrentes: y = ±2x, no plano z = 0", "certa": false, "erro": "Você tratou como se houvesse subtração entre os termos. Aqui há soma, e uma soma de quadrados só é zero se os dois forem zero."},
+        {"t": "Um ponto: (0, 0, 0)", "certa": true},
+        {"t": "Conjunto vazio", "certa": false, "erro": "A origem satisfaz a equação: 0 + 0 = 0 = 0². Por isso o corte não é vazio, é um ponto."},
+        {"t": "Retas paralelas: X = (±2, 0, 0) + λ(0, 0, 1)", "certa": false, "erro": "Essas retas vêm de y = 0 em cilindros. Em z = 0, as letras que sobram são x e y, e o plano não contém o eixo z."}
+      ],
+      "dica": "Com z = 0, o lado direito vira 0. A soma de dois quadrados pode ser zero?",
+      "resposta": "Com z = 0: x²/4 + y²/16 = 0. Uma soma de quadrados é 0 só quando x = 0 e y = 0. Resultado: o ponto (0, 0, 0).",
+      "jeitos": {
+        "visual": "O plano z = 0 é o chão, que passa exatamente pelo gargalo da ampulheta. Nesse nível, o funil duplo tem largura zero: as duas metades se encontram num ponto. O chão encosta no cone só na ponta, e a interseção é esse ponto.",
+        "receita": [
+          "Substitua z = 0: x²/4 + y²/16 = 0.",
+          "Lembre que x²/4 e y²/16 nunca são negativos.",
+          "Uma soma de dois números não negativos é zero só se os dois forem zero.",
+          "Logo x = 0 e y = 0.",
+          "Resposta: o ponto (0, 0, 0)."
+        ],
+        "cotidiano": "Os dois cones da ampulheta se encostam num ponto, o gargalo. Se alguém alinha uma régua horizontal exatamente nessa altura, ela toca o vidro num único ponto. Nenhum outro lugar da ampulheta está nessa altura, porque tudo mais é mais largo.",
+        "trabalho": "A regra x²/4 + y²/16 = z² funciona como um orçamento: a soma de dois custos positivos tem de igualar z². Com z = 0, o orçamento é zero, e o único jeito de dois custos positivos somarem zero é os dois serem zero. Uma verificação rápida: zero é o mínimo de cada parcela.",
+        "conversa": [
+          {"quem": "Você", "fala": "Com z = 0 sobra x²/4 + y²/16 = 0."},
+          {"quem": "Monitor", "fala": "Cada parcela pode ser negativa?"},
+          {"quem": "Você", "fala": "Não, são quadrados."},
+          {"quem": "Monitor", "fala": "Então para a soma ser zero, quanto vale cada uma?"},
+          {"quem": "Você", "fala": "Zero. Logo x = 0 e y = 0: só a origem."}
+        ],
+        "erro": "O erro mais comum é copiar a elipse com 1 no lado direito. Quem usa z = 0 deve substituir mesmo: z² vira 0. Outro é supor retas: elas aparecem quando há subtração. Aqui só há soma de quadrados.",
+        "confira": "Teste a origem: 0 + 0 = 0 = 0². Serve. Teste (2, 0, 0): 4/4 = 1 ≠ 0. Fora. Teste (0, 4, 0): 16/16 = 1 ≠ 0. Fora. Qualquer ponto diferente da origem dá soma positiva. Bateu.",
+        "atalho": "No cone x²/4 + y²/16 = z², o plano z = k dá uma elipse crescente para k diferente de zero. Em k = 0, a elipse encolhe até virar um ponto, o vértice do cone."
+      }
+    },
+    {
+      "id": "ga-s6-l14q6f",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Cone elíptico cortado por z = 2",
+      "origem": "Lista 14 · Q6f",
+      "enunciado": "Seja S o cone elíptico S: x²/4 + y²/16 = z². Determine, caso exista, a interseção com o plano z = 2.",
+      "alternativas": [
+        {"t": "Elipse: x²/4 + y²/16 = 1", "certa": false, "erro": "Você esqueceu de substituir z. Com z = 2, o lado direito vale 2² = 4, e a elipse precisa ser reduzida dividindo tudo por 4."},
+        {"t": "Elipse: x²/4 + y²/16 = 2", "certa": false, "erro": "Você usou z = 2 em vez de z² = 4. O z do lado direito está ao quadrado."},
+        {"t": "Hipérbole: x²/16 − y²/64 = 1", "certa": false, "erro": "Os sinais estão trocados. Em z = 2, a equação é x²/4 + y²/16 = 4, com soma de quadrados: elipse."},
+        {"t": "Elipse: x²/8 + y²/32 = 1", "certa": false, "erro": "Você dividiu por 2, em vez de por 4. O lado direito é z² = 4, e é por 4 que se divide: 4·4 = 16 e 16·4 = 64."},
+        {"t": "Elipse: x²/16 + y²/64 = 1", "certa": true}
+      ],
+      "dica": "Troque z por 2, calcule z² e divida a equação inteira por esse número.",
+      "resposta": "Com z = 2: x²/4 + y²/16 = 4. Dividindo por 4: x²/16 + y²/64 = 1, uma elipse com semieixos 4 (em x) e 8 (em y).",
+      "jeitos": {
+        "visual": "O plano z = 2 é um chão elevado, acima do gargalo. Nessa altura, o funil mostra uma elipse: larga em y (semieixo 8) e menos larga em x (semieixo 4). Em z = 1, a elipse seria a metade do tamanho; em z = 4, o dobro. Quanto mais alto o chão, maior o anel.",
+        "receita": [
+          "Substitua z = 2: x²/4 + y²/16 = 2².",
+          "Calcule 2² = 4: x²/4 + y²/16 = 4.",
+          "Divida tudo por 4: x²/16 + y²/64 = 1.",
+          "Leia os denominadores: 16 e 64 são os quadrados dos semieixos 4 e 8.",
+          "Resposta: elipse com o maior eixo ao longo de y."
+        ],
+        "cotidiano": "Um cone de sorvete com a ponta para baixo. Quanto mais alto o corte, mais larga a fatia. A uma altura de 2, a fatia é uma elipse com o dobro do tamanho da que apareceria a uma altura de 1. A largura cresce na mesma proporção que a altura.",
+        "trabalho": "Normalizar para 1 é como dividir tudo pelo total: x²/4 vira x²/16 e y²/16 vira y²/64. Cada denominador é multiplicado por 4, o mesmo fator que divide o lado direito. É uma mudança de escala: a conta fica igual, só em unidades diferentes.",
+        "conversa": [
+          {"quem": "Você", "fala": "Com z = 2, o lado direito vale 2?"},
+          {"quem": "Monitor", "fala": "O z está ao quadrado na equação. Quanto é 2²?"},
+          {"quem": "Você", "fala": "4. Então x²/4 + y²/16 = 4."},
+          {"quem": "Monitor", "fala": "Para o lado direito virar 1, divida tudo por quê?"},
+          {"quem": "Você", "fala": "Por 4. Dá x²/16 + y²/64 = 1."}
+        ],
+        "erro": "O erro comum é usar z = 2 sem elevar ao quadrado, deixando 2 do lado direito. Outro é dividir por 2 em vez de por 4. Se você dividir só um dos termos, a elipse sai torta: divida os dois.",
+        "confira": "Teste (4, 0, 2): 16/4 = 4 = 2², serve. Na forma reduzida: 16/16 = 1, serve. Teste (0, 8, 2): 64/16 = 4 = 2², serve. Na reduzida: 64/64 = 1. Bateu.",
+        "atalho": "Em z = k, o lado direito é k², e os semieixos ficam multiplicados por k: de 2 e 4 viram 2k e 4k. Com k = 2, saem 4 e 8, os denominadores 16 e 64."
+      }
+    },
+    {
+      "id": "ga-s6-l14q7",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Interseção de dois cilindros parabólicos",
+      "origem": "Lista 14 · Q7",
+      "enunciado": "Determine a interseção das quádricas S1: z²/4 = y e S2: −z²/2 = y.",
+      "alternativas": [
+        {"t": "Um ponto: (0, 0, 0)", "certa": false, "erro": "O ponto serve, mas x não aparece em nenhuma das duas equações. Então todo ponto (x, 0, 0) também serve, e o resultado é uma reta."},
+        {"t": "Reta: X = (0, 0, 0) + λ(1, 0, 0)", "certa": true},
+        {"t": "Parábola: z²/4 = y", "certa": false, "erro": "Essa parábola é S1 sozinha. A interseção também precisa satisfazer S2, que tem y negativo, e as duas só concordam em y = 0."},
+        {"t": "Conjunto vazio", "certa": false, "erro": "A origem satisfaz as duas: 0 = 0 e 0 = 0. Por isso a interseção não é vazia."},
+        {"t": "Retas paralelas: X = (0, 0, 0) + λ(1, 0, 0) e X = (0, 4, 4) + λ(1, 0, 0)", "certa": false, "erro": "Esse é o resultado de outro exercício, o da Q8. Aqui, y = z²/4 e y = −z²/2 só concordam em z = 0, e portanto há uma só reta."}
+      ],
+      "dica": "Iguale os dois lados que valem y e resolva para z. Depois lembre que x é livre.",
+      "resposta": "Igualando: z²/4 = −z²/2, então 3z²/4 = 0 e z = 0. Daí y = 0. Com x livre: reta X = (0, 0, 0) + λ(1, 0, 0), o eixo x.",
+      "jeitos": {
+        "visual": "S1 é uma calha que abre para o lado de y positivo, e S2 é outra que abre para y negativo, as duas com o comprimento ao longo de x. As calhas se tocam apenas na linha do fundo, onde y = 0 e z = 0. Essa linha é o próprio eixo x.",
+        "receita": [
+          "As duas equações valem y. Iguale: z²/4 = −z²/2.",
+          "Leve tudo para um lado: z²/4 + z²/2 = 0.",
+          "Some as frações: z²/4 + 2z²/4 = 3z²/4 = 0, então z² = 0 e z = 0.",
+          "Volte numa equação: y = 0²/4 = 0.",
+          "Como x não aparece, x é livre. Resposta: X = (0, 0, 0) + λ(1, 0, 0)."
+        ],
+        "cotidiano": "Duas calhas compridas, uma de boca para cima e outra de boca para baixo, encostadas pelo fundo. Elas se tocam numa linha só, no comprimento todo. Essa linha de contato é a interseção, e corre ao longo de x.",
+        "trabalho": "É um JOIN entre duas tabelas pela coluna y: S1 diz y = z²/4 e S2 diz y = −z²/2. Só casam as linhas em que os dois valores coincidem. Como um é positivo e o outro negativo, só coincidem no zero. A coluna x, sem regra, passa livre.",
+        "conversa": [
+          {"quem": "Você", "fala": "Igualei z²/4 = −z²/2 e deu z = 0."},
+          {"quem": "Monitor", "fala": "E o y?"},
+          {"quem": "Você", "fala": "y = 0. Então o ponto é (0, 0, 0)."},
+          {"quem": "Monitor", "fala": "As equações têm x?"},
+          {"quem": "Você", "fala": "Não. Então x é livre e o resultado é uma reta na direção (1, 0, 0)."}
+        ],
+        "erro": "O erro mais frequente é parar na origem e responder ponto. Quando uma letra não aparece em nenhuma equação, ela é livre e transforma o ponto numa reta. O outro erro é achar que a interseção é uma parábola, esquecendo de conferir a outra superfície.",
+        "confira": "Teste (5, 0, 0): S1 dá 0 = 0 e S2 dá 0 = 0, serve. Teste (0, 1, 2): S1 dá 4/4 = 1, mas S2 dá −4/2 = −2 ≠ 1. Fora. Só z = 0 funciona nas duas. Bateu.",
+        "atalho": "Se um lado é positivo (z²/4) e outro negativo (−z²/2), só podem ser iguais quando z² = 0. Isso reduz a interseção ao eixo livre: aqui, o eixo x."
+      }
+    }
+  ]
+}
