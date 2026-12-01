@@ -191,12 +191,12 @@
   function topoDaAula() { topoDoPainel($('.lesson-shell:not(#projeto-shell)')); }
   // Geometria pelas semanas do Moodle (UFTM). Cada semana do Moodle junta semanas do site, que viram partes.
   // Datas: Semana 1 = 26/10 a 02/11, Semana 2 e 3 = 02/11 a 16/11 e Semana 4 e 5 = 16/11 a 30/11, "Conicas e
-  // Quadricas" (medido no Moodle em 28/11). A Semana 6 segue o padrao semanal e e hipotese: a confirmar com o Moodle.
+  // Quadricas" (medido no Moodle em 28/11). O Moodle nao tem Semana 6 (Helio, 28/11): a aba "6 - a confirmar"
+  // saiu em 01/12/2026, a pedido dele.
   var GRUPOS = { ga: [
     { rot: '1', titulo: 'Vetores', semanas: [1, 2, 3], ini: '2026-10-26' },
     { rot: '2 e 3', titulo: 'Retas e planos', semanas: [4, 5], ini: '2026-11-03' },
-    { rot: '4 e 5', titulo: 'Cônicas e quádricas', semanas: [6], ini: '2026-11-16' },
-    { rot: '6', titulo: 'a confirmar', semanas: [], ini: '2026-11-30' }
+    { rot: '4 e 5', titulo: 'Cônicas e quádricas', semanas: [6], ini: '2026-11-16' }
   ] };
   function grupoDe(d, s) { return (GRUPOS[d] || []).filter(function (g) { return g.semanas.indexOf(s) >= 0; })[0] || null; }
   function questoesGrupo(d, g) { return [].concat.apply([], g.semanas.map(function (s) { return questoesDa(d, s); })); }
