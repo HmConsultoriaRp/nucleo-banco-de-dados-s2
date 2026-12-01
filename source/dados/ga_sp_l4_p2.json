@@ -1,0 +1,318 @@
+{
+ "disciplina": "ga",
+ "semanas": [],
+ "questoes": [
+  {
+   "id": "ga-s6-sp3-t1-q3-03",
+   "semana": 6,
+   "nivel": 2,
+   "minutos": 5,
+   "tema": "Reta perpendicular ao plano pelo centro",
+   "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q3 · Q03",
+   "enunciado": "Dê uma equação vetorial da reta r perpendicular ao plano π de equação π: 3x − y + 2z − 9 = 0, e que contém um diâmetro da superfície esférica S de equação S: x² + y² + z² − 4x + 2y + 6z + 5 = 0.",
+   "alternativas": [
+    {
+     "t": "X = (−2, 1, 3) + λ(3, −1, 2), com λ ∈ ℝ",
+     "certa": false,
+     "erro": "A direção está certa, mas o ponto não: o centro da esfera é (2, −1, −3), e não (−2, 1, 3). Os três sinais ficaram trocados. Essa reta é paralela à certa, não passa pelo centro e por isso não contém um diâmetro."
+    },
+    {
+     "t": "X = (2, −1, 3) + λ(3, −1, 2), com λ ∈ ℝ",
+     "certa": false,
+     "erro": "A direção está certa, mas o z do ponto saiu com sinal trocado. De +6z vem z = −3 no centro, e não +3. A reta passa ao lado do centro e não contém diâmetro."
+    },
+    {
+     "t": "X = (2, −1, −3) + λ(3, 1, 2), com λ ∈ ℝ",
+     "certa": false,
+     "erro": "O ponto é o centro certo, mas a direção (3, 1, 2) não é a normal do plano. A normal é (3, −1, 2): o sinal do y ficou trocado. Essa reta passa pelo centro, mas não é perpendicular a π."
+    },
+    {
+     "t": "X = (2, −1, −3) + λ(3, −1, 2), com λ ∈ ℝ",
+     "certa": true
+    },
+    {
+     "t": "X = (3, −1, 2) + λ(2, −1, −3), com λ ∈ ℝ",
+     "certa": false,
+     "erro": "Trocou os papéis: usou a normal do plano como ponto e o centro da esfera como direção. A reta não passa pelo centro e não é perpendicular a π."
+    }
+   ],
+   "dica": "A reta passa pelo centro da esfera e tem a direção da normal do plano. A normal vem dos coeficientes de x, y e z do plano.",
+   "resposta": "Completando os quadrados de S: (x − 2)² + (y + 1)² + (z + 3)² = 9, centro (2, −1, −3). O plano π tem normal (3, −1, 2). A reta perpendicular a π tem essa direção e, para conter um diâmetro, passa pelo centro: X = (2, −1, −3) + λ(3, −1, 2), com λ ∈ ℝ.",
+   "ouro": "Reta = centro como ponto + normal do plano como direção.",
+   "jeitos": {
+    "visual": "Imagine o plano como um piso inclinado e a esfera como uma bola. Uma reta perpendicular ao piso é um espeto que sai dele em ângulo reto. Para conter um diâmetro, o espeto tem de passar pelo centro da bola. Então a reta pede duas coisas: passar por (2, −1, −3) e ter a direção da normal do plano, (3, −1, 2).",
+    "receita": [
+     "Complete os quadrados de S: (x − 2)² + (y + 1)² + (z + 3)² = 9. Centro (2, −1, −3).",
+     "Leia a normal de π nos coeficientes: (3, −1, 2).",
+     "Perpendicular a π significa direção igual à normal.",
+     "Conter um diâmetro significa passar pelo centro.",
+     "Monte X = (2, −1, −3) + λ(3, −1, 2), com λ ∈ ℝ."
+    ],
+    "cotidiano": "Pense num espeto de churrasco atravessando uma laranja apoiada numa tábua. Para ser um diâmetro, o espeto tem de passar pelo meio da laranja. Para ficar perpendicular à tábua, que é o plano, ele tem de sair dela em ângulo reto. Posição: o centro. Direção: a perpendicular à tábua. Só essas duas informações escrevem a reta.",
+    "trabalho": "Pense numa linha de tabela identificada por duas colunas: o ponto de partida e a direção. Um sinal trocado no ponto leva a outro registro, uma reta paralela. Um sinal trocado na direção gira a reta. As alternativas erradas são desse tipo, e só conferir coluna por coluna pega todas.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "O centro da esfera é (−2, 1, 3), porque os coeficientes são −4, 2 e 6?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "O centro usa metade do coeficiente com o sinal trocado. Refaça."
+     },
+     {
+      "quem": "Você",
+      "fala": "−4x dá +2, +2y dá −1, +6z dá −3. Centro (2, −1, −3)."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Certo. E a direção da reta?"
+     },
+     {
+      "quem": "Você",
+      "fala": "É a normal do plano, (3, −1, 2), copiada dos coeficientes."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Então já tem ponto e direção. É só montar a equação."
+     }
+    ],
+    "erro": "O erro típico é copiar o sinal do coeficiente como se fosse o centro. Em x² − 4x, o centro é +2, não −2: o sinal é o contrário. Em +2y vem −1, e em +6z vem −3. O segundo erro é mexer no sinal da direção: a normal usa os coeficientes do plano como estão, (3, −1, 2).",
+    "confira": "Duas provas. A direção deve ser a normal: (3, −1, 2) é igual aos coeficientes do plano. O ponto deve ser o centro: em (2, −1, −3), o lado esquerdo da esfera vale 4 + 1 + 9 − 8 − 2 − 18 + 5 = −9, que é o oposto de R² = 9. É o que deve acontecer no centro.",
+    "atalho": "Leia direto das equações. Centro: metade do coeficiente de cada letra, com sinal trocado: 2, −1, −3. Direção: copie os coeficientes do plano: 3, −1, 2. Monte centro + λ vezes direção. Não precisa do raio, que a pergunta nem usa."
+   }
+  },
+  {
+   "id": "ga-s6-sp3-t1-q4-01",
+   "semana": 6,
+   "nivel": 3,
+   "minutos": 6,
+   "tema": "Focos da elipse do corte y = 6",
+   "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q4 · Q01",
+   "enunciado": "Os focos da elipse interseção de x²/2 − y²/36 + z²/10 = 1 com o plano y = 6 são:",
+   "alternativas": [
+    {
+     "t": "F₁ = (0, 6, −√8) e F₂ = (0, 6, √8)",
+     "certa": false,
+     "erro": "O eixo está certo, mas o valor não. Os denominadores 2 e 10 foram lidos antes de dividir por 2, dando c² = 10 − 2 = 8. Depois do corte o certo é c² = 20 − 4 = 16."
+    },
+    {
+     "t": "F₁ = (0, 6, −4) e F₂ = (0, 6, 4)",
+     "certa": true
+    },
+    {
+     "t": "F₁ = (−4, 6, 0) e F₂ = (4, 6, 0)",
+     "certa": false,
+     "erro": "O valor 4 está certo, mas o eixo não. A elipse é mais comprida em z (denominador 20) do que em x (denominador 4), então os focos ficam no eixo z, com x = 0."
+    },
+    {
+     "t": "F₁ = (0, 6, −√24) e F₂ = (0, 6, √24)",
+     "certa": false,
+     "erro": "O eixo está certo, mas o valor não. Somou em vez de subtrair: c² = 20 + 4 = 24. Na elipse é c² = a² − b² = 20 − 4 = 16. A soma é a fórmula da hipérbole."
+    },
+    {
+     "t": "F₁ = (6, 0, −4) e F₂ = (6, 0, 4)",
+     "certa": false,
+     "erro": "Embaralha as coordenadas. O plano é y = 6, então o y dos focos é 6 e o x é 0. Aqui o 6 foi parar na posição do x."
+    }
+   ],
+   "dica": "Faça y = 6 na equação. Passe tudo para a forma = 1 e leia os denominadores. O foco fica no eixo do maior denominador.",
+   "resposta": "Com y = 6, o termo −y²/36 vale −1. Sobra x²/2 + z²/10 = 2. Dividindo por 2: x²/4 + z²/20 = 1. O maior denominador é 20, no eixo z, então a² = 20 e b² = 4. Pela relação da elipse, c² = a² − b² = 16. Os focos ficam no eixo z, com y = 6 e x = 0: (0, 6, −4) e (0, 6, 4).",
+   "ouro": "Depois do corte, ponha em = 1 antes de ler os denominadores. Foco: c² = a² − b².",
+   "jeitos": {
+    "visual": "O plano y = 6 corta o hiperboloide de uma folha como uma faca e deixa uma elipse deitada naquele plano. O y vira constante, então só x e z mandam. A elipse é mais comprida na direção z (denominador 20) do que em x (denominador 4). Os dois focos ficam sobre o eixo mais comprido, com y = 6 e x = 0.",
+    "receita": [
+     "Faça y = 6: −36/36 = −1, e a equação vira x²/2 + z²/10 = 2.",
+     "Divida tudo por 2 para chegar a 1: x²/4 + z²/20 = 1.",
+     "Leia: a² = 20 (eixo z) e b² = 4 (eixo x).",
+     "Use c² = a² − b² = 20 − 4 = 16, então c = 4.",
+     "Focos no eixo z: (0, 6, −4) e (0, 6, 4)."
+    ],
+    "cotidiano": "Pense na elipse do jardineiro: um barbante preso em dois pregos e esticado com a ponta de um graveto. Os pregos ficam no eixo longo. A distância do centro a cada prego é c = 4, menor que o semieixo maior, √20, que é um pouco mais que 4, já que 4² = 16 e 5² = 25.",
+    "trabalho": "É normalizar uma coluna antes de comparar. Depois do filtro y = 6, o total do lado direito é 2, e não 1, como numa tabela cujos percentuais somam 200%. Antes de ler qualquer razão, divida tudo por 2. Os denominadores 2 e 10 viram 4 e 20, e só então se compara.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "Li os denominadores 2 e 10 e fiz c² = 10 − 2 = 8."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "A equação está igual a 1 depois do corte?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Não, está igual a 2."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Então divida por 2 antes de ler. Quanto ficam os denominadores?"
+     },
+     {
+      "quem": "Você",
+      "fala": "4 e 20. Então c² = 20 − 4 = 16, e os focos ficam no eixo z."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Certo, com y = 6 e x = 0."
+     }
+    ],
+    "erro": "O erro mais comum é ler os denominadores antes de dividir por 2, usando 2 e 10, e calcular c² = 8. O segundo é colocar os focos no eixo x só porque ele aparece primeiro na equação. O foco vai no eixo do maior denominador, z. E o y dos focos continua sendo 6.",
+    "confira": "Verifique um vértice do eixo maior: (0, 6, √20). Na equação: 0 − 36/36 + 20/10 = −1 + 2 = 1. Confere. Agora a soma das distâncias desse ponto aos focos (0, 6, ±4): (√20 − 4) + (√20 + 4) = 2√20, que é 2a, como deve ser numa elipse.",
+    "atalho": "Corte, depois divida pelo lado direito. Com y = 6 o lado direito vale 2, então os denominadores dobram: de 2 e 10 para 4 e 20. O maior, 20, está no eixo z. c² = 20 − 4 = 16, c = 4. Focos (0, 6, ±4). Quatro contas curtas."
+   }
+  },
+  {
+   "id": "ga-s6-sp3-t1-q4-02",
+   "semana": 6,
+   "nivel": 1,
+   "minutos": 2,
+   "tema": "Elipsoide que não é esfera",
+   "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q4 · Q02",
+   "enunciado": "Verdadeiro ou falso? O elipsoide de equação x²/9 + y²/9 + z²/4 = 1 é uma esfera.",
+   "alternativas": [
+    {
+     "t": "Verdadeiro: dois denominadores iguais, 9 e 9, já bastam para ser esfera.",
+     "certa": false,
+     "erro": "Dois iguais não bastam. Para ser esfera, os três semieixos precisam ser iguais, a = b = c. Aqui eles valem 3, 3 e 2. Com dois iguais e um diferente, o elipsoide é uma bola achatada ou alongada, e não uma esfera."
+    },
+    {
+     "t": "Verdadeiro: com só sinais positivos e igual a 1, toda superfície assim é esfera.",
+     "certa": false,
+     "erro": "Só sinais positivos e igual a 1 define o elipsoide, a família toda. A esfera é o caso em que os três denominadores são iguais."
+    },
+    {
+     "t": "Falso: os semieixos são 3, 3 e 2, e a esfera exige os três iguais.",
+     "certa": true
+    },
+    {
+     "t": "Falso: não é elipsoide, porque o 4 é menor que os outros denominadores.",
+     "certa": false,
+     "erro": "O veredito está certo, mas o motivo não. É elipsoide sim, pois os três termos são positivos e a soma é igual a 1. O denominador diferente só impede de ser esfera."
+    },
+    {
+     "t": "Falso: a esfera exige denominador 1 em todos os termos.",
+     "certa": false,
+     "erro": "O veredito está certo, mas o motivo não. A esfera pode ter qualquer denominador, desde que seja o mesmo nos três: x²/9 + y²/9 + z²/9 = 1 é esfera de raio 3."
+    }
+   ],
+   "dica": "Compare os três denominadores. Uma esfera exige que os três semieixos sejam iguais.",
+   "resposta": "Falso. Os denominadores são 9, 9 e 4, então os semieixos são 3, 3 e 2. A esfera é o caso em que a = b = c, e aqui o c vale 2, diferente de 3. É um elipsoide achatado nos polos, mas não uma esfera.",
+   "ouro": "Esfera é o elipsoide com **a = b = c**: os três denominadores iguais.",
+   "jeitos": {
+    "visual": "Imagine uma bola de borracha apertada de cima e de baixo. Na horizontal ela alcança 3 para cada lado, nos eixos x e y. Na vertical ela alcança só 2. Se os três alcances fossem iguais, a bola seria redonda e a frase, verdadeira. Com 3, 3 e 2, ela fica achatada, como uma lentilha.",
+    "receita": [
+     "Leia os denominadores: 9, 9 e 4.",
+     "Tire as raízes: os semieixos são 3, 3 e 2.",
+     "Esfera exige a = b = c.",
+     "Compare: 3 = 3, mas 3 ≠ 2.",
+     "Não é esfera. A frase é falsa."
+    ],
+    "cotidiano": "Uma bola de gude é igual em todas as direções. Uma lentilha parece redonda vista de cima, mas é mais baixa que larga. O elipsoide com semieixos 3, 3 e 2 é a lentilha: igual na largura e menor na altura. Parecer uma bola não basta, porque a medida precisa ser a mesma nas três direções.",
+    "trabalho": "É uma validação com três campos. Cada denominador é um campo, e a esfera é o registro em que os três campos têm o mesmo valor. Um teste que olha só dois campos, como x e y iguais, aprova um registro que o terceiro reprova. Aqui o terceiro campo vale 4 e os outros dois valem 9.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "Dois denominadores são 9 e 9. Já é esfera?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Quantos semieixos a esfera exige que sejam iguais?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Os três. Falta ver o z: o denominador é 4."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "E o semieixo é 4 ou outro número?"
+     },
+     {
+      "quem": "Você",
+      "fala": "É a raiz, 2. Então 3, 3 e 2. Não é esfera."
+     }
+    ],
+    "erro": "O erro é parar de comparar no segundo denominador. Dois iguais dão impressão de simetria, e a figura parece redonda vista de cima. A esfera pede os três iguais. Outro erro é achar que a esfera precisa ter denominador 1: ela só precisa do mesmo denominador nos três termos.",
+    "confira": "Teste com números. Em x²/9 + y²/9 + z²/9 = 1 a esfera tem raio 3 e passa por (0, 0, 3). Na nossa equação, o ponto (0, 0, 3) dá 0 + 0 + 9/4 = 9/4, que não é 1. O ponto não está na superfície, então ela não alcança 3 no eixo z, e não é a esfera de raio 3.",
+    "atalho": "Olhe só os denominadores. Esfera pede os três iguais. Aqui são 9, 9 e 4: o último destoa, e a resposta é falsa. Não precisa tirar raiz nem desenhar nada. Serve para qualquer equação nesse formato: basta achar um denominador diferente para recusar a esfera."
+   }
+  },
+  {
+   "id": "ga-s6-sp3-t1-q4-03",
+   "semana": 6,
+   "nivel": 2,
+   "minutos": 4,
+   "tema": "Corte entre as folhas do hiperboloide",
+   "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q4 · Q03",
+   "enunciado": "A interseção do hiperboloide de 2 folhas −x²/9 − y²/4 + z²/25 = 1 com o plano z = 3 é:",
+   "alternativas": [
+    {
+     "t": "Conjunto vazio",
+     "certa": true
+    },
+    {
+     "t": "1 ponto",
+     "certa": false,
+     "erro": "Um ponto só aparece em z = 5 ou z = −5, onde o lado direito vale zero. Em z = 3 o lado direito é −16/25, negativo, e não sobra nem um ponto."
+    },
+    {
+     "t": "Elipse",
+     "certa": false,
+     "erro": "A elipse aparece com |z| > 5, onde o lado direito fica positivo. Em z = 3 ele vale −16/25. Quem chega à elipse esquece de trocar o sinal ao multiplicar por −1."
+    },
+    {
+     "t": "Hipérbole",
+     "certa": false,
+     "erro": "A hipérbole aparece em cortes verticais, com x ou y fixo. O plano z = 3 é horizontal, e os dois termos que sobram têm o mesmo sinal."
+    },
+    {
+     "t": "2 pontos",
+     "certa": false,
+     "erro": "Um corte horizontal não dá dois pontos separados. Pontos aparecem só quando o lado direito vira zero, e aí é um ponto só, em z = ±5. Em z = 3 não sobra nem isso."
+    }
+   ],
+   "dica": "Troque z por 3, passe o número para a direita e veja o sinal do que sobra.",
+   "resposta": "Conjunto vazio. Com z = 3, z²/25 = 9/25. A equação fica −x²/9 − y²/4 + 9/25 = 1, que vira x²/9 + y²/4 = −16/25. Dois quadrados somados nunca dão negativo, então nenhum ponto serve. O corte fica entre as duas folhas, que só existem para |z| ≥ 5.",
+   "ouro": "Hiperboloide de 2 folhas cortado na horizontal: elipse, ponto ou vazio, conforme o sinal do lado direito.",
+   "jeitos": {
+    "visual": "O hiperboloide de 2 folhas é um par de tigelas separadas, uma em cima e outra embaixo, com o fundo em z = 5 e z = −5. Entre as duas tigelas há um vão vazio. O plano z = 3 fica dentro desse vão, abaixo do fundo da tigela de cima e acima do fundo da de baixo. Ele não encosta em nenhuma das duas.",
+    "receita": [
+     "Troque z por 3: z²/25 = 9/25.",
+     "A equação fica −x²/9 − y²/4 + 9/25 = 1.",
+     "Isole os termos de x e y: −x²/9 − y²/4 = 16/25.",
+     "Multiplique por −1: x²/9 + y²/4 = −16/25.",
+     "Dois quadrados somados não dão negativo. Conjunto vazio."
+    ],
+    "cotidiano": "Duas tigelas com o fundo em z = 5 e z = −5: a de cima abre para cima, e a de baixo abre para baixo, e entre as duas fica só o ar. Passar um plano nesse ar, em z = 3, não pega tigela nenhuma, e o corte é vazio. É como passar uma faca no espaço entre as duas.",
+    "trabalho": "É um filtro com limite. A tabela de pontos só tem linhas com |z| de pelo menos 5. Filtrar z = 3 devolve zero linhas. Em z = 5 devolveria uma só, e acima de 5, muitas, que formam a elipse. Antes de montar a curva, confira em que faixa o valor cai: 3 está abaixo do limite 5.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "O corte é horizontal, z = 3. Sobram x e y. Posso dizer que é elipse?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Passe o 9/25 para o outro lado e veja o sinal."
+     },
+     {
+      "quem": "Você",
+      "fala": "−x²/9 − y²/4 = 16/25. Multiplicando por −1, x²/9 + y²/4 = −16/25."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Dois quadrados somados podem dar negativo?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Não. Então não existe ponto nenhum."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Isso. O plano passa entre as duas folhas, onde a superfície não existe."
+     }
+    ],
+    "erro": "O erro mais comum é esquecer de trocar o sinal ao multiplicar por −1 e chegar a x²/9 + y²/4 = 16/25, que parece uma elipse. Outro é achar que todo corte horizontal dá curva: o vazio ocorre para |z| < 5. O terceiro é dizer hipérbole só pelo nome da superfície.",
+    "confira": "Teste os limites. Em z = 5 o lado direito é 0, então só o ponto (0, 0, 5) serve. Em z = 6 sobra x²/9 + y²/4 = 11/25, positivo, e há elipse: com x = 0, y² = 44/25, e a equação original dá −11/25 + 36/25 = 1. Em z = 3 o lado direito é −16/25, negativo, e o conjunto é vazio.",
+    "atalho": "Corte na direção do eixo que tem o sinal diferente. Aqui é o z, o único positivo. Fixando z, os outros dois termos têm o mesmo sinal. Para decidir entre elipse, ponto e vazio, calcule só z²/25 − 1: em z = 3 dá −16/25, negativo, vazio. Positivo seria elipse e zero seria ponto."
+   }
+  }
+ ]
+}

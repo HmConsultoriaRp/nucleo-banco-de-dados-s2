@@ -1,0 +1,401 @@
+{
+ "disciplina": "ga",
+ "semanas": [],
+ "questoes": [
+  {
+   "id": "ga-s6-sp3-t1-q2-01",
+   "semana": 6,
+   "nivel": 2,
+   "minutos": 3,
+   "tema": "Hipérbole que não corta Oy",
+   "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q2 · Q01",
+   "enunciado": "Verdadeiro ou falso? A hipérbole de equação x²/25 − y²/9 = 1 intercepta o eixo Oy.",
+   "alternativas": [
+    {
+     "t": "Verdadeiro: com x = 0, sai y = ±3, os vértices.",
+     "certa": false,
+     "erro": "Com x = 0, a equação vira −y²/9 = 1, ou seja, y² = −9. Um quadrado nunca é negativo, então não existe y real. O ±3 só apareceria se o sinal de menos não estivesse lá, e mesmo assim o 3 não marcaria vértice."
+    },
+    {
+     "t": "Falso: com x = 0 sobra −y²/9 = 1, ou y² = −9, que não tem solução real.",
+     "certa": true
+    },
+    {
+     "t": "Verdadeiro: toda hipérbole tem dois ramos, e eles cortam os dois eixos.",
+     "certa": false,
+     "erro": "Os ramos cortam só o eixo real, o que contém os vértices. Aqui o sinal de menos está no y², então o eixo real é o Ox, e o Oy fica livre, sem ser cortado."
+    },
+    {
+     "t": "Falso: a hipérbole não intercepta nenhum dos eixos.",
+     "certa": false,
+     "erro": "O veredito está certo, mas o motivo não. Com y = 0, a equação vira x² = 25, que dá x = ±5. A curva corta o eixo Ox em (5, 0) e (−5, 0). Só não corta o Oy."
+    },
+    {
+     "t": "Verdadeiro: ela corta Oy em y = ±5, nos vértices.",
+     "certa": false,
+     "erro": "O 5 está sob o x², então os vértices ±5 ficam no eixo Ox: são (±5, 0). Para cortar Oy, a curva precisaria do y² com sinal positivo."
+    }
+   ],
+   "dica": "Para achar onde a curva corta o eixo Oy, faça x = 0 e veja se sobra uma equação em y com solução real.",
+   "resposta": "Falso. No eixo Oy, x = 0. A equação vira −y²/9 = 1, isto é, y² = −9. Um número real elevado ao quadrado não dá negativo, então não há ponto. A curva corta o eixo Ox, em (±5, 0), mas não o Oy.",
+   "ouro": "Hipérbole só corta o eixo da variável de sinal positivo. No outro eixo, a conta devolve um quadrado negativo.",
+   "jeitos": {
+    "visual": "Desenhe dois ramos abrindo para a direita e para a esquerda, como duas taças deitadas, de costas uma para a outra, com os bicos em (5, 0) e (−5, 0). Entre os dois ramos fica um corredor vertical, ao longo do eixo Oy. A linha Oy passa por esse corredor de cima a baixo sem tocar em nenhum dos ramos.",
+    "receita": [
+     "Para cortar o eixo Oy, o ponto precisa ter x = 0.",
+     "Troque x por 0 na equação: 0 − y²/9 = 1.",
+     "Multiplique por −9: y² = −9.",
+     "Nenhum número real ao quadrado dá negativo.",
+     "Sem solução real, não há ponto em Oy. A frase é falsa."
+    ],
+    "cotidiano": "Pense num túnel que atravessa uma montanha de leste a oeste, aberto só nas duas pontas. Quem anda de leste a oeste entra no túnel. Quem tenta atravessar de norte a sul bate na rocha. A hipérbole abre para o lado do sinal positivo, que aqui é o x. Pelo lado do y, a conta devolve um quadrado negativo, que faz o papel da rocha.",
+    "trabalho": "Pense numa consulta SQL com um filtro que nenhum registro cumpre. Se você filtra x = 0 e a tabela de pontos só tem linhas com x de módulo pelo menos 5, o resultado vem vazio. A conta y² = −9 é esse mesmo vazio: não há linha que atenda ao filtro, e vazio não é erro, é a resposta.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "Para cortar o Oy eu faço x = 0, certo?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Certo. O que sobra da equação?"
+     },
+     {
+      "quem": "Você",
+      "fala": "−y²/9 = 1."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Passando o 9 para o outro lado, o que você tem?"
+     },
+     {
+      "quem": "Você",
+      "fala": "y² = −9. Um quadrado negativo. Não existe."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Então a curva não toca o Oy. Em qual eixo estão os vértices?"
+     }
+    ],
+    "erro": "O erro típico é esquecer o sinal de menos e escrever y² = 9, chegando a y = ±3. Outro é achar que a hipérbole sempre toca os dois eixos, como a elipse. Ela só toca o eixo real. E um terceiro é confundir onde moram os vértices: aqui o 5 está no x, e o 3 não marca vértice nenhum.",
+    "confira": "Confira trocando números. Em x = 0: −y²/9 = 1, sem solução. Em y = 0: x²/25 = 1, x = ±5. O Ox é cortado em dois pontos e o Oy em nenhum. Teste também o ponto (5, 0) na equação original: 25/25 − 0 = 1. Passa, e confirma que os vértices estão no Ox.",
+    "atalho": "Olhe qual termo carrega o sinal de menos. Aqui é o y², então o y nunca fecha em 1 sozinho. Hipérbole corta apenas o eixo da variável positiva, que é o x. Sem fazer conta, a pergunta sobre o Oy já tem resposta: não corta, falso."
+   }
+  },
+  {
+   "id": "ga-s6-sp3-t1-q2-02",
+   "semana": 6,
+   "nivel": 2,
+   "minutos": 4,
+   "tema": "Excentricidade pela forma reduzida",
+   "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q2 · Q02",
+   "enunciado": "Verdadeiro ou falso? A excentricidade da hipérbole de equação 9x² − 16y² + 144 = 0 é e = 5/4.",
+   "alternativas": [
+    {
+     "t": "Verdadeiro: c² = 9 + 16 = 25, c = 5 e e = c/b = 5/4.",
+     "certa": false,
+     "erro": "A soma c² = 25 está certa, mas a excentricidade é c/a, e não c/b. Aqui o a² é o 9, do termo positivo y²/9, e não o 16. Então e = 5/3. Dividir por 4 é o erro de quem toma o denominador maior como a, como se faz na elipse."
+    },
+    {
+     "t": "Falso: e = b/a = 4/3, usando só os denominadores.",
+     "certa": false,
+     "erro": "A excentricidade é c/a, e não b/a. O c sai de c² = a² + b² = 9 + 16 = 25, então c = 5 e e = 5/3. A razão b/a = 4/3 aparece na inclinação das assíntotas."
+    },
+    {
+     "t": "Falso: c² = b² − a² = 7, então e = √7/3.",
+     "certa": false,
+     "erro": "Na hipérbole, o c² é a soma, c² = a² + b², e não a diferença. A conta com subtração mistura a hipérbole com a fórmula da elipse, que usa a² = b² + c². Além disso, √7/3 é menor que 1, o que nunca acontece numa hipérbole."
+    },
+    {
+     "t": "Falso: y²/9 − x²/16 = 1, então a² = 9, b² = 16, c² = a² + b² = 25 e e = c/a = 5/3.",
+     "certa": true
+    },
+    {
+     "t": "Falso: excentricidade de hipérbole é sempre menor que 1.",
+     "certa": false,
+     "erro": "Menor que 1 é da elipse. Na hipérbole, c é maior que a, então e = c/a é maior que 1. O valor certo aqui é e = 5/3, e não 5/4."
+    }
+   ],
+   "dica": "Isole os termos de x e y de um lado, divida para chegar a = 1 e ache a² (do termo positivo) e b². Depois use c² = a² + b² e e = c/a.",
+   "resposta": "Falso. De 9x² − 16y² + 144 = 0 sai 9x² − 16y² = −144. Multiplicando por −1 e dividindo por 144: y²/9 − x²/16 = 1. Então a² = 9, b² = 16, c² = 9 + 16 = 25, c = 5 e e = c/a = 5/3. O 5/4 sai de c/b, que é a razão errada.",
+   "ouro": "Na hipérbole, **c² = a² + b²** e e = c/a. O a² é o denominador do termo positivo, e não o maior.",
+   "jeitos": {
+    "visual": "A excentricidade mede quão abertos são os ramos. Com e perto de 1, a hipérbole é fechada, quase uma agulha. Quanto maior o e, mais abertos e retos ficam os ramos. Aqui os vértices estão em (0, ±3) e os focos em (0, ±5): o foco fica 5/3 vezes mais longe do centro do que o vértice. Por isso e = 5/3.",
+    "receita": [
+     "Passe o 144 para o outro lado: 9x² − 16y² = −144.",
+     "Multiplique por −1 e divida por 144: y²/9 − x²/16 = 1.",
+     "O termo positivo é o y², então a² = 9. O outro denominador é b² = 16.",
+     "Calcule c² = a² + b² = 9 + 16 = 25, então c = 5.",
+     "e = c/a = 5/3, e não 5/4. A frase é falsa."
+    ],
+    "cotidiano": "Pense numa escada com 3 degraus até o primeiro patamar, o vértice, e 5 degraus até o foco. A excentricidade é a razão entre esses dois números: 5 degraus para cada 3. Na hipérbole o foco fica sempre além do vértice, por isso a razão passa de 1. Dividir por 4 em vez de 3 é medir até o patamar errado.",
+    "trabalho": "É uma razão de controle, como o índice entre dois saldos do balancete. O numerador é c, o valor do foco, e o denominador é a, a referência do vértice. Dividir pelo número errado dá um índice plausível, 5/4, mas que mede outra coisa. O b mora no denominador da outra variável, como uma coluna que parece servir de base e não serve.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "A equação tem +144 sozinho. Como acho o a e o b?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Isole os termos de x e y de um lado. Para onde vai o 144?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Para o outro lado: 9x² − 16y² = −144. Dividindo, y²/9 − x²/16 = 1."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Quem é o a² e quem é o b²?"
+     },
+     {
+      "quem": "Você",
+      "fala": "a² = 9, o do termo positivo, e b² = 16."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Agora c² e a razão e = c/a."
+     }
+    ],
+    "erro": "Três erros pegam a turma. O primeiro é tomar o denominador maior como a², como na elipse, e dividir por 4. O segundo é usar a subtração da elipse e achar c² = 7. O terceiro é dividir b/a em vez de c/a. Todos levam a um número que parece plausível, e por isso passam batido.",
+    "confira": "Veja pelos pontos. O vértice é (0, 3) e o foco é (0, 5). A razão dos dois é 5/3. Confira também que o ponto (4, 3√2) está na curva: 9 · 16 − 16 · 18 + 144 = 144 − 288 + 144 = 0. A conta fecha, e a forma y²/9 − x²/16 = 1 está certa.",
+    "atalho": "Pule a forma reduzida cheia. De 9x² − 16y² + 144 = 0, o 144 sozinho vira −144 do outro lado, então o y é o termo positivo. Divida 144 por 16 e por 9: sobram 9 (do y²) e 16 (do x²). Some: 9 + 16 = 25, raiz 5, dividida pela raiz de 9, que é 3. Sai 5/3."
+   }
+  },
+  {
+   "id": "ga-s6-sp3-t1-q2-03",
+   "semana": 6,
+   "nivel": 2,
+   "minutos": 4,
+   "tema": "Foco de parábola aberta à esquerda",
+   "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q2 · Q03",
+   "enunciado": "Determine o foco da parábola de equação y² + 4y + 8x − 20 = 0.",
+   "alternativas": [
+    {
+     "t": "F = (5, −2)",
+     "certa": false,
+     "erro": "Esta posição fica 2 à direita do vértice (3, −2), e é um ponto da diretriz x = 5. A parábola abre para a esquerda, porque o x é negativo em (y + 2)² = −8(x − 3). O foco fica à esquerda, em (1, −2)."
+    },
+    {
+     "t": "F = (−2, 1)",
+     "certa": false,
+     "erro": "É o foco certo com as coordenadas trocadas, (1, −2) virou (−2, 1). Aqui o eixo é horizontal, y = −2, e o foco tem y = −2."
+    },
+    {
+     "t": "F = (1, −2)",
+     "certa": true
+    },
+    {
+     "t": "F = (3, 0)",
+     "certa": false,
+     "erro": "Trata a parábola como se abrisse para cima, somando p = 2 ao y do vértice. Mas o quadrado é do y, então o eixo é horizontal, y = −2, e o foco fica na mesma altura do vértice."
+    },
+    {
+     "t": "F = (1/2, −2)",
+     "certa": false,
+     "erro": "Ao completar o quadrado, esqueceu de somar o 4 do lado direito: (y + 2)² = −8x + 20 = −8(x − 5/2), vértice (5/2, −2) e foco (1/2, −2). O certo é somar 4 dos dois lados e chegar a −8x + 24."
+    }
+   ],
+   "dica": "Isole os termos em y, complete o quadrado e fatore o coeficiente do x. O vértice é (h, k) e o foco fica a p dele, para o lado em que a parábola abre.",
+   "resposta": "F = (1, −2). De y² + 4y = −8x + 20 sai (y + 2)² = −8x + 24 = −8(x − 3). O vértice é (3, −2), 4p = 8, então p = 2. Como o x tem sinal negativo, a parábola abre para a esquerda, e o foco é (3 − 2, −2) = (1, −2).",
+   "ouro": "Em (y − k)² = ±4p(x − h): **vértice (h, k), foco a p do vértice** no eixo da parábola, para o lado em que ela abre. O sinal do x diz o lado.",
+   "jeitos": {
+    "visual": "Desenhe uma parábola deitada, aberta para a esquerda, com o bico no vértice (3, −2). Dentro da boca, no meio do caminho, fica o foco, 2 unidades à esquerda do bico, em (1, −2). Atrás do bico, 2 unidades à direita, passa a diretriz vertical x = 5. O foco e a diretriz ficam em lados opostos do vértice.",
+    "receita": [
+     "Deixe só o y de um lado: y² + 4y = −8x + 20.",
+     "Complete o quadrado em y somando 4: (y + 2)² = −8x + 24.",
+     "Fatore o −8: (y + 2)² = −8(x − 3). Vértice (3, −2).",
+     "Compare com 4p = 8, então p = 2.",
+     "Como o x tem sinal negativo, abre para a esquerda: F = (3 − 2, −2) = (1, −2)."
+    ],
+    "cotidiano": "O farol de um carro joga a luz num feixe porque a lâmpada fica no foco do refletor. O foco fica na frente do fundo do refletor, dentro da boca. Aqui o refletor aponta para a esquerda, e a lâmpada está 2 unidades à frente do fundo, em x = 1. Pôr a lâmpada atrás do fundo, em x = 5, seria errar o sentido da abertura.",
+    "trabalho": "Pense num ponto de equilíbrio entre duas contas. O vértice é esse ponto, e o foco e a diretriz ficam à mesma distância dele, cada um de um lado. Errar o lado, como em (5, −2), mantém a distância certa, 2, mas põe o ponto sobre a diretriz. A divergência só aparece no sinal, e é o sinal do x que decide o lado.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "O y² está sozinho, mas tem um 4y junto. Já dá para ler o foco?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Ainda não. Complete o quadrado do y. Quanto soma dos dois lados?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Somo 4. Fica (y + 2)² = −8x + 24, que é −8(x − 3)."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "O x ficou negativo. Para que lado abre?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Para a esquerda. O 4p = 8, então p = 2, e o vértice é (3, −2)."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "O foco fica a p do vértice, para o lado da abertura. Quais as coordenadas?"
+     }
+    ],
+    "erro": "O erro principal é errar o sentido da abertura: pôr o foco à direita do vértice dá (5, −2), que é um ponto da diretriz, e não o foco. O segundo é esquecer de somar o 4 do lado direito ao completar o quadrado e ler o vértice com x = 5/2. O terceiro é trocar x e y no foco, pondo (−2, 1).",
+    "confira": "Teste a definição. O ponto (1, 2) está na parábola: 4 + 8 + 8 − 20 = 0. Ele fica a 4 do foco (1, −2) na vertical. A distância dele à diretriz x = 5 é 5 − 1 = 4. As duas distâncias são iguais, como pede a definição de parábola.",
+    "atalho": "Vá direto ao que importa: vértice e p. Metade do 4 dá 2, e o y do vértice é −2. Constante: 20 + 4 = 24, e 24/8 = 3, o x do vértice. O 8 dividido por 4 dá p = 2. Foco = (3 − 2, −2) = (1, −2). Mesmo com y = −2 em três alternativas, só uma tem x = 1."
+   }
+  },
+  {
+   "id": "ga-s6-sp3-t1-q3-01",
+   "semana": 6,
+   "nivel": 2,
+   "minutos": 4,
+   "tema": "Esfera cortada pelo plano yz",
+   "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q3 · Q01",
+   "enunciado": "Verdadeiro ou falso? O plano yz, ao interceptar a esfera de equação x² + y² + z² − 6x + 4y − 2z − 11 = 0, determina uma circunferência de raio r = 5 e centro (0, −2, 1).",
+   "alternativas": [
+    {
+     "t": "Falso: com x = 0 sobra (y + 2)² + (z − 1)² = 16, então o raio é 4, não 5.",
+     "certa": true
+    },
+    {
+     "t": "Verdadeiro: o centro (0, −2, 1) confere, então o raio 5 também confere.",
+     "certa": false,
+     "erro": "O centro realmente está certo, mas isso não prova o raio. O raio precisa de conta própria: com x = 0 sobra (y + 2)² + (z − 1)² = 16, e o raio é 4."
+    },
+    {
+     "t": "Falso: o plano yz não corta a esfera, e por isso não existe circunferência.",
+     "certa": false,
+     "erro": "O centro da esfera é (3, −2, 1), a 3 unidades do plano x = 0, e o raio da esfera é 5. Como 3 < 5, o plano corta a esfera."
+    },
+    {
+     "t": "Verdadeiro: com x = 0 sobra (y + 2)² + (z − 1)² = 25.",
+     "certa": false,
+     "erro": "O 25 é o raio da esfera ao quadrado. Com x = 0, o termo −6x some, e os 9 que vinham de completar o quadrado em x não entram na conta. O lado direito fica 11 + 4 + 1 = 16, não 25."
+    },
+    {
+     "t": "Falso: o raio é 4, mas o centro da circunferência é (3, −2, 1).",
+     "certa": false,
+     "erro": "O veredito e o raio estão certos, mas o centro não. (3, −2, 1) é o centro da esfera. A circunferência fica no plano x = 0, e seu centro é (0, −2, 1)."
+    }
+   ],
+   "dica": "Complete os quadrados para achar centro e raio da esfera. Depois faça x = 0 e veja quanto sobra do lado direito.",
+   "resposta": "Falso. Completando os quadrados: (x − 3)² + (y + 2)² + (z − 1)² = 25, centro (3, −2, 1) e R = 5. O plano yz é x = 0, a 3 unidades do centro. Então r² = R² − d² = 25 − 9 = 16, e r = 4. O centro da circunferência, (0, −2, 1), está certo; o raio 5 do enunciado é que está errado.",
+   "ouro": "Esfera cortada por plano: r² = R² − d², com d a distância do centro ao plano.",
+   "jeitos": {
+    "visual": "Imagine uma bola de raio 5 com centro em (3, −2, 1), a 3 unidades de uma parede. A parede é o plano yz, x = 0. Ela corta a bola num círculo. Esse círculo é menor que o maior círculo da bola, porque o corte não passa pelo centro. Pitágoras mostra isso: 5² = 3² + r², então r² = 16.",
+    "receita": [
+     "Complete os quadrados: (x − 3)² + (y + 2)² + (z − 1)² = 25. Centro (3, −2, 1) e R = 5.",
+     "O plano yz é x = 0. A distância do centro ao plano é |3| = 3.",
+     "Pitágoras no corte: r² = R² − d² = 25 − 9 = 16.",
+     "Logo r = 4. O enunciado diz 5.",
+     "O raio não bate. Resposta: Falso."
+    ],
+    "cotidiano": "Pense numa melancia cortada com uma faca. Se a faca passa pelo meio, o corte é o maior círculo possível. Se passa mais perto da casca, o círculo encolhe. Aqui o plano fica a 3 do centro, numa bola de raio 5: o corte é grande, mas não é o máximo. Dar raio 5 exigiria a faca passando exatamente pelo centro.",
+    "trabalho": "É conferir um total pelas partes. A esfera é o total e o plano x = 0 é o filtro aplicado na base. O que sobra depois do filtro não é o que existia antes: o 25 virou 16, porque 9 saíram. Quem confere só o centro e dá o ok sem refazer o raio faz a auditoria pela metade. O centro bateu, o valor não.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "O centro (0, −2, 1) bate. Posso marcar Verdadeiro?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "O centro é só metade da afirmação. Qual é o raio da esfera?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Completei os quadrados e deu R = 5."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "E o plano x = 0 passa a que distância do centro?"
+     },
+     {
+      "quem": "Você",
+      "fala": "O centro tem x = 3, então a distância é 3. Daí r² = 25 − 9 = 16."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Então r = 4. O enunciado diz 5, e a frase é falsa."
+     }
+    ],
+    "erro": "O deslize clássico é achar que o raio da circunferência é o raio da esfera, 5. Outro é errar a soma ao completar os quadrados: em x² − 6x + y² + 4y + z² − 2z = 11, entram +9, +4 e +1 dos dois lados, e o lado direito vira 25. Quem corta com x = 0 e deixa esse 25 como está fica com r = 5 e cai na armadilha.",
+    "confira": "Teste um ponto da circunferência: (0, 2, 1). Na equação original, com x = 0: 4 + 1 + 8 − 2 − 11 = 0. Confere. Agora (0, 3, 1), a 5 do centro da circunferência: dá 9 + 1 + 12 − 2 − 11 = 9, não zero. Esse ponto não está na esfera, então 5 não é o raio do corte.",
+    "atalho": "Use a fórmula direta r² = R² − d². O R² é a soma dos quadrados dos meio-coeficientes menos o termo livre, que aqui é −11: 9 + 4 + 1 + 11 = 25. A distância d é o módulo do x do centro: 3. Fica 25 − 9 = 16, e r = 4. Três contas curtas, sem montar o desenho do corte."
+   }
+  },
+  {
+   "id": "ga-s6-sp3-t1-q3-02",
+   "semana": 6,
+   "nivel": 2,
+   "minutos": 4,
+   "tema": "Esfera que depende de λ",
+   "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q3 · Q02",
+   "enunciado": "Para que valores reais de λ a equação x² + y² + z² + 2x − 6y + 4z = 2λ − 4 representa uma esfera?",
+   "alternativas": [
+    {
+     "t": "λ < −5",
+     "certa": false,
+     "erro": "O sentido da desigualdade ficou trocado. Com λ = 0, o raio ao quadrado vale 2λ + 10 = 10, positivo, e a esfera existe, mas essa resposta a deixaria de fora."
+    },
+    {
+     "t": "λ > −1",
+     "certa": false,
+     "erro": "Somou os meio-coeficientes, 1 + 3 + 2 = 6, em vez dos quadrados deles, 1 + 9 + 4 = 14. Com λ = −2 o raio ao quadrado é 6, positivo, e a esfera existe, mas essa resposta a deixaria de fora."
+    },
+    {
+     "t": "λ > −10",
+     "certa": false,
+     "erro": "Esqueceu de dividir por 2: de 2λ + 10 > 0 sai λ > −5, e não λ > −10. Com λ = −7 o raio ao quadrado é −4, negativo, e nada existe, mas essa resposta o aceitaria."
+    },
+    {
+     "t": "λ ≥ −5",
+     "certa": false,
+     "erro": "Inclui λ = −5, que dá raio ao quadrado 0. Raio zero é só um ponto, o centro, e não uma esfera. A desigualdade precisa ser estrita."
+    },
+    {
+     "t": "λ > −5",
+     "certa": true
+    }
+   ],
+   "dica": "Complete os quadrados dos três termos. O lado direito vira o raio ao quadrado, e ele precisa ser positivo.",
+   "resposta": "Completando os quadrados, entram 1, 9 e 4 do lado direito: (x + 1)² + (y − 3)² + (z + 2)² = 2λ − 4 + 14 = 2λ + 10. Para ser esfera, o raio ao quadrado precisa ser positivo: 2λ + 10 > 0, ou seja, λ > −5. Com λ = −5 sobra só o centro, e com λ < −5 o conjunto é vazio.",
+   "ouro": "Esfera exige raio² > 0: zero é ponto, negativo é vazio.",
+   "jeitos": {
+    "visual": "A equação é um molde de bola. Depois de completar os quadrados, ela diz: a distância ao quadrado até o ponto (−1, 3, −2) é igual a 2λ + 10. Esse lado direito é o raio ao quadrado. Positivo, a bola existe. Zero, sobra um ponto, o centro. Negativo, nada existe, porque distância ao quadrado nunca é negativa.",
+    "receita": [
+     "Complete os quadrados: (x + 1)², (y − 3)² e (z + 2)². Você somou 1 + 9 + 4 = 14 ao lado esquerdo.",
+     "Some 14 também ao lado direito: 2λ − 4 + 14 = 2λ + 10.",
+     "Esfera pede raio² > 0, ou seja, 2λ + 10 > 0.",
+     "Isole λ: 2λ > −10, então λ > −5. O sinal não vira, porque você dividiu por 2, que é positivo.",
+     "Marque a alternativa λ > −5."
+    ],
+    "cotidiano": "Pense num tanque com um nível de água. O raio ao quadrado é esse nível, 2λ + 10. Positivo: tem água e a bola existe. Zero: o tanque está seco e só sobra uma gota, o ponto. Negativo: o nível ficou abaixo do fundo, e não há nada para mostrar. A pergunta é só para que λ o nível fica acima de zero.",
+    "trabalho": "É o saldo de uma conta. O raio ao quadrado é o saldo, 2λ + 10. Para a conta existir, o saldo precisa ser positivo. Em λ = −5 o saldo é zero e sobra só um ponto. Abaixo disso o saldo fica negativo e a esfera vira um registro sem valor. Na planilha, é uma coluna com a condição 2λ + 10 > 0 e um filtro.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "Completei os quadrados e sobrou 2λ − 4 do lado direito. Já é a resposta?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Falta somar o que você acrescentou do lado esquerdo. Quanto foi?"
+     },
+     {
+      "quem": "Você",
+      "fala": "1 + 9 + 4 = 14. Então o lado direito vira 2λ + 10."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "E esse número é o quê?"
+     },
+     {
+      "quem": "Você",
+      "fala": "O raio ao quadrado. Tem de ser maior que zero: 2λ + 10 > 0, então λ > −5."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Isso. Com λ = −5 sobra um ponto, e abaixo disso o conjunto é vazio."
+     }
+    ],
+    "erro": "Três tropeços. O primeiro é somar os meio-coeficientes, 1 + 3 + 2, em vez dos quadrados, 1 + 9 + 4. O segundo é esquecer de dividir por 2 no fim e ficar com λ > −10. O terceiro é incluir o λ = −5, que dá raio zero, um ponto só. Aqui a desigualdade é estrita.",
+    "confira": "Teste três valores. λ = −4: o raio ao quadrado é −8 + 10 = 2, positivo, esfera. λ = −5: o raio ao quadrado é 0, só um ponto. λ = −6: o raio ao quadrado é −2, nada existe. Só o primeiro vale, e −4 está acima de −5. Bate com a resposta.",
+    "atalho": "Pule o desenho. Some os quadrados dos meio-coeficientes: 1 + 9 + 4 = 14. O raio ao quadrado é 14 + (2λ − 4) = 2λ + 10. Para ser positivo, λ > −5. Qualquer equação desse tipo se resolve assim: meio-coeficientes ao quadrado, soma, e compare o resultado com zero."
+   }
+  }
+ ]
+}

@@ -148,6 +148,8 @@ def checa_questao(arq, q, disc):
     if not (re.fullmatch(r"Lista (?:[1-9]|1[0-4]) · Q\d+[a-z]?", org) or
             re.fullmatch(r"Avaliação semanal \d+ · T\d+(?:-Q\d+)? · Q\d+", org) or
             re.fullmatch(r"Avaliação · Semana \d+(?: e \d+)? · T\d+(?:-Q\d+)? · Q\d+", org) or
+            # 01/12/2026: simulado da prova = questão nova, irmã de uma das primeiras de cada questionário
+            re.fullmatch(r"Semelhante à Avaliação · Semana \d+(?: e \d+)? · T\d+-Q\d+ · Q\d+", org) or
             org in ("Construída · conferida", "Prévia · ementa")):
         erros.append(f"{onde}: origem fora do padrão: '{org}'")
     tem_codigo = bool(q.get("codigo"))

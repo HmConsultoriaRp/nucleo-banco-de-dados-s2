@@ -1,0 +1,408 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s5-sp2-t1-q4-01",
+      "semana": 5,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Ângulo entre reta e plano",
+      "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q4 · Q01",
+      "enunciado": "O ângulo entre a reta r: X = (3, 0, 1) + λ(−2, 3, 1), λ ∈ R e o plano π: x + 2y + 3z − 5 = 0 é:",
+      "alternativas": [
+        {
+          "t": "60°",
+          "certa": false,
+          "erro": "Sai de usar cosseno no lugar de seno: arccos(7/14) = 60°. Esse é o ângulo entre a reta e o {{vetor-normal|vetor normal}}, e não entre a reta e o plano."
+        },
+        {
+          "t": "4,1°",
+          "certa": false,
+          "erro": "Sai de errar o sinal do último produto: 1 · 3 virou −3, e a soma ficou −2 + 6 − 3 = 1. Aí sen θ = 1/14 e θ ≈ 4,1°."
+        },
+        {
+          "t": "30°",
+          "certa": true
+        },
+        {
+          "t": "51,8°",
+          "certa": false,
+          "erro": "Sai de errar o sinal do primeiro produto: (−2) · 1 virou +2, e a soma ficou 2 + 6 + 3 = 11. Aí sen θ = 11/14 e θ ≈ 51,8°."
+        },
+        {
+          "t": "25,4°",
+          "certa": false,
+          "erro": "Sai de usar o ponto (3, 0, 1) no lugar da direção: (3, 0, 1) · (1, 2, 3) = 6, e arcsen(6/14) ≈ 25,4°. A conta pede o vetor que multiplica λ."
+        }
+      ],
+      "dica": "Reta com plano usa o seno: sen θ = |[[v]] · [[n]]| / (‖[[v]]‖ ‖[[n]]‖), com [[v]] a direção da reta e [[n]] o vetor normal do plano.",
+      "resposta": "θ = arcsen(7/14) = arcsen(1/2) = 30°. No {{ang-reta-plano|ângulo entre reta e plano}} entra o seno, porque o {{vetor-normal|vetor normal}} fica em pé e mede o que falta para 90°.",
+      "ouro": "Reta com plano: **seno**. Seno 1/2 é 30°; o cosseno daria 60°, o ângulo com o vetor normal.",
+      "jeitos": {
+        "visual": "Pense no {{vetor-normal|vetor normal}} [[n]] = (1, 2, 3) como um prego em pé no plano. A reta r faz com esse prego um ângulo de 60°. O ângulo com o chão é o que falta para 90°, ou seja, 30°. Por isso, em reta com plano, a conta usa o seno e entrega direto o ângulo com o plano, sem precisar da subtração.",
+        "receita": [
+          "Leia a direção da reta, o vetor que multiplica λ: [[v]] = (−2, 3, 1).",
+          "Leia o vetor normal nos coeficientes de x, y e z: [[n]] = (1, 2, 3).",
+          "Faça [[v]] · [[n]] = −2 + 6 + 3 = 7.",
+          "Calcule as normas: ‖[[v]]‖ = √14 e ‖[[n]]‖ = √14, e o produto delas é 14.",
+          "Use o seno: sen θ = |7|/14 = 1/2.",
+          "Conclua: θ = 30°, a alternativa C."
+        ],
+        "cotidiano": "Uma rampa de garagem faz um ângulo com o piso e outro com um poste em pé ao lado dela. Os dois somam 90°. Quem mede contra o poste acha 60°, e o ângulo com o piso é o que sobra: 30°. A conta com o seno já devolve o ângulo da rampa com o piso, que é o que a questão pede.",
+        "trabalho": "Na planilha, com [[v]] em B2:D2 e [[n]] em B3:D3, a fórmula `=GRAUS(ASEN(ABS(SOMARPRODUTO(B2:D2;B3:D3))/RAIZ(SOMAQUAD(B2:D2)*SOMAQUAD(B3:D3))))` devolve 30. Trocar ASEN por ACOS devolve 60, o ângulo com o prego. É como conferir um relatório: a função errada gera um valor plausível, e só o critério da questão diz qual das duas colunas vale.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Usei cosseno e achei 60°. Tem a alternativa de 60°, então marco?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Esse 60° é o ângulo entre a reta e o quê?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Entre a reta e o vetor normal."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o vetor normal fica em pé no plano. Quanto falta para 90°?"
+          },
+          {
+            "quem": "Você",
+            "fala": "90 − 60 = 30. Então é a de 30°."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. O seno faz essa subtração por você, e a alternativa de 60° está ali de isca."
+          }
+        ],
+        "erro": "Três tropeços rondam esta questão. Usar cosseno dá 60°, o ângulo com o prego, e não com o plano. Errar um sinal no produto escalar troca o 7 por 11 ou por 1, e leva a 51,8° ou 4,1°. E usar o ponto (3, 0, 1) no lugar da direção dá 6 no produto e leva a 25,4°: o ponto diz onde a reta passa, não para onde ela anda.",
+        "confira": "Teste ao contrário: sen 30° = 1/2 e 7/14 = 1/2. Bate exato. Outra prova: arccos(7/14) = 60°, e 60° + 30° = 90°. O ângulo com o prego e o ângulo com o plano sempre se completam até 90°.",
+        "atalho": "As duas normas valem √14, então o denominador é 14. Basta o numerador: |−2 + 6 + 3| = 7, e 7 é a metade de 14. Seno 1/2 é um ângulo notável: 30°. Nem precisa de calculadora, e a alternativa de 60° cai de cara, porque ela é o ângulo com o prego."
+      }
+    },
+    {
+      "id": "ga-s5-sp2-t1-q4-02",
+      "semana": 5,
+      "nivel": 3,
+      "minutos": 7,
+      "tema": "Ângulo entre dois planos",
+      "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q4 · Q02",
+      "enunciado": "Sejam π₁ o plano que passa pelos pontos A = (1, 1, 0), B = (3, 0, 0) e C = (2, 0, −1) e π₂ o plano que passa pelos pontos D = (2, 3, 1), E = (−1, 4, 2) e é paralelo ao eixo x. Determine o ângulo entre os planos π₁ e π₂.",
+      "alternativas": [
+        {
+          "t": "52,2°",
+          "certa": false,
+          "erro": "Sai de esquecer a raiz na norma de [[n2]]: com ‖[[n2]]‖ = 2 no lugar de √2, o cosseno vira 3/(2√6) ≈ 0,61. Com a raiz, |cos θ| = 3/√12 = √3/2."
+        },
+        {
+          "t": "60°",
+          "certa": false,
+          "erro": "Sai de usar o seno no lugar do cosseno, como na conta de reta com plano: arcsen(√3/2) = 60°. Entre dois planos entra o cosseno com módulo, e |cos θ| = √3/2 dá 30°."
+        },
+        {
+          "t": "73,2°",
+          "certa": false,
+          "erro": "Sai de copiar o z de C com sinal trocado, C = (2, 0, 1). A {{vetor-normal|normal}} de π₁ vira (1, 2, 1), o produto com (0, 1, −1) cai para 1, e o ângulo vai a 73,2°."
+        },
+        {
+          "t": "75,7°",
+          "certa": false,
+          "erro": "Sai de usar [[DE]] = (−3, 1, 1) como se fosse a normal de π₂. [[DE]] está deitado no plano, e não em pé nele. Com ele, |cos θ| = 2/√66 e o ângulo sai 75,7°."
+        },
+        {
+          "t": "30°",
+          "certa": true
+        }
+      ],
+      "dica": "Normal de π₁: [[AB]] × [[AC]]. Normal de π₂: [[DE]] × (1, 0, 0), porque o plano contém a direção do eixo x. Depois, cosseno com módulo.",
+      "resposta": "θ = 30°. As normais são (1, 2, −1) e (0, 1, −1), e o {{ang-planos|ângulo entre planos}} sai de cos θ = 3/√12 = √3/2.",
+      "ouro": "Plano paralelo a um eixo **contém a direção desse eixo**: o vetor do eixo entra no produto vetorial como um segundo vetor do plano.",
+      "jeitos": {
+        "visual": "Pense em π₂ como uma parede que corre ao lado do eixo x, sem nunca cruzá-lo. Ela contém duas direções: a de [[DE]] e a do eixo x. O {{vetor-normal|vetor normal}} de π₂ é perpendicular às duas; o de π₁ é perpendicular a [[AB]] e [[AC]]. A abertura entre as duas paredes é a abertura entre esses dois pregos, tomada com módulo.",
+        "receita": [
+          "[[AB]] = (2, −1, 0) e [[AC]] = (1, −1, −1).",
+          "[[n1]] = [[AB]] × [[AC]] = (1, 2, −1).",
+          "[[DE]] = (−3, 1, 1), e o eixo x dá (1, 0, 0).",
+          "[[n2]] = [[DE]] × (1, 0, 0) = (0, 1, −1).",
+          "[[n1]] · [[n2]] = 0 + 2 + 1 = 3, com normas √6 e √2.",
+          "cos θ = 3/√12 = √3/2, então θ = 30°."
+        ],
+        "cotidiano": "Dois lados de um telhado se encontram na cumeeira. Para medir a abertura entre eles, ninguém mede o telhado inteiro: crava-se um prego em pé em cada água e mede-se o ângulo entre os pregos. Se der mais de 90°, vale o lado agudo, porque entre planos o ângulo fica entre 0° e 90°.",
+        "trabalho": "Antes de confiar no ângulo, faça a prova de integridade, como no fechamento do mês: cada ponto precisa zerar a equação do seu plano. Com π₁: x + 2y − z − 3 = 0, os pontos A, B e C dão zero. Com π₂: y − z − 2 = 0, D e E dão zero. Um sinal copiado errado em C já levaria a 73,2°, e a conferência pegaria o erro na hora.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Só tenho dois pontos de π₂. Como acho a normal?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O que quer dizer o plano ser paralelo ao eixo x?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Que ele também anda na direção do eixo x?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Então (1, 0, 0) é um segundo vetor deitado no plano, ao lado de [[DE]]."
+          },
+          {
+            "quem": "Você",
+            "fala": "Aí faço [[DE]] × (1, 0, 0) e saio com (0, 1, −1)."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E repare: o x da normal ficou zero. Plano paralelo ao eixo x não tem x na equação."
+          }
+        ],
+        "erro": "O ponto fraco aqui é a cópia dos pontos: um sinal trocado no z de C leva a 73,2°. Outro tropeço é usar [[DE]] como se fosse a normal, o que dá 75,7°. E há o seno no lugar do cosseno, que dá 60°: seno é para reta com plano, e entre planos entra o cosseno com módulo. Vale simplificar as normais antes de multiplicar.",
+        "confira": "π₂ é paralelo ao eixo x se a normal for perpendicular a (1, 0, 0): (0, 1, −1) · (1, 0, 0) = 0. Confere. A normal de π₁ também precisa ser perpendicular aos vetores do plano: (1, 2, −1) · [[AB]] = 2 − 2 + 0 = 0 e (1, 2, −1) · [[AC]] = 1 − 2 + 1 = 0. As duas passam.",
+        "atalho": "Plano paralelo ao eixo x tem normal sem x: (0, b, c). Ela precisa ser perpendicular a [[DE]] = (−3, 1, 1), então b + c = 0, o que dá (0, 1, −1). Repare que o x de D e de E nem entra na conta. Para π₁, o produto vetorial dá (1, 2, −1). Com os dois, 3/√12 é √3/2, um cosseno notável."
+      }
+    },
+    {
+      "id": "ga-s5-sp2-t1-q4-03",
+      "semana": 5,
+      "nivel": 2,
+      "minutos": 2,
+      "tema": "Intervalo do ângulo reta e plano",
+      "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q4 · Q03",
+      "enunciado": "Verdadeiro ou falso? O ângulo entre uma reta e um plano é sempre um ângulo pertencente ao intervalo [0, π/2].",
+      "alternativas": [
+        {
+          "t": "Verdadeiro: o ângulo entre reta e plano usa o seno com módulo, que vai de 0 a 1, e por isso fica em [0, π/2]",
+          "certa": true
+        },
+        {
+          "t": "Falso: se a reta aponta para baixo do plano, o ângulo passa de π/2, como entre vetores",
+          "certa": false,
+          "erro": "Reta tem direção, mas não tem sentido: apontar para cima ou para baixo é a mesma reta. Por isso o ângulo com o plano nunca passa de π/2. Passar de π/2 só acontece no ângulo entre vetores."
+        },
+        {
+          "t": "Falso: o ângulo entre reta e plano fica em [0, π], o mesmo intervalo do ângulo entre vetores",
+          "certa": false,
+          "erro": "[0, π] é o intervalo do {{ang-vetores|ângulo entre vetores}}, que têm sentido. Reta e plano não têm, e o módulo prende o ângulo em [0, π/2]."
+        },
+        {
+          "t": "Verdadeiro: usa o cosseno com módulo, como no ângulo entre duas retas, e isso prende o ângulo em [0, π/2]",
+          "certa": false,
+          "erro": "O veredito está certo, mas o motivo não. Entre reta e plano a fórmula usa o seno, e não o cosseno: o cosseno com módulo é a conta entre duas retas ou entre dois planos."
+        },
+        {
+          "t": "Verdadeiro, mas só em [0, π/2), porque uma reta nunca forma 90° com o plano",
+          "certa": false,
+          "erro": "A reta {{perpendicular-reta-plano|perpendicular}} ao plano, com [[v]] na direção de [[n]], dá sen θ = 1 e θ = 90°. Então o intervalo é fechado em π/2: [0, π/2]."
+        }
+      ],
+      "dica": "Compare com a fórmula: reta com plano usa sen θ = |[[v]] · [[n]]| / (‖[[v]]‖ ‖[[n]]‖). Veja entre quais valores esse número pode ficar. Reta tem direção, mas não tem sentido.",
+      "resposta": "Verdadeiro. Na convenção do professor, o {{ang-reta-plano|ângulo entre reta e plano}} usa o seno com módulo, que fica entre 0 e 1, e o ângulo fica em [0, π/2]. O intervalo [0, π] é o do {{ang-vetores|ângulo entre vetores}}.",
+      "ouro": "**Vetor tem sentido; reta e plano não.** Entre vetores, de 0 a π. Entre retas, entre planos e entre reta e plano, de 0 a π/2.",
+      "jeitos": {
+        "visual": "Imagine uma vara sobre uma mesa. Se a vara estiver deitada, o ângulo com a mesa é 0°. Se for levantando, o ângulo cresce até a vara ficar em pé, com 90°. Passar disso é inclinar a vara para o outro lado, e esse lado é o mesmo ângulo visto por baixo. A convenção fica com o menor, por isso o {{ang-reta-plano|ângulo com o plano}} para em π/2.",
+        "receita": [
+          "Veja sobre o que a frase fala: reta e plano, não vetores.",
+          "Lembre a fórmula: sen θ = |[[v]] · [[n]]| / (‖[[v]]‖ ‖[[n]]‖).",
+          "Com o módulo, o numerador não é negativo, e a fração fica entre 0 e 1.",
+          "Seno entre 0 e 1 corresponde a ângulo entre 0 e π/2.",
+          "A frase dá [0, π/2]: é Verdadeira."
+        ],
+        "cotidiano": "Uma escada de pintor encostada na parede faz um ângulo com o chão. Se alguém perguntar quanto é, a resposta é um valor entre 0° e 90°: deitada no piso é 0°, em pé é 90°. Ninguém responde 120°, porque a escada não tem lado para onde apontar. O volante de um carro, que tem sentido, já aceita 120°.",
+        "trabalho": "Lembra uma validação de planilha: a coluna só aceita valores de 0 a 1, e o ABS garante que nunca entre valor negativo. Aqui o módulo faz o mesmo papel no numerador do seno: o resultado fica entre 0 e 1, e o ângulo, entre 0° e 90°. Se a regra deixasse passar de 90°, o intervalo seria outro, como nos vetores, que não têm esse módulo.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "No ângulo entre vetores vai até π. Por que aqui pararia em π/2?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A reta tem sentido, como o vetor?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. Tem só direção."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E na fórmula do seno, o que o módulo faz com o produto escalar?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Deixa ele sempre positivo, então o seno fica entre 0 e 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Seno entre 0 e 1 dá ângulo de 0 a π/2. A frase é verdadeira."
+          }
+        ],
+        "erro": "A armadilha é carregar a faixa dos vetores para qualquer ângulo. Quem lembra só de [0, π] marca Falso. Outro tropeço é acertar o veredito com a fórmula errada: o cosseno com módulo é de reta com reta e de plano com plano. E um terceiro é achar que 90° fica de fora: a reta perpendicular ao plano forma exatamente 90°.",
+        "confira": "Teste dois casos. Reta deitada no plano: [[v]] · [[n]] = 0, sen θ = 0 e θ = 0°. Reta na direção do normal, [[v]] = [[n]] = (1, 2, 3): o produto vale 14, as normas valem √14 cada, sen θ = 14/14 = 1 e θ = 90°. Os dois extremos, 0° e 90°, estão dentro de [0, π/2], e nenhuma conta passa de 90°.",
+        "atalho": "Pergunte: o objeto tem sentido? Vetor tem, e o ângulo vai até π. Reta e plano não têm, e o ângulo para em π/2. Para reta com plano, a conta ainda usa o seno, que com módulo não passa de 1. Neste curso, uma frase que dê [0, π/2] para reta, plano ou reta com plano está com a faixa certa."
+      }
+    },
+    {
+      "id": "ga-s5-sp2-t1-q5-01",
+      "semana": 5,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Posição de três planos",
+      "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q5 · Q01",
+      "enunciado": "Determine a posição relativa entre os planos π₁: x + 2y − z + 3 = 0, π₂: 2x − y + z − 1 = 0 e π₃: −3x − y − 2 = 0.",
+      "alternativas": [
+        {
+          "t": "Os três planos têm um único ponto em comum",
+          "certa": false,
+          "erro": "Os normais são (1, 2, −1), (2, −1, 1) e (−3, −1, 0). A soma dos dois primeiros é (3, 1, 0), o oposto do terceiro. Por isso o determinante dá 0, e o ponto único cai."
+        },
+        {
+          "t": "Os três planos se intersectam, dois a dois, segundo retas paralelas entre si",
+          "certa": false,
+          "erro": "Determinante 0 deixa dois casos abertos, e este é o outro. Mas o corte de π₁ e π₂ passa por (0, −2, −1), e em π₃ ele dá −3 · 0 − (−2) − 2 = 0. O corte já está dentro de π₃, e não há três retas separadas."
+        },
+        {
+          "t": "Dois dos planos são paralelos e o terceiro os intersecta segundo retas paralelas",
+          "certa": false,
+          "erro": "Planos paralelos têm normais múltiplos. De (1, 2, −1) para (2, −1, 1), o x dobra e o y troca de sinal; (−3, −1, 0) também não é múltiplo de nenhum. Sem par {{paralelos-distintos|paralelo}}, essa posição não existe."
+        },
+        {
+          "t": "Os três planos são distintos e se intersectam ao longo de uma reta",
+          "certa": true
+        },
+        {
+          "t": "Os planos são paralelos dois a dois",
+          "certa": false,
+          "erro": "Planos paralelos têm normais proporcionais. Aqui (1, 2, −1), (2, −1, 1) e (−3, −1, 0) apontam para lados diferentes, e nenhum é múltiplo de outro."
+        }
+      ],
+      "dica": "Calcule o determinante dos normais. Se der 0, ache o corte de dois planos e teste esse corte no terceiro.",
+      "resposta": "Os três planos são distintos e se intersectam ao longo de uma reta, a de direção (1, −3, −5) que passa por (0, −2, −1). Os normais são dependentes, e π₁ + π₂ + π₃ zera todos os termos.",
+      "ouro": "Determinante 0 só elimina o **ponto único**. O teste do corte de dois planos no terceiro separa a reta comum das três retas paralelas: se o corte zerar o terceiro, é reta comum.",
+      "jeitos": {
+        "visual": "Imagine três folhas de papel presas na mesma dobradiça, como um livro com uma terceira folha aberta no meio. Elas se encontram todas na mesma linha, que atravessa as três: direção (1, −3, −5), passando por (0, −2, −1). Em cada ponto dessa linha as três folhas se tocam. É o oposto de um túnel vazio, em que cada par de folhas tem a sua própria dobra.",
+        "receita": [
+          "{{vetor-normal|Normais}}: (1, 2, −1), (2, −1, 1) e (−3, −1, 0). Nenhum par é múltiplo, então nenhum par de planos é paralelo.",
+          "Some os dois primeiros normais: (1 + 2, 2 − 1, −1 + 1) = (3, 1, 0), o oposto do terceiro. O determinante dá 0, então não é ponto único.",
+          "Ache um ponto do corte de π₁ e π₂: com x = 0, sai y = −2 e z = −1.",
+          "Teste em π₃: −3 · 0 − (−2) − 2 = 0. O corte já pertence ao terceiro plano.",
+          "A direção do corte é [[n1]] × [[n2]] = (1, −3, −5), e ela é perpendicular a (−3, −1, 0): −3 + 3 + 0 = 0.",
+          "Os três planos compartilham essa reta inteira: é a reta comum."
+        ],
+        "cotidiano": "Três sócios marcam reunião. Ana e Bruno têm livres terça e quarta. Carla pode exatamente nesses mesmos dias. Então todo dia que serve para a dupla Ana e Bruno serve também para o trio. Com os três planos é igual: a reta onde dois se cruzam já está dentro do terceiro, e nenhum ponto dela precisa de outra conta.",
+        "trabalho": "Faça a conciliação linha a linha. Some as colunas das duas primeiras equações: x dá 1 + 2 = 3, y dá 2 − 1 = 1, z dá −1 + 1 = 0, e o termo final dá 3 − 1 = 2. Sai 3x + y + 2 = 0, exatamente π₃ com o sinal trocado. É a planilha em que a linha do total fecha com a soma das parcelas, sem diferença. Por isso o terceiro plano não traz informação nova.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O determinante deu 0. Então é a reta em comum?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Determinante 0 deixa dois casos. Qual é o outro?"
+          },
+          {
+            "quem": "Você",
+            "fala": "As três retas paralelas, a barraca."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Pegue o corte de π₁ e π₂ e leve para π₃."
+          },
+          {
+            "quem": "Você",
+            "fala": "Com x = 0, y = −2 e z = −1. Em π₃: −3 · 0 − (−2) − 2 = 0."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Deu 0 desta vez. O que isso diz?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O corte já está em π₃. Então é reta comum."
+          }
+        ],
+        "erro": "A armadilha é parar no determinante. Ele deu 0, e isso só tira o ponto único. Sobram a reta comum e as três retas paralelas, e quem decide é o teste do corte no terceiro plano. Outro tropeço é chamar de paralelos planos cujos normais não são múltiplos: aqui nenhum par é. Quem testa o ponto do corte e erra um sinal pode trocar o 0 por −4 e cair nas retas paralelas.",
+        "confira": "Troque o ponto por outro do corte. Com x = 1, o corte de π₁ e π₂ dá y = −5 e z = −6. Em π₁: 1 − 10 + 6 + 3 = 0. Em π₂: 2 + 5 − 6 − 1 = 0. Em π₃: −3 + 5 − 2 = 0. Fecha nos três. A direção (1, −3, −5) é a diferença entre os dois pontos: (1, −5, −6) − (0, −2, −1).",
+        "atalho": "Olhe primeiro as colunas. O terceiro plano tem x = −3, que é 1 + 2 com o sinal trocado, e y = −1, que é 2 − 1 com o sinal trocado. O z fecha também: −1 + 1 = 0. Se você vê isso, falta só o termo final, 3 − 1 = 2, com sinal trocado: −2. Bate. Sem a conta do determinante, é reta comum."
+      }
+    },
+    {
+      "id": "ga-s5-sp2-t1-q5-02",
+      "semana": 5,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Distância entre planos paralelos",
+      "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q5 · Q02",
+      "enunciado": "Verdadeiro ou falso? A distância entre os planos paralelos π₁: x + 2y + 2z + 7 = 0 e π₂: x + 2y + 2z − 5 = 0 é 4.",
+      "alternativas": [
+        {
+          "t": "Falso: a diferença é 7 − 5 = 2, e a distância é 2/3",
+          "certa": false,
+          "erro": "O termo independente de π₂ é −5, e não 5. A diferença é 7 − (−5) = 12, e não 7 − 5 = 2. Com 2 no numerador, a distância sairia 2/3."
+        },
+        {
+          "t": "Verdadeiro: |7 − (−5)| = 12 e √(1 + 4 + 4) = 3, então a distância é 12/3 = 4",
+          "certa": true
+        },
+        {
+          "t": "Falso: sem a raiz no denominador, a distância é 12/9 = 4/3",
+          "certa": false,
+          "erro": "Divide-se pelo tamanho do {{vetor-normal|vetor normal}}, que leva raiz: √9 = 3. Sem a raiz daria 12/9 = 4/3, e a distância medida entre os planos é 4."
+        },
+        {
+          "t": "Falso: os termos independentes 7 e −5 são diferentes, então os planos não são paralelos",
+          "certa": false,
+          "erro": "O que decide o paralelismo é o {{vetor-normal|vetor normal}}: os dois têm (1, 2, 2), e por isso são {{paralelos-distintos|paralelos}}. Termos independentes diferentes só dizem que os planos são distintos."
+        },
+        {
+          "t": "Falso: a distância é 12/√5, porque 1 + 2 + 2 = 5",
+          "certa": false,
+          "erro": "Sai de somar os coeficientes sem elevar ao quadrado. A soma certa é 1² + 2² + 2² = 9, com raiz 3. O valor 12/√5 daria cerca de 5,37, e a medida direta dá 4."
+        }
+      ],
+      "dica": "Pegue um ponto de π₁ e meça a distância dele até π₂ pela fórmula de ponto a plano. Cuidado com o sinal do −5.",
+      "resposta": "Verdadeiro. A {{dist-planos|distância entre planos paralelos}} é |d₁ − d₂|/√(a² + b² + c²) = |7 − (−5)|/√9 = 12/3 = 4.",
+      "ouro": "Distância entre planos paralelos: **|d₁ − d₂|** sobre o tamanho do vetor normal. Cuidado com o sinal quando d₂ é negativo: 7 − (−5) = 12.",
+      "jeitos": {
+        "visual": "Dois {{paralelos-distintos|planos paralelos}} são dois andares de um prédio, com o mesmo prego em pé, (1, 2, 2). A distância é a altura entre os andares. O d de cada equação marca o nível de cada andar, contado ao longo do prego: 7 de um lado e −5 do outro, um desnível de 12. Dividir pelo tamanho do prego, 3, converte esse desnível em distância de verdade: 4.",
+        "receita": [
+          "Confira que os dois planos têm o mesmo (a, b, c) = (1, 2, 2): são paralelos.",
+          "Leia os termos independentes: d₁ = 7 e d₂ = −5.",
+          "Faça |d₁ − d₂| = |7 − (−5)| = 12.",
+          "Calcule √(1² + 2² + 2²) = √9 = 3.",
+          "Divida: 12/3 = 4. A frase diz 4: é Verdadeira."
+        ],
+        "cotidiano": "Num dia, a máxima foi de 7 graus e a mínima, de −5 graus. A queda de temperatura não é 2 graus: do 7 até o −5 são 12 graus. Quem esquece o sinal do −5 mede um desnível de 2. Com os planos é igual: d₁ = 7 e d₂ = −5 dão um desnível de 12, e só depois se divide pelo tamanho do prego.",
+        "trabalho": "Na planilha, com 7 em B2 e −5 em C2, a diferença `=ABS(B2-C2)` devolve 12. Esquecer o sinal e digitar `=ABS(B2-5)` devolve 2, e o resultado sai plausível e errado. Depois, com 12 em B3, `=B3/RAIZ(1+4+4)` devolve 4. É a conferência de um sinal antes de somar: o número final só é confiável se a leitura do dado estava certa.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Fiz 7 − 5 = 2 e dividi por 3. Deu 2/3. Está errado?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual é o termo independente de π₂?"
+          },
+          {
+            "quem": "Você",
+            "fala": "É −5, com o sinal."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então a diferença d₁ − d₂ é quanto?"
+          },
+          {
+            "quem": "Você",
+            "fala": "7 − (−5) = 12. Dividido por 3, dá 4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. A afirmação é verdadeira."
+          }
+        ],
+        "erro": "O tropeço é o sinal do −5: quem escreve 7 − 5 acha 2 e chega a 2/3. Outro deslize é a raiz: dividir por 9 dá 4/3, e dividir por √5, de 1 + 2 + 2, dá cerca de 5,37. Um terceiro é achar que 7 e −5 diferentes tiram o paralelismo; o que importa é o (1, 2, 2) igual nos dois.",
+        "confira": "Teste com um ponto. O ponto (−7, 0, 0) está em π₁, porque −7 + 7 = 0. Em π₂ ele dá −7 − 5 = −12. O tamanho de (1, 2, 2) é 3, então a distância é |−12|/3 = 4. Bate com a fórmula, e a frase está certa.",
+        "atalho": "Leia o sinal de cada d antes de subtrair. Com 7 e −5, a diferença é 12, que é múltiplo de 3, o tamanho de (1, 2, 2). A divisão fecha em número inteiro, 4, e isso costuma indicar que a questão foi montada assim. Se desse 2/3, desconfie do sinal."
+      }
+    }
+  ]
+}

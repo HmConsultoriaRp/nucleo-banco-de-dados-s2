@@ -139,8 +139,8 @@
     <div class="sim-copy">
       <p class="eyebrow"><span></span> Ensaio sem pressão</p>
       <h2>Simulado é ensaio,<br>não sentença.</h2>
-      <p>O modo misto traz 12 questões: uma de cada disciplina por semana. Se preferir focar, cada simulado de disciplina traz 18. A correção vem no fim.</p>
-      <div class="sim-features"><span>12 no misto · 18 por disciplina</span><span>novo sorteio sem repetir o anterior</span><span>sem cronômetro</span></div>
+      <p>Para a prova presencial de Geometria, o modo Prova traz 10 questões básicas novas, no estilo das primeiras de cada questionário do Moodle: 3 de cada semana e 1 a mais. O modo misto traz 12 questões, uma de cada disciplina por semana; cada simulado de disciplina traz 18. A correção vem no fim.</p>
+      <div class="sim-features"><span>prova · 10 básicas</span><span>12 no misto · 18 por disciplina</span><span>novo sorteio sem repetir o anterior</span><span>sem cronômetro</span></div>
       <button class="primary-button" id="start-sim">Montar um simulado <span>↗</span></button>
     </div>
     <div class="sim-card">
@@ -230,9 +230,10 @@
     <p class="eyebrow"><span></span> Simulado</p>
     <h2>Que ensaio você quer hoje?</h2>
     <div class="sim-opts" id="sim-opts">
+      <button data-sim="prova" class="active sim-prova"><b>Prova de Geometria</b><small>10 questões novas, irmãs das primeiras de cada questionário do Moodle: 3 de cada semana + 1</small></button>
       <button data-sim="ga"><b>Geometria</b><small>18 · 1 de cada nível por semana</small></button>
       <button data-sim="lp"><b>Lógica</b><small>18 · 1 de cada nível por semana</small></button>
-      <button data-sim="misto" class="active"><b>Misto</b><small>12 · 1 de cada disciplina por semana</small></button>
+      <button data-sim="misto"><b>Misto</b><small>12 · 1 de cada disciplina por semana</small></button>
     </div>
     <label class="chk"><input type="checkbox" id="sim-so-material"> Só semanas com material do professor (sem prévia)</label>
     <p class="insight" id="sim-msg" hidden></p>

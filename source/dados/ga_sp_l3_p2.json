@@ -1,0 +1,334 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s5-sp2-t1-q5-03",
+      "semana": 5,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Reta que fura o plano",
+      "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q5 · Q03",
+      "enunciado": "Verdadeiro ou falso? Sejam r uma reta com vetor diretor [[r]] e π um plano com vetor normal [[n]]. Se [[r]] · [[n]] ≠ 0, então d(r, π) = 0.",
+      "alternativas": [
+        {
+          "t": "Verdadeiro: [[r]] · [[n]] ≠ 0 quer dizer reta paralela ao plano, e reta paralela encosta no plano.",
+          "certa": false,
+          "erro": "Reta {{paralelos-reta-plano|paralela}} tem [[r]] · [[n]] = 0, e não ≠ 0. E a paralela fica a uma distância positiva do plano, sem encostar. O veredito está certo, mas o motivo não."
+        },
+        {
+          "t": "Falso: [[r]] · [[n]] ≠ 0 quer dizer reta paralela ao plano, e reta paralela fica longe dele.",
+          "certa": false,
+          "erro": "É o contrário. A paralela tem [[r]] · [[n]] = 0. Com produto diferente de 0, a reta é {{concorrentes-reta-plano|concorrente}}: fura o plano, e a distância é 0."
+        },
+        {
+          "t": "Falso: d(r, π) = 0 só quando a reta está contida no plano, isto é, com [[r]] · [[n]] = 0.",
+          "certa": false,
+          "erro": "A reta {{contida|contida}} tem distância 0, mas não é a única. A reta que fura o plano também tem d = 0, porque os dois se tocam num ponto. Por isso [[r]] · [[n]] ≠ 0 leva a d = 0."
+        },
+        {
+          "t": "Verdadeiro: [[r]] · [[n]] ≠ 0 quer dizer reta perpendicular ao plano, e só ela tem distância 0.",
+          "certa": false,
+          "erro": "A {{perpendicular-reta-plano|perpendicular}} é um caso particular, com [[r]] na direção de [[n]]. Qualquer reta com [[r]] · [[n]] ≠ 0 fura o plano e tem d = 0, perpendicular ou não. O veredito está certo, mas o motivo não."
+        },
+        {
+          "t": "Verdadeiro: [[r]] · [[n]] ≠ 0 quer dizer que a reta fura o plano, e quem fura o plano tem distância 0.",
+          "certa": true
+        }
+      ],
+      "dica": "Produto escalar diferente de 0 quer dizer que a reta não anda deitada em relação ao plano. Veja o que acontece quando uma reta que não anda deitada encontra o plano.",
+      "resposta": "Verdadeiro. [[r]] · [[n]] ≠ 0 vale para a reta {{concorrentes-reta-plano|concorrente}} ao plano: ela fura o plano num ponto, e nesse ponto a distância é 0.",
+      "ouro": "Produto escalar **diferente de 0** entre a direção da reta e o normal: a reta fura o plano, e d = 0. É o produto 0 que deixa duas posições, paralela ou contida.",
+      "jeitos": {
+        "visual": "O {{vetor-normal|vetor normal}} é o prego em pé no plano. [[r]] · [[n]] ≠ 0 diz que a reta não faz 90° com o prego, isto é, não anda deitada. Uma reta que não anda deitada tem de subir ou descer em relação à mesa, e por isso atravessa o tampo em algum ponto. No ponto de furo, a distância entre a reta e o plano é 0.",
+        "receita": [
+          "Leia [[r]] · [[n]] ≠ 0: a reta não faz 90° com o {{vetor-normal|vetor normal}}.",
+          "Então a reta não é paralela nem está contida no plano, que são os casos de produto 0.",
+          "Sobra a posição {{concorrentes-reta-plano|concorrente}}: a reta fura o plano num ponto.",
+          "No ponto de furo, a reta e o plano se tocam: d(r, π) = 0.",
+          "A afirmação é Verdadeira."
+        ],
+        "cotidiano": "Um fio esticado que desce em diagonal, de um poste até o piso, toca o piso em algum ponto. Um fio deitado, na altura do ombro, nunca toca. A diferença está na inclinação: só o fio inclinado encontra o piso. Produto escalar diferente de 0 é o fio inclinado.",
+        "trabalho": "Pense em dois saldos que andam em ritmos diferentes: um sobe 3 por mês e o outro fica parado. Mais cedo ou mais tarde eles se cruzam, e nesse mês a diferença é 0. Só quando os dois andam no mesmo ritmo a diferença fica fixa. [[r]] · [[n]] ≠ 0 é o ritmo diferente: a reta e o plano se encontram, e a distância vira 0.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Se o produto não é 0, a reta pode estar longe do plano, não?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Teste com o plano z = 0 e a reta (5, 5, 3) + t(0, 0, 1). Quanto dá [[r]] · [[n]]?"
+          },
+          {
+            "quem": "Você",
+            "fala": "(0, 0, 1) · (0, 0, 1) = 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E em que valor de t a reta chega a z = 0?"
+          },
+          {
+            "quem": "Você",
+            "fala": "3 + t = 0, então t = −3. O ponto é (5, 5, 0)."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Está no plano. A reta não é paralela, ela fura o plano. Qual é a distância?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Zero. Verdadeiro."
+          }
+        ],
+        "erro": "A armadilha é trocar os casos. Produto 0 deixa a reta deitada, paralela ou contida. Produto diferente de 0 faz a reta atravessar o plano. Quem lê ≠ 0 como reta paralela imagina uma distância positiva e marca Falso. Outro deslize é achar que só a reta perpendicular fura o plano: qualquer reta com [[r]] · [[n]] ≠ 0 fura.",
+        "confira": "Use o plano z = 0 e a reta (5, 5, 3) + t(0, 0, 1), com produto escalar 1. Em t = −3, o ponto é (5, 5, 0), que está no plano: distância 0. Teste outra, inclinada: (1, 1, 2) + t(1, 0, 1), produto 1. Em t = −2, o ponto é (−1, 1, 0), também no plano. Duas retas, dois furos.",
+        "atalho": "Frase com cara de regra geral pede um teste só. Aqui vale a regra: produto diferente de 0 é reta que atravessa. Sem fazer conta, lembre que reta paralela e reta contida são as duas posições de produto 0. Com ≠ 0, sobra só a posição concorrente, e nela d = 0. Verdadeiro."
+      }
+    },
+    {
+      "id": "ga-s6-sp3-t1-q1-01",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Circunferência: centro trocado e raio triplicado",
+      "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q1 · Q01",
+      "enunciado": "Sejam C = (a, b) o centro e r o raio da circunferência x² + y² + 8x − 6y + 21 = 0. Então a equação da circunferência de centro C₁ = (b, −a) e raio R = 3r é:",
+      "alternativas": [
+        {
+          "t": "(x + 4)² + (y − 3)² = 36",
+          "certa": false,
+          "erro": "Esta tem centro (−4, 3), que é o centro C original. O enunciado pede C₁ = (b, −a), que é (3, 4). O raio 6 e o 36 estão certos; o centro, não."
+        },
+        {
+          "t": "(x + 3)² + (y + 4)² = 36",
+          "certa": false,
+          "erro": "Esta tem centro (−3, −4). A troca até apareceu, mas os dois sinais estão trocados. Como o centro é (3, 4), escreve-se (x − 3) e (y − 4), com menos."
+        },
+        {
+          "t": "(x − 3)² + (y − 4)² = 36",
+          "certa": true
+        },
+        {
+          "t": "(x − 3)² + (y + 4)² = 36",
+          "certa": false,
+          "erro": "Esta tem centro (3, −4). Aqui C₁ foi lido como (b, a), sem o menos que o enunciado põe no a. Como a = −4, o certo é −a = 4, e o centro é (3, 4)."
+        },
+        {
+          "t": "(x + 3)² + (y − 4)² = 36",
+          "certa": false,
+          "erro": "Esta tem centro (−3, 4). A coordenada y está certa, mas o sinal do x saiu trocado: o centro é (3, 4), e o certo é (x − 3)."
+        }
+      ],
+      "dica": "Complete os quadrados para achar C e r. Depois monte C₁ = (b, −a) com cuidado: a é negativo. Lembre que o lado direito é o raio ao quadrado.",
+      "resposta": "(x − 3)² + (y − 4)² = 36. Completando quadrados, x² + 8x + y² − 6y + 21 = 0 vira (x + 4)² + (y − 3)² = 4, então C = (−4, 3) e r = 2. O novo centro é C₁ = (3, 4) e R = 6, logo R² = 36.",
+      "ouro": "Em (x − h)² + (y − k)² = R², o centro é **(h, k)**: o sinal dentro dos parênteses é o contrário da coordenada. O lado direito é R², e não R.",
+      "jeitos": {
+        "visual": "Imagine a circunferência original como uma moeda deitada com o centro em (−4, 3) e raio 2. O enunciado manda levar o centro para (b, −a) = (3, 4), do outro lado do eixo y e mais acima, e trocar a moeda por outra com o triplo do raio, 6. A moeda nova cobre uma área nove vezes maior que a primeira.",
+        "receita": [
+          "Agrupe: (x² + 8x) + (y² − 6y) = −21.",
+          "Complete os quadrados: (x + 4)² − 16 + (y − 3)² − 9 = −21, ou seja, (x + 4)² + (y − 3)² = 4.",
+          "Leia o centro C = (−4, 3), então a = −4 e b = 3, e o raio r = 2.",
+          "Monte C₁ = (b, −a) = (3, 4). Triplique o raio: R = 3 · 2 = 6.",
+          "Escreva (x − 3)² + (y − 4)² = R², com R² = 36."
+        ],
+        "cotidiano": "É como pedir a reposição de uma tampa de bueiro em outro ponto da rua e com boca três vezes mais larga. Primeiro você descobre onde está o bueiro velho e qual o tamanho dele. Depois pede a nova, com a posição que a regra manda e o raio triplicado. Quem copia a posição antiga acerta o tamanho e erra o lugar.",
+        "trabalho": "Pense em gerar um relatório a partir de um par de valores (a, b) numa aba, com a regra: na aba nova entra (b, −a), e o valor de controle triplica. O par original é (−4, 3). Pelo sinal de menos, o −a vira +4. Quem não trata o sinal repete (b, a) = (3, −4) e entrega a coluna errada. A conferência é a de uma conciliação: ler o dado na origem, aplicar a regra e só então lançar.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O raio novo é 6, então 36. As cinco alternativas têm 36?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Têm. O que muda entre elas?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O centro. Mas qual é o certo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Complete os quadrados da equação original. O que sai?"
+          },
+          {
+            "quem": "Você",
+            "fala": "(x + 4)² + (y − 3)² = 4, centro (−4, 3)."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Agora aplique (b, −a). Cuidado: a vale −4."
+          },
+          {
+            "quem": "Você",
+            "fala": "b = 3 e −a = 4. O centro é (3, 4), então (x − 3) e (y − 4)."
+          }
+        ],
+        "erro": "Três tropeços aparecem aqui. O primeiro é esquecer de mudar o centro e ficar com (−4, 3). O segundo é ler (b, −a) como (b, a) e ficar com (3, −4): como a é negativo, −a vale 4. O terceiro é o sinal na hora de escrever: o centro (3, 4) pede (x − 3) e (y − 4). E o lado direito é R², e não R: quem escreve = 6 esqueceu de elevar ao quadrado.",
+        "confira": "Teste um ponto. Em (3, 10), que fica 6 acima do novo centro, a conta (3 − 3)² + (10 − 4)² dá 36. Está sobre a curva. Teste também o centro antigo (−4, 3): (−4 − 3)² + (3 − 4)² = 50, maior que 36, então o ponto fica fora da circunferência nova.",
+        "atalho": "Das cinco alternativas, todas têm 36, então só o centro importa. Calcule o centro original pelos coeficientes: metade de 8 é 4 e metade de −6 é −3, com sinal trocado, dá (−4, 3). Aplique (b, −a): (3, 4). A única alternativa com (x − 3) e (y − 4) é a C."
+      }
+    },
+    {
+      "id": "ga-s6-sp3-t1-q1-02",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Ponto sobre a elipse",
+      "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q1 · Q02",
+      "enunciado": "Verdadeiro ou falso? O ponto (2√3, 5/2) pertence à elipse x²/16 + y²/25 = 1.",
+      "alternativas": [
+        {
+          "t": "Verdadeiro: 12/16 + (25/4)/25 = 3/4 + 1/4 = 1, então o ponto pertence.",
+          "certa": true
+        },
+        {
+          "t": "Falso: (2√3)² dá 6, então a soma é 6/16 + 1/4 = 5/8, menor que 1.",
+          "certa": false,
+          "erro": "O 2 de 2√3 também é elevado ao quadrado: (2√3)² = 4 · 3 = 12, e não 6. Aí x²/16 = 3/4, e a soma fecha em 3/4 + 1/4 = 1. Com o erro, a soma sairia 5/8."
+        },
+        {
+          "t": "Verdadeiro: x = 2√3 fica entre −4 e 4 e y = 5/2 fica entre −5 e 5, então o ponto está na elipse.",
+          "certa": false,
+          "erro": "O veredito está certo, mas o motivo não. Estar entre os limites só diz que o ponto cabe na caixa da elipse: (2√3, 3) também cabe, e a soma dele é 111/100, fora da curva. A prova é a soma dar 1."
+        },
+        {
+          "t": "Falso: 12/25 + 25/64 é menor que 1, então o ponto fica dentro da elipse.",
+          "certa": false,
+          "erro": "Sai de trocar os denominadores: usou x²/25 + y²/16. O 16 é o denominador de x², e o 25, o de y². Com os valores certos, a soma é 12/16 + (25/4)/25 = 1."
+        },
+        {
+          "t": "Falso: o ponto só pertence à elipse se x = ±4 ou y = ±5.",
+          "certa": false,
+          "erro": "Os pontos com x = ±4 ou y = ±5 são só os quatro vértices. A elipse tem infinitos outros pontos, e cada x entre −4 e 4 tem um y que fecha a soma em 1."
+        }
+      ],
+      "dica": "Troque x por 2√3 e y por 5/2 na equação e some as duas frações. Cuidado ao elevar x ao quadrado: o 2 e a raiz entram no quadrado.",
+      "resposta": "Verdadeiro. Em x²/16 + y²/25, o ponto dá 12/16 + (25/4)/25 = 3/4 + 1/4 = 1. A soma fecha em 1, então o ponto pertence à elipse.",
+      "ouro": "Um ponto está **sobre** a elipse quando a soma das duas frações dá exatamente 1. Menos que 1 é dentro; mais que 1 é fora.",
+      "jeitos": {
+        "visual": "Desenhe a elipse como uma pista oval que vai de −4 a 4 na horizontal e de −5 a 5 na vertical, mais alta do que larga. O ponto fica no lado direito, na altura de 2,5, quase a meio caminho do topo. A soma das duas frações mede a posição: 1 é em cima da linha, menos que 1 é dentro da pista, mais que 1 é no gramado de fora.",
+        "receita": [
+          "Troque x = 2√3 na primeira fração: (2√3)²/16.",
+          "Eleve o termo inteiro ao quadrado: (2√3)² = 4 · 3 = 12, então 12/16 = 3/4.",
+          "Troque y = 5/2 na segunda fração: (5/2)² = 25/4.",
+          "Divida por 25: (25/4)/25 = 1/4.",
+          "Some: 3/4 + 1/4 = 1. Soma igual a 1 quer dizer que o ponto pertence, e a frase é verdadeira."
+        ],
+        "cotidiano": "É como conferir se alguém está exatamente na linha de largada. Estar dentro do campo, a poucos passos, não é estar sobre a linha. O teste é a régua: ou ela acusa folga zero, ou acusa folga. Na elipse, a régua é a soma das frações, e a leitura esperada é 1. Aqui a régua marcou 1, e o ponto está na linha.",
+        "trabalho": "Isto é uma conferência de lançamento. A equação é a regra de fechamento, e 1 é o saldo que ela precisa dar. Se der 1, o ponto está no lugar certo. Se der menos ou mais, há diferença para investigar. Aqui deram 3/4 e 1/4, e as parcelas fecham o total: nada a investigar.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Tem raiz no x. Parece que não vai fechar. Pertence mesmo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Só se a conta disser. O que entra no lugar de x?"
+          },
+          {
+            "quem": "Você",
+            "fala": "2√3. Ao quadrado dá 12, e 12/16 é 3/4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o y? Lembre do quadrado e do denominador 25."
+          },
+          {
+            "quem": "Você",
+            "fala": "(5/2)² = 25/4, e dividido por 25 sobra 1/4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então 3/4 + 1/4 dá quanto? E o que isso diz do ponto?"
+          }
+        ],
+        "erro": "O deslize mais comum é elevar só a raiz: (√3)² = 3 e esquecer o 2 da frente, que também vai ao quadrado. Daí x²/16 sai 6/16 e a soma fica em 5/8. O segundo erro é trocar os denominadores: o 16 é de x², e o 25 é de y². O terceiro é decidir pelo olho: quem chuta Falso porque a raiz parece estranha nem calcula.",
+        "confira": "Tire a prova pelo outro caminho: isole y. De x = 2√3, y² = 25 · (1 − 12/16) = 25 · 1/4 = 25/4. Tirando a raiz, y = 5/2, que é exatamente a segunda coordenada do ponto. Os dois caminhos chegam no mesmo valor, então o ponto pertence.",
+        "atalho": "Perceba que 3/4 e 1/4 somam 1. Quando a primeira fração dá uma fração simples e a segunda parece completar o inteiro, o enunciado foi montado para dar 1. Para fechar a dúvida, calcule só as duas frações e some: a raiz some quando você eleva ao quadrado, e sobra conta de cabeça."
+      }
+    },
+    {
+      "id": "ga-s6-sp3-t1-q1-03",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Hipérbole com a igual a b",
+      "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q1 · Q03",
+      "enunciado": "Verdadeiro ou falso? Na equação x²/a² − y²/b² = 1, se a = b, então temos uma circunferência.",
+      "alternativas": [
+        {
+          "t": "Verdadeiro: com a = b, multiplicando por a² sai x² − y² = a², circunferência de raio a.",
+          "certa": false,
+          "erro": "A conta x² − y² = a² está certa, mas ela não é de circunferência. A circunferência de raio a tem soma: x² + y² = a². Com o sinal de menos, o ponto (a√2, a) cumpre a equação e fica à distância a√3 da origem, e não a."
+        },
+        {
+          "t": "Verdadeiro: com a = b os dois denominadores ficam iguais, e denominadores iguais dão circunferência.",
+          "certa": false,
+          "erro": "Na elipse, denominadores iguais dão circunferência porque os termos se somam. Aqui há um sinal de menos entre as frações, e ele não desaparece quando a = b."
+        },
+        {
+          "t": "Falso: com a = b a equação não tem solução, e a curva some.",
+          "certa": false,
+          "erro": "O ponto (a, 0) cumpre a equação: a²/a² − 0 = 1. A curva existe, com os dois ramos."
+        },
+        {
+          "t": "Falso: sai x² − y² = a², com sinal de menos, que é hipérbole e não circunferência.",
+          "certa": true
+        },
+        {
+          "t": "Falso: sai x² − y² = a², que é uma parábola.",
+          "certa": false,
+          "erro": "Parábola tem uma só variável ao quadrado, como y² = 4px. Aqui x e y estão ao quadrado, com sinal de menos entre elas: é hipérbole."
+        }
+      ],
+      "dica": "Troque b por a e multiplique a equação por a². Compare o sinal que aparece com o da equação da circunferência, x² + y² = a².",
+      "resposta": "Falso. Com a = b, a equação x²/a² − y²/a² = 1 multiplicada por a² dá x² − y² = a². Com o sinal de menos, é uma hipérbole, e não uma circunferência, que tem x² + y² = a².",
+      "ouro": "O **sinal entre as frações** manda: com mais, a = b dá circunferência; com menos, a = b dá hipérbole.",
+      "jeitos": {
+        "visual": "Pense num barbante preso em dois pregos para a elipse: quando os pregos se juntam, a volta vira círculo. Na hipérbole não há volta que feche: o desenho é duas curvas abertas, uma de cada lado. Com a = b, os dois ramos se aproximam das retas y = x e y = −x, que se cruzam em ângulo reto. A circunferência, ao contrário, é uma curva fechada.",
+        "receita": [
+          "Escreva x²/a² − y²/b² = 1 e troque b por a.",
+          "Fica x²/a² − y²/a² = 1, os dois com o mesmo denominador.",
+          "Multiplique tudo por a²: x² − y² = a².",
+          "Compare com a circunferência: x² + y² = a², com sinal de mais.",
+          "O sinal aqui é de menos, então é hipérbole, e a frase é falsa."
+        ],
+        "cotidiano": "Uma soma e uma diferença dos mesmos números dão resultados bem diferentes: 3 + 4 é 7 e 3 − 4 é −1. O sinal muda o tipo de curva do mesmo jeito. Com mais, os pontos ficam todos à mesma distância do centro. Com menos, com a = 1, o ponto (√2, 1) cumpre a equação e fica a √3 do centro, e não a 1.",
+        "trabalho": "Em planilha, `=B2^2+C2^2` e `=B2^2-C2^2` diferem só no sinal, e os resultados têm natureza diferente: um é uma distância ao quadrado, o outro é uma diferença que pode ser até negativa. Com a = b, a equação da questão é a segunda. Um sinal trocado numa fórmula é erro de lançamento: o número sai plausível e a classificação sai errada.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Na elipse, com a = b dá circunferência. Aqui é igual, não é?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O que aparece entre as duas frações na hipérbole?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Um sinal de menos."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Multiplique por a². Qual equação sai?"
+          },
+          {
+            "quem": "Você",
+            "fala": "x² − y² = a²."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Uma circunferência de raio a seria x² + y² = a². O que mudou?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O sinal. Então é hipérbole, e a frase é falsa."
+          }
+        ],
+        "erro": "O erro clássico é levar a regra da elipse para a hipérbole. Com a = b, a elipse vira circunferência porque o sinal é de mais. Outro tropeço é ler x² − y² = a² como circunferência de raio a: só a soma dá isso. Um terceiro é dizer que a curva some: o ponto (a, 0) cumpre a equação.",
+        "confira": "Use números. Com a = b = 2, a equação x²/4 − y²/4 = 1 vira x² − y² = 4. O ponto (2, 0) cumpre. O ponto (√8, 2) também: 8 − 4 = 4. Só que ele fica a √12 da origem, e (2, 0) fica a 2. Dois pontos da curva, duas distâncias diferentes: não é circunferência.",
+        "atalho": "Na prova, olhe o sinal entre as frações antes de qualquer conta. Mais, com a = b: circunferência. Menos: hipérbole. Outra pista: na hipérbole c² = a² + b² = 2a², e a excentricidade fica √2, maior que 1. A circunferência tem excentricidade 0."
+      }
+    }
+  ]
+}

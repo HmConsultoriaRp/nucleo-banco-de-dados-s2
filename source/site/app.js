@@ -67,7 +67,14 @@
     var s = q.id.split('-').pop();
     return s.toUpperCase();
   }
-  function tipoOrigem(q) { return /^Avaliação/.test(q.origem) ? 'avaliacao' : (/^Lista/.test(q.origem) ? 'lista' : (/Construída/.test(q.origem) ? 'constr' : 'previa')); }
+  function tipoOrigem(q) { return /^Avaliação/.test(q.origem) ? 'avaliacao' : (/^Lista/.test(q.origem) ? 'lista' : (/Construída/.test(q.origem) ? 'constr' : (/^Semelhante/.test(q.origem) ? 'prova' : 'previa'))); }
+  // simulado da prova (01/12/2026): "Semelhante à Avaliação · Semana B · T1-Qk · Qnn" = questão nova, irmã da
+  // questão nn do questionário k da semana B do Moodle (só as 3 primeiras de cada questionário, as básicas)
+  function infoProva(q) {
+    var m = /^Semelhante à Avaliação · Semana (.+?) · T\d+-Q(\d+) · Q0?(\d+)$/.exec(q.origem || '');
+    return m ? { bloco: m[1], av: +m[2], n: +m[3] } : null;
+  }
+  function grupoProva(q) { return q.origem.split(' · Q')[0].replace('Semelhante à Avaliação', 'Simulado da prova'); }
 
   // ---------- estado da tela ----------
   var ui = { disc: 'ga', sem: 1, view: 'questao', qid: null, filtro: 'todas', revelado: {}, dica: {}, lente: {}, projeto: false, pf: 'pedido' };
@@ -297,7 +304,7 @@
     var html = '', grupo = '';
     qs.forEach(function (q) {
       var tipo = tipoOrigem(q);
-      var g = tipo === 'avaliacao' ? q.origem.split(' · Q')[0] : (tipo === 'lista' ? q.origem.split(' · ')[0] : (tipo === 'constr' ? 'Construídas' : 'Prévia pela ementa'));
+      var g = tipo === 'avaliacao' ? q.origem.split(' · Q')[0] : (tipo === 'lista' ? q.origem.split(' · ')[0] : (tipo === 'constr' ? 'Construídas' : (tipo === 'prova' ? grupoProva(q) : 'Prévia pela ementa')));
       if (g !== grupo) { html += '<h5>' + esc(g) + '</h5>'; grupo = g; }
       var r = st.resp[q.id];
       html += '<button class="qitem' + (q.id === ui.qid && ui.view === 'questao' ? ' active' : '') + '" data-q="' + q.id + '" title="' + esc(q.tema) + '">' +
@@ -322,6 +329,7 @@
     var oficiais = qs.filter(function (q) { return tipoOrigem(q) === 'lista'; });
     var construidas = qs.filter(function (q) { return tipoOrigem(q) === 'constr'; });
     var previas = qs.filter(function (q) { return tipoOrigem(q) === 'previa'; });
+    var daProva = qs.filter(function (q) { return tipoOrigem(q) === 'prova'; });
     var legado = st.legado;
     var h = '<div class="activity-hub"><header class="activity-head"><div><p class="lesson-kicker">' + esc(NOME_LONGO[ui.disc]) + (gAt ? ' · Semana ' + esc(gAt.rot) + ' do Moodle' : ' · semana ' + n2(ui.sem)) + '</p>' +
       '<h2>Atividades da universidade</h2><p>O print chega, nós resolvemos juntos e a atividade entra aqui com resposta, armadilhas e diferentes caminhos de explicação.</p></div>' +
@@ -334,7 +342,7 @@
       h += '<div class="migration-note"><strong>Progresso anterior preservado</strong><p>' + legado.atividades.length + ' registros de atividade, ' + legado.marcadores.length + ' marcadores e ' + legado.simulados.length + ' simulados foram guardados. As novas questões começam limpas porque o banco mudou; o armazenamento antigo não foi apagado.</p></div>';
     }
     h += '<div class="activity-source"><div><span>Fonte desta semana</span><strong>' + esc(info.previa ? 'Prévia baseada na ementa' : (info.fonte || 'Material da disciplina')) + '</strong></div>' +
-      '<ul><li><b>' + avaliacoes.length + '</b> da avaliação</li><li><b>' + oficiais.length + '</b> da lista recebida</li><li><b>' + construidas.length + '</b> de reforço</li><li><b>' + previas.length + '</b> de prévia</li></ul></div>';
+      '<ul><li><b>' + avaliacoes.length + '</b> da avaliação</li><li><b>' + oficiais.length + '</b> da lista recebida</li><li><b>' + construidas.length + '</b> de reforço</li>' + (daProva.length ? '<li><b>' + daProva.length + '</b> do simulado da prova</li>' : '') + '<li><b>' + previas.length + '</b> de prévia</li></ul></div>';
     if (!qs.length) {
       h += '<div class="activity-empty"><b>Pronto para o próximo print.</b><p>Quando a atividade chegar, ela será incorporada ao banco desta disciplina e semana.</p></div>';
     } else {
@@ -342,7 +350,7 @@
       qs.forEach(function (q, i) {
         var r = st.resp[q.id];
         var tipo = tipoOrigem(q);
-        h += '<button class="activity-item" data-activity-q="' + esc(q.id) + '"><span class="activity-number">' + n2(i + 1) + '</span><span><small>' + esc(tipo === 'avaliacao' ? q.origem : tipo === 'lista' ? q.origem : tipo === 'constr' ? 'Questão de reforço' : 'Prévia pela ementa') + '</small><strong>' + esc(q.tema) + '</strong><em>' + (r ? (r.ok ? 'respondida corretamente' : 'refazer') : 'ainda não feita') + '</em></span><i>' + (r ? (r.ok ? '✓' : '↺') : '→') + '</i></button>';
+        h += '<button class="activity-item" data-activity-q="' + esc(q.id) + '"><span class="activity-number">' + n2(i + 1) + '</span><span><small>' + esc(tipo === 'avaliacao' || tipo === 'lista' || tipo === 'prova' ? q.origem : tipo === 'constr' ? 'Questão de reforço' : 'Prévia pela ementa') + '</small><strong>' + esc(q.tema) + '</strong><em>' + (r ? (r.ok ? 'respondida corretamente' : 'refazer') : 'ainda não feita') + '</em></span><i>' + (r ? (r.ok ? '✓' : '↺') : '→') + '</i></button>';
       });
       h += '</div>';
     }
@@ -860,7 +868,7 @@
     var r = st.resp[q.id];
     var aberto = !!r || ui.revelado[q.id];
     var to = tipoOrigem(q);
-    var h = '<div class="qview"><div class="q-head"><span class="q-origem ' + (to === 'previa' ? 'previa' : to === 'constr' ? 'constr' : to === 'avaliacao' ? 'avaliacao' : '') + '">' + esc(q.origem) + '</span>' +
+    var h = '<div class="qview"><div class="q-head"><span class="q-origem ' + (to === 'previa' ? 'previa' : to === 'constr' ? 'constr' : to === 'avaliacao' ? 'avaliacao' : to === 'prova' ? 'prova' : '') + '">' + esc(q.origem) + '</span>' +
       '<span class="q-tema">' + esc(q.tema) + '</span><span class="q-nivel" title="nível ' + q.nivel + ' de 3">' + [1, 2, 3].map(function (n) { return '<i class="' + (n <= q.nivel ? 'f' : '') + '"></i>'; }).join('') + ' ' + ['', 'básico', 'médio', 'avançado'][q.nivel] + ' · ' + q.minutos + ' min</span>' +
       '<span class="q-nav"><button data-nav="-1" aria-label="Questão anterior">←</button><span>' + (pos + 1) + ' de ' + qs.length + '</span><button data-nav="1" aria-label="Próxima questão">→</button></span></div>';
     h += '<p class="q-enunciado">' + md(q.enunciado) + '</p>';
@@ -1533,11 +1541,46 @@
   }
 
   // ---------- simulado ----------
-  var sim = { tipo: 'misto', lista: [], i: 0, resp: [] };
+  var sim = { tipo: 'prova', lista: [], i: 0, resp: [] };
   function sorteia(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+  function embaralha(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  // Prova de Geometria (01/12/2026): o professor avisou 10 questões básicas, cerca de 3 de cada semana do Moodle.
+  // Sorteio: em cada semana do Moodle, 3 questionários diferentes, 1 questão de cada; a 10ª vem de um questionário
+  // que ainda não entrou. Só questões novas, irmãs das 3 primeiras de cada questionário (as básicas).
+  var BLOCOS_PROVA = ['1', '2 e 3', '4 e 5'];
+  function montaProva(anteriores) {
+    var todas = D.disc.ga.questoes.filter(function (q) { return !!infoProva(q); });
+    var lista = [], usados = {};
+    function escolhe(cands) {
+      var novas = cands.filter(function (q) { return anteriores.indexOf(q.id) < 0; });
+      return sorteia(novas.length ? novas : cands);
+    }
+    BLOCOS_PROVA.forEach(function (b) {
+      var doBloco = todas.filter(function (q) { return infoProva(q).bloco === b; });
+      var avs = [];
+      doBloco.forEach(function (q) { var av = infoProva(q).av; if (avs.indexOf(av) < 0) avs.push(av); });
+      embaralha(avs).slice(0, 3).forEach(function (av) {
+        usados[b + '|' + av] = true;
+        lista.push(escolhe(doBloco.filter(function (q) { return infoProva(q).av === av; })));
+      });
+    });
+    var resto = todas.filter(function (q) { return lista.indexOf(q) < 0; });
+    var fora = resto.filter(function (q) { var x = infoProva(q); return !usados[x.bloco + '|' + x.av]; });
+    if (lista.length && resto.length) lista.push(escolhe(fora.length ? fora : resto));
+    lista.sort(function (a, b) {
+      var x = infoProva(a), y = infoProva(b);
+      return BLOCOS_PROVA.indexOf(x.bloco) - BLOCOS_PROVA.indexOf(y.bloco) || x.av - y.av || x.n - y.n;
+    });
+    return lista;
+  }
   function montaSim(tipo, soMaterial) {
     var lista = [];
     var anteriores = st.simUltimas && st.simUltimas[tipo] ? st.simUltimas[tipo] : [];
+    if (tipo === 'prova') return montaProva(anteriores);
     var discs = tipo === 'misto' ? ['ga', 'lp'] : [tipo];
     discs.forEach(function (d) {
       for (var w = 1; w <= 6; w++) {
@@ -1558,7 +1601,7 @@
   }
   function renderSimCard() {
     var html = '';
-    [['ga', 'Geometria'], ['lp', 'Lógica'], ['misto', 'Misto']].forEach(function (x) {
+    [['prova', 'Prova de Geometria'], ['ga', 'Geometria'], ['lp', 'Lógica'], ['misto', 'Misto']].forEach(function (x) {
       var r = st.sim[x[0]];
       html += '<div class="sim-row"><span><b>' + x[1] + '</b></span>' + (r ? '<strong>' + fmtNota(r.nota) + '</strong><small>' + r.acertos + ' de ' + r.total + '<br>' + esc(r.data) + '</small>' : '<small>ainda não feito</small>') + '</div>';
     });
@@ -1569,7 +1612,8 @@
     var q = sim.lista[sim.i];
     $('#quiz-label').textContent = 'Questão ' + (sim.i + 1) + ' de ' + sim.lista.length;
     $('#quiz-bar').style.width = ((sim.i + 1) / sim.lista.length * 100) + '%';
-    $('#quiz-topic').textContent = NOME[q.disc] + ' · Semana ' + q.semana + ' · ' + q.tema;
+    var gq = grupoDe(q.disc, q.semana);   // Geometria: a semana do Moodle, como nas abas
+    $('#quiz-topic').textContent = NOME[q.disc] + ' · Semana ' + (gq ? gq.rot + ' do Moodle' : q.semana) + ' · ' + q.tema;
     var h = '<p class="q-enunciado">' + md(q.enunciado) + '</p>';
     if (q.codigo) { h += htmlCodigo(q.codigo); if (q.entradas && q.entradas.length) h += '<p class="entradas-chip">Entradas: ' + q.entradas.map(function (x) { return '<code>' + esc(x) + '</code>'; }).join(' ') + '</p>'; }
     if (q.figura && q.figura.onde === 'enunciado') h += htmlFigura(q.figura);
@@ -1621,7 +1665,7 @@
     var aviso = $('#sim-msg');
     if (!sim.lista.length) {
       aviso.hidden = false;
-      aviso.textContent = 'Lógica ainda não tem material do professor: todas as semanas são prévia. Desmarque "Só semanas com material" para incluir as prévias.';
+      aviso.textContent = sim.tipo === 'prova' ? 'O simulado da prova ainda não tem questões.' : 'Lógica ainda não tem material do professor: todas as semanas são prévia. Desmarque "Só semanas com material" para incluir as prévias.';
       $('#sim-setup').hidden = false; $('#quiz-area').hidden = true; $('#quiz-result').hidden = true;
       return;
     }
@@ -1663,11 +1707,14 @@
       figuras.forEach(function (f) { f.redesenhar(); });
     });
     document.body.classList.toggle('dark', st.tema === 'escuro');
+    // "Só semanas com material" não vale para a prova (só tem questões novas, todas de material do professor)
+    function chkMaterial() { $('#sim-so-material').closest('label').style.display = sim.tipo === 'prova' ? 'none' : ''; }
     $('#start-sim').addEventListener('click', function () {
       $('#sim-dialog').showModal(); $('#sim-setup').hidden = false; $('#quiz-area').hidden = true; $('#quiz-result').hidden = true;
+      chkMaterial();
     });
     $$('#sim-opts button').forEach(function (b) {
-      b.addEventListener('click', function () { sim.tipo = b.dataset.sim; $$('#sim-opts button').forEach(function (x) { x.classList.toggle('active', x === b); }); });
+      b.addEventListener('click', function () { sim.tipo = b.dataset.sim; $$('#sim-opts button').forEach(function (x) { x.classList.toggle('active', x === b); }); chkMaterial(); });
     });
     $('#begin-quiz').addEventListener('click', comecaSim);
     $('#sim-again').addEventListener('click', comecaSim);

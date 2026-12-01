@@ -1,0 +1,401 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-sp3-t1-q5-01",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Soma de quadrados e coeficientes",
+      "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q5 · Q01",
+      "enunciado": "Verdadeiro ou falso? Considerando a equação Ax² + By² + Cz² + Dxy + Exz + Fyz + Gx + Hy + Iz + J = 0, com A = 1, B = 2, C = 3 e D = E = F = G = H = I = J = 0, o conjunto de pontos que satisfazem a equação é vazio.",
+      "alternativas": [
+        {
+          "t": "Verdadeiro: três quadrados com coeficientes positivos nunca somam 0, então nenhum ponto serve.",
+          "certa": false,
+          "erro": "A origem serve: 0 + 2·0 + 3·0 = 0. Quadrado nunca é negativo, mas pode valer 0, e três zeros somam 0. O vazio aparece com J positivo, como J = 5."
+        },
+        {
+          "t": "Falso: o conjunto é uma reta, porque a equação não tem termo solto.",
+          "certa": false,
+          "erro": "Reta aparece quando falta uma letra, como em y² + z² = 0. Aqui as três letras entram: o ponto (0, 0, 1) dá 3, e não 0. Só a origem serve."
+        },
+        {
+          "t": "Falso: sobra um elipsoide, porque os três coeficientes são positivos.",
+          "certa": false,
+          "erro": "O elipsoide pede lado direito positivo, como J = −1, que dá x² + 2y² + 3z² = 1. Com J = 0 o lado direito é 0 e o elipsoide encolhe até um ponto."
+        },
+        {
+          "t": "Falso: x² + 2y² + 3z² = 0 vale em (1, 0, 0) e em (−1, 0, 0), então sobram dois pontos.",
+          "certa": false,
+          "erro": "O veredito está certo, mas o motivo não. O ponto (1, 0, 0) dá 1 + 0 + 0 = 1, e não 0. O (−1, 0, 0) também dá 1. Só a origem zera a soma."
+        },
+        {
+          "t": "Falso: sobra x² + 2y² + 3z² = 0, que só vale na origem, então o conjunto tem um ponto.",
+          "certa": true
+        }
+      ],
+      "dica": "Risque os coeficientes que valem 0 e escreva o que sobra. Depois teste a origem na equação.",
+      "resposta": "Falso. Sobra x² + 2y² + 3z² = 0. Como cada parcela nunca é negativa, a soma só chega a 0 quando x = y = z = 0. A origem (0, 0, 0) é solução, então o conjunto não é vazio: tem um ponto.",
+      "ouro": "Soma de quadrados positivos igual a **zero** só vale na **origem**: o conjunto tem um ponto, e vazio só aparece com lado direito **negativo**.",
+      "jeitos": {
+        "visual": "Imagine o elipsoide x² + 2y² + 3z² = k, uma bola achatada. Quanto menor o k, menor a bola. Com k = 0 ela encolheu até virar um ponto só, na origem. Nenhum ponto de fora serve: afastando-se da origem, a soma passa de 0, porque cada parcela vale 0 ou mais. O conjunto não é vazio, tem um ponto.",
+        "receita": [
+          "Risque os coeficientes que valem 0: sobram Ax², By² e Cz².",
+          "Troque A, B e C por 1, 2 e 3: x² + 2y² + 3z² = 0.",
+          "Lembre que x², y² e z² nunca são negativos, e que 2 e 3 são positivos.",
+          "Parcelas que não são negativas só somam 0 se cada uma for 0: x = y = z = 0.",
+          "A origem (0, 0, 0) é solução, então o conjunto não é vazio: Falso."
+        ],
+        "cotidiano": "Pense em três baldes com água. Nenhum balde pode ter litros negativos. Os baldes 2 e 3 contam em dobro e em triplo, mas isso não cria água negativa. Se o total é zero, os três estão vazios, e vazio é uma situação possível. Então existe um caso que satisfaz: os três em zero.",
+        "trabalho": "Numa planilha com três colunas de desvios ao quadrado, com pesos 1, 2 e 3, a soma ponderada só dá 0 se as três colunas valem 0. Nenhuma coluna tem número negativo para compensar outra. A conta SOMARPRODUTO(pesos; quadrados) = 0 tem um caso possível, o dos três desvios nulos. Ela não fica sem solução.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Sobrou x² + 2y² + 3z² = 0. Não tem como somar quadrados e dar zero, então o conjunto é vazio?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Teste a origem. Quanto vale 0² + 2·0² + 3·0²?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Zero. Então a origem serve."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o ponto (1, 0, 0)?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Dá 1, não serve. O (0, 0, 1) dá 3, também não."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Só a origem serve. O conjunto tem um ponto, e dizer que é vazio é Falso."
+          }
+        ],
+        "erro": "Há dois tropeços. Um é achar que soma de quadrados positivos nunca dá 0, esquecendo que a origem zera tudo. O outro é ver três quadrados positivos e declarar elipsoide, sem olhar o lado direito: sendo 0, o elipsoide encolhe a um ponto. Vazio só aparece com lado direito negativo.",
+        "confira": "Teste pontos. (0, 0, 0) dá 0. (1, 0, 0) dá 1, (0, 0, 1) dá 3 e (1, 1, 1) dá 1 + 2 + 3 = 6. Só a origem zera a soma. Para ver o vazio de verdade, mude o J para 5: a soma teria de valer −5, e nenhum ponto chega lá. Com J = 0, a origem resolve.",
+        "atalho": "Passe o J para o outro lado e olhe o sinal do que sobra, com todos os quadrados positivos. Lado direito positivo: elipsoide. Zero: só a origem. Negativo: vazio. Aqui o lado direito é 0, então a resposta é um ponto, e dizer vazio é Falso."
+      }
+    },
+    {
+      "id": "ga-s6-sp3-t1-q5-02",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Corte do paraboloide hiperbólico",
+      "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q5 · Q02",
+      "enunciado": "Fazendo a interseção do Paraboloide Hiperbólico y = x²/9 − z²/4 com o plano z = 2, obtemos:",
+      "alternativas": [
+        {
+          "t": "Retas concorrentes de equação X = (0, 0, 0) + t(3, 0, ±2)",
+          "certa": false,
+          "erro": "Essas retas saem do plano y = 0: x²/9 − z²/4 = 0 dá z = ±(2/3)x. Com z = 2 o corte é outro."
+        },
+        {
+          "t": "Uma parábola de equação y − 1 = −z²/4",
+          "certa": false,
+          "erro": "Essa parábola é o corte do plano x = 3, em que x²/9 vale 1. Aqui o plano fixa z, e não x."
+        },
+        {
+          "t": "Uma parábola de equação y + 1 = x²/9",
+          "certa": true
+        },
+        {
+          "t": "Uma hipérbole de equação −x²/18 + z²/8 = 1",
+          "certa": false,
+          "erro": "Essa hipérbole é o corte do plano y = −2: x²/9 − z²/4 = −2, e dividir por −2 dá −x²/18 + z²/8 = 1. O plano dado é z = 2."
+        },
+        {
+          "t": "Uma hipérbole de equação x²/18 − z²/8 = 1",
+          "certa": false,
+          "erro": "Essa hipérbole é o corte do plano y = 2: x²/9 − z²/4 = 2, e dividir por 2 dá x²/18 − z²/8 = 1. Aqui o plano não fixa y."
+        }
+      ],
+      "dica": "Troque z por 2 na equação e arrume o que sobra. Só x fica elevado ao quadrado.",
+      "resposta": "Uma parábola y + 1 = x²/9. Com z = 2, o termo z²/4 vale 4/4 = 1, então y = x²/9 − 1, ou seja, y + 1 = x²/9. É uma parábola de vértice (0, −1, 2), aberta para o lado positivo do eixo y.",
+      "ouro": "No paraboloide hiperbólico, prender uma letra **ao quadrado** deixa uma **parábola**. Prender a letra de **primeira potência** deixa hipérbole.",
+      "jeitos": {
+        "visual": "A sela y = x²/9 − z²/4 sobe nas pontas do eixo x e desce nas pontas do eixo z. O plano z = 2 corta de lado e prende o z. O termo z²/4 vira o número 1, um desconto fixo. Sobra uma curva em U, com a ponta em y = −1, aberta para o lado positivo do eixo y.",
+        "receita": [
+          "Troque z por 2: y = x²/9 − 2²/4.",
+          "Calcule 2²/4 = 4/4 = 1, então y = x²/9 − 1.",
+          "Passe o 1 para o outro lado: y + 1 = x²/9.",
+          "Só x está ao quadrado e y está na primeira potência: é uma parábola.",
+          "Vértice em x = 0, y = −1, e a curva abre para o lado positivo de y."
+        ],
+        "cotidiano": "Pense numa tarifa que sobe com o quadrado de uma quantidade x, dividido por 9, e tem um desconto que depende de outra quantidade, z. Travando z em 2, o desconto deixa de variar e vira 1, fixo. A tarifa fica y = x²/9 − 1: uma regra em que só o x varia.",
+        "trabalho": "Cortar com z = 2 é como aplicar WHERE z = 2 numa tabela com colunas x, y e z. A coluna z vira constante, e a parcela z²/4 se transforma no número 1. Restam x e y, ligados por y = x²/9 − 1. É o hábito de fixar o filtro antes de olhar o que sobrou da tabela.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Cortei com z = 2 e agora não sei o que fazer com o z²/4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Troque z por 2. Quanto vale 2²/4?"
+          },
+          {
+            "quem": "Você",
+            "fala": "4 dividido por 4, que é 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então como fica a equação de y?"
+          },
+          {
+            "quem": "Você",
+            "fala": "y = x²/9 − 1, ou y + 1 = x²/9."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Um quadrado e uma primeira potência: parábola. As opções com hipérbole e com retas saem."
+          }
+        ],
+        "erro": "Cada alternativa errada é o corte de outro plano: a A com y = 0, a B com x = 3, a D com y = −2 e a E com y = 2. Quem lê o plano com pressa cai numa delas. Antes de escolher, veja qual letra está travada e troque só essa na equação. Aqui é o z.",
+        "confira": "Pegue um ponto da parábola e teste na superfície. Com x = 6: y + 1 = 36/9 = 4, então y = 3. O ponto (6, 3, 2) na superfície original dá 36/9 − 4/4 = 4 − 1 = 3. Bateu. O vértice (0, −1, 2) também confere: 0 − 1 = −1.",
+        "atalho": "Regra de bolso para esta sela: a letra de primeira potência é o y. Travar o y dá hipérbole, ou duas retas se y = 0. Travar x ou z, as letras ao quadrado, dá parábola. O plano é z = 2, então a resposta é parábola, e as duas hipérboles e as retas saem."
+      }
+    },
+    {
+      "id": "ga-s6-sp3-t1-q5-03",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Superfície com cortes parabólicos",
+      "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q5 · Q03",
+      "enunciado": "Qual das superfícies a seguir apresenta, entre as interseções com planos paralelos aos planos coordenados (x = k, y = k ou z = k), parábolas, mas nenhuma hipérbole?",
+      "alternativas": [
+        {
+          "t": "Elipsoide",
+          "certa": false,
+          "erro": "Em x²/9 + y²/4 + z² = 1, todos os cortes fecham: elipse, ponto ou vazio. Nenhum dá parábola."
+        },
+        {
+          "t": "Paraboloide Elíptico",
+          "certa": true
+        },
+        {
+          "t": "Paraboloide Hiperbólico",
+          "certa": false,
+          "erro": "Em y = x² − z², o plano x = 0 dá y = −z², uma parábola, mas o plano y = 1 dá x² − z² = 1, uma hipérbole. Ele tem parábola e também hipérbole."
+        },
+        {
+          "t": "Hiperboloide de 1 folha",
+          "certa": false,
+          "erro": "Em x² + y² − z² = 1, o plano x = 0 dá y² − z² = 1, uma hipérbole, e nenhum corte dá parábola. Falha nas duas condições."
+        },
+        {
+          "t": "Hiperboloide de 2 folhas",
+          "certa": false,
+          "erro": "Em −x² − y² + z² = 1, o plano x = 0 dá z² − y² = 1, uma hipérbole, e nenhum corte dá parábola. Falha nas duas condições."
+        }
+      ],
+      "dica": "Parábola pede uma letra de primeira potência na equação. Depois descarte quem também dá hipérbole.",
+      "resposta": "Paraboloide Elíptico. Em y = x² + z², o plano x = 0 dá y = z² e o plano z = 0 dá y = x², duas parábolas. O plano y = k dá x² + z² = k: círculo, ponto ou vazio. Nunca surge hipérbole.",
+      "ouro": "Parábola pede **uma letra de primeira potência**; hipérbole pede **sinal de menos** entre quadrados. Parábola sem hipérbole: paraboloide **elíptico**.",
+      "jeitos": {
+        "visual": "Pense numa tigela redonda, o paraboloide elíptico. Cortada de lado, passando pelo fundo, mostra uma curva em U: a parábola. Cortada na horizontal, mostra um círculo, que encolhe até um ponto no fundo. Nenhuma fatia dá uma curva de dois ramos separados. Já a sela e os hiperboloides têm fatias de dois ramos.",
+        "receita": [
+          "Procure quem dá parábola: só os paraboloides têm uma letra de primeira potência.",
+          "Risque o elipsoide e os dois hiperboloides, que não têm essa letra e nunca dão parábola.",
+          "Teste o hiperbólico: em y = x² − z², o plano y = 1 dá x² − z² = 1, uma hipérbole. Ele sai.",
+          "Teste o elíptico: em y = x² + z², o plano x = 0 dá y = z², uma parábola, e o plano y = 4 dá x² + z² = 4, um círculo.",
+          "Nenhum corte do elíptico é hipérbole: Paraboloide Elíptico."
+        ],
+        "cotidiano": "Uma antena parabólica, cortada ao meio de cima a baixo, mostra o perfil em U. Cortada numa altura fixa, mostra um círculo. Uma sela de cavalo é diferente: numa direção ela sobe e na outra desce, e uma fatia mostra duas curvas que se afastam. Procure o objeto redondo, como a antena.",
+        "trabalho": "É eliminação com duas condições, como WHERE tem_parabola = 1 AND tem_hiperbole = 0. A primeira condição tira o elipsoide e os hiperboloides. A segunda tira o paraboloide hiperbólico. Sobra uma linha só. Na auditoria é o mesmo filtro: o item que está na lista A e não está na lista B.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O paraboloide hiperbólico também dá parábola. Por que não serve?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A pergunta exige nenhuma hipérbole. Corte y = 1 em y = x² − z²."
+          },
+          {
+            "quem": "Você",
+            "fala": "Dá x² − z² = 1, uma hipérbole. Então ele sai."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o elipsoide?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Os cortes dele fecham: elipse, ponto ou vazio. Não dá parábola."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Sobra o paraboloide elíptico: parábola nos cortes por x ou z, círculo nos cortes por y."
+          }
+        ],
+        "erro": "O erro comum é parar no paraboloide hiperbólico, porque ele dá parábola. A pergunta tem duas condições: com parábola e sem hipérbole. O hiperbólico cumpre a primeira e quebra a segunda no corte y = 1. Outro engano é marcar um hiperboloide por lembrar da hipérbole, sem notar que ele nunca dá parábola.",
+        "confira": "Teste por números. No elíptico y = x² + z²: com x = 0, y = z², parábola; com z = 0, y = x², parábola; com y = 4, x² + z² = 4, círculo; com y = −1, vazio. Nenhuma hipérbole. Já em y = x² − z² com y = 1, o ponto (5/4, 1, 3/4) serve: 25/16 − 9/16 = 1. É hipérbole.",
+        "atalho": "Procure a letra de primeira potência. Sem ela (elipsoide e hiperboloides), não há parábola, e a alternativa sai. Com ela (os dois paraboloides), olhe o sinal entre os quadrados: com menos aparece hipérbole, e com mais só aparecem círculo e parábola. O sinal de mais decide."
+      }
+    },
+    {
+      "id": "ga-s6-sp3-t1-q6-01",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Cilindros e cone pelas letras",
+      "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q6 · Q01",
+      "enunciado": "Classifique, na ordem, as superfícies quádricas a seguir: 1) x = z²/a²; 2) y²/b² + z²/c² = 1; 3) x²/a² + y²/b² = z²; 4) x²/a² − z²/c² = 1.",
+      "alternativas": [
+        {
+          "t": "1 → Parábola; 2 → Cilindro Elíptico; 3 → Cone Elíptico; 4 → Cilindro Hiperbólico",
+          "certa": false,
+          "erro": "Só a linha 1 está errada. A equação x = z²/a² não tem y, então no espaço é um cilindro, o Cilindro Parabólico. Chamar de Parábola é nomear só a curva do plano xz."
+        },
+        {
+          "t": "1 → Cilindro Parabólico; 2 → Cone Elíptico; 3 → Cilindro Elíptico; 4 → Cilindro Hiperbólico",
+          "certa": false,
+          "erro": "Trocou as linhas 2 e 3. A linha 2 não tem x, que é a marca do cilindro. A linha 3 tem x, y e z, com z² do outro lado e nenhum número solto, que é a marca do cone."
+        },
+        {
+          "t": "1 → Cilindro Parabólico; 2 → Cilindro Hiperbólico; 3 → Cone Elíptico; 4 → Cilindro Elíptico",
+          "certa": false,
+          "erro": "Trocou as linhas 2 e 4. Na linha 2 os dois quadrados somam, o que dá elipse e cilindro elíptico. Na linha 4 há sinal de menos, o que dá hipérbole e cilindro hiperbólico."
+        },
+        {
+          "t": "1 → Cilindro Parabólico; 2 → Cilindro Elíptico; 3 → Cone Elíptico; 4 → Cilindro Hiperbólico",
+          "certa": true
+        },
+        {
+          "t": "1 → Cilindro Parabólico; 2 → Elipse; 3 → Cone Elíptico; 4 → Hipérbole",
+          "certa": false,
+          "erro": "Elipse e Hipérbole são curvas de um plano. As linhas 2 e 4 não têm uma letra cada, x e y, então no espaço são cilindros: o Cilindro Elíptico e o Cilindro Hiperbólico."
+        }
+      ],
+      "dica": "Veja primeiro quais letras aparecem. Se falta uma, é cilindro, e o tipo vem da curva das letras que sobram.",
+      "resposta": "1 → Cilindro Parabólico; 2 → Cilindro Elíptico; 3 → Cone Elíptico; 4 → Cilindro Hiperbólico. As linhas 1, 2 e 4 perdem uma letra: são cilindros, que correm ao longo dela. A linha 3 tem as três letras e nenhum número solto: é um cone.",
+      "ouro": "Equação **sem uma letra** é **cilindro**, e o nome vem da curva que sobra: elíptico, hiperbólico ou parabólico. Três letras sem número solto é **cone**.",
+      "jeitos": {
+        "visual": "Desenhe no plano a curva de cada linha: a parábola da linha 1, a elipse da 2 e a hipérbole da 4. Cada uma deixa um rastro ao correr ao longo da letra que falta: x na linha 2, y nas linhas 1 e 4. O rastro é uma parede curva, o cilindro. A linha 3 usa as três letras e se fecha em duas pontas que se tocam na origem: o cone.",
+        "receita": [
+          "Liste as letras de cada linha: a 1 tem x e z; a 2 tem y e z; a 3 tem x, y e z; a 4 tem x e z.",
+          "As linhas 1, 2 e 4 perdem uma letra: são cilindros. A linha 3 tem as três letras e nenhum número solto: Cone Elíptico.",
+          "Linha 1: x = z²/a² tem uma letra sem quadrado: Cilindro Parabólico.",
+          "Linha 2: dois quadrados somados dão 1: Cilindro Elíptico.",
+          "Linha 4: dois quadrados com sinal de menos dão 1: Cilindro Hiperbólico."
+        ],
+        "cotidiano": "Uma calha de chuva tem o mesmo perfil em U, como uma parábola, de ponta a ponta: lembra o cilindro parabólico. Um cano oval, com o mesmo contorno de ponta a ponta, lembra o cilindro elíptico. O nome vem do perfil que se repete. Uma ampulheta se estreita até um ponto e abre de novo: lembra o cone.",
+        "trabalho": "Se uma coluna não aparece na condição de um filtro WHERE, ela não restringe nada: toda linha passa, seja qual for o valor dela. Com a letra que falta é igual. Na linha 1 o y não aparece, então qualquer y serve, e a parábola do plano xz se repete em todos os y.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A linha 2 é y²/b² + z²/c² = 1. Parece uma elipse, então a resposta é Elipse?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "No plano yz, sim. Mas no espaço, qual letra não aparece?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O x."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o x é livre e a elipse se repete ao longo dele."
+          },
+          {
+            "quem": "Você",
+            "fala": "Vira um cilindro elíptico. E a linha 3, com as três letras, é um cone."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. A linha 4 tem menos entre os quadrados, então é cilindro hiperbólico."
+          }
+        ],
+        "erro": "Duas armadilhas. A primeira é dar o nome da curva, Elipse ou Hipérbole, quando a pergunta fala em superfícies: sem uma letra, no espaço, é cilindro. A segunda é trocar a linha 2 pela 3: a linha 3 tem x, y e z, com z² sozinho do outro lado, o que marca o cone. A linha 2 não tem x.",
+        "confira": "Teste um ponto da linha 2 com b = 3 e c = 2. O ponto (0, 3, 0) serve: 9/9 + 0 = 1. O ponto (7, 3, 0) também, porque o x não aparece e vale qualquer número: é a repetição ao longo de x. Na linha 3 com a = 2, o ponto (2, 0, 1) serve: 4/4 = 1. O ponto (0, 0, 1) não serve.",
+        "atalho": "Duas perguntas por linha. Falta uma letra? Então é cilindro, e o nome vem da curva: dois quadrados somados é elíptico, com menos é hiperbólico, e uma letra sem quadrado é parabólico. Estão as três letras e não há número solto? É cone. Assim as quatro linhas saem sem conta."
+      }
+    },
+    {
+      "id": "ga-s6-sp3-t1-q6-02",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Interseção de dois cilindros parabólicos",
+      "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q6 · Q02",
+      "enunciado": "Determine a interseção das quádricas S1: z = x²/2 e S2: x = z²/2.",
+      "alternativas": [
+        {
+          "t": "2 Retas Paralelas de equações r: X = (0, 0, 0) + λ(0, 1, 0) e s: X = (2, 0, 2) + λ(0, 1, 0)",
+          "certa": true
+        },
+        {
+          "t": "2 Retas Paralelas de equações r: X = (0, 0, 0) + λ(0, 1, 0) e s: X = (−2, 0, 2) + λ(0, 1, 0)",
+          "certa": false,
+          "erro": "O ponto (−2, 0, 2) está em S1, porque 4/2 = 2, mas não está em S2: z²/2 = 2 e x vale −2. Falha na segunda equação."
+        },
+        {
+          "t": "2 Retas Paralelas de equações r: X = (0, 0, 0) + λ(0, 1, 0) e s: X = (−2, 0, −2) + λ(0, 1, 0)",
+          "certa": false,
+          "erro": "O ponto (−2, 0, −2) falha nas duas: S1 pede z = 4/2 = 2, e aqui z = −2. Os quadrados nunca dão resultado negativo."
+        },
+        {
+          "t": "2 Retas Paralelas de equações r: X = (0, 0, 0) + λ(0, 1, 0) e s: X = (2, 0, −2) + λ(0, 1, 0)",
+          "certa": false,
+          "erro": "O ponto (2, 0, −2) está em S2, porque 4/2 = 2, mas não está em S1: x²/2 = 2 e z vale −2. Falha na primeira equação."
+        },
+        {
+          "t": "1 Reta de equação r: X = (0, 0, 0) + λ(0, 1, 0)",
+          "certa": false,
+          "erro": "A origem é uma solução, mas não a única. O ponto (2, 0, 2) também está nas duas: 4/2 = 2 em cada. Falta a segunda reta."
+        }
+      ],
+      "dica": "Ache os pontos (x, z) que servem nas duas equações. Como o y não aparece, cada ponto vira uma reta paralela ao eixo y.",
+      "resposta": "2 retas paralelas: r por (0, 0, 0) e s por (2, 0, 2), ambas com direção (0, 1, 0). Colocando z = x²/2 em x = z²/2 sai x = x⁴/8, ou x(x³ − 8) = 0, que dá x = 0 ou x = 2. Os valores de z são 0 e 2. O y é livre.",
+      "ouro": "Dois cilindros sem o **y**: ache os pontos (x, z) comuns e cada um vira uma **reta paralela ao eixo y**.",
+      "jeitos": {
+        "visual": "Olhe o plano xz, de frente. A parábola S1 abre para cima e a S2 abre para a direita. Elas se cruzam em dois pontos: a origem e (2, 2). Como o y não aparece em nenhuma das duas, cada ponto de cruzamento vira uma reta na direção do y, uma estaca atravessando o plano.",
+        "receita": [
+          "Substitua z de S1 em S2: x = (x²/2)²/2 = x⁴/8.",
+          "Passe tudo para um lado: x⁴ − 8x = 0, ou x(x³ − 8) = 0.",
+          "Os valores reais são x = 0 e x = 2, porque 2³ = 8.",
+          "Volte em z = x²/2: x = 0 dá z = 0, e x = 2 dá z = 4/2 = 2.",
+          "O y é livre: r passa por (0, 0, 0) e s por (2, 0, 2), ambas com direção (0, 1, 0)."
+        ],
+        "cotidiano": "Dois muros curvos e compridos, com o mesmo contorno de ponta a ponta, se cruzam em dois pontos quando vistos de uma ponta. Em cada ponto há uma quina reta que acompanha o comprimento do muro. Aqui o comprimento é o eixo y. São duas quinas paralelas, uma na origem e outra em (2, 0, 2).",
+        "trabalho": "É um cruzamento de duas tabelas por duas chaves, x e z. A coluna y não entra na condição, então cada par (x, z) que casa nas duas gera linhas com todos os valores de y. Achar os pares é a conta; repetir o y é automático. Na conciliação é parecido: o que bate na chave vale para o período todo.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Troquei z de S1 em S2 e saiu x = x⁴/8. E agora?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Passe tudo para um lado e fatore."
+          },
+          {
+            "quem": "Você",
+            "fala": "x⁴ − 8x = 0, então x(x³ − 8) = 0. O x vale 0 ou 2."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o z de cada um?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Para x = 0, z = 0. Para x = 2, z = 2."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O y é livre, então cada ponto vira uma reta com direção (0, 1, 0)."
+          }
+        ],
+        "erro": "Dois erros comuns. O primeiro é achar só a origem e marcar 1 reta. O segundo é aceitar um ponto que serve em S1 e falha em S2, como (−2, 0, 2). Cada alternativa errada acerta uma equação e erra a outra. Atenção também à direção: como o y não aparece, é (0, 1, 0), e não (0, 0, 1).",
+        "confira": "Teste (2, 0, 2) nas duas: S1 dá z = 4/2 = 2, correto. S2 dá x = 4/2 = 2, correto. Teste (−2, 0, 2): S1 dá z = 2, correto, mas S2 pede x = 2 e aqui x = −2. Falha. Teste (2, 0, −2): S2 dá x = 2, correto, mas S1 pede z = 2 e aqui z = −2. Falha.",
+        "atalho": "Em vez de resolver o polinômio, teste os pontos das alternativas nas duas equações. Quadrado nunca é negativo, então x e z precisam ser os dois não negativos. Isso elimina (−2, 0, 2), (−2, 0, −2) e (2, 0, −2). Sobra (2, 0, 2), e a reta pela origem aparece em todas as opções."
+      }
+    }
+  ]
+}

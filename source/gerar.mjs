@@ -19,6 +19,7 @@ const natural = new Intl.Collator('pt-BR', { numeric: true, sensitivity: 'base' 
 function ordemOrigem(q) {
   const origem = q.origem || '';
   if (origem.startsWith('Avaliação')) return 0;
+  if (origem.startsWith('Semelhante')) return 0.5;   // simulado da prova (01/12/2026): logo depois das avaliações
   if (origem.startsWith('Lista')) return 1;
   if (origem.startsWith('Constru')) return 2;
   return 3;

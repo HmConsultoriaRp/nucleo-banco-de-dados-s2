@@ -1,0 +1,413 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s1-sp1-t1-q01",
+      "semana": 1,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Soma no hexágono",
+      "origem": "Semelhante à Avaliação · Semana 1 · T1-Q1 · Q01",
+      "enunciado": "No hexágono regular ABCDEF, com O no centro, a soma [[BC]] + [[OC]] + [[OA]] resulta em qual vetor?",
+      "alternativas": [
+        {
+          "t": "[[OD]]",
+          "certa": false,
+          "erro": "Sai ao cancelar [[OC]] com [[OA]], mas C e A não são vértices opostos: o oposto de A é D. Esse cancelamento errado deixa [[OD]] como sobra."
+        },
+        {
+          "t": "[[OB]]",
+          "certa": false,
+          "erro": "[[OB]] é [[OA]] + [[OC]]. Aparece quando o lado [[BC]] é esquecido na soma."
+        },
+        {
+          "t": "[[OC]]",
+          "certa": true
+        },
+        {
+          "t": "[[CO]]",
+          "certa": false,
+          "erro": "[[CO]] mede o mesmo que o resultado, mas aponta no sentido contrário."
+        },
+        {
+          "t": "[[0]]",
+          "certa": false,
+          "erro": "Os três vetores não fecham um caminho. Depois do único cancelamento ainda sobra um raio."
+        }
+      ],
+      "dica": "Troque o lado [[BC]] pelo raio paralelo e de mesmo comprimento. Depois procure dois raios opostos.",
+      "resposta": "[[BC]] + [[OC]] + [[OA]] = [[OC]].",
+      "ouro": "Vetor pode ser deslocado no desenho sem mudar, desde que conserve comprimento, direção e sentido. Só se anulam dois vetores opostos: em linha reta, de lados contrários.",
+      "figura": {
+        "modo": "2d",
+        "onde": "enunciado",
+        "itens": [
+          {
+            "tipo": "poligono",
+            "pts": [[1, 0], [0.5, 0.866], [-0.5, 0.866], [-1, 0], [-0.5, -0.866], [0.5, -0.866]],
+            "cor": 1
+          },
+          { "tipo": "ponto", "em": [1, 0], "rot": "A" },
+          { "tipo": "ponto", "em": [0.5, 0.866], "rot": "B" },
+          { "tipo": "ponto", "em": [-0.5, 0.866], "rot": "C" },
+          { "tipo": "ponto", "em": [-1, 0], "rot": "D" },
+          { "tipo": "ponto", "em": [-0.5, -0.866], "rot": "E" },
+          { "tipo": "ponto", "em": [0.5, -0.866], "rot": "F" },
+          { "tipo": "ponto", "em": [0, 0], "rot": "O" }
+        ],
+        "legenda": "A, B, C, D, E e F aparecem em sentido anti-horário; O é o centro."
+      },
+      "jeitos": {
+        "visual": "O lado [[BC]] aponta para a esquerda e tem o tamanho de um raio. Num hexágono regular, ele é paralelo e igual ao raio [[OD]], então pode ser trocado por ele. Agora aparecem três raios: [[OD]], [[OC]] e [[OA]]. Como A e D são vértices opostos, [[OD]] e [[OA]] se anulam. Sobra [[OC]].",
+        "receita": [
+          "Troque [[BC]] pelo raio paralelo e igual: [[BC]] = [[OD]].",
+          "Reescreva a soma como [[OD]] + [[OC]] + [[OA]].",
+          "A e D são opostos, com O no meio: [[OD]] + [[OA]] = [[0]].",
+          "Sobra [[OC]]."
+        ],
+        "cotidiano": "Seis ruas iguais saem de uma praça central. Quem anda até D e depois até A volta ao ponto de partida, porque as ruas de A e de D apontam para lados contrários. Sobra o trajeto até C. O lado [[BC]], de uma esquina à vizinha, é paralelo e igual à rua até D, então entra na conta como se fosse essa rua.",
+        "trabalho": "É uma conciliação de movimentos. Dois lançamentos de mesmo valor e sinais opostos zeram o saldo: aqui, [[OD]] e [[OA]]. O único lançamento sem contrapartida é [[OC]]. Antes disso, [[BC]] precisa ser escrito na mesma base dos outros, como o raio [[OD]], para os vetores poderem ser comparados.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Posso cancelar [[OC]] com [[OA]], já que os dois saem do centro?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Saem do centro, mas qual é o vértice oposto a A?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O D. Então o par que se anula é [[OD]] com [[OA]]."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E de onde vem o [[OD]] dentro da soma?"
+          },
+          {
+            "quem": "Você",
+            "fala": "De trocar [[BC]] pelo raio paralelo. Sobra [[OC]]."
+          }
+        ],
+        "erro": "A armadilha é cancelar [[OC]] com [[OA]] só porque os dois partem de O. Para anular, os vetores precisam ser opostos, em linha reta e de lados contrários. Quem faz esse cancelamento fica com [[OD]], a alternativa montada para esse engano. Outro tropeço é esquecer o lado [[BC]], o que deixa [[OB]].",
+        "confira": "Use coordenadas com raio 1: O = (0, 0), A = (1, 0), B = (1/2, √3/2) e C = (−1/2, √3/2). Então [[BC]] = (−1, 0), [[OC]] = (−1/2, √3/2) e [[OA]] = (1, 0). A soma dá (−1/2, √3/2), as coordenadas de [[OC]].",
+        "atalho": "Troque [[BC]] por [[OD]], o raio paralelo e igual. Cancele [[OD]] com [[OA]], que são opostos: A e D ficam em lados contrários do centro. O que sobra é [[OC]], e só uma alternativa tem essa forma sem trocar o sentido."
+      }
+    },
+    {
+      "id": "ga-s1-sp1-t1-q02",
+      "semana": 1,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Combinação linear",
+      "origem": "Semelhante à Avaliação · Semana 1 · T1-Q1 · Q02",
+      "enunciado": "Dados [[u]] = (1, −2, 2), [[v]] = (3, 1, −1) e [[w]] = (2, −1, −3), calcule 3[[u]] + 2[[v]] + 4[[w]].",
+      "alternativas": [
+        {
+          "t": "(17, −8, −8)",
+          "certa": true
+        },
+        {
+          "t": "(−17, 8, 8)",
+          "certa": false,
+          "erro": "É o oposto do resultado correto: todos os sinais foram invertidos."
+        },
+        {
+          "t": "(11, 4, −20)",
+          "certa": false,
+          "erro": "Corresponde a −3[[u]] + 2[[v]] + 4[[w]], com o primeiro peso trocado de sinal."
+        },
+        {
+          "t": "(−11, −4, 20)",
+          "certa": false,
+          "erro": "Corresponde a 3[[u]] − 2[[v]] − 4[[w]], com dois pesos trocados de sinal."
+        },
+        {
+          "t": "(16, −9, −3)",
+          "certa": false,
+          "erro": "Corresponde a 4[[u]] + 2[[v]] + 3[[w]]: os pesos foram lidos na ordem errada."
+        }
+      ],
+      "dica": "Calcule separadamente 3[[u]], 2[[v]] e 4[[w]]; depois some cada coluna.",
+      "resposta": "3[[u]] + 2[[v]] + 4[[w]] = (17, −8, −8).",
+      "ouro": "Em combinações lineares, cada coordenada trabalha na própria coluna: x com x, y com y e z com z. Aplique primeiro os pesos e só depois some.",
+      "jeitos": {
+        "visual": "Pense em três linhas de uma tabela, uma para cada vetor, e em três colunas: x, y e z. Primeiro cada linha é multiplicada pelo seu peso, 3, 2 e 4. Depois a soma é feita só dentro de cada coluna. As colunas nunca se misturam: x soma com x, y com y e z com z.",
+        "receita": [
+          "Calcule 3[[u]] = (3, −6, 6).",
+          "Calcule 2[[v]] = (6, 2, −2).",
+          "Calcule 4[[w]] = (8, −4, −12).",
+          "Some por coluna: (3 + 6 + 8, −6 + 2 − 4, 6 − 2 − 12).",
+          "Resultado: (17, −8, −8)."
+        ],
+        "cotidiano": "São três tipos de passo repetidos um número diferente de vezes: o primeiro três vezes, o segundo duas e o terceiro quatro. O deslocamento final é o que sobra em cada direção depois de somar todos os passos. Quem erra o sinal de um passo para trás termina do lado errado do mapa.",
+        "trabalho": "Em uma planilha, cada coordenada é um SOMARPRODUTO entre os pesos e a coluna dos vetores. Para x: `=SOMARPRODUTO({3;2;4};{1;3;2})`, que dá 17. Repita para y e z. É a mesma lógica de consolidar três centros de custo com pesos diferentes.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Posso somar os três vetores e multiplicar o resultado por 9?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Os pesos são iguais?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não: 3, 2 e 4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então cada vetor precisa receber o próprio peso antes da soma."
+          }
+        ],
+        "erro": "O ponto sensível é o sinal. Em z, 3[[u]] contribui +6, 2[[v]] contribui −2 e 4[[w]] contribui −12, e a soma dá −8. Trocar o sinal do peso de [[u]] gera (11, 4, −20); trocar os de [[v]] e [[w]] gera (−11, −4, 20); inverter tudo gera (−17, 8, 8). Ler os pesos na ordem 4, 2 e 3 leva a (16, −9, −3).",
+        "confira": "Some as coordenadas de cada vetor: 1 para [[u]], 3 para [[v]] e −2 para [[w]]. Com os pesos, 3·1 + 2·3 + 4·(−2) = 1. No resultado, 17 − 8 − 8 = 1. Os dois números batem, o que não prova a conta, mas barra a maioria dos erros de sinal.",
+        "atalho": "Calcule só o x: 3·1 + 2·3 + 4·2 = 17. Só uma alternativa começa com 17: a oposta começa com −17 e as outras têm outro x. Com o x resolvido, não precisa calcular y e z."
+      }
+    },
+    {
+      "id": "ga-s1-sp1-t1-q03",
+      "semana": 1,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Ponto final do vetor",
+      "origem": "Semelhante à Avaliação · Semana 1 · T1-Q1 · Q03",
+      "enunciado": "Seja [[u]] = (2, −3, 1). O vetor [[v]] tem a mesma direção e a mesma norma de [[u]], mas sentido contrário. Se [[v]] começa em P = (4, 1, −2), qual é seu ponto final Q?",
+      "alternativas": [
+        {
+          "t": "Q = (6, −2, −1)",
+          "certa": false,
+          "erro": "É P + [[u]]. Esse deslocamento mantém o sentido de [[u]], mas o enunciado pede o sentido contrário."
+        },
+        {
+          "t": "Q = (−2, −4, 3)",
+          "certa": false,
+          "erro": "É [[u]] − P. A subtração saiu na ordem trocada: o ponto final é P − [[u]]."
+        },
+        {
+          "t": "Q = (−6, 2, 1)",
+          "certa": false,
+          "erro": "É −P − [[u]]. O sinal foi trocado no ponto inicial, que não deve mudar."
+        },
+        {
+          "t": "Q = (2, 4, −1)",
+          "certa": false,
+          "erro": "Inverteu x e y, mas deixou o z com o sinal de [[u]]. Para sentido contrário, as três coordenadas mudam de sinal."
+        },
+        {
+          "t": "Q = (2, 4, −3)",
+          "certa": true
+        }
+      ],
+      "dica": "Sentido contrário, com mesma direção e mesma norma, significa [[v]] = −[[u]]. Depois use Q = P + [[v]].",
+      "resposta": "Q = (2, 4, −3).",
+      "ouro": "Vetor de deslocamento segue a regra **destino menos origem**. Se P é o início e Q o fim, então Q = P + vetor, e o sentido contrário troca o sinal de todas as coordenadas.",
+      "jeitos": {
+        "visual": "Desenhe a seta [[u]] = (2, −3, 1) e a vire ao contrário: a seta [[v]] aponta para x negativo, y positivo e z negativo. Agora cole a cauda dessa seta em P. A ponta cai em Q: dois passos para trás em x, três para a frente em y e um para baixo em z.",
+        "receita": [
+          "Mesma direção e mesma norma, sentido contrário: [[v]] = −[[u]] = (−2, 3, −1).",
+          "O ponto final é o inicial mais o vetor: Q = P + [[v]].",
+          "Some (4, 1, −2) + (−2, 3, −1).",
+          "Obtenha Q = (2, 4, −3)."
+        ],
+        "cotidiano": "Uma instrução de GPS vale a partir de qualquer ponto. A instrução de [[u]] é andar 2 em x, −3 em y e 1 em z. O vetor [[v]] manda fazer o contrário: voltar pelo mesmo caminho. Partindo de P, basta aplicar as três mudanças já com o sinal trocado.",
+        "trabalho": "É a atualização de um saldo por um lançamento. P é o saldo inicial, em três contas, e [[v]] é o lançamento: o estorno exato de [[u]]. Saldo final = saldo inicial + lançamento, conta por conta. Estornar é trocar o sinal de todas as linhas do lançamento.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Mesma direção e mesma norma. Então [[v]] = [[u]]?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Falta o sentido. O enunciado diz que é o mesmo ou o contrário?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O contrário. Então [[v]] = −[[u]]."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o ponto final vem de onde?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Do ponto inicial mais o vetor: Q = P + [[v]]."
+          }
+        ],
+        "erro": "O erro mais comum é ignorar o sentido contrário e somar [[u]] a P, o que dá (6, −2, −1). Outro é inverter só duas coordenadas e esquecer a terceira, o que dá (2, 4, −1). Há ainda quem calcule [[u]] − P no lugar de P − [[u]] e chegue ao oposto do valor correto.",
+        "confira": "Subtraia o ponto inicial do final: Q − P = (2 − 4, 4 − 1, −3 − (−2)) = (−2, 3, −1). Esse vetor é −[[u]], porque [[u]] = (2, −3, 1). Fica provado: mesma direção, mesma norma e sentido contrário, como o enunciado pede.",
+        "atalho": "Olhe a coordenada x: 4 − 2 = 2. Só duas alternativas têm x = 2: a certa e a que esqueceu de inverter o z. Agora olhe o z: −2 − 1 = −3. Só a certa tem z = −3."
+      }
+    },
+    {
+      "id": "ga-s2-sp1-t1-q2-01",
+      "semana": 2,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Área do triângulo",
+      "origem": "Semelhante à Avaliação · Semana 1 · T1-Q2 · Q01",
+      "enunciado": "Qual é a área do triângulo ABC, onde A = (1, 0, −1), B = (2, 2, 1) e C = (3, 1, −3)?",
+      "alternativas": [
+        {
+          "t": "9",
+          "certa": false,
+          "erro": "É a norma de [[AB]] × [[AC]], que mede o paralelogramo inteiro. Falta dividir por 2 para chegar ao triângulo."
+        },
+        {
+          "t": "9/2",
+          "certa": true
+        },
+        {
+          "t": "0",
+          "certa": false,
+          "erro": "É |[[AB]] · [[AC]]|. Produto escalar mede ângulo, não área; aqui ele só mostra que o ângulo em A é reto."
+        },
+        {
+          "t": "3√2",
+          "certa": false,
+          "erro": "É o comprimento de [[BC]], uma medida de lado, não de área."
+        },
+        {
+          "t": "3",
+          "certa": false,
+          "erro": "É o comprimento de [[AB]] (e também de [[AC]]), não uma área."
+        }
+      ],
+      "dica": "Calcule [[AB]] × [[AC]] e divida a norma encontrada por 2.",
+      "resposta": "A área do triângulo é 9/2.",
+      "ouro": "Produto vetorial fornece a área do **paralelogramo**. Quando a figura pedida é um triângulo formado pelos mesmos lados, divida por 2.",
+      "figura": {
+        "modo": "3d",
+        "onde": "explicacao",
+        "itens": [
+          {
+            "tipo": "poligono",
+            "pts": [[1, 0, -1], [2, 2, 1], [4, 3, -1], [3, 1, -3]],
+            "cor": 3
+          },
+          {
+            "tipo": "poligono",
+            "pts": [[1, 0, -1], [2, 2, 1], [3, 1, -3]],
+            "cor": 1
+          },
+          { "tipo": "ponto", "em": [1, 0, -1], "rot": "A" },
+          { "tipo": "ponto", "em": [2, 2, 1], "rot": "B" },
+          { "tipo": "ponto", "em": [3, 1, -3], "rot": "C" }
+        ],
+        "legenda": "O triângulo ABC (azul) ocupa metade do paralelogramo de lados [[AB]] e [[AC]] (ocre)."
+      },
+      "jeitos": {
+        "visual": "Na figura, [[AB]] = (1, 2, 2) e [[AC]] = (2, 1, −2) saem de A e formam um paralelogramo. O produto vetorial mede a área dele inteira: 9. A diagonal [[BC]] corta o paralelogramo em dois triângulos iguais. O triângulo ABC é um deles, então a área é a metade: 9/2.",
+        "receita": [
+          "Calcule [[AB]] = B − A = (1, 2, 2).",
+          "Calcule [[AC]] = C − A = (2, 1, −2).",
+          "Faça [[AB]] × [[AC]] = (2·(−2) − 2·1, 2·2 − 1·(−2), 1·1 − 2·2) = (−6, 6, −3).",
+          "Calcule a norma: √(36 + 36 + 9) = 9.",
+          "Divida por 2: área = 9/2."
+        ],
+        "cotidiano": "Duas cercas saem do mesmo canto de um terreno inclinado. O produto vetorial dá a área do terreno em forma de paralelogramo, já com a inclinação. O triângulo entre as duas cercas e a linha que as une ocupa exatamente metade desse terreno.",
+        "trabalho": "É um fator de ajuste, como repartir um total em duas partes iguais. O produto de vetores com xis entrega a área bruta, 9. O triângulo é metade da figura, então aplicamos o fator 1/2 e chegamos a 9/2. Esquecer o fator é como lançar o valor cheio onde só metade pertence àquele período.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Achei 9 na norma do produto vetorial. Já é a área?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Essa norma é a área de qual figura?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Do paralelogramo formado por [[AB]] e [[AC]]."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o enunciado pede qual figura?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O triângulo. Então divido por 2 e fico com 9/2."
+          }
+        ],
+        "erro": "Há três tropeços. Dar a norma do produto vetorial, 9, sem dividir por 2. Usar |[[AB]] · [[AC]]|, que vale 0 e não mede área. Responder um comprimento: 3√2 é o tamanho de [[BC]], e 3 é o tamanho de [[AB]] e de [[AC]]. Área de triângulo pede metade da norma do produto vetorial.",
+        "confira": "Pela identidade de Lagrange, ‖[[AB]] × [[AC]]‖² = 9·9 − 0² = 81, e a raiz é 9. Como [[AB]] · [[AC]] = 0, o ângulo em A é reto. Então a área é 3·3/2 = 9/2, igual à obtida pelo produto vetorial.",
+        "atalho": "Calcule [[AB]] · [[AC]] = 2 + 2 − 4 = 0. Produto escalar zero significa ângulo reto em A, e a área é metade do produto dos lados que formam o ângulo: 3·3/2 = 9/2. Nem precisa do produto vetorial."
+      }
+    },
+    {
+      "id": "ga-s2-sp1-t1-q2-02",
+      "semana": 2,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Igualdades extremas dos produtos",
+      "origem": "Semelhante à Avaliação · Semana 1 · T1-Q2 · Q02",
+      "enunciado": "Complete, na ordem, com [[u]] e [[v]] não nulos: se ‖[[u]] × [[v]]‖ = ‖[[u]]‖‖[[v]]‖, os vetores são ____; se [[u]] · [[v]] = ‖[[u]]‖‖[[v]]‖, os vetores são ____.",
+      "alternativas": [
+        {
+          "t": "paralelos; ortogonais",
+          "certa": false,
+          "erro": "As relações foram trocadas. Seno 1 dá 90° e cosseno 1 dá 0°."
+        },
+        {
+          "t": "ortogonais; ortogonais",
+          "certa": false,
+          "erro": "A segunda igualdade pede cos θ = 1, e isso é θ = 0°, não 90°."
+        },
+        {
+          "t": "ortogonais; paralelos de sentidos opostos",
+          "certa": false,
+          "erro": "Sentidos opostos dão cos θ = −1, ou seja, [[u]] · [[v]] = −‖[[u]]‖‖[[v]]‖."
+        },
+        {
+          "t": "ortogonais; paralelos de mesmo sentido",
+          "certa": true
+        },
+        {
+          "t": "paralelos; paralelos de mesmo sentido",
+          "certa": false,
+          "erro": "Vetores paralelos têm sen θ = 0, e o produto vetorial é [[0]], não ‖[[u]]‖‖[[v]]‖."
+        }
+      ],
+      "dica": "Xis conversa com seno; ponto conversa com cosseno. Pergunte em que ângulo cada um chega ao valor 1.",
+      "resposta": "Primeira igualdade: ortogonais. Segunda: paralelos de mesmo sentido.",
+      "ouro": "**Xis cresce com o seno: máximo a 90°. Ponto cresce com o cosseno: máximo a 0°.**",
+      "jeitos": {
+        "visual": "Pense em duas setas partindo do mesmo ponto. O produto vetorial é a área do paralelogramo e só chega ao máximo, ‖[[u]]‖‖[[v]]‖, quando as setas formam um L, a 90°. O produto escalar é a sombra de uma seta sobre a outra e só chega ao máximo quando as duas apontam para o mesmo lado, a 0°.",
+        "receita": [
+          "Use ‖[[u]] × [[v]]‖ = ‖[[u]]‖‖[[v]]‖ sen θ.",
+          "Se o resultado é ‖[[u]]‖‖[[v]]‖, então sen θ = 1 e θ = 90°: ortogonais.",
+          "Use [[u]] · [[v]] = ‖[[u]]‖‖[[v]]‖ cos θ.",
+          "Se o resultado é ‖[[u]]‖‖[[v]]‖, então cos θ = 1 e θ = 0°: paralelos, de mesmo sentido."
+        ],
+        "cotidiano": "Duas ruas que se cruzam em L ocupam a maior área possível entre os dois lados: é o caso do seno igual a 1. Dois carros na mesma pista, andando para o mesmo lado, aproveitam todo o deslocamento um do outro: é o caso do cosseno igual a 1. Carros em sentidos opostos dariam o valor negativo.",
+        "trabalho": "Numa analogia com colunas de dados, o cosseno mede o quanto duas colunas andam juntas: vale 1 quando uma é múltipla positiva da outra. O seno mede o quanto uma traz de informação que a outra não tem. Seno 1 é a maior independência possível, o caso das colunas a 90°.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Os dois produtos valem ‖[[u]]‖‖[[v]]‖. Os vetores são paralelos nos dois casos?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O xis traz qual função, seno ou cosseno?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Seno. E seno 1 é 90°."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o ponto?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Cosseno. Cosseno 1 é 0°, mesmo sentido."
+          }
+        ],
+        "erro": "A armadilha é achar que valor máximo significa a mesma coisa nos dois produtos. No xis, o máximo acontece a 90°. No ponto, a 0°. Quem marca paralelos na primeira lacuna lembrou do xis nulo, que é outra situação, a do seno 0. Quem marca sentidos opostos esqueceu que o cosseno de 180° dá −‖[[u]]‖‖[[v]]‖.",
+        "confira": "Teste (3, 0, 0) e (0, 5, 0): o produto vetorial é (0, 0, 15), de norma 15, e 3·5 = 15; o produto escalar é 0. Depois teste (3, 0, 0) e (7, 0, 0): o produto escalar é 21 = 3·7 e o produto vetorial é [[0]].",
+        "atalho": "Decore dois pares: xis com seno, ponto com cosseno. O seno chega a 1 em 90°; o cosseno chega a 1 em 0°. Só uma alternativa começa com ortogonais e termina com mesmo sentido, então basta ler as duas pontas de cada opção."
+      }
+    }
+  ]
+}

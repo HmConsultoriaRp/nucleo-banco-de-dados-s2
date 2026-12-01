@@ -1,0 +1,401 @@
+{
+ "disciplina": "ga",
+ "semanas": [],
+ "questoes": [
+  {
+   "id": "ga-s4-sp2-t1-q1-01",
+   "semana": 4,
+   "nivel": 1,
+   "minutos": 2,
+   "tema": "Vetor diretor não é único",
+   "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q1 · Q01",
+   "enunciado": "Verdadeiro ou falso? Uma reta r possui um único vetor diretor.",
+   "alternativas": [
+    {
+     "t": "Verdadeiro: o vetor diretor é o que liga dois pontos da reta, e esse vetor é único.",
+     "certa": false,
+     "erro": "Dois pontos diferentes da reta dão vetores diferentes. Em X = (1, 2, 3) + t(1, −1, 2), os pontos com t = 1 e t = 3 são (2, 1, 5) e (4, −1, 9), e a diferença entre eles é (2, −2, 4), outro vetor diretor."
+    },
+    {
+     "t": "Verdadeiro: a reta tem uma só direção, então só existe um vetor para ela.",
+     "certa": false,
+     "erro": "Uma direção não é um vetor só. (1, −1, 2) e (−1, 1, −2) apontam em sentidos opostos, e (2, −2, 4) é o dobro do primeiro: todos seguem a direção da reta."
+    },
+    {
+     "t": "Falso: qualquer vetor do espaço serve de vetor diretor, até um que não seja paralelo à reta.",
+     "certa": false,
+     "erro": "O vetor diretor precisa ser paralelo à reta, isto é, múltiplo de um vetor diretor dela. (1, 1, 2) não é múltiplo de (1, −1, 2): aponta para fora da reta."
+    },
+    {
+     "t": "Falso: qualquer múltiplo não nulo de um vetor diretor também é vetor diretor da mesma reta.",
+     "certa": true
+    },
+    {
+     "t": "Falso: existem só dois, o vetor e o seu oposto.",
+     "certa": false,
+     "erro": "Além de −[[v]], também servem 2[[v]], 3[[v]] ou (1/2)[[v]]: todo múltiplo não nulo. São infinitos, não dois."
+    }
+   ],
+   "dica": "Um vetor diretor só precisa apontar na direção da reta. O que acontece se você esticar ou virar esse vetor?",
+   "resposta": "Falso. Se [[v]] é {{vetor-diretor|vetor diretor}} de r, qualquer k[[v]] com k ≠ 0 também é: aponta na mesma direção. Em X = (1, 2, 3) + t(1, −1, 2), servem (2, −2, 4), (−1, 1, −2) e infinitos outros.",
+   "ouro": "O **vetor diretor não é único**: esticar, encolher ou inverter o vetor por um número diferente de zero continua dando a direção da reta.",
+   "jeitos": {
+    "visual": "Imagine a reta como um trilho reto e o vetor diretor como uma seta pousada sobre ele. A seta (1, −1, 2) aponta ao longo do trilho. Se você a estica para (2, −2, 4), ela continua deitada no mesmo trilho. Se a vira para (−1, 1, −2), aponta para o outro lado, ainda sobre o trilho. Só uma seta torta, como (1, 1, 2), sai da linha. Entre as setas deitadas não há uma única: há infinitas.",
+    "receita": [
+     "Pegue um vetor diretor de r, por exemplo [[v]] = (1, −1, 2).",
+     "Multiplique por 2: 2[[v]] = (2, −2, 4). As coordenadas continuam na mesma proporção.",
+     "Multiplique por −1: −[[v]] = (−1, 1, −2). Mesma direção, sentido oposto.",
+     "Qualquer k diferente de 0 faz o mesmo, e há infinitos valores de k.",
+     "Conclusão: o vetor diretor não é único. Falso."
+    ],
+    "cotidiano": "Numa avenida reta, a instrução 'siga em frente' pode ser dita como 'ande uma quadra', 'ande três quadras' ou 'volte duas quadras'. A direção do caminho não muda; mudam só o tamanho do passo e o sentido. O vetor diretor é essa instrução de direção, e não o passo exato. Como o passo pode ter qualquer tamanho diferente de zero, existem infinitas instruções válidas para a mesma avenida.",
+    "trabalho": "Pense numa série de saldos que sobe R$ 100 por mês. Descrita por mês, a variação é 100; por bimestre, é 200; contada para trás, é −100. As três descrições seguem a mesma linha no gráfico. O vetor diretor é a variação por período, e o período escolhido muda o número sem mudar a linha. Na conferência, o que se compara é a proporção entre as colunas, não o valor bruto.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "O vetor diretor não é aquele vetor que a questão me dá?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Ele é um deles. Se eu dobrar o tamanho dele, ele ainda fica deitado sobre a reta?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Fica. Aponta para o mesmo lado, só que mais comprido."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "E se eu multiplicar por −1?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Aponta para o outro lado, mas continua na direção da reta."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Então qualquer número diferente de zero gera um vetor diretor novo. Único ele não é: Falso."
+     }
+    ],
+    "erro": "A armadilha é confundir direção com um vetor específico. A direção da reta é uma só; os vetores que a representam são infinitos. Outro tropeço é achar que o vetor diretor tem de ligar dois pontos dados: dois pontos quaisquer da reta servem, e cada par dá um vetor diferente. O que não vale é multiplicar por zero: o vetor nulo não dá direção nenhuma.",
+    "confira": "Teste com r: X = (1, 2, 3) + t(1, −1, 2). Com t = 1 sai (2, 1, 5) e com t = 3 sai (4, −1, 9). O vetor entre esses dois pontos é (2, −2, 4), que é 2 vezes (1, −1, 2). Dois pontos da reta, dois vetores diretores: o de partida e o dobro dele. Se o vetor fosse único, o segundo não poderia existir.",
+    "atalho": "Quando a frase diz 'único' sobre algo que pode ser esticado ou invertido, desconfie. Pergunte só: se eu multiplico por 2 ou por −1, a reta muda? Não muda. Então não é único e a frase é Falsa. Entre as alternativas com Falso, fique com a que cita o múltiplo não nulo; as outras inventam limites, como só dois vetores ou qualquer vetor do espaço."
+   }
+  },
+  {
+   "id": "ga-s4-sp2-t1-q1-02",
+   "semana": 4,
+   "nivel": 2,
+   "minutos": 4,
+   "tema": "Ponto na reta de A e B",
+   "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q1 · Q02",
+   "enunciado": "Sabendo que o ponto P = (10, m, n) pertence à reta que passa pelos pontos A = (4, −1, 2) e B = (1, 1, 5), determinar m e n.",
+   "alternativas": [
+    {
+     "t": "m = 3 e n = 8",
+     "certa": false,
+     "erro": "É o ponto (−2, 3, 8) da reta, com x = −2. Sai quando o sinal do x da seta é lido errado: 4 + 3t = 10 dá t = 2, mas o x de [[AB]] é −3, e a conta certa é 4 − 3t = 10."
+    },
+    {
+     "t": "m = −5 e n = −4",
+     "certa": true
+    },
+    {
+     "t": "m = −3 e n = −1",
+     "certa": false,
+     "erro": "O t = −2 está certo, mas foi aplicado a partir de B: B − 2[[AB]] = (7, −3, −1). A equação X = A + t[[AB]] exige partir de A. Esse ponto tem x = 7."
+    },
+    {
+     "t": "m = −13 e n = −16",
+     "certa": false,
+     "erro": "É o ponto (22, −13, −16), com t = −6. Aparece quando a conta para em −3t = 6 e o t é escrito como −6, sem dividir por 3. Esse ponto tem x = 22."
+    },
+    {
+     "t": "m = 5 e n = 11",
+     "certa": false,
+     "erro": "É o ponto (−5, 5, 11), que sai de B + 2[[AB]]. Junta dois erros: o sinal do t trocado e o ponto de partida errado. Esse ponto tem x = −5."
+    }
+   ],
+   "dica": "Monte a reta com A e a seta [[AB]] = B − A. Use o x = 10 para achar o t; depois calcule y e z.",
+   "resposta": "m = −5 e n = −4. Com {{vetor-diretor|vetor diretor}} [[AB]] = (−3, 2, 3), o x = 10 pede t = −2, e o ponto é P = (10, −5, −4).",
+   "ouro": "Se P tem uma coordenada dada, **use-a para achar o t**; as outras duas saem por substituição.",
+   "jeitos": {
+    "visual": "A reta sai de A = (4, −1, 2) e anda na direção de [[AB]] = (−3, 2, 3). Cada passo para a frente diminui o x em 3. Para chegar em x = 10, que é maior que 4, é preciso andar para trás: são 6 unidades, ou seja, dois passos de ré, t = −2. Nesses dois passos, o y desce 4 e o z desce 6. O ponto é (10, −5, −4).",
+    "receita": [
+     "Calcule a seta: [[AB]] = B − A = (−3, 2, 3).",
+     "Escreva as paramétricas: x = 4 − 3t, y = −1 + 2t, z = 2 + 3t.",
+     "Use o x de P: 4 − 3t = 10, então t = −2.",
+     "Calcule y: −1 + 2(−2) = −5. Então m = −5.",
+     "Calcule z: 2 + 3(−2) = −4. Então n = −4."
+    ],
+    "cotidiano": "Pense num carro em marcha constante, com hodômetro, tanque e altímetro. Você sabe só a leitura do hodômetro de um instante que já passou. Descubra há quanto tempo isso aconteceu; com esse tempo, tanque e altímetro saem da mesma regra de variação. Aqui o hodômetro é o x = 10, o tempo é t = −2, e o tanque e o altímetro são m e n.",
+    "trabalho": "É um PROCV ao contrário. Você tem a regra da linha, que é saldo inicial mais variação por período, e conhece só uma coluna de um registro: x = 10. Primeiro descobre o período: (10 − 4)/(−3) = −2. Depois busca as outras colunas desse período: y = −5 e z = −4. Se alguém informar m = 3, a conciliação acusa: o período do y seria 2, e o do x é −2.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "São duas incógnitas, m e n. Preciso montar um sistema?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Qual coordenada de P você já conhece?"
+     },
+     {
+      "quem": "Você",
+      "fala": "O x, que é 10."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Então use x = 4 − 3t para achar o t."
+     },
+     {
+      "quem": "Você",
+      "fala": "4 − 3t = 10, logo t = −2."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Agora substitua: y = −1 − 4 = −5 e z = 2 − 6 = −4."
+     }
+    ],
+    "erro": "O tropeço mais comum é o sinal da seta. O x de [[AB]] é −3, então a equação é 4 − 3t = 10, e não 4 + 3t = 10. Com o sinal trocado sai t = 2 e a alternativa A. Outro deslize é achar t = −2 e partir de B em vez de A, o que leva à alternativa C. Todas as erradas são pontos da reta, mas com x diferente de 10.",
+    "confira": "Monte [[AP]] = P − A = (6, −4, −6). Ela tem de ser múltipla de [[AB]] = (−3, 2, 3), porque A, B e P são {{colineares|colineares}}. E é: (6, −4, −6) = −2 · (−3, 2, 3). O mesmo −2 aparece nas três coordenadas, e é justamente o t encontrado.",
+    "atalho": "Ache o t só pelo x: 4 − 3t = 10 dá t = −2. Depois calcule apenas o y: −1 + 2(−2) = −5. Só a alternativa B tem m = −5. O z serve de prova: 2 − 6 = −4, que é o n dessa mesma alternativa."
+   }
+  },
+  {
+   "id": "ga-s4-sp2-t1-q1-03",
+   "semana": 4,
+   "nivel": 2,
+   "minutos": 3,
+   "tema": "Ler a equação simétrica",
+   "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q1 · Q03",
+   "enunciado": "Seja a reta r: (x − 3)/2 = (−y − 4)/5 = z + 1. Temos que o vetor diretor [[r]] e o ponto P utilizados para obter essa equação foram:",
+   "alternativas": [
+    {
+     "t": "[[r]] = (2, −5, 1) e o ponto P = (3, −4, −1)",
+     "certa": true
+    },
+    {
+     "t": "[[r]] = (2, 5, 1) e o ponto P = (3, 4, −1)",
+     "certa": false,
+     "erro": "Os dois estão errados: o y foi lido sem passar o menos para o denominador. A seta (2, 5, 1) não é múltipla de (2, −5, 1), e o ponto (3, 4, −1) dá 0, −8/5 e 0 nas três partes, logo está fora da reta."
+    },
+    {
+     "t": "[[r]] = (2, −5, 1) e o ponto P = (−3, −4, 1)",
+     "certa": false,
+     "erro": "A seta está certa, mas o ponto leu o −3 e o +1 dos numeradores como se já fossem as coordenadas. Em (−3, −4, 1) as três partes valem −3, 0 e 2: não são iguais, então o ponto está fora da reta."
+    },
+    {
+     "t": "[[r]] = (−2, 5, −1) e o ponto P = (3, −4, −1)",
+     "certa": false,
+     "erro": "É a armadilha. Essa seta é −1 vez a certa e o ponto está na reta: descreve a mesma reta. Mas, com ela, a equação sairia (x − 3)/(−2) = (y + 4)/5 = (z + 1)/(−1). A pergunta é qual seta gerou esta escrita, e os denominadores da forma padrão são 2, −5 e 1."
+    },
+    {
+     "t": "[[r]] = (2, −5, −1) e o ponto P = (3, −4, 1)",
+     "certa": false,
+     "erro": "O z da seta é 1, porque z + 1 = (z − (−1))/1; trocar para −1 muda a direção. E o ponto (3, −4, 1) dá 0, 0 e 2 nas três partes: está fora da reta."
+    }
+   ],
+   "dica": "Na simétrica, cada parte tem a forma (coordenada − número)/denominador. Passe o sinal de menos do y para o denominador antes de ler.",
+   "resposta": "[[r]] = (2, −5, 1) e P = (3, −4, −1). Lendo a {{eq-simetricas|equação simétrica}} parte por parte: (x − 3)/2; (−y − 4)/5 = (y + 4)/(−5) = (y − (−4))/(−5); z + 1 = (z − (−1))/1.",
+   "ouro": "Antes de ler a simétrica, **ponha cada parte na forma (coordenada − número)/denominador**: o número dá o ponto e o denominador dá a seta.",
+   "jeitos": {
+    "visual": "Imagine cada parte da {{eq-simetricas|simétrica}} como um relógio que mostra o mesmo t. No ponto P = (3, −4, −1), os três relógios marcam zero: é a largada. Um passo depois, em (5, −9, 0), os três marcam 1. A diferença entre esses dois pontos é a seta: (2, −5, 1). Repare no y: ele desceu de −4 para −9 enquanto o t subia, por isso a seta tem −5.",
+    "receita": [
+     "Reescreva o x: (x − 3)/2. Ponto x0 = 3, seta a = 2.",
+     "Reescreva o y: (−y − 4)/5 = (y + 4)/(−5) = (y − (−4))/(−5). Ponto y0 = −4, seta b = −5.",
+     "Reescreva o z: z + 1 = (z − (−1))/1. Ponto z0 = −1, seta c = 1.",
+     "Junte: [[r]] = (2, −5, 1) e P = (3, −4, −1).",
+     "Confira: em P as três partes valem 0."
+    ],
+    "cotidiano": "Pense num formulário que só aceita datas no formato dia/mês/ano. Se alguém digita o mês antes do dia, você não copia na ordem em que veio: arruma primeiro. A simétrica também tem formato fixo: (coordenada − número)/denominador. O pedaço (−y − 4)/5 veio fora dele. Arrumado, vira (y + 4)/(−5): o número é −4 e o denominador é −5.",
+    "trabalho": "Pense numa coluna de extrato em que o sinal de débito vem escondido dentro da fórmula, e não no valor. Se você lê a coluna sem normalizar, importa um débito como crédito. O campo do y veio como (−y − 4)/5, com o menos na frente da variável. Normalize: (y + 4)/(−5). Agora o sinal está no denominador, onde a seta o guarda: b = −5, e o ponto fica com y0 = −4.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "No y, o denominador é 5. Por que a seta tem −5?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Na forma padrão, o y aparece como y menos alguma coisa. Está assim em (−y − 4)/5?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Não, o y está com sinal de menos na frente."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Então passe o menos para o denominador: (−y − 4)/5 = (y + 4)/(−5)."
+     },
+     {
+      "quem": "Você",
+      "fala": "Agora b = −5, e y + 4 é y − (−4), então y0 = −4."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Isso. A alternativa D, com (−2, 5, −1), é da mesma reta, mas geraria outros denominadores."
+     }
+    ],
+    "erro": "Dois tropeços aparecem aqui. O primeiro é ler o número do numerador como ponto sem trocar o sinal: z + 1 dá z0 = −1, e não 1. O segundo é ler o 5 do y como seta sem tirar o menos de −y. A alternativa D engana porque descreve a mesma reta, mas com essa {{vetor-diretor|seta}} os denominadores seriam −2, 5 e −1.",
+    "confira": "Ponha P = (3, −4, −1) nas três partes: (3 − 3)/2 = 0, (4 − 4)/5 = 0 e −1 + 1 = 0. Agora dê um passo com a seta: (3, −4, −1) + (2, −5, 1) = (5, −9, 0). Nas três partes: 2/2 = 1, (9 − 4)/5 = 1 e 0 + 1 = 1. Mesmo t nas três, então a seta está certa.",
+    "atalho": "Olhe primeiro o ponto: ele precisa zerar as três partes. Só (3, −4, −1) faz isso entre A e D, e as outras três já caem. Para decidir entre A e D, leia os denominadores da forma padrão: 2, −5 e 1. A seta que gerou a escrita é (2, −5, 1)."
+   }
+  },
+  {
+   "id": "ga-s5-sp2-t1-q2-01",
+   "semana": 5,
+   "nivel": 2,
+   "minutos": 4,
+   "tema": "Ponto no plano paramétrico",
+   "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q2 · Q01",
+   "enunciado": "Verdadeiro ou falso? O ponto A = (9, 3, 14) pertence ao plano π de equações x = 2 + t + 2s, y = −1 + 2t − s, z = 3 + 3t + s, com t, s ∈ ℝ.",
+   "alternativas": [
+    {
+     "t": "Falso: x = 9 e y = 3 pedem t = 3 e s = 2, mas z dá 8, não 14.",
+     "certa": false,
+     "erro": "Com t = 3 e s = 2, z = 3 + 3·3 + 2 = 14. O 8 sai de esquecer o fator 3 de t, na conta 3 + 3 + 2."
+    },
+    {
+     "t": "Falso: o plano parte de (2, −1, 3), que é outro ponto, e por isso não chega a A.",
+     "certa": false,
+     "erro": "Um plano não tem borda: segue sem fim para todos os lados. O ponto de partida é só um ponto do plano, e A fica nele com t = 3 e s = 2."
+    },
+    {
+     "t": "Falso: na equação geral x + y − z + 2 = 0, o ponto A dá −2.",
+     "certa": false,
+     "erro": "A {{eq-geral-plano|equação geral}} está certa, mas a conta não: 9 + 3 − 14 + 2 = 0. O −2 aparece quando se esquece o termo +2."
+    },
+    {
+     "t": "Verdadeiro: basta acertar x e y com os mesmos t e s.",
+     "certa": false,
+     "erro": "O veredito está certo, mas o motivo não. Com duas equações você acha t e s; a terceira é a prova. Aqui ela fecha, mas em outro ponto poderia falhar, e só a conta mostra."
+    },
+    {
+     "t": "Verdadeiro: com t = 3 e s = 2, as equações dão x = 9, y = 3 e z = 14.",
+     "certa": true
+    }
+   ],
+   "dica": "Use as equações de x e y para achar t e s. Depois teste esses valores na equação de z.",
+   "resposta": "Verdadeiro. Pelas {{eq-param-plano|equações paramétricas}} de x e y, t = 3 e s = 2. Com esses valores, z = 3 + 9 + 2 = 14, que é o z de A. Logo A pertence a π.",
+   "ouro": "Um ponto está no plano quando **um só par (t, s)** acerta x, y e z. Ache o par com duas equações e use a terceira como prova.",
+   "jeitos": {
+    "visual": "Pense no plano como uma folha sem borda, com ponto de partida (2, −1, 3) e duas setas deitadas, (1, 2, 3) e (2, −1, 1). Os valores t e s contam os passos dados em cada seta. Três passos na primeira levam a (5, 5, 12); mais dois passos na segunda levam a (9, 3, 14). Esse é o ponto A, e ele está sobre a folha.",
+    "receita": [
+     "Iguale x: 2 + t + 2s = 9, ou seja, t + 2s = 7.",
+     "Iguale y: −1 + 2t − s = 3, ou seja, 2t − s = 4.",
+     "Da segunda, s = 2t − 4. Na primeira: t + 4t − 8 = 7, então t = 3 e s = 2.",
+     "Teste em z: 3 + 3·3 + 2 = 14.",
+     "A tem z = 14. Como bate, A pertence a π: Verdadeiro."
+    ],
+    "cotidiano": "Pense num ingresso de teatro com setor, fileira e poltrona. Você usa o setor e a fileira para achar o lugar e depois confere a poltrona no ingresso. Se os três dados levam à mesma cadeira, o ingresso vale. Aqui, x e y levaram ao caminho t = 3 e s = 2, e o z, que faz o papel da poltrona, confirmou.",
+    "trabalho": "É a conciliação título a título. Você acha o lançamento pelo valor e pela data, as duas primeiras colunas, e só então confere o centro de custo, a terceira. Se as três batem com a mesma chave, o lançamento está no extrato. Aqui a chave é o par t = 3 e s = 2: x e y acharam a linha, e z confirmou.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "Achei t = 3 e s = 2 com x e y. Já posso marcar Verdadeiro?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Falta uma equação. Qual?"
+     },
+     {
+      "quem": "Você",
+      "fala": "A de z."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Quanto dá 3 + 3t + s com esses valores?"
+     },
+     {
+      "quem": "Você",
+      "fala": "3 + 9 + 2 = 14. E A tem z = 14."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Agora sim. O mesmo par acerta as três coordenadas, então A está no plano."
+     }
+    ],
+    "erro": "O tropeço clássico é achar t e s com duas equações e marcar a resposta sem testar a terceira. Duas equações com duas incógnitas quase sempre têm solução, então achar t e s não prova nada. A prova está na equação que sobrou; neste caso ela fecha, mas só se descobre fazendo a conta. Outro deslize é esquecer o fator 3 de t e chegar a z = 8, o que leva a marcar Falso por engano.",
+    "confira": "Passe pela {{eq-geral-plano|equação geral}}. As setas (1, 2, 3) e (2, −1, 1) dão o {{vetor-normal|vetor normal}} (1, 2, 3) × (2, −1, 1) = (5, 5, −5), que simplifica para (1, 1, −1). Com o ponto (2, −1, 3), a equação fica x + y − z + 2 = 0. Em A: 9 + 3 − 14 + 2 = 0. Deu 0, então A está no plano. Os dois caminhos concordam.",
+    "atalho": "Resolva só o par x e y, que tem conta curta: s = 2t − 4, levado à equação de x, dá t = 3 e s = 2. Vá direto para z: 3 + 9 + 2 = 14. Igual ao z de A, então Verdadeiro. São três linhas de conta, sem montar a equação geral."
+   }
+  },
+  {
+   "id": "ga-s5-sp2-t1-q2-02",
+   "semana": 5,
+   "nivel": 2,
+   "minutos": 5,
+   "tema": "Plano por três pontos",
+   "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q2 · Q02",
+   "enunciado": "Determine a equação geral do plano que passa pelos pontos A = (1, 0, −1), B = (2, 2, 0) e C = (0, 3, 1).",
+   "alternativas": [
+    {
+     "t": "−7x − 3y + z + 8 = 0",
+     "certa": false,
+     "erro": "Passa por A e C, mas em B dá −12. É o plano que sai lendo B como (2, −2, 0), com o sinal do y trocado."
+    },
+    {
+     "t": "x + 3y + 5z + 4 = 0",
+     "certa": false,
+     "erro": "Passa só por A: em B dá 12 e em C dá 18. O componente do meio do produto vetorial saiu +3, quando a conta 1·(−1) − 1·2 dá −3."
+    },
+    {
+     "t": "x − 3y + 5z + 4 = 0",
+     "certa": true
+    },
+    {
+     "t": "−3x − y + 5z + 8 = 0",
+     "certa": false,
+     "erro": "Passa por A e B, mas em C dá 10. É o plano que sai lendo C como (0, 3, −1), com o sinal do z trocado."
+    },
+    {
+     "t": "x − 3y + 5z − 4 = 0",
+     "certa": false,
+     "erro": "Não passa por nenhum dos três: dá −8 em A, em B e em C. O vetor normal está certo, mas o d saiu com o sinal trocado: em A, 1 − 5 + d = 0 dá d = 4, e não −4."
+    }
+   ],
+   "dica": "Monte [[AB]] e [[AC]], faça o produto vetorial para achar o vetor normal e use A para achar o d.",
+   "resposta": "x − 3y + 5z + 4 = 0. O {{vetor-normal|vetor normal}} é [[AB]] × [[AC]] = (1, 2, 1) × (−1, 3, 2) = (1, −3, 5), e o d sai de A: 1 − 5 + d = 0, então d = 4.",
+   "ouro": "Teste cada alternativa nos **três** pontos: uma errada que passa por dois ainda falha no terceiro.",
+   "jeitos": {
+    "visual": "Os três pontos são três tachinhas, e o plano é a folha que encosta nas três. De A saem duas setas deitadas na folha: [[AB]] = (1, 2, 1) e [[AC]] = (−1, 3, 2). O produto vetorial das duas dá a seta que sai da folha em pé, o {{vetor-normal|vetor normal}} (1, −3, 5). Com essa seta e uma tachinha, a folha fica fixada num lugar só.",
+    "receita": [
+     "[[AB]] = B − A = (1, 2, 1).",
+     "[[AC]] = C − A = (−1, 3, 2).",
+     "Vetor normal: [[AB]] × [[AC]] = (2·2 − 1·3, 1·(−1) − 1·2, 1·3 − 2·(−1)) = (1, −3, 5).",
+     "Fica x − 3y + 5z + d = 0. Em A: 1 − 0 − 5 + d = 0, então d = 4.",
+     "Confira B e C: 2 − 6 + 0 + 4 = 0 e 0 − 9 + 5 + 4 = 0."
+    ],
+    "cotidiano": "Um tripé de câmera nunca balança: o topo encosta nas três pontas ao mesmo tempo. Se uma perna for medida errada, o topo inclina e só duas pernas ficam no chão. As alternativas erradas fazem isso: cada uma firma em um ou dois pontos e deixa pelo menos uma perna no ar.",
+    "trabalho": "Numa conciliação, um lote só está conferido quando todas as linhas fecham. Monte uma tabela com as cinco equações nas linhas e os pontos A, B e C nas colunas, e preencha cada célula com o resultado da substituição. Em quatro linhas aparece pelo menos uma diferença: −12, 12, 18, 10 ou −8. Só a linha da alternativa C fica toda zerada, e é ela que fecha.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "Achei o vetor normal (1, −3, 5). E agora?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Agora falta o d. Qual ponto você usa?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Qualquer um dos três?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Sim. Com A: 1 − 0 − 5 + d = 0."
+     },
+     {
+      "quem": "Você",
+      "fala": "Então d = 4."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Teste B e C para garantir. Se os dois derem 0, terminou."
+     }
+    ],
+    "erro": "Aqui o perigo é a leitura de sinal. Quem lê B = (2, −2, 0) chega a −7x − 3y + z + 8 = 0. Quem lê C = (0, 3, −1) chega a −3x − y + 5z + 8 = 0. Cada uma passa por dois dos pontos e falha no terceiro. Por isso a conferência precisa usar os três pontos, e não só o que entrou no d.",
+    "confira": "Substitua os três pontos na resposta. A: 1 − 0 − 5 + 4 = 0. B: 2 − 6 + 0 + 4 = 0. C: 0 − 9 + 5 + 4 = 0. Os três zeram. Como o vetor normal (1, −3, 5) não é nulo, os pontos não são {{colineares|colineares}}, e esse plano é o único.",
+    "atalho": "Teste as alternativas em B. A certa dá 0. A de −7x dá −12, a de x + 3y dá 12 e a de −4 dá −8. Só a de −3x também dá 0 em B; para separar, teste C: a certa dá 0 e a de −3x dá 10."
+   }
+  }
+ ]
+}

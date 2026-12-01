@@ -1,0 +1,326 @@
+{
+ "disciplina": "ga",
+ "semanas": [],
+ "questoes": [
+  {
+   "id": "ga-s5-sp2-t1-q2-03",
+   "semana": 5,
+   "nivel": 1,
+   "minutos": 2,
+   "tema": "Vetor normal do plano",
+   "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q2 · Q03",
+   "enunciado": "Verdadeiro ou falso? Um plano π possui um único vetor normal.",
+   "alternativas": [
+    {
+     "t": "Verdadeiro: o vetor normal é o produto vetorial das duas setas do plano, e esse produto é único.",
+     "certa": false,
+     "erro": "O produto vetorial muda com as setas escolhidas. Com [[u]] = (1, 2, 0) e [[v]] = (0, 1, 1) sai (2, −1, 1); trocando a ordem, [[v]] × [[u]] = (−2, 1, −1); com 2[[u]] no lugar de [[u]], sai (4, −2, 2). Os três são normais ao mesmo plano."
+    },
+    {
+     "t": "Falso: qualquer múltiplo não nulo de um vetor normal também é vetor normal de π.",
+     "certa": true
+    },
+    {
+     "t": "Verdadeiro: o plano tem uma só inclinação, então só um vetor perpendicular a ela.",
+     "certa": false,
+     "erro": "A inclinação é única, mas o vetor que a representa não: (2, −1, 1), (−2, 1, −1) e (4, −2, 2) formam 90° com o plano do mesmo jeito. Muda o tamanho e o sentido, não a inclinação."
+    },
+    {
+     "t": "Falso: existem só dois, o vetor normal e o seu oposto.",
+     "certa": false,
+     "erro": "Além de −[[n]], também servem 2[[n]], 3[[n]] ou (1/2)[[n]]. Todo múltiplo não nulo é normal: são infinitos, não dois."
+    },
+    {
+     "t": "Falso: qualquer vetor deitado em π serve de vetor normal.",
+     "certa": false,
+     "erro": "Um vetor deitado no plano é paralelo a ele, não normal. Para π: 2x − y + z = 0, o vetor (1, 2, 0) está deitado nele e dá produto escalar 2 − 2 + 0 = 0 com (2, −1, 1): forma 90° com a normal, em vez de apontar na direção dela."
+    }
+   ],
+   "dica": "O vetor normal só precisa formar 90° com o plano. Se você esticar ou inverter esse vetor, ele continua formando 90°?",
+   "resposta": "Falso. Se [[n]] é {{vetor-normal|vetor normal}} de π, então k[[n]], com k ≠ 0, também é: continua a 90° com o plano. Para π: 2x − y + z = 0, servem (2, −1, 1), (−2, 1, −1), (4, −2, 2) e infinitos outros.",
+   "ouro": "O plano é um só, mas o **vetor normal pode ser esticado, encolhido ou invertido**: qualquer múltiplo não nulo continua normal.",
+   "jeitos": {
+    "visual": "Imagine uma mesa e um espeto fincado nela, de pé. Esse espeto é o vetor normal. Um espeto mais comprido, com a mesma direção, continua de pé e a 90° da mesa. Um espeto que sai por baixo da mesa, no sentido oposto, também. A mesa não mudou de inclinação, então todos os espetos paralelos ao primeiro são normais. Há infinitos, de todos os tamanhos.",
+    "receita": [
+     "Tome o plano π: 2x − y + z = 0. Os coeficientes dão uma normal: [[n]] = (2, −1, 1).",
+     "Multiplique por 2: (4, −2, 2). Mesma direção do original.",
+     "Multiplique por −1: (−2, 1, −1). Sentido oposto, ainda sobre a mesma direção.",
+     "Todo k ≠ 0 repete esse efeito e dá infinitas normais para o mesmo plano.",
+     "Conclusão: o vetor normal não é único. Falso."
+    ],
+    "cotidiano": "Um quadro na parede tem uma só inclinação, mas dá para apontar a direção que sai dele de vários jeitos: com um dedo curto ou com um cabo de vassoura, para a sala ou para dentro da parede. O quadro é o mesmo e a direção é a mesma. Só o comprimento e o sentido de quem aponta mudam.",
+    "trabalho": "Pense num coeficiente de um modelo linear: a regra que diz quanto um indicador sobe quando outro sobe 1. Escrever a regra em reais, em milhares de reais ou com o sinal virado muda os números, mas não muda a relação entre eles. O vetor normal é isso para o plano: os coeficientes (2, −1, 1) podem ser multiplicados por um fator, e a razão entre eles, que dá a inclinação, continua a mesma.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "Se o plano é um só, a normal não é uma só também?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "O que a normal precisa fazer em relação ao plano?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Formar 90° com ele."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Se eu dobrar o tamanho dela, ela deixa de formar 90°?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Não. E se eu inverter o sentido, também não."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Então qualquer múltiplo não nulo serve. Único ela não é: Falso."
+     }
+    ],
+    "erro": "A armadilha é confundir a direção, que é única, com o vetor, que não é. Outro tropeço é achar que a normal é o produto vetorial de um par de setas específico. Mudando as setas ou a ordem, o resultado muda de tamanho e de sentido, e todos continuam normais. Do outro lado, vetor deitado no plano não é normal: ele é paralelo ao plano, e não a 90° dele.",
+    "confira": "Teste com π: 2x − y + z = 0 e [[n]] = (2, −1, 1). Pegue duas setas deitadas, (1, 2, 0) e (0, 1, 1): 2 − 2 + 0 = 0 e 0 − 1 + 1 = 0. Agora tome 2[[n]] = (4, −2, 2): 4 − 4 + 0 = 0 e 0 − 2 + 2 = 0. O produto escalar com as duas setas deu 0, então 2[[n]] também é normal. Vale igual para −[[n]].",
+    "atalho": "Quando a frase pede que uma seta seja 'única', teste só dois números: 2 e −1. Se 2[[n]] e −[[n]] continuam servindo, ela não é única. Entre as alternativas com Falso, fique com a que fala em qualquer múltiplo não nulo. 'Só dois' e 'qualquer vetor deitado' são limites inventados."
+   }
+  },
+  {
+   "id": "ga-s5-sp2-t1-q3-01",
+   "semana": 5,
+   "nivel": 2,
+   "minutos": 3,
+   "tema": "Sem ponto comum no espaço",
+   "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q3 · Q01",
+   "enunciado": "Verdadeiro ou falso? Sejam as retas r e s contidas no espaço ℝ³. Se r e s não têm nenhum ponto em comum, então r e s são paralelas.",
+   "alternativas": [
+    {
+     "t": "Verdadeiro: se nunca se encontram, correm lado a lado, como trilhos de trem.",
+     "certa": false,
+     "erro": "Isso vale numa folha de papel (ℝ²). No espaço existe uma terceira saída: as {{reversas|reversas}}. Exemplo: r: X = t(1, 1, 0) fica sempre na altura z = 0, e s: X = (0, 0, 2) + k(1, −1, 0) fica em z = 2. Não se encontram e não são paralelas."
+    },
+    {
+     "t": "Falso: retas sem ponto comum são sempre reversas.",
+     "certa": false,
+     "erro": "Troca um exagero por outro. {{paralelas-distintas|Paralelas distintas}} também não têm ponto comum. Exemplo: X = t(1, 1, 0) e X = (0, 0, 2) + k(2, 2, 0) são paralelas e nunca se encontram."
+    },
+    {
+     "t": "Verdadeiro: se não há ponto comum, o produto vetorial das setas dá o vetor nulo.",
+     "certa": false,
+     "erro": "O produto vetorial nulo só diz que as setas são múltiplas. Nas retas do primeiro exemplo, (1, 1, 0) × (1, −1, 0) = (0, 0, −2), que não é nulo, e mesmo assim não há ponto comum."
+    },
+    {
+     "t": "Falso: no espaço, retas sem ponto comum podem ser reversas, com direções diferentes.",
+     "certa": true
+    },
+    {
+     "t": "Falso: as retas podem ser coincidentes.",
+     "certa": false,
+     "erro": "O veredito está certo, mas o motivo não. {{coincidentes|Coincidentes}} têm todos os pontos em comum, e o enunciado fala de retas sem nenhum ponto em comum. O contraexemplo que serve são as {{reversas|reversas}}."
+    }
+   ],
+   "dica": "No espaço, além de correr lado a lado, uma reta pode passar por cima da outra sem encostar.",
+   "resposta": "Falso. Sem ponto comum há duas possibilidades no espaço: {{paralelas-distintas|paralelas distintas}} ou {{reversas|reversas}}. Exemplo de reversas: r: X = t(1, 1, 0) e s: X = (0, 0, 2) + k(1, −1, 0), com produto misto −4 e nenhum ponto em comum.",
+   "ouro": "No espaço, sem ponto comum **não garante paralelas**: pode ser reversa, e o produto misto diferente de 0 mostra isso.",
+   "jeitos": {
+    "visual": "Segure dois lápis no ar: um aponta para o leste, à altura de uma mesa; o outro aponta para o norte, uns 30 cm acima. Vistos de cima, os dois parecem se cruzar. Vistos de lado, aparece o vão. Eles nunca se tocam e também não são paralelos, porque apontam para direções diferentes. Esse par é o que no espaço se chama {{reversas|reversas}}.",
+    "receita": [
+     "Pegue as setas das retas: [[r]] = (1, 1, 0) e [[s]] = (1, −1, 0).",
+     "Veja se são múltiplas: [[r]] × [[s]] = (0, 0, −2), que não é nulo. As retas não são paralelas.",
+     "Monte [[AB]] de um ponto de r a um de s: de (0, 0, 0) a (0, 0, 2) dá (0, 0, 2).",
+     "Produto misto: [[AB]] · ([[r]] × [[s]]) = (0, 0, 2) · (0, 0, −2) = −4, diferente de 0.",
+     "Diferente de 0 quer dizer reversas: sem ponto comum e sem serem paralelas. A afirmação é Falsa."
+    ],
+    "cotidiano": "Numa cidade, o metrô corre sob uma avenida e a atravessa em outra direção. Vistas no mapa, as duas linhas se cruzam, mas ninguém sai do trem na avenida: o metrô está num andar, a avenida em outro. Direções diferentes e nenhum ponto de encontro. Para se encontrarem, as duas precisariam estar no mesmo nível.",
+    "trabalho": "Num PROCV, 'não encontrado' tem mais de uma causa: a chave não existe ou a chave existe com outra formatação. Só olhar o #N/D não diz qual. Do mesmo jeito, 'sem ponto comum' tem duas causas, paralelas distintas ou reversas, e só o teste das setas separa: setas múltiplas dão paralelas; setas não múltiplas dão reversas.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "Se as retas nunca se encontram, elas não são paralelas?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Numa folha, sim. E no espaço, o que mais pode acontecer?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Uma passar por cima da outra, sem encostar."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Como se chama esse caso?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Reversas. E o produto misto delas fica diferente de 0."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Então a afirmação é falsa: ela esquece as reversas."
+     }
+    ],
+    "erro": "O tropeço é levar para o espaço uma regra da geometria plana. Na folha, retas sem ponto comum são sempre paralelas. No ℝ³ isso deixa de valer, porque existe a altura. O outro tropeço é ir ao extremo e dizer que sem ponto comum é sempre reversa, esquecendo as paralelas distintas. Duas saídas existem, e a frase da questão aceita só uma.",
+    "confira": "Com r: X = t(1, 1, 0) e s: X = (0, 0, 2) + k(1, −1, 0), igualar as coordenadas dá t = k no x, t = −k no y e 0 = 2 no z. As duas primeiras forçam t = k = 0, e a terceira é impossível: não há ponto comum. Como [[r]] × [[s]] = (0, 0, −2) não é nulo, as setas não são múltiplas, e as retas não são paralelas.",
+    "atalho": "Veja onde as retas vivem. Em ℝ³, uma frase que ligue 'sem ponto comum' a 'paralelas' esquece as reversas e é falsa. Em ℝ², dentro de um mesmo plano, a mesma frase seria verdadeira. Basta um par como o do exemplo para derrubar a afirmação."
+   }
+  },
+  {
+   "id": "ga-s5-sp2-t1-q3-02",
+   "semana": 5,
+   "nivel": 2,
+   "minutos": 3,
+   "tema": "Ortogonal não implica perpendicular",
+   "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q3 · Q02",
+   "enunciado": "Verdadeiro ou falso? Se duas retas são ortogonais, então elas também são perpendiculares.",
+   "alternativas": [
+    {
+     "t": "Falso: ortogonais só exigem os 90° entre as setas; perpendiculares exigem os 90° e um ponto comum.",
+     "certa": true
+    },
+    {
+     "t": "Verdadeiro: as duas palavras querem dizer exatamente a mesma coisa.",
+     "certa": false,
+     "erro": "Se fossem sinônimos, a frase valeria, mas não vale. As retas r: X = (1, 0, 0) + t(1, 2, 0) e s: X = (0, 1, 2) + h(2, −1, 0) têm setas com produto escalar 2 − 2 = 0 e não se cruzam: são ortogonais e não são perpendiculares."
+    },
+    {
+     "t": "Verdadeiro: setas a 90° bastam para as retas se cruzarem.",
+     "certa": false,
+     "erro": "Os 90° entre as setas só falam de direção. O ponto comum depende de onde cada reta passa. Nas retas do exemplo anterior, o produto misto dá −10, diferente de 0: as retas são {{reversas|reversas}}."
+    },
+    {
+     "t": "Falso: só retas paralelas podem ser ortogonais.",
+     "certa": false,
+     "erro": "Paralelas têm setas múltiplas, e o produto escalar de [[v]] com k[[v]] é k‖[[v]]‖², que nunca dá 0 para k ≠ 0. Retas paralelas não são ortogonais."
+    },
+    {
+     "t": "Falso: ortogonais nunca estão num mesmo plano, e perpendiculares estão.",
+     "certa": false,
+     "erro": "Ortogonais podem estar num mesmo plano: duas retas que se cruzam a 90° estão. É o caso das {{perpendiculares|perpendiculares}}. O que falha é a volta: nem toda ortogonal se cruza."
+    }
+   ],
+   "dica": "Separe as duas exigências: ângulo de 90° e ponto comum. Qual das duas palavras pede só a primeira?",
+   "resposta": "Falso. Na convenção do professor, {{ortogonais|ortogonais}} são retas com setas a 90° ([[u]] · [[v]] = 0), se cruzando ou não. {{perpendiculares|Perpendiculares}} são as ortogonais que também se cruzam. Retas ortogonais que não se cruzam, as reversas a 90°, não são perpendiculares.",
+   "ouro": "**Perpendicular = ortogonal + ponto comum.** Toda perpendicular é ortogonal; a volta cai quando as retas são reversas a 90°.",
+   "jeitos": {
+    "visual": "Imagine a cruz de uma janela: as duas barras se encontram no centro, a 90°. Essa cruz é perpendicular. Agora afaste uma barra um palmo para a frente do vidro, sem girá-la. Visto de frente, o desenho é igual, mas as barras não se tocam. Os 90° continuam, então o par segue ortogonal, mas já não é perpendicular. A frase da questão pede que toda cruz tenha o encontro no centro, e o par afastado mostra que não é assim.",
+    "receita": [
+     "Tome as setas das retas: [[u]] = (1, 2, 0) e [[v]] = (2, −1, 0).",
+     "Produto escalar: 1·2 + 2·(−1) + 0·0 = 0. As retas são ortogonais.",
+     "Produto vetorial: [[u]] × [[v]] = (0, 0, −5).",
+     "Produto misto com [[AB]] = (−1, 1, 2), de (1, 0, 0) a (0, 1, 2): −1·0 + 1·0 + 2·(−5) = −10, diferente de 0.",
+     "Sem ponto comum, as retas não são perpendiculares. Ortogonais sem serem perpendiculares: a frase é Falsa."
+    ],
+    "cotidiano": "Todo quadrado é retângulo, mas nem todo retângulo é quadrado. Quadrado é retângulo com uma exigência a mais. Com as retas, perpendicular é ortogonal com a exigência extra de se cruzar. A frase da questão vai do grupo mais amplo, o das ortogonais, para o mais exigente, o das perpendiculares, e por isso cai. A frase na ordem contrária seria verdadeira.",
+    "trabalho": "No Excel, 'perpendicular' seria =E(B2=0; C2=0), com o produto escalar em B e o misto em C, e 'ortogonal' seria só =B2=0. A segunda fórmula dá VERDADEIRO em mais linhas que a primeira. Uma linha com escalar 0 e misto −10 é VERDADEIRO na segunda e FALSO na primeira. Toda linha verdadeira na primeira também é na segunda, mas a volta não vale.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "Perpendicular e ortogonal não são a mesma coisa?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Para o professor, não. O que ortogonal exige?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Só que as setas façam 90°, com produto escalar zero."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "E perpendicular?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Os 90° e mais um ponto comum."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Então, se as retas forem ortogonais mas não se encontrarem, o que são?"
+     },
+     {
+      "quem": "Você",
+      "fala": "Ortogonais, mas não perpendiculares. A frase é falsa."
+     }
+    ],
+    "erro": "O primeiro tropeço é achar as palavras sinônimas: aí a frase vira Verdadeiro por engano. O segundo é supor que 90° entre as setas leva a um encontro. O ângulo só trata de direção, e as retas ainda podem passar uma por cima da outra. Guarde a ordem: perpendicular está dentro de ortogonal, e não o contrário.",
+    "confira": "Teste com r: X = (1, 0, 0) + t(1, 2, 0) e s: X = (0, 1, 2) + h(2, −1, 0). O produto escalar das setas é 2 − 2 = 0: ortogonais. Para ter ponto comum, o x pede 1 + t = 2h e o y pede 2t = 1 − h, o que dá t = 1/5 e h = 3/5. Mas o z pede 0 = 2, impossível. Sem ponto comum, não são perpendiculares.",
+    "atalho": "Pergunte qual palavra pede mais: perpendicular, que exige os 90° e o ponto comum. A frase sai da que pede menos, ortogonal, e vai para a que pede mais. Quem pede menos não garante o que pede mais: Falso."
+   }
+  },
+  {
+   "id": "ga-s5-sp2-t1-q3-03",
+   "semana": 5,
+   "nivel": 1,
+   "minutos": 3,
+   "tema": "Plano paralelo por um ponto",
+   "origem": "Semelhante à Avaliação · Semana 2 e 3 · T1-Q3 · Q03",
+   "enunciado": "O plano que é paralelo ao plano 3x + y − 2z + 4 = 0 e passa pelo ponto (2, −1, 3) é dado por:",
+   "alternativas": [
+    {
+     "t": "6x + 2y − 4z − 2 = 0",
+     "certa": false,
+     "erro": "O {{vetor-normal|vetor normal}} (6, 2, −4) é 2 vezes (3, 1, −2), então o plano é paralelo. Mas o ponto dá 12 − 2 − 12 − 2 = −4. O termo certo seria +2: o sinal do d saiu trocado."
+    },
+    {
+     "t": "9x + 3y − 6z + 4 = 0",
+     "certa": false,
+     "erro": "A normal (9, 3, −6) é 3 vezes (3, 1, −2), então o plano é paralelo. Mas o ponto dá 18 − 3 − 18 + 4 = 1. O 4 foi copiado do plano original, sem ajustar ao ponto; o termo certo seria 3."
+    },
+    {
+     "t": "3x + y − 2z − 11 = 0",
+     "certa": false,
+     "erro": "A normal (3, 1, −2) está certa, mas o ponto dá 6 − 1 − 6 − 11 = −12. O d saiu de 6 − 1 + 6 = 11, com o sinal do z trocado: o certo é 6 − 1 − 6 = −1, e d = 1."
+    },
+    {
+     "t": "12x + 4y − 8z + 16 = 0",
+     "certa": false,
+     "erro": "A normal (12, 4, −8) é 4 vezes (3, 1, −2). Mas esse é só o plano original multiplicado por 4, que não passa pelo ponto: 24 − 4 − 24 + 16 = 12. O termo certo seria 4."
+    },
+    {
+     "t": "−6x − 2y + 4z − 2 = 0",
+     "certa": true
+    }
+   ],
+   "dica": "Plano paralelo herda o vetor normal: mantenha (3, 1, −2) e ache o d pelo ponto. Depois procure um múltiplo da equação.",
+   "resposta": "−6x − 2y + 4z − 2 = 0. O plano paralelo tem o mesmo {{vetor-normal|vetor normal}} (3, 1, −2): 3x + y − 2z + d = 0. O ponto (2, −1, 3) dá 6 − 1 − 6 + d = 0, então d = 1. Multiplicando 3x + y − 2z + 1 = 0 por −2, sai a alternativa E.",
+   "ouro": "Quando todas as alternativas têm normais paralelas, **só o ponto decide**: substitua (2, −1, 3) em cada uma.",
+   "jeitos": {
+    "visual": "Dois planos {{paralelos-distintos|paralelos}} são duas prateleiras na mesma estante. Têm o mesmo vetor normal, (3, 1, −2), que sai de ambas com a mesma inclinação. Muda só a altura da prateleira, e quem fixa a altura é o ponto (2, −1, 3): ele precisa estar sobre a prateleira nova. O plano original passa longe dele, porque 6 − 1 − 6 + 4 = 3, e não 0.",
+    "receita": [
+     "Copie a normal do plano dado: [[n]] = (3, 1, −2).",
+     "Escreva o plano paralelo: 3x + y − 2z + d = 0.",
+     "Troque o ponto (2, −1, 3): 6 − 1 − 6 + d = 0, então d = 1.",
+     "Plano achado: 3x + y − 2z + 1 = 0.",
+     "Procure a alternativa que seja múltipla dele: −2 vezes dá −6x − 2y + 4z − 2 = 0."
+    ],
+    "cotidiano": "Pense numa segunda rampa com a mesma inclinação de uma rampa já construída, mas que precisa passar por um ponto marcado no chão. A inclinação você copia da rampa antiga: é a normal (3, 1, −2). A posição vem do ponto marcado, (2, −1, 3), por onde a rampa nova tem de passar.",
+    "trabalho": "Numa tabela com as cinco equações, a coluna da normal é igual para todas, como um código de conta repetido. O que separa as linhas é o saldo. Use a substituição no ponto (2, −1, 3), como um SOMARPRODUTO dos coeficientes com as coordenadas mais o termo independente. Cinco linhas, cinco resultados: −4, 1, −12, 12 e 0. A linha zerada é a certa.",
+    "conversa": [
+     {
+      "quem": "Você",
+      "fala": "Todas as alternativas têm normal parecida. Como escolho?"
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Parecida ou paralela? Divida cada uma por (3, 1, −2)."
+     },
+     {
+      "quem": "Você",
+      "fala": "Dá 2, 3, 1, 4 e −2. Todas paralelas."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "Então o que sobra para decidir?"
+     },
+     {
+      "quem": "Você",
+      "fala": "O ponto. Troco (2, −1, 3) em cada uma."
+     },
+     {
+      "quem": "Monitor",
+      "fala": "E só a E dá zero."
+     }
+    ],
+    "erro": "O erro clássico está no sinal do d. Quem faz 6 − 1 + 6 + d = 0, trocando o sinal do z, chega a d = −11, que é a alternativa C. Outro tropeço é parar em 3x + y − 2z + 1 = 0, não achar essa forma na lista e desistir: a resposta veio multiplicada por −2. A alternativa D engana por outro motivo: é o plano original multiplicado por 4, e ele não passa pelo ponto.",
+    "confira": "Troque o ponto na E: −6·2 − 2·(−1) + 4·3 − 2 = −12 + 2 + 12 − 2 = 0. A normal (−6, −2, 4) é −2 vezes (3, 1, −2), então o plano é paralelo. E o ponto não está no plano original: 6 − 1 − 6 + 4 = 3. O plano novo é outro, não o mesmo.",
+    "atalho": "Pule a conta do d. As cinco alternativas passam no teste da normal, então troque (2, −1, 3) direto nelas. A primeira que zerar é a resposta. Na E: −12 + 2 + 12 − 2 = 0. As outras deixam sobra: −4, 1, −12 e 12."
+   }
+  }
+ ]
+}

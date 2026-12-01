@@ -1,0 +1,312 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s2-sp1-t1-q2-03",
+      "semana": 2,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Propriedades dos produtos",
+      "origem": "Semelhante à Avaliação · Semana 1 · T1-Q2 · Q03",
+      "enunciado": "Classifique, na ordem, as afirmações: (1) [[u]] · [[v]] = [[v]] · [[u]]; (2) se [[u]] e [[v]] são não nulos e ortogonais, então [[u]] × [[v]] = [[0]]; (3) ‖[[u]] × [[v]]‖ ≤ ‖[[u]]‖‖[[v]]‖ para quaisquer [[u]] e [[v]]; (4) não existe x real que torne (x, 2, 1) e (x, 1, 3) ortogonais; (5) se [[u]] e [[v]] são não nulos e ortogonais, então projᵤ[[v]] = [[v]].",
+      "alternativas": [
+        {
+          "t": "V, F, V, V, F",
+          "certa": true
+        },
+        {
+          "t": "V, V, V, V, F",
+          "certa": false,
+          "erro": "A segunda é falsa: ortogonais não nulos zeram o produto escalar, não o vetorial. Nesse caso ‖[[u]] × [[v]]‖ = ‖[[u]]‖‖[[v]]‖, que não é zero."
+        },
+        {
+          "t": "F, F, V, V, F",
+          "certa": false,
+          "erro": "A primeira é verdadeira: o produto escalar é comutativo. Quem a marca falsa confundiu com o produto vetorial, que troca de sinal."
+        },
+        {
+          "t": "V, F, V, F, F",
+          "certa": false,
+          "erro": "A quarta é verdadeira: (x, 2, 1) · (x, 1, 3) = x² + 5, e x² + 5 = 0 não tem raiz real."
+        },
+        {
+          "t": "V, F, V, V, V",
+          "certa": false,
+          "erro": "A quinta é falsa: a projeção de um vetor ortogonal a [[u]] é [[0]], não o próprio vetor."
+        }
+      ],
+      "dica": "Use os eixos (1, 0, 0) e (0, 1, 0) como contraexemplo nas frases com 'sempre' e resolva o produto escalar da quarta.",
+      "resposta": "A sequência correta é V, F, V, V, F.",
+      "ouro": "Frase com 'sempre' cai com um único contraexemplo. Ortogonais não nulos zeram o ponto, não o xis.",
+      "jeitos": {
+        "visual": "Imagine duas setas de 3 e 4 unidades a 90°. O produto escalar é a sombra de uma sobre a outra: zero. Já o paralelogramo que elas formam é um retângulo de área 12, nada achatado. Isso derruba a segunda frase. A terceira diz que a área nunca passa de ‖[[u]]‖‖[[v]]‖, e o retângulo é o caso máximo.",
+        "receita": [
+          "Frase 1: o produto escalar é comutativo, [[u]] · [[v]] = [[v]] · [[u]]: V.",
+          "Frase 2: ortogonais não nulos dão sen 90° = 1, então ‖[[u]] × [[v]]‖ = ‖[[u]]‖‖[[v]]‖ ≠ 0: F.",
+          "Frase 3: ‖[[u]] × [[v]]‖ = ‖[[u]]‖‖[[v]]‖ sen θ, e sen θ ≤ 1: V.",
+          "Frase 4: (x, 2, 1) · (x, 1, 3) = x² + 5, que nunca vale 0 para x real: V.",
+          "Frase 5: se [[v]] é ortogonal a [[u]], a projeção é [[0]], e [[v]] não é nulo: F."
+        ],
+        "cotidiano": "A palavra 'sempre' cai com um caso só. Duas ruas em L: o ponto zera, mas o paralelogramo tem área, então a segunda frase é falsa. Já 'não existe' pede conta: x² + 5 desenha uma parábola que nunca toca o zero. E a sombra de uma seta perpendicular à luz some, não vira a seta inteira.",
+        "trabalho": "Em auditoria, uma regra do tipo 'todo registro cumpre a condição' reprova com um único contraexemplo: aqui, dois vetores ortogonais não nulos. Já 'não existe x' é uma consulta que devolve zero linhas: a equação x² + 5 = 0 não tem solução real, então a frase é verdadeira.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei a segunda como verdadeira, porque ortogonais dão zero."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Zero em qual produto, o ponto ou o xis?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O ponto. No xis, o seno de 90° vale 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o xis de ortogonais não nulos é nulo?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não é. A segunda é falsa."
+          }
+        ],
+        "erro": "O erro central é misturar os dois produtos. Ortogonais zeram o produto escalar, não o vetorial; paralelos zeram o vetorial, não o escalar. Na quarta frase, o engano é achar que 'não existe' é falso sem testar a equação: x² + 5 = 0 não tem raiz real. Na quinta, a projeção de um vetor ortogonal é [[0]].",
+        "confira": "Teste (1, 0, 0) e (0, 1, 0). O produto escalar é 0 e o vetorial é (0, 0, 1), de norma 1 = 1·1: a segunda é falsa e a terceira vale com igualdade. Para a quinta, [[u]] = (1, 0, 0) e [[v]] = (0, 4, 0) dão projeção [[0]], e não [[v]].",
+        "atalho": "Teste os eixos (1, 0, 0) e (0, 1, 0): a segunda e a quinta são falsas, e isso elimina duas alternativas. A primeira é verdadeira por comutatividade e elimina outra. Sobram duas, que só diferem na quarta: x² + 5 = 0 não tem raiz real, então ela é V."
+      }
+    },
+    {
+      "id": "ga-s3-sp1-t1-q3-01",
+      "semana": 3,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Dependência e volume",
+      "origem": "Semelhante à Avaliação · Semana 1 · T1-Q3 · Q01",
+      "enunciado": "Com os vetores [[u]], [[v]] e [[u]] × [[v]], é possível formar um paralelepípedo não degenerado?",
+      "alternativas": [
+        {
+          "t": "Falso, porque [[u]] × [[v]] é combinação linear de [[u]] e [[v]].",
+          "certa": false,
+          "erro": "[[u]] × [[v]] não é combinação linear dos dois: ele sai do plano deles. Quem erra aqui confunde com a soma [[u]] + [[v]], que fica no plano."
+        },
+        {
+          "t": "Falso, porque [[u]] × [[v]] é perpendicular a [[u]] e a [[v]], e o volume dá zero.",
+          "certa": false,
+          "erro": "Perpendicular ao plano é o contrário de coplanar: dá altura. O volume vale ‖[[u]] × [[v]]‖², positivo quando [[u]] e [[v]] não são paralelos."
+        },
+        {
+          "t": "Verdadeiro, desde que [[u]] e [[v]] não sejam paralelos.",
+          "certa": true
+        },
+        {
+          "t": "Verdadeiro, para quaisquer [[u]] e [[v]].",
+          "certa": false,
+          "erro": "Se [[u]] e [[v]] são paralelos, [[u]] × [[v]] = [[0]] e o volume é zero."
+        },
+        {
+          "t": "Verdadeiro, apenas quando [[u]] e [[v]] são ortogonais.",
+          "certa": false,
+          "erro": "Ortogonalidade não é exigida: basta [[u]] e [[v]] não serem paralelos. Com (2, 0, 0) e (1, 1, 0), que não são ortogonais, o volume é 4."
+        }
+      ],
+      "dica": "O vetor [[u]] × [[v]] é perpendicular ao plano de [[u]] e [[v]]. Pergunte se ele sai desse plano e quando ele some.",
+      "resposta": "Verdadeiro, desde que [[u]] e [[v]] não sejam paralelos: aí [[u]] × [[v]] sai do plano e dá altura.",
+      "ouro": "Um vetor perpendicular ao plano de [[u]] e [[v]] dá altura, a menos que seja nulo. [[u]] × [[v]] é nulo só quando [[u]] e [[v]] são paralelos.",
+      "figura": {
+        "modo": "3d",
+        "onde": "explicacao",
+        "itens": [
+          { "tipo": "poligono", "pts": [[0, 0, 0], [2, 0, 0], [3, 1, 0], [1, 1, 0]], "cor": 3 },
+          { "tipo": "vetor", "de": [0, 0, 0], "ate": [2, 0, 0], "rot": "u", "cor": 1 },
+          { "tipo": "vetor", "de": [0, 0, 0], "ate": [1, 1, 0], "rot": "v", "cor": 2 },
+          { "tipo": "vetor", "de": [0, 0, 0], "ate": [0, 0, 2], "rot": "u × v", "cor": 4 }
+        ],
+        "legenda": "[[u]] e [[v]] ficam no chão; [[u]] × [[v]] sobe, perpendicular ao chão, e dá a altura da caixa."
+      },
+      "jeitos": {
+        "visual": "Na figura, [[u]] e [[v]] ficam no chão, no plano z = 0. O vetor [[u]] × [[v]] sobe, perpendicular ao chão. Ele não cabe no plano dos outros dois, então dá altura à caixa. O volume é a área da base vezes essa altura. Se [[u]] e [[v]] fossem paralelos, o vetor sumiria e a caixa também.",
+        "receita": [
+          "Escolha [[u]] = (2, 0, 0) e [[v]] = (1, 1, 0), que não são paralelos.",
+          "Calcule [[u]] × [[v]] = (0, 0, 2).",
+          "Monte o produto misto de [[u]], [[v]] e (0, 0, 2): o determinante vale 4.",
+          "Em geral o produto misto vale ‖[[u]] × [[v]]‖², positivo quando [[u]] e [[v]] não são paralelos.",
+          "Logo o volume é maior que zero, e a resposta é verdadeiro, com essa condição."
+        ],
+        "cotidiano": "Duas varetas apoiadas numa mesa formam o chão da caixa. A terceira vareta, fincada de pé, perpendicular à mesa, dá a altura. O vetor [[u]] × [[v]] é essa vareta de pé. Se as duas primeiras fossem a mesma linha, não haveria mesa nem vareta, e a caixa não existiria.",
+        "trabalho": "Numa tabela com três colunas, uma terceira calculada a partir das duas primeiras pode ou não trazer informação nova. Aqui o produto vetorial traz: ele é perpendicular ao plano das duas, então não é combinação delas. A exceção é quando as duas primeiras são proporcionais, como duas colunas iguais.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "[[u]] × [[v]] é feito com [[u]] e [[v]]. Não fica no plano deles?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Ele é perpendicular a [[u]] e a [[v]]. Isso é ficar no plano ou sair dele?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Sair, se o plano existir."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E quando o plano não existe?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Quando são paralelos. Aí o produto vale [[0]] e o volume zera."
+          }
+        ],
+        "erro": "O engano é confundir [[u]] × [[v]] com a soma [[u]] + [[v]]. A soma é a diagonal do paralelogramo e fica no plano. O produto vetorial sai do plano. Quem marca falso por causa de 'perpendicular' pensou que perpendicular cancela o volume, mas é isso que dá altura. Quem marca verdadeiro sempre esqueceu o caso paralelo.",
+        "confira": "Com [[u]] = (2, 0, 0) e [[v]] = (1, 1, 0), o produto vetorial é (0, 0, 2) e o determinante dos três é 4, diferente de zero. Agora com [[v]] = (4, 0, 0), paralelo a [[u]], o produto vetorial é [[0]] e o volume é 0. A condição de não serem paralelos fica comprovada.",
+        "atalho": "Pergunte: o terceiro vetor sai do plano dos dois primeiros? O produto vetorial é perpendicular a eles, então sai, desde que não seja nulo. Só uma coisa o torna nulo: [[u]] e [[v]] paralelos. Procure a alternativa que escreve essa condição."
+      }
+    },
+    {
+      "id": "ga-s3-sp1-t1-q3-02",
+      "semana": 3,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Condição de coplanaridade",
+      "origem": "Semelhante à Avaliação · Semana 1 · T1-Q3 · Q02",
+      "enunciado": "Determine m para que [[u]] = (m, −2, −3), [[v]] = (−1, 1, 1) e [[w]] = (−2, 3, 1) sejam coplanares.",
+      "alternativas": [
+        {
+          "t": "m = 1/2",
+          "certa": false,
+          "erro": "Surge ao esquecer o sinal negativo do cofator do meio: a equação fica −2m + 1 = 0."
+        },
+        {
+          "t": "m = 2",
+          "certa": false,
+          "erro": "Vem de igualar o determinante a 1, em vez de 0: −2m + 5 = 1."
+        },
+        {
+          "t": "m = −5/2",
+          "certa": false,
+          "erro": "Aparece ao passar o 5 para o outro lado sem trocar o sinal: −2m = 5."
+        },
+        {
+          "t": "m = 5",
+          "certa": false,
+          "erro": "Vem de esquecer de dividir por −2 no último passo: −2m = −5 ainda não é m = 5."
+        },
+        {
+          "t": "m = 5/2",
+          "certa": true
+        }
+      ],
+      "dica": "Vetores coplanares têm produto misto igual a zero. Monte o determinante e resolva a equação em m.",
+      "resposta": "Os vetores são coplanares quando m = 5/2.",
+      "ouro": "Vetores coplanares têm produto misto zero. Na expansão pela primeira linha os sinais dos cofatores são **+, −, +**, e o termo do meio é o que mais se erra.",
+      "jeitos": {
+        "visual": "Coplanares quer dizer que os três vetores cabem na mesma folha. O determinante mede o volume da caixa que eles formam. Quando m muda, [[u]] se move e a caixa cresce ou encolhe. Em m = 5/2 ela fica achatada, com volume zero, e os três vetores ficam na mesma folha.",
+        "receita": [
+          "Monte o determinante com [[u]], [[v]] e [[w]] nas linhas.",
+          "Expanda pela primeira linha, com sinais +, −, +: m·(1·1 − 1·3) − (−2)·((−1)·1 − 1·(−2)) + (−3)·((−1)·3 − 1·(−2)).",
+          "Simplifique: −2m + 2·1 − 3·(−1) = −2m + 5.",
+          "Imponha coplanaridade: −2m + 5 = 0.",
+          "Resolva: m = 5/2."
+        ],
+        "cotidiano": "Uma tenda é sustentada por três hastes. Variar m move uma delas. O valor procurado é aquele em que as três hastes ficam deitadas num mesmo plano e a tenda perde toda a altura. Nessa posição, as três hastes cabem numa folha de papel esticada.",
+        "trabalho": "O determinante é um teste de independência entre três colunas. Quando zera, uma coluna pode ser montada a partir das outras duas e não acrescenta dimensão nova. Aqui, em m = 5/2, [[w]] vale 2 vezes [[u]] mais 7 vezes [[v]]: uma coluna calculada, como um total que repete as parcelas.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Cheguei a −2m + 5 = 0 e escrevi m = 5."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O que acontece com o −2 que multiplica m?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Preciso dividir os dois lados por −2."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então m vale quanto?"
+          },
+          {
+            "quem": "Você",
+            "fala": "5/2."
+          }
+        ],
+        "erro": "O erro mais comum está no último passo: de −2m + 5 = 0, escrever m = 5 e esquecer de dividir por −2. Outros são igualar o determinante a 1, o que dá m = 2, e esquecer o sinal negativo do termo do meio, o que muda a equação para −2m + 1 = 0 e dá m = 1/2. Coplanaridade exige determinante exatamente zero.",
+        "confira": "Com m = 5/2, o determinante −2m + 5 vale 0. Há outra prova: [[w]] = 2[[u]] + 7[[v]]. Em x, 2·(5/2) + 7·(−1) = −2; em y, 2·(−2) + 7·1 = 3; em z, 2·(−3) + 7·1 = 1. É exatamente (−2, 3, 1).",
+        "atalho": "Depois de obter −2m + 5, não calcule volume: coplanaridade pede só zerar a expressão. Entre as alternativas 5/2 e −5/2, teste em −2m + 5: com m = 5/2 dá 0, e com m = −5/2 dá 10. Fica a certa."
+      }
+    },
+    {
+      "id": "ga-s3-sp1-t1-q3-03",
+      "semana": 3,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Volume pelo produto misto",
+      "origem": "Semelhante à Avaliação · Semana 1 · T1-Q3 · Q03",
+      "enunciado": "Encontre o volume do paralelepípedo formado por [[u]] = (−1, −2, 1), [[v]] = (4, 2, 2) e [[w]] = (4, 3, −2).",
+      "alternativas": [
+        {
+          "t": "22",
+          "certa": false,
+          "erro": "É |10 − 32|: o último termo da expansão, +4, foi esquecido."
+        },
+        {
+          "t": "18",
+          "certa": true
+        },
+        {
+          "t": "−18",
+          "certa": false,
+          "erro": "É o produto misto com sinal. Volume não é negativo; o sinal só indica a orientação, e o volume é o módulo."
+        },
+        {
+          "t": "46",
+          "certa": false,
+          "erro": "É 10 + 32 + 4: o sinal do termo do meio da expansão não foi trocado."
+        },
+        {
+          "t": "2",
+          "certa": false,
+          "erro": "Aparece ao ler a terceira coordenada de [[v]] como −2 em vez de 2."
+        }
+      ],
+      "dica": "Calcule o produto misto e use o módulo do resultado.",
+      "resposta": "O volume do paralelepípedo é 18.",
+      "ouro": "Determinante pode ser negativo; volume não. O sinal do produto misto indica orientação, e o módulo dá o volume.",
+      "jeitos": {
+        "visual": "Os três vetores são as arestas de uma caixa inclinada. O produto misto mede a caixa com orientação: aqui deu −18, o que só diz em que ordem as arestas foram tomadas. A caixa não tem volume negativo. Tomamos o módulo: 18.",
+        "receita": [
+          "Monte [ [[u]], [[v]], [[w]] ].",
+          "Calcule [[v]] × [[w]] = (2·(−2) − 2·3, 2·4 − 4·(−2), 4·3 − 2·4) = (−10, 16, 4).",
+          "Faça [[u]] · ([[v]] × [[w]]) = (−1)·(−10) + (−2)·16 + 1·4 = 10 − 32 + 4 = −18.",
+          "Tome o módulo: |−18| = 18."
+        ],
+        "cotidiano": "Uma caixa pode ser descrita começando por qualquer aresta. A ordem muda a orientação, como mão direita e mão esquerda, mas não muda quanto cabe dentro dela. Por isso o sinal do determinante fica de fora quando a pergunta é sobre volume.",
+        "trabalho": "O produto misto é como uma variação com sinal: pode ser positiva ou negativa conforme a ordem. Para medir tamanho, pega-se o valor absoluto, como ao olhar a diferença entre orçado e realizado só pela magnitude. Aqui −18 e 18 têm a mesma magnitude, 18.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Meu determinante deu −18. Errei algum sinal?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A pergunta pede o determinante com sinal ou o volume?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O volume."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então use o módulo: |−18| = 18. O sinal só indica a orientação."
+          }
+        ],
+        "erro": "Responder −18 confunde orientação com volume, e volume não é negativo. Esquecer de trocar o sinal do termo do meio leva a 10 + 32 + 4 = 46. Esquecer o último termo, +4, leva a |10 − 32| = 22. Ler o z de [[v]] como −2 leva a 2.",
+        "confira": "Calcule por outro caminho: [[u]] × [[v]] = (−6, 6, 6) e [[w]] · (−6, 6, 6) = −24 + 18 − 12 = −18. O mesmo valor sai pela ordem trocada, o que confirma a conta. O volume é |−18| = 18.",
+        "atalho": "Calcule [[v]] × [[w]] = (−10, 16, 4) e faça o produto com [[u]]: 10 − 32 + 4 = −18. O módulo é 18. Entre as alternativas, 18 e −18 têm o mesmo módulo, mas volume não é negativo: fica só 18."
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "disciplina": "ga",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "ga-s6-sp3-t1-q6-03",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Planos, reta, ponto e vazio",
+      "origem": "Semelhante à Avaliação · Semana 4 e 5 · T1-Q6 · Q03",
+      "enunciado": "Considere a equação Ax² + By² + Cz² + Dxy + Exz + Fyz + Gx + Hy + Iz + J = 0. Classifique, na ordem: 1) C = 1, J = −9 e todos os outros coeficientes iguais a 0; 2) A = 1, B = 1 e todos os outros iguais a 0; 3) A = 1, B = −1 e todos os outros iguais a 0; 4) A = 1, B = 1, C = 1 e todos os outros iguais a 0; 5) C = 1, J = 4 e todos os outros iguais a 0.",
+      "alternativas": [
+        {
+          "t": "1 → 2 Planos Paralelos; 2 → 1 Reta; 3 → 2 Planos Concorrentes; 4 → Conjunto Vazio; 5 → Ponto",
+          "certa": false,
+          "erro": "Trocou as linhas 4 e 5. A linha 4 é x² + y² + z² = 0, e a origem resolve: é um ponto. A linha 5 é z² + 4 = 0, que pede z² = −4, e nenhum número serve: é vazio."
+        },
+        {
+          "t": "1 → 2 Planos Paralelos; 2 → Ponto; 3 → 2 Planos Concorrentes; 4 → Ponto; 5 → Conjunto Vazio",
+          "certa": false,
+          "erro": "A linha 2 é x² + y² = 0, que dá x = 0 e y = 0 com z livre. Isso é o eixo z inteiro, uma reta, e não um ponto. O ponto (0, 0, 1) também serve."
+        },
+        {
+          "t": "1 → 2 Planos Paralelos; 2 → 1 Reta; 3 → 2 Planos Paralelos; 4 → Ponto; 5 → Conjunto Vazio",
+          "certa": false,
+          "erro": "A linha 3 é x² − y² = 0, ou (x − y)(x + y) = 0: x = y ou x = −y. Os dois planos se cortam no eixo z, então são concorrentes, e não paralelos."
+        },
+        {
+          "t": "1 → 1 Plano; 2 → 1 Reta; 3 → 2 Planos Concorrentes; 4 → Ponto; 5 → Conjunto Vazio",
+          "certa": false,
+          "erro": "A linha 1 é z² − 9 = 0, ou z = ±3: dois planos paralelos. Um plano só seria z² = 0, ou z = 0, que exigiria J = 0."
+        },
+        {
+          "t": "1 → 2 Planos Paralelos; 2 → 1 Reta; 3 → 2 Planos Concorrentes; 4 → Ponto; 5 → Conjunto Vazio",
+          "certa": true
+        }
+      ],
+      "dica": "Escreva a equação de cada linha com só os coeficientes que valem algo. Depois veja o que cada uma pede de x, y e z.",
+      "resposta": "1 → 2 Planos Paralelos (z = ±3); 2 → 1 Reta (x = y = 0, o eixo z); 3 → 2 Planos Concorrentes (x = y ou x = −y); 4 → Ponto (a origem); 5 → Conjunto Vazio (z² = −4).",
+      "ouro": "Letras que **faltam** ficam **livres**. Duas letras com mais e zero do outro lado dão **reta**; três letras com mais, **ponto**; uma letra igual a número negativo, **vazio**.",
+      "jeitos": {
+        "visual": "Linha 1: z = 3 e z = −3, duas folhas de papel paralelas. Linha 3: x = y e x = −y, duas folhas que se cruzam como um X, e o encontro é o eixo z. Linha 2: x = 0 e y = 0 ao mesmo tempo, que é o próprio eixo z, uma reta. Linha 4: só a origem, um ponto. Linha 5: nenhum ponto.",
+        "receita": [
+          "Linha 1: z² − 9 = 0 dá z = 3 ou z = −3: 2 planos paralelos.",
+          "Linha 2: x² + y² = 0 exige x = 0 e y = 0, com z livre: 1 reta.",
+          "Linha 3: x² − y² = 0, ou (x − y)(x + y) = 0: 2 planos que se cortam.",
+          "Linha 4: x² + y² + z² = 0 só vale com x = y = z = 0: 1 ponto.",
+          "Linha 5: z² + 4 = 0 pede z² = −4, impossível: conjunto vazio."
+        ],
+        "cotidiano": "Pense num corredor: duas paredes paralelas. Duas paredes que se cruzam formam uma quina, e a quina é uma reta. Um prego sem tamanho, fincado na origem, é o ponto. E um quarto de largura negativa não existe: é o conjunto vazio.",
+        "trabalho": "É como classificar filtros numa consulta. WHERE z = 3 OR z = −3 devolve duas faixas separadas. WHERE x = 0 AND y = 0 devolve uma linha só. WHERE x = y OR x = −y devolve duas faixas que se cruzam. E WHERE z² + 4 = 0 não devolve nada, porque um quadrado mais 4 nunca é zero.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A linha 2 é x² + y² = 0. Isso dá um ponto?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Quais letras aparecem?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Só x e y. O z não aparece."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o z é livre. Qual é o resultado?"
+          },
+          {
+            "quem": "Você",
+            "fala": "x = 0 e y = 0, com z qualquer. É o eixo z, uma reta."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Certo. O ponto só aparece na linha 4, com as três letras."
+          }
+        ],
+        "erro": "O erro mais comum é chamar x² + y² = 0 de ponto, esquecendo que o z é livre. Outro é trocar a linha 4 pela 5: a 4 tem a origem como solução, e a 5 pede z² = −4, que nenhum número resolve. O terceiro é chamar de paralelos os planos x = y e x = −y, que se cruzam no eixo z.",
+        "confira": "Teste números. Linha 2: (0, 0, 5) serve, e (1, 0, 5) não. Linha 3: (2, 2, 0) e (2, −2, 0) servem, e (2, 1, 0) não. Linha 1: (7, 4, 3) e (7, 4, −3) servem. Linha 4: (0, 0, 0) dá 0, e (0, 0, 1) dá 1. Linha 5: o menor valor de z² + 4 é 4, nunca 0.",
+        "atalho": "Conte as letras. Uma letra só com número do outro lado: planos paralelos, ou nenhum se o número for negativo. Duas letras com mais e zero do outro lado: reta. Duas letras com menos: planos concorrentes. Três letras com mais e zero do outro lado: ponto."
+      }
+    }
+  ]
+}
