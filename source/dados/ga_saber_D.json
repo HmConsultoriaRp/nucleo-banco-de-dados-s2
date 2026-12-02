@@ -41,7 +41,7 @@
    "ids": ["ga-s5-l8q1d"],
    "decore": [
     "Teste de normais múltiplos: **(a₂, b₂, c₂) = k·(a₁, b₁, c₁)**, com o MESMO k nas três coordenadas.",
-    "A fórmula **|d₁ − d₂| / ‖[[n]]‖** só vale para planos paralelos. Antes de usá-la, confira se os normais são múltiplos."
+    "A fórmula **|d₁ − d₂| / ‖[[n]]‖** só vale para planos paralelos escritos com o MESMO normal: ax + by + cz + d₁ = 0 e ax + by + cz + d₂ = 0, com [[n]] = (a, b, c). Antes de usá-la, confira se os normais são múltiplos e, se precisar, multiplique uma equação para igualar os normais."
    ],
    "dicas": [
     "Compare os normais antes de dividir ou subtrair qualquer coisa.",
@@ -122,14 +122,14 @@
     "De s só interessa a direção. O ponto de s não entra na conta.",
     "[[w]] liga A ao ponto da equação de t.",
     "Compare a direção de t com a de r: a mesma razão nas três coordenadas confirma que são paralelas.",
-    "Termine juntando as raízes: √A / √B = √(A/B)."
+    "Termine juntando as raízes: √p / √q = √(p/q)."
    ]
   },
   {
    "ids": ["ga-s5-l8q3a"],
    "decore": [
-    "Direções [[u]] e [[v]]: se **[[u]] = k[[v]]**, as retas são paralelas ou coincidentes. Se não, são concorrentes ou reversas.",
-    "Direções não múltiplas: **[[w]] · ([[u]] × [[v]]) = 0** quer dizer coplanares, logo concorrentes. **≠ 0** quer dizer reversas.",
+    "Direções [[u]] e [[v]]: se **[[u]] = α[[v]]** (o mesmo número α nas três coordenadas), as retas são paralelas ou coincidentes. Se não, são concorrentes ou reversas.",
+    "Direções não múltiplas: **[[w]] · ([[u]] × [[v]]) = 0**, com [[w]] ligando um ponto de r a um ponto de s, quer dizer coplanares, logo concorrentes. **≠ 0** quer dizer reversas.",
     "Em X = P + t[[u]], só o que multiplica o parâmetro é direção. Os termos soltos formam o ponto."
    ],
    "dicas": [

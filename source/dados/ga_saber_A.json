@@ -190,14 +190,14 @@
   {
    "ids": ["ga-s2-l2q1k", "ga-s2-l2q1l", "ga-s2-l2q1m", "ga-s2-l2q1n"],
    "decore": [
-    "**[[u]] × [[v]] = (y₁z₂ − z₁y₂, z₁x₂ − x₁z₂, x₁y₂ − y₁x₂)** (determinante com [[i]], [[j]], [[k]] na 1ª linha, [[u]] na 2ª e [[v]] na 3ª).",
+    "Com [[u]] = (x₁, y₁, z₁) e [[v]] = (x₂, y₂, z₂): **[[u]] × [[v]] = (y₁z₂ − z₁y₂, z₁x₂ − x₁z₂, x₁y₂ − y₁x₂)** (determinante com [[i]], [[j]], [[k]] na 1ª linha, [[u]] na 2ª e [[v]] na 3ª).",
     "Troca de ordem: **[[v]] × [[u]] = −([[u]] × [[v]])**.",
     "O resultado é perpendicular aos dois: **([[u]] × [[v]]) · [[u]] = 0** e **([[u]] × [[v]]) · [[v]] = 0**."
    ],
    "dicas": [
     "O menos da posição do meio é o que mais derruba: a 2ª coordenada é z₁x₂ − x₁z₂.",
     "A ordem importa: [[w]] × [[v]] é o OPOSTO de [[v]] × [[w]].",
-    "Conferência: multiplique (escalar) o resultado por cada vetor original. Tem de dar 0 nos dois.",
+    "Conferência: multiplique (escalar) o resultado por cada vetor original. Tem de dar 0 nos dois. Esse teste não pega a ordem trocada: o vetor inteiro com o sinal oposto também dá 0. Para o sinal, refaça uma coordenada pela fórmula do 1º item, por exemplo a 3ª, x₁y₂ − y₁x₂.",
     "Com frações, calcule cada produto como fração e só depois subtraia."
    ]
   },
@@ -220,7 +220,7 @@
     "Ortogonais: **[[u]]·[[v]] = 0**, para vetores diferentes."
    ],
    "dicas": [
-    "Na demonstração, troque ‖x‖² por x·x e distribua como multiplicação de parênteses.",
+    "Na demonstração, troque ‖[[a]]‖² por [[a]]·[[a]] e distribua como multiplicação de parênteses.",
     "A hipótese zera só os produtos entre vetores DIFERENTES. [[u]]·[[u]], [[v]]·[[v]] e [[w]]·[[w]] ficam.",
     "Os termos cruzados são produtos escalares (números), não vetoriais.",
     "Teste com números: (1, 0, 0), (0, 2, 0) e (0, 0, 3) somam (1, 2, 3), com norma ao quadrado 14 = 1 + 4 + 9."
@@ -249,7 +249,7 @@
     "[[AB]] é fixo; [[AC]] leva o c. O produto vetorial fica com c dentro.",
     "Eleve os dois lados ao quadrado para tirar a raiz: sai uma equação do 2º grau em c, e podem existir dois pontos.",
     "Cuidado com o dobro: a norma do vetorial é 2 vezes a área dada, não a própria área.",
-    "Conferência: com cada c achado, refaça a área e compare com o valor do enunciado."
+    "Conferência: cada C tem de ter x = 0 e y = 0 (eixo OZ); com ele, refaça a área e compare com o valor do enunciado. Só a área não basta: há pontos fora do eixo OZ com a mesma área."
    ]
   },
   {
@@ -274,7 +274,7 @@
    "dicas": [
     "Em cada vértice use os dois vetores que SAEM dele: em B, [[BA]] e [[BC]]; em C, [[CA]] e [[CB]].",
     "Faça primeiro o produto escalar. Se der 0, aquele ângulo é reto e dispensa o arccos.",
-    "Conferência: os três ângulos somam 180°. Com um ângulo reto, os outros dois somam 90°."
+    "Conferência: os três ângulos somam 180°; com um ângulo reto, os outros dois somam 90°. A soma não basta: os ângulos de B e de C trocados também somam 90°. Confira também que o ângulo maior fica em frente ao lado maior."
    ]
   },
   {
@@ -287,7 +287,7 @@
     "O denominador é ‖[[u]]‖², do vetor SOBRE o qual se projeta, sem tirar a raiz. Se os vetores são segmentos, ache cada um por ponto menos ponto antes: [[AB]] = B − A.",
     "A projeção é um vetor (múltiplo de [[u]]). O fator ([[u]]·[[v]])/‖[[u]]‖² é só um número.",
     "Antes da conta, veja se [[v]] é múltiplo de [[u]] ou ortogonal a [[u]]: nesses casos a projeção sai sem conta.",
-    "Conferência: [[v₂]] · [[u]] tem de dar 0, e [[v₁]] + [[v₂]] tem de dar [[v]]."
+    "Conferência: [[v₁]] tem de ser múltiplo de [[u]], [[v₂]] · [[u]] tem de dar 0, e [[v₁]] + [[v₂]] tem de dar [[v]]."
    ]
   },
   {

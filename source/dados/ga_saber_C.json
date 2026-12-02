@@ -19,7 +19,7 @@
    "decore": [
     "Ponto de interseção de duas retas: iguale as coordenadas, **com parâmetros de nomes diferentes** (aqui k e λ), e ache os dois.",
     "Reta paralela a r tem a **direção de r**: os números que multiplicam o parâmetro de r.",
-    "Reta nova = **ponto de interseção + t · direção de r**."
+    "Reta nova = **ponto de interseção + α · direção de r** (letra nova para o parâmetro: t já é o de r)."
    ],
    "dicas": [
     "Comece pela coordenada mais fácil. Se numa das retas uma coordenada não tem parâmetro (por exemplo y = 5), igualar essa coordenada já entrega o parâmetro da outra.",
@@ -45,7 +45,7 @@
   {
    "ids": ["ga-s5-l6q5a", "ga-s5-l6q6a", "ga-s5-l6q6e"],
    "decore": [
-    "Duas retas com direções [[u]] e [[v]]. Se **[[u]] = λ[[v]]** (múltiplas): paralelas distintas, ou coincidentes se um ponto de uma estiver na outra.",
+    "Duas retas com direções [[u]] e [[v]]. Se **[[u]] = α[[v]]** (múltiplas, com o mesmo número α nas três coordenadas): paralelas distintas, ou coincidentes se um ponto de uma estiver na outra.",
     "Direções **não** múltiplas: concorrentes se forem coplanares (**[[AB]]·([[u]] × [[v]]) = 0**, com A em r e B em s); reversas se esse produto for **≠ 0**.",
     "Concorrentes com **[[u]]·[[v]] = 0**: perpendiculares."
    ],
@@ -67,7 +67,7 @@
     "As duas direções são múltiplas, então a direção de uma vezes a da outra, no produto vetorial, dá o vetor nulo, que não serve de normal. Por isso entra o [[PQ]].",
     "[[PQ]] é final menos começo: Q − P, com Q em s e P em r.",
     "Conferência: [[n]] tem de ter produto escalar 0 com [[v]] e com [[PQ]], e os dois pontos P e Q têm de zerar a equação.",
-    "O mesmo plano pode aparecer com todos os sinais trocados. Compare normal e d juntos."
+    "O mesmo plano pode aparecer com todos os sinais trocados. Compare o normal e o termo independente juntos."
    ]
   },
   {
@@ -212,7 +212,7 @@
    ],
    "dicas": [
     "Leia as normais só nos coeficientes de x, y e z, com os sinais.",
-    "Sem ponto no enunciado, o termo d do plano pedido é livre: procure a alternativa cujo normal é o produto vetorial ou um múltiplo dele.",
+    "Sem ponto no enunciado, o termo independente do plano pedido é livre: procure a alternativa cujo normal é o produto vetorial ou um múltiplo dele.",
     "Conferência: o normal achado tem produto escalar 0 com [[n₁]] e com [[n₂]]."
    ]
   },
@@ -410,7 +410,7 @@
    ],
    "dicas": [
     "Escreva P − A e P − B com cuidado de sinal: coordenada de P menos coordenada de A.",
-    "O termo com t² aparece dos dois lados e se cancela. Sobra equação do primeiro grau, com uma só resposta.",
+    "O termo com t² aparece dos dois lados e se cancela. Sobra, em geral, equação do primeiro grau, com uma só resposta (se o t também sumir, ou não há ponto, ou a reta toda serve).",
     "Conferência: calcule |PA|² e |PB|² com o t achado. Os dois têm de ser iguais."
    ]
   },

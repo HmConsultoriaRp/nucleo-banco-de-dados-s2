@@ -11,7 +11,7 @@
     "A equação pede r², não r. Não tire a raiz.",
     "Centro (a, b, c) entra com sinal trocado nos parênteses: centro com coordenada positiva vira (x − a).",
     "Prova rápida: troque x, y, z pelas coordenadas de P na sua equação. Os dois lados têm de dar o mesmo número.",
-    "Exemplo com outros números: centro na origem e P = (1, 2, 2) dá r² = 1 + 4 + 4 = 9."
+    "Exemplo com outros números: centro na origem e P = (2, 3, 6) dá r² = 4 + 9 + 36 = 49."
    ]
   },
   {
@@ -34,10 +34,10 @@
     "Concêntricas têm o mesmo centro. O novo r² é a distância² do centro até o ponto dado: **r² = ‖P − centro‖²**."
    ],
    "dicas": [
-    "O centro sai de metade de cada coeficiente, com o sinal trocado. Exemplo com outros números: x² + y² + z² − 4x + 6y = 0 tem centro (2, −3, 0).",
+    "O centro sai de metade de cada coeficiente, com o sinal trocado. Exemplo com outros números: x² + y² + z² − 6x + 8y = 0 tem centro (3, −4, 0).",
     "Use frações com cuidado: some as diferenças ao quadrado com denominador comum.",
     "O lado direito da equação reduzida é r², não r. O gabarito impresso chama o número de raio, mas ele é o r².",
-    "Prova rápida: P tem de satisfazer a equação reduzida que você montou."
+    "Prova rápida: P tem de satisfazer a equação que você montou E, abrindo os quadrados, os coeficientes de x, y e z têm de ser os mesmos de S (concêntricas só diferem na constante). Só testar P deixa passar centro errado."
    ]
   },
   {
@@ -55,14 +55,14 @@
   {
    "ids": ["ga-s6-l11q5"],
    "decore": [
-    "Centro X equidistante de M e N: **‖X − M‖² = ‖X − N‖²**. Os termos a², b², c² cancelam e sobra uma equação linear: **2(N − M) · X = ‖N‖² − ‖M‖²**.",
+    "Centro **X = (a, b, c)** equidistante de M e N: **‖X − M‖² = ‖X − N‖²**. Os termos a², b², c² cancelam e sobra uma equação linear: **2(N − M) · X = ‖N‖² − ‖M‖²**.",
     "O centro também obedece à equação do plano dado. Depois, **r² = ‖centro − M‖²**."
    ],
    "dicas": [
     "Faça duas igualdades de distâncias (M com N, M com P) e use o plano: três equações lineares para três incógnitas.",
     "Não use a raiz da distância: trabalhe com distâncias ao quadrado.",
-    "Exemplo com outros números: M = (0, 0, 0) e N = (2, 0, 0) dão 4x = 4, isto é, x = 1.",
-    "Prova rápida: o centro achado tem de estar no plano e à mesma distância dos três pontos."
+    "Exemplo com outros números: M = (0, 0, 0) e N = (2, 0, 0) dão 4a = 4, isto é, a = 1.",
+    "Prova rápida: o centro achado tem de estar no plano e à mesma distância dos três pontos, e essa distância ao quadrado é o número do lado direito (ponha M na equação final: os dois lados dão o mesmo número)."
    ]
   },
   {
@@ -100,7 +100,7 @@
     "Divida [[n]] pela norma antes de multiplicar por r. Sem isso o passo sai com comprimento errado.",
     "O passo é somado e subtraído do centro, dando as duas pontas.",
     "Exemplo com outros números: centro na origem, r = 3 e [[n]] = (1, 2, 2) (norma 3) dão pontas (1, 2, 2) e (−1, −2, −2).",
-    "Prova rápida: o centro tem de ser o ponto médio das duas extremidades, e cada uma tem de estar na esfera."
+    "Prova rápida: o centro tem de ser o ponto médio das duas extremidades, cada uma tem de estar na esfera, e a diferença entre elas tem de ser múltiplo de [[n]] (senão o diâmetro não é perpendicular ao plano)."
    ]
   },
   {
@@ -157,12 +157,12 @@
   {
    "ids": ["ga-s6-l11q13"],
    "decore": [
-    "Centro (a, b, c) no plano: use a equação do plano. Equidistante de A e B: **2(B − A) · X = ‖B‖² − ‖A‖²**.",
+    "Centro **X = (a, b, c)** no plano: use a equação do plano. Equidistante de A e B: **2(B − A) · X = ‖B‖² − ‖A‖²**.",
     "Raio dado: **‖centro − A‖² = r²**."
    ],
    "dicas": [
     "As duas equações lineares deixam uma reta de candidatos. A distância ao quadrado a A fecha a conta.",
-    "Essa última equação é do 2º grau: podem sair duas esferas. Teste cada uma.",
+    "Essa última equação é do 2º grau: podem sair duas esferas. Teste cada uma: o centro está no plano, e a distância ao quadrado do centro a A e a B dá o r².",
     "O lado direito é r² = (√17)², sem raiz."
    ]
   },
@@ -323,7 +323,7 @@
   {
    "ids": ["ga-s6-l12q4"],
    "decore": [
-    "Substitua o plano e divida para obter a elipse **X²/b² + Y²/a² = 1** (ou o contrário).",
+    "Substitua o plano z = k, passe o número para a direita e divida até o lado direito ser 1: sobra a elipse **x²/b² + y²/a² = 1** (ou o contrário).",
     "Elipse: **a² é o maior denominador** (semieixo maior), **a² = b² + c²**. Vértices nos 4 extremos; focos no eixo maior, a distância c do centro."
    ],
    "dicas": [
@@ -399,7 +399,7 @@
     "Corte circular: b² = c². Corte y = k: divida por 1 + k²/b²."
    ],
    "dicas": [
-    "A condição |k| maior ou igual a 3 dá a² = 9.",
+    "Se os cortes x = k só existem para |k| maior ou igual a um número, esse número é o a (vértice da folha). Exemplo: |k| maior ou igual a 2 dá a² = 4.",
     "Compare o denominador do termo em x² no corte com a²·fator.",
     "Exemplo com outros números: x²/4 − y²/9 − z²/9 = 1 com y = 3 dá x²/8 − z²/18 = 1."
    ]
@@ -436,7 +436,7 @@
    "dicas": [
     "Leia os semieixos tirando a raiz dos denominadores.",
     "Inscrita é a menor das duas. Não troque.",
-    "Exemplo com outros números: x²/4 + y²/9 + z²/25 = 1 tem inscrita x² + y² + z² = 4 e circunscrita x² + y² + z² = 25."
+    "Exemplo com outros números: x²/25 + y²/36 + z²/49 = 1 tem inscrita x² + y² + z² = 25 e circunscrita x² + y² + z² = 49."
    ]
   },
   {

@@ -35,7 +35,7 @@
       "dicas": [
         "Isole a letra do grau 1 com sinal positivo: se ela aparece negativa de um lado, ao passar para o outro fica positiva.",
         "Um quadrado sem número na frente tem denominador 1 (y² = y²/1).",
-        "Para conferir, substitua um ponto simples na equação original e na reduzida: os dois valores têm de coincidir."
+        "Para conferir, dê às duas letras ao quadrado valores diferentes de 0, calcule a letra do grau 1 na equação original e substitua esse ponto na reduzida: ele tem de satisfazê-la. A origem, ou um ponto com uma dessas letras igual a 0, não confere o coeficiente dela."
       ]
     },
     {
@@ -79,7 +79,7 @@
     {
       "ids": ["ga-s6-l13q4"],
       "decore": [
-        "Plano pelo vértice do paraboloide elíptico (letra de grau 1 igual a 0): sobra soma de quadrados divididos por números positivos igual a 0.",
+        "Plano que fixa a letra de grau 1 em 0 (o que toca o paraboloide só no vértice): sobra soma de quadrados divididos por números positivos igual a 0.",
         "Uma parcela de quadrado dividido por positivo nunca é negativa. **Soma de parcelas maiores ou iguais a 0 só vale 0 quando cada parcela vale 0.**"
       ],
       "dicas": [
@@ -96,7 +96,7 @@
       ],
       "dicas": [
         "Leia o ponto na ordem (x, y, z): o primeiro número vai no lado esquerdo, e os outros dois entram elevados ao quadrado.",
-        "Exemplo com outros números: (5, 2, 3) e (8, 4, 0) dão 4u + 9v = 5 e 16u = 8, logo u = 1/2 e v = 1/3.",
+        "Exemplo com outros números: (3, 1, 2) e (9, 3, 0) dão u + 4v = 3 e 9u = 9, logo u = 1 e v = 1/2.",
         "Para conferir, substitua os dois pontos na equação final: os dois têm de fechar."
       ]
     },
@@ -122,8 +122,8 @@
       ],
       "dicas": [
         "Desenvolva com cuidado: (x − c)² = x² − 2cx + c², e (x + c)² = x² + 2cx + c². Os termos do meio têm sinais opostos.",
-        "Exemplo com outros números: plano x = 1 e ponto (−1, 0, 0) dão y² + z² = −4x.",
-        "Depois de isolar x, o sinal do coeficiente mostra para que lado o paraboloide abre. Confira com um ponto: ele tem de estar à mesma distância do plano e do ponto."
+        "Exemplo com outros números: plano x = 3 e ponto (−3, 0, 0) dão y² + z² = −12x.",
+        "Depois de isolar x, o sinal do coeficiente mostra para que lado o paraboloide abre. Confira com um ponto da sua equação que não seja o vértice, com y e z diferentes de 0: ele tem de estar à mesma distância do plano e do ponto. O vértice não confere o denominador."
       ]
     },
     {
@@ -136,7 +136,7 @@
       "dicas": [
         "A soma dada é 2a, e não a: divida por 2.",
         "Exemplo com outros números: soma 10 e focos (±3, 0, 0) dão a = 5, c = 3, b² = 16, e x²/25 + y²/16 + z²/16 = 1.",
-        "Para conferir, o vértice (a, 0, 0) tem de ter soma de distâncias igual a 2a."
+        "Para conferir, além do vértice (a, 0, 0), teste o ponto (0, b, 0) da sua equação: cada distância aos focos vale √(b² + c²), que tem de ser igual a a, e a soma tem de dar 2a. O vértice sozinho não confere o b²."
       ]
     },
     {
@@ -148,7 +148,7 @@
       ],
       "dicas": [
         "Exemplo com outros números: plano z = −3 e ponto (0, 0, 3) dão (z + 3)² − (z − 3)² = 12z, logo x² + y² = 12z.",
-        "Confira os sinais: o ponto fica de um lado do plano, e é desse lado que a superfície abre.",
+        "Confira os sinais: o ponto fica de um lado do plano, e é desse lado que a superfície abre. O sinal não confere o denominador: teste também um ponto da superfície fora do vértice, que tem de estar à mesma distância do plano e do ponto.",
         "Depois de cortar, isole z dividindo pelo coeficiente: ele vai para o denominador."
       ]
     },
@@ -222,7 +222,7 @@
       "dicas": [
         "Linha por linha: primeiro procure a letra sem quadrado; só depois conte os sinais de menos.",
         "A ordem das linhas e a ordem dos nomes têm de bater: um erro de posição derruba a questão inteira.",
-        "Conte os menos antes dos quadrados, na equação do jeito que ela está escrita."
+        "Conte os sinais de menos na frente dos quadrados. Aqui o lado direito já é +1, então vale contar na equação do jeito que está escrita; se não fosse +1, ajuste antes de contar."
       ]
     },
     {
@@ -270,7 +270,7 @@
       "dicas": [
         "O coeficiente MAIOR gera o denominador MENOR: não troque os dois denominadores de lugar.",
         "Divida a equação inteira, os dois termos, pelo número da direita.",
-        "Para conferir, multiplique a resposta pelo número que dividiu: volta à equação original."
+        "Para conferir, multiplique a resposta pelo número que dividiu: volta à equação original. Essa conta confere os denominadores, não o nome: sem z, no espaço a superfície é o cilindro, e não a elipse do plano."
       ]
     },
     {
@@ -342,7 +342,7 @@
         "Plano da letra ausente: a própria hipérbole da base."
       ],
       "dicas": [
-        "O plano x = k só toca o cilindro quando k é grande o bastante: teste o sinal de k²/a² − 1.",
+        "O plano x = k só toca o cilindro quando |k| é grande o bastante: teste o sinal de k²/a² − 1.",
         "Raiz tem dois sinais, e z fica livre: as duas retas saem na direção (0, 0, 1).",
         "A hipérbole é só a curva da base: o cilindro é a superfície."
       ]
@@ -363,8 +363,8 @@
     {
       "ids": ["ga-s6-l14q6a", "ga-s6-l14q6c"],
       "decore": [
-        "Cone **x²/a² + y²/b² = z²**. Plano que passa pelo vértice (x = 0 ou y = 0): sobra um quadrado igual a outro, que dá **duas retas concorrentes na origem**.",
-        "Se uma das retas é x = m·z (no plano y = 0), a direção é **(m, 0, 1)**: **X = (0, 0, 0) + λ·(±m, 0, 1)**. No plano x = 0 a direção é (0, ±m, 1)."
+        "Cone **x²/a² + y²/b² = z²**. Plano que contém o eixo do cone (x = 0 ou y = 0): sobra um quadrado igual a outro, que dá **duas retas concorrentes na origem**.",
+        "No plano y = 0, se as retas são x = ±m·z, a direção é **(±m, 0, 1)**: **X = (0, 0, 0) + λ·(±m, 0, 1)**. No plano x = 0, se as retas são y = ±n·z, a direção é **(0, ±n, 1)**: o n sai do denominador de y², e não do de x²."
       ],
       "dicas": [
         "Multiplique pelo denominador antes de tirar a raiz: x²/9 = z² vira x² = 9z².",
@@ -400,7 +400,7 @@
     {
       "ids": ["ga-s6-l14q6f"],
       "decore": [
-        "Cone cortado por plano paralelo à base (letra do eixo fixada em k ≠ 0): **elipse**.",
+        "Cone cortado por plano perpendicular ao eixo (letra do eixo fixada em k ≠ 0): **elipse**.",
         "Dividir tudo por k² multiplica os denominadores por k²."
       ],
       "dicas": [
@@ -466,7 +466,7 @@
       "dicas": [
         "Ponha o coeficiente em evidência, com o sinal dele. Exemplo: 2z² + 2z = 2(z + 1/2)² − 1/2.",
         "O centro pode ser fração: pegue b/(2a) com a conta, sem arredondar.",
-        "Some à direita o que você acrescentou e retirou. Depois divida para o lado direito ser 1 e conte os menos."
+        "As constantes que ficaram fora dos parênteses, à esquerda (como o −1/2 da primeira dica), passam para a direita trocando o sinal. Depois divida para o lado direito ser 1 e conte os menos."
       ]
     },
     {
@@ -548,7 +548,7 @@
         "Plano y = k: **z²/b² = k²/a² − 1**."
       ],
       "dicas": [
-        "Calcule k² primeiro e depois divida: 3² = 9.",
+        "Calcule k² primeiro e depois divida: com outros números, 5²/16 = 25/16.",
         "Isole o quadrado: se o lado direito sair negativo, não há z real.",
         "O vão do cilindro é o intervalo (−a, a) em y."
       ]
@@ -557,10 +557,10 @@
       "ids": ["ga-s6-av3-t1-q6-10"],
       "decore": [
         "Cone: **letra sozinha ao quadrado = soma das outras duas**, sem número solto. **O eixo do cone é a letra sozinha.**",
-        "Cada corte perpendicular ao eixo é uma elipse que cresce com |k|."
+        "Cada corte perpendicular ao eixo, fora do vértice (k ≠ 0), é uma elipse que cresce com |k|."
       ],
       "dicas": [
-        "Procure a letra sozinha do lado esquerdo e ao quadrado.",
+        "Procure a letra que está sozinha e ao quadrado de um lado da igualdade (pode ser o esquerdo ou o direito).",
         "Sem constante solta é cone. Com 1 do lado direito seria hiperboloide.",
         "Cores: x vermelho, y verde, z azul. O cone duplo tem as pontas se tocando na origem."
       ]
@@ -622,7 +622,7 @@
       "dicas": [
         "O eixo maior mede 2a, e não a: divida por 2.",
         "Exemplo com outros números: eixo maior 10 e e = 4/5 dão a = 5, c = 4, b² = 9, e x²/25 + y²/9 = 1.",
-        "Confira: com a, b, c, tem de valer c² = a² − b²."
+        "Confira na equação escolhida: o maior denominador (a²) fica embaixo do x², 2·√(a²) é o eixo maior do enunciado, e c² = a² − b² com c = e·a."
       ]
     },
     {
@@ -633,7 +633,7 @@
       ],
       "dicas": [
         "Complete o quadrado somando o mesmo número dos dois lados.",
-        "Ponha o número em evidência no lado direito para ver (x − h). Exemplo: (y − 1)² = 12(x − 2) tem p = 3, vértice (2, 1), foco (5, 1) e diretriz x = −1.",
+        "Ponha o número em evidência no lado direito para ver (x − h). Exemplo: (y − 1)² = 12(x − 4) tem p = 3, vértice (4, 1), foco (7, 1) e diretriz x = 1.",
         "O 4p é o número em evidência. Não confunda com p."
       ]
     },
@@ -645,8 +645,8 @@
       ],
       "dicas": [
         "Ponha o coeficiente em evidência com o sinal dele: −3(y² + 6y) = −3(y + 3)² + 27. O sinal de fora muda a constante.",
-        "Exemplo com outros números: 9x² − 16y² − 18x − 64y − 199 = 0 dá (x − 1)²/16 − (y + 2)²/9 = 1, c = 5 e focos (6, −2) e (−4, −2).",
-        "Passe a constante para a direita trocando o sinal e some o que você acrescentou ao completar."
+        "Exemplo com outros números: 9x² − 16y² − 36x + 96y − 252 = 0 dá (x − 2)²/16 − (y − 3)²/9 = 1, c = 5 e focos (7, 3) e (−3, 3).",
+        "Passe para a direita, trocando o sinal, todas as constantes que ficaram à esquerda: a do enunciado e as que saíram ao completar (como o +27 da primeira dica)."
       ]
     },
     {
@@ -657,7 +657,7 @@
       ],
       "dicas": [
         "O lado direito da forma reduzida é r²: use r² = raio ao quadrado, e não o raio.",
-        "Exemplo com outros números: x² + y² − 4x + 2y + F = 0 com raio 3 dá 5 − F = 9, e então F = −4.",
+        "Exemplo com outros números: x² + y² − 4x + 6y + F = 0 com raio 1 dá 13 − F = 1, e então F = 12.",
         "Para conferir, volte: substitua o k achado e confirme que o raio sai igual ao do enunciado."
       ]
     },
@@ -693,7 +693,7 @@
       ],
       "dicas": [
         "Divida pelo número da direita para chegar ao 1 e leia os semieixos.",
-        "Exemplo com outros números: x²/16 + y²/4 = 1 no espaço é cilindro elíptico com geratrizes paralelas ao eixo z.",
+        "Exemplo com outros números: y²/16 + z²/4 = 1 no espaço é cilindro elíptico com geratrizes paralelas ao eixo x.",
         "Semieixos diferentes: elíptico, e não circular."
       ]
     },
@@ -706,7 +706,7 @@
       "dicas": [
         "Sinal de menos na frente do y²: −(y² − 6y) = −(y − 3)² + 9. A constante muda de sinal.",
         "Exemplo com outros números: z = x² − y² − 4x + 6y dá z − 5 = (x − 2)² − (y − 3)², sela em (2, 3, 5).",
-        "Confira a sela substituindo x e y do centro na equação original: o z tem de bater."
+        "Confira a sela substituindo x e y do centro na equação original: o z tem de bater. Isso confere só o ponto; o nome vem dos sinais: x² e y² com sinais opostos é hiperbólico (sela), com o mesmo sinal é elíptico (vértice)."
       ]
     }
   ]

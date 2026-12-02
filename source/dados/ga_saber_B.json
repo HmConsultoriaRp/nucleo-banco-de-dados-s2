@@ -5,13 +5,13 @@
    "ids": ["ga-s3-l3q1a", "ga-s3-l3q1b", "ga-s3-l3q1c"],
    "decore": [
     "Produto misto: **[[u]]·([[v]] × [[w]]) = det**, com [[u]], [[v]] e [[w]] nas linhas, nessa ordem. O resultado é um NÚMERO.",
-    "Produto vetorial: **[[v]] × [[w]] = (y₁z₂ − z₁y₂, z₁x₂ − x₁z₂, x₁y₂ − y₁x₂)**, com [[v]] = (x₁, y₁, z₁) e [[w]] = (x₂, y₂, z₂)."
+    "Produto vetorial: **(a, b, c) × (d, e, f) = (bf − ce, cd − af, ae − bd)**, com o 1º vetor (a, b, c) e o 2º (d, e, f)."
    ],
    "dicas": [
     "Faça em duas etapas: primeiro o vetor do produto vetorial (o que está entre parênteses), depois o escalar com o vetor de fora.",
-    "A 2ª coordenada do vetorial é a que mais erra o sinal: é z₁x₂ − x₁z₂, e não x₁z₂ − z₁x₂.",
+    "A 2ª coordenada do vetorial é a que mais erra o sinal: é cd − af, e não af − cd.",
     "Frações entram na conta sem arredondar. Negativo vezes negativo dá positivo, inclusive com fração.",
-    "Prova rápida: o vetor do produto vetorial tem escalar 0 com cada um dos dois vetores que você cruzou. Se não deu 0, refaça."
+    "Prova rápida: o vetor do produto vetorial tem escalar 0 com cada um dos dois vetores que você cruzou. Se não deu 0, refaça. Esse teste não pega a ordem trocada (o vetor inteiro com sinal oposto, que troca o sinal do resultado final): para o sinal, refaça pelo determinante, com os vetores nas linhas na ordem do enunciado."
    ]
   },
   {
@@ -32,7 +32,7 @@
    "ids": ["ga-s3-l3q3"],
    "decore": [
     "Quatro pontos A, B, C e D são coplanares quando **[[AB]]·([[AC]] × [[AD]]) = 0**, isto é, **det = 0** com os três vetores nas linhas.",
-    "Determinante 3×3 pela 1ª linha: **a(ei − fh) − b(di − fg) + c(dh − eg)**."
+    "Determinante 3×3 pela 1ª linha, com linhas (a, b, c), (d, e, f) e (g, h, i): **a(ei − fh) − b(di − fg) + c(dh − eg)**."
    ],
    "dicas": [
     "Saia do ponto que NÃO tem a incógnita: assim o m aparece numa só linha do determinante e a conta fica curta.",
@@ -159,7 +159,7 @@
    "decore": [
     "Para cada vértice X: **[[AX]] = [[AO]] + [[OX]]**.",
     "No hexágono regular, os vetores do centro O aos seis vértices somam **[[0]]**: vêm em pares opostos ([[OA]] e [[OD]], [[OB]] e [[OE]], [[OC]] e [[OF]]).",
-    "[[AD]] passa pelo centro: **[[AD]] = 2[[AO]]**."
+    "[[AD]] passa pelo centro: **[[AD]] = 2[[AO]]**. Os outros quatro ([[AB]], [[AC]], [[AE]], [[AF]]) não têm a direção de [[AO]]: nenhum deles vale [[AO]] sozinho."
    ],
    "dicas": [
     "Conte quantos vetores há na soma: cinco ([[AB]], [[AC]], [[AD]], [[AE]], [[AF]]). [[AA]] não entra.",
@@ -240,7 +240,7 @@
     "Produto misto: **[[u]]·([[v]] × [[w]]) = det**, com [[u]], [[v]] e [[w]] nas linhas, nessa ordem."
    ],
    "dicas": [
-    "Linhas, não colunas: [[u]] na 1ª linha, [[v]] na 2ª, [[w]] na 3ª.",
+    "[[u]] na 1ª linha, [[v]] na 2ª, [[w]] na 3ª, nessa ordem: trocar duas linhas troca o sinal do resultado. (Em colunas, na mesma ordem, o determinante dá o mesmo valor.)",
     "A soma das diagonais que sobem é subtraída no fim. Se essa soma for negativa, subtrair um negativo soma.",
     "Prova: abra pela 1ª linha, a(ei − fh) − b(di − fg) + c(dh − eg). Tem de dar o mesmo número."
    ]
@@ -263,7 +263,7 @@
    "ids": ["ga-s3-c03"],
    "decore": [
     "Três vetores são coplanares quando **det = 0**, com os vetores nas linhas.",
-    "Determinante 3×3 pela 1ª linha: **a(ei − fh) − b(di − fg) + c(dh − eg)**."
+    "Determinante 3×3 pela 1ª linha, com linhas (a, b, c), (d, e, f) e (g, h, i): **a(ei − fh) − b(di − fg) + c(dh − eg)**."
    ],
    "dicas": [
     "Se a incógnita está na 1ª linha, ela aparece em um só termo do desenvolvimento. Confira em qual.",
@@ -356,7 +356,7 @@
    "dicas": [
     "Use a coordenada que o enunciado dá de P para achar t. Depois ache as outras coordenadas com esse mesmo t.",
     "Ordem B − A: não misture com A − B no meio da conta.",
-    "Prova: o t achado tem de servir às duas incógnitas pedidas, e P tem de cair na reta."
+    "Prova: [[AP]] = P − A tem de ser t·[[AB]], com o MESMO t nas três coordenadas."
    ]
   },
   {
@@ -437,7 +437,7 @@
     "Os coeficientes vêm do normal, nunca do ponto.",
     "Coeficiente 0 no normal: aquela letra não aparece na equação.",
     "Número negativo no normal: respeite o sinal ao multiplicar pela coordenada do ponto.",
-    "Prova: ponha A na equação. Tem de zerar."
+    "Prova: os coeficientes de x, y e z têm de ser o [[n]] dado (ou um múltiplo dele), e A tem de zerar a equação. Só zerar A não basta: há planos com outro normal que também passam por A."
    ]
   },
   {
