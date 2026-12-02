@@ -2,7 +2,9 @@
  "disciplina": "ga",
  "saber": [
   {
-   "ids": ["ga-s6-l11q1"],
+   "ids": [
+    "ga-s6-l11q1"
+   ],
    "decore": [
     "Esfera de centro (a, b, c) e raio r: **(x − a)² + (y − b)² + (z − c)² = r²**.",
     "Se o ponto P está na esfera, o raio é a distância do centro até P: **r² = (x_P − a)² + (y_P − b)² + (z_P − c)²**."
@@ -15,7 +17,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l11q2"],
+   "ids": [
+    "ga-s6-l11q2"
+   ],
    "decore": [
     "Reduzida: **(x − a)² + (y − b)² + (z − c)² = r²**.",
     "Geral (tudo do lado esquerdo): **x² + y² + z² − 2ax − 2by − 2cz + (a² + b² + c² − r²) = 0**."
@@ -28,20 +32,24 @@
    ]
   },
   {
-   "ids": ["ga-s6-l11q3"],
+   "ids": [
+    "ga-s6-l11q3"
+   ],
    "decore": [
     "Centro pela forma geral x² + y² + z² + Dx + Ey + Fz + G = 0: **(−D/2, −E/2, −F/2)**.",
     "Concêntricas têm o mesmo centro. O novo r² é a distância² do centro até o ponto dado: **r² = ‖P − centro‖²**."
    ],
    "dicas": [
-    "O centro sai de metade de cada coeficiente, com o sinal trocado. Exemplo com outros números: x² + y² + z² − 6x + 8y = 0 tem centro (3, −4, 0).",
+    "O centro sai de metade de cada coeficiente de x, y e z, com o sinal trocado, quando x², y² e z² têm coeficiente 1 (se vierem com outro número na frente, divida a equação toda por ele antes). Exemplo com outros números: x² + y² + z² − 6x + 8y = 0 tem centro (3, −4, 0).",
     "Use frações com cuidado: some as diferenças ao quadrado com denominador comum.",
     "O lado direito da equação reduzida é r², não r. O gabarito impresso chama o número de raio, mas ele é o r².",
-    "Prova rápida: P tem de satisfazer a equação que você montou E, abrindo os quadrados, os coeficientes de x, y e z têm de ser os mesmos de S (concêntricas só diferem na constante). Só testar P deixa passar centro errado."
+    "Prova rápida: P tem de satisfazer a equação que você montou e, além disso, abrindo os quadrados, os coeficientes de x, y e z têm de ser os mesmos de S, com x², y² e z² de coeficiente 1 nas duas (concêntricas só diferem na constante). Só testar P deixa passar centro errado."
    ]
   },
   {
-   "ids": ["ga-s6-l11q4"],
+   "ids": [
+    "ga-s6-l11q4"
+   ],
    "decore": [
     "Complete os quadrados para ter centro e r². Para um ponto P, compare **‖P − centro‖²** com **r²**.",
     "Menor que r²: dentro. Igual: sobre a esfera. Maior: fora."
@@ -53,7 +61,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l11q5"],
+   "ids": [
+    "ga-s6-l11q5"
+   ],
    "decore": [
     "Centro **X = (a, b, c)** equidistante de M e N: **‖X − M‖² = ‖X − N‖²**. Os termos a², b², c² cancelam e sobra uma equação linear: **2(N − M) · X = ‖N‖² − ‖M‖²**.",
     "O centro também obedece à equação do plano dado. Depois, **r² = ‖centro − M‖²**."
@@ -66,7 +76,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l11q6"],
+   "ids": [
+    "ga-s6-l11q6"
+   ],
    "decore": [
     "Reta por um ponto P com direção [[v]]: **X = P + t[[v]], t ∈ R**.",
     "A normal do plano ax + by + cz + d = 0 é **[[n]] = (a, b, c)**. A reta perpendicular ao plano tem essa direção.",
@@ -79,7 +91,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l11q7"],
+   "ids": [
+    "ga-s6-l11q7"
+   ],
    "decore": [
     "Na forma geral x² + y² + z² + Dx + Ey + Fz + G = 0 (tudo do lado esquerdo): centro **(a, b, c) = (−D/2, −E/2, −F/2)** e **r² = a² + b² + c² − G**.",
     "Distância de um ponto P fora da esfera até ela: **‖P − centro‖ − r**. Para P dentro: **r − ‖P − centro‖**."
@@ -91,7 +105,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l11q8"],
+   "ids": [
+    "ga-s6-l11q8"
+   ],
    "decore": [
     "Extremidades de um diâmetro com direção [[n]]: **centro ± r · [[n]]/‖[[n]]‖**.",
     "A normal de um plano ax + by + cz + d = 0 é (a, b, c). Diâmetro perpendicular ao plano tem essa direção."
@@ -104,7 +120,11 @@
    ]
   },
   {
-   "ids": ["ga-s6-l11q9a", "ga-s6-l11q9b", "ga-s6-l11q9c"],
+   "ids": [
+    "ga-s6-l11q9a",
+    "ga-s6-l11q9b",
+    "ga-s6-l11q9c"
+   ],
    "decore": [
     "Complete os quadrados: x² + Dx = (x + D/2)² − D²/4. Passe esses números para a direita e some.",
     "Com **(x − a)² + (y − b)² + (z − c)² = r²**: r² > 0 é esfera, **r² = 0 é um ponto** (o centro), **r² < 0 é conjunto vazio**."
@@ -117,7 +137,10 @@
    ]
   },
   {
-   "ids": ["ga-s6-l11q10a", "ga-s6-l11q10b"],
+   "ids": [
+    "ga-s6-l11q10a",
+    "ga-s6-l11q10b"
+   ],
    "decore": [
     "Plano tangente em T: a normal é o raio, **[[n]] = T − centro**.",
     "Plano por T com normal [[n]]: **[[n]] · (X − T) = 0**."
@@ -130,7 +153,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l11q11"],
+   "ids": [
+    "ga-s6-l11q11"
+   ],
    "decore": [
     "Distância do ponto (x₀, y₀, z₀) ao plano ax + by + cz + d = 0: **|ax₀ + by₀ + cz₀ + d|/√(a² + b² + c²)**.",
     "Esfera tangente a um plano: o raio é essa distância. A equação usa r²."
@@ -142,7 +167,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l11q12"],
+   "ids": [
+    "ga-s6-l11q12"
+   ],
    "decore": [
     "Plano ax + by + cz + d = 0, normal [[n]] = (a, b, c). Centro da circunferência: pé da perpendicular do centro C da esfera ao plano. Com **f(C) = a·x_C + b·y_C + c·z_C + d**: **P = C − (f(C)/‖[[n]]‖²)·[[n]]**.",
     "Distância de C ao plano: **δ = |f(C)|/‖[[n]]‖**. Raio da circunferência: **ρ² = r² − δ²**."
@@ -155,19 +182,23 @@
    ]
   },
   {
-   "ids": ["ga-s6-l11q13"],
+   "ids": [
+    "ga-s6-l11q13"
+   ],
    "decore": [
     "Centro **X = (a, b, c)** no plano: use a equação do plano. Equidistante de A e B: **2(B − A) · X = ‖B‖² − ‖A‖²**.",
     "Raio dado: **‖centro − A‖² = r²**."
    ],
    "dicas": [
     "As duas equações lineares deixam uma reta de candidatos. A distância ao quadrado a A fecha a conta.",
-    "Essa última equação é do 2º grau: podem sair duas esferas. Teste cada uma: o centro está no plano, e a distância ao quadrado do centro a A e a B dá o r².",
+    "Essa última equação é do 2º grau: resolva até o fim e conte as raízes (podem ser duas, uma ou nenhuma). Cada raiz é uma esfera, e a resposta tem de trazer todas. Teste cada esfera: o centro está no plano, e a distância ao quadrado do centro a A e a B é igual ao número do lado direito, que tem de ser o raio dado elevado ao quadrado.",
     "O lado direito é r² = (√17)², sem raiz."
    ]
   },
   {
-   "ids": ["ga-s6-av3-t1-q3-04"],
+   "ids": [
+    "ga-s6-av3-t1-q3-04"
+   ],
    "decore": [
     "Plano tangente em T: **[[n]] = T − centro**. Plano: **[[n]] · (X − T) = 0**, ou ax + by + cz + k = 0 com k achado em T."
    ],
@@ -178,7 +209,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-av3-t1-q3-05"],
+   "ids": [
+    "ga-s6-av3-t1-q3-05"
+   ],
    "decore": [
     "Geral (tudo do lado esquerdo): **x² + y² + z² − 2ax − 2by − 2cz + (a² + b² + c² − r²) = 0**."
    ],
@@ -189,7 +222,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-av3-t1-q3-06"],
+   "ids": [
+    "ga-s6-av3-t1-q3-06"
+   ],
    "decore": [
     "Reta pelos pontos A e B: **X = A + t(B − A)**, com direção B − A. Substitua x, y, z na equação da esfera: sai equação do 2º grau em t.",
     "Duas raízes: 2 pontos. Uma raiz: tangente. Nenhuma: não corta."
@@ -201,7 +236,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-av3-t1-q3-07"],
+   "ids": [
+    "ga-s6-av3-t1-q3-07"
+   ],
    "decore": [
     "Esfera de raio R cortada por plano a distância d do centro: o raio da circunferência é ρ. **R² = d² + ρ²**, ou seja, **ρ² = R² − d²**."
    ],
@@ -212,7 +249,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-av3-t1-q3-08"],
+   "ids": [
+    "ga-s6-av3-t1-q3-08"
+   ],
    "decore": [
     "Complete os quadrados para obter centro e r². Para cada ponto P, compare **‖P − centro‖²** com **r²**.",
     "Menor: interior. Igual: na superfície. Maior: exterior. O raio é a raiz de r²."
@@ -225,7 +264,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q1a"],
+   "ids": [
+    "ga-s6-l12q1a"
+   ],
    "decore": [
     "Forma reduzida do elipsoide: **x²/a² + y²/b² + z²/c² = 1**, com denominadores positivos.",
     "A esfera é caso particular do elipsoide: a = b = c."
@@ -237,7 +278,10 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q1b", "ga-s6-l12q1c"],
+   "ids": [
+    "ga-s6-l12q1b",
+    "ga-s6-l12q1c"
+   ],
    "decore": [
     "Passe a constante para o lado direito e divida tudo por ela. Coeficiente k em kx²/N vira denominador N/k: **kx²/N = x²/(N/k)**.",
     "Elipsoide: três termos positivos, lado direito 1. Os semieixos são as raízes dos denominadores."
@@ -249,7 +293,10 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q1d", "ga-s6-l12q1e"],
+   "ids": [
+    "ga-s6-l12q1d",
+    "ga-s6-l12q1e"
+   ],
    "decore": [
     "Com lado direito 1: **um sinal de menos é hiperboloide de uma folha**.",
     "O eixo é a letra do sinal diferente (a do menos). A cintura aparece zerando essa letra."
@@ -261,7 +308,10 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q1f", "ga-s6-l12q1g"],
+   "ids": [
+    "ga-s6-l12q1f",
+    "ga-s6-l12q1g"
+   ],
    "decore": [
     "Com lado direito 1: **dois sinais de menos é hiperboloide de duas folhas**.",
     "O eixo é a letra do sinal diferente (a do mais). Se o lado direito sair negativo, divida por esse número negativo: todos os sinais trocam."
@@ -273,7 +323,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q2a"],
+   "ids": [
+    "ga-s6-l12q2a"
+   ],
    "decore": [
     "Elipsoide x²/a² + y²/b² + z²/c² = 1: semieixos **a = √(denominador de x²)**, e igual para y e z.",
     "Pontas nos eixos: (±a, 0, 0), (0, ±b, 0), (0, 0, ±c)."
@@ -285,7 +337,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q2b"],
+   "ids": [
+    "ga-s6-l12q2b"
+   ],
    "decore": [
     "Hiperboloide de uma folha (um menos, lado direito 1): o eixo é a letra do menos.",
     "Cintura: zere a letra do eixo e use o que sobrar."
@@ -297,7 +351,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q2c"],
+   "ids": [
+    "ga-s6-l12q2c"
+   ],
    "decore": [
     "Hiperboloide de duas folhas (dois menos, lado direito 1): o eixo é a letra do mais.",
     "Vértices: zere as outras letras e resolva o termo positivo. Cortes perpendiculares ao eixo (aqui, x = k) só existem para |k| maior ou igual à coordenada do vértice. Cortes paralelos ao eixo existem para todo k."
@@ -309,7 +365,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q3"],
+   "ids": [
+    "ga-s6-l12q3"
+   ],
    "decore": [
     "Elipsoide: **x²/a² + y²/b² + z²/c² = 1**.",
     "O corte z = 0 fornece a² e b². O ponto dado, substituído, fornece c²."
@@ -321,7 +379,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q4"],
+   "ids": [
+    "ga-s6-l12q4"
+   ],
    "decore": [
     "Substitua o plano z = k, passe o número para a direita e divida até o lado direito ser 1: sobra a elipse **x²/b² + y²/a² = 1** (ou o contrário).",
     "Elipse: **a² é o maior denominador** (semieixo maior), **a² = b² + c²**. Vértices nos 4 extremos; focos no eixo maior, a distância c do centro."
@@ -333,7 +393,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q5"],
+   "ids": [
+    "ga-s6-l12q5"
+   ],
    "decore": [
     "Elipsoide: pontos nos eixos dão os semieixos direto: (a, 0, 0), (0, b, 0), (0, 0, c).",
     "Equação: **x²/a² + y²/b² + z²/c² = 1**."
@@ -345,7 +407,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q6"],
+   "ids": [
+    "ga-s6-l12q6"
+   ],
    "decore": [
     "Eixo x: **−x²/a² + y²/b² + z²/c² = 1**. Corte x = k: **y²/b² + z²/c² = 1 + k²/a²**.",
     "Divida pelo fator F = 1 + k²/a²: os denominadores viram b²F e c²F."
@@ -357,7 +421,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q7"],
+   "ids": [
+    "ga-s6-l12q7"
+   ],
    "decore": [
     "Corte em plano y = k é elipse com dois termos positivos: o sinal de menos está em y. Forma: **x²/a² − y²/b² + z²/c² = 1**.",
     "Em y = k: divida por 1 + k²/b² para comparar denominadores."
@@ -369,7 +435,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q8"],
+   "ids": [
+    "ga-s6-l12q8"
+   ],
    "decore": [
     "Com A = 1/a², B = 1/b², C = 1/c², cada ponto (x₀, y₀, z₀) dá uma equação linear: **−x₀²·A + y₀²·B + z₀²·C = 1**.",
     "No fim, os denominadores são **a² = 1/A**, **b² = 1/B**, **c² = 1/C**."
@@ -381,7 +449,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q9"],
+   "ids": [
+    "ga-s6-l12q9"
+   ],
    "decore": [
     "Substitua o plano x = k na equação. Se o termo de x vira 1, ele cancela o 1 do lado direito e sobra um lado com 0.",
     "Se y²/b² − z²/c² = 0, então **z = ±(c/b)·y**. Reta: **X = (k, 0, 0) + λ(0, 1, ±c/b)**."
@@ -393,7 +463,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q10"],
+   "ids": [
+    "ga-s6-l12q10"
+   ],
    "decore": [
     "Duas folhas, eixo x: **x²/a² − y²/b² − z²/c² = 1**. Cortes x = k existem para |k| maior ou igual a a.",
     "Corte circular: b² = c². Corte y = k: divida por 1 + k²/b²."
@@ -405,7 +477,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q11"],
+   "ids": [
+    "ga-s6-l12q11"
+   ],
    "decore": [
     "Substitua o valor do plano na equação e simplifique. Compare |k| com o vértice a: |k| maior dá elipse; menor, vazio; igual, atenção ao que sobra."
    ],
@@ -416,7 +490,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q12"],
+   "ids": [
+    "ga-s6-l12q12"
+   ],
    "decore": [
     "Substitua o plano e leve os números para a direita. Se ficar negativo dos dois lados, multiplique por −1.",
     "Elipse: **a² é o maior denominador**, **a² = b² + c²**. Focos no eixo maior, vértices nos 4 extremos."
@@ -428,7 +504,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-l12q13"],
+   "ids": [
+    "ga-s6-l12q13"
+   ],
    "decore": [
     "Elipsoide com semieixos a, b, c: esfera **inscrita** tem raio igual ao menor semieixo; **circunscrita**, ao maior.",
     "Equação de esfera na origem: **x² + y² + z² = r²**."
@@ -440,7 +518,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-av3-t1-q4-04"],
+   "ids": [
+    "ga-s6-av3-t1-q4-04"
+   ],
    "decore": [
     "Uma folha: peça única e ligada, com cintura. Duas folhas: duas peças separadas, com vão entre elas."
    ],
@@ -451,7 +531,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-av3-t1-q4-05"],
+   "ids": [
+    "ga-s6-av3-t1-q4-05"
+   ],
    "decore": [
     "Lado direito 1: **um sinal de menos é hiperboloide de uma folha**. O eixo do tubo é a letra do menos."
    ],
@@ -461,7 +543,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-av3-t1-q4-06"],
+   "ids": [
+    "ga-s6-av3-t1-q4-06"
+   ],
    "decore": [
     "Elipsoide pede os três denominadores positivos. Um negativo é uma folha; dois negativos, duas folhas; três negativos, vazio."
    ],
@@ -472,7 +556,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-av3-t1-q4-07"],
+   "ids": [
+    "ga-s6-av3-t1-q4-07"
+   ],
    "decore": [
     "Interseção de duas superfícies: o ponto obedece às duas equações. Subtraia uma da outra para cancelar o termo comum.",
     "Soma de quadrados nula: cada termo é zero."
@@ -484,7 +570,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-av3-t1-q4-08"],
+   "ids": [
+    "ga-s6-av3-t1-q4-08"
+   ],
    "decore": [
     "Com lado direito 1: **0 menos é elipsoide; 1 menos é uma folha; 2 menos são duas folhas**."
    ],
@@ -495,7 +583,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-av3-t1-q4-09"],
+   "ids": [
+    "ga-s6-av3-t1-q4-09"
+   ],
    "decore": [
     "Elipsoide: os semieixos são as raízes dos denominadores. Esfera circunscrita: raio igual ao **maior** semieixo. Inscrita: **menor**.",
     "Equação na origem: **x² + y² + z² = r²**."
@@ -506,7 +596,9 @@
    ]
   },
   {
-   "ids": ["ga-s6-av3-t1-q4-10"],
+   "ids": [
+    "ga-s6-av3-t1-q4-10"
+   ],
    "decore": [
     "Plano x = k: troque x por k, leve o número para a direita e divida para voltar a 1."
    ],

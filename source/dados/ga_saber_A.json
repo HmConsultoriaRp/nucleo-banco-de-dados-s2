@@ -2,7 +2,12 @@
  "disciplina": "ga",
  "saber": [
   {
-   "ids": ["ga-s1-l1q1a", "ga-s1-l1q1b", "ga-s1-l1q1c", "ga-s1-l1q1d"],
+   "ids": [
+    "ga-s1-l1q1a",
+    "ga-s1-l1q1b",
+    "ga-s1-l1q1c",
+    "ga-s1-l1q1d"
+   ],
    "decore": [
     "Soma: **(a, b, c) + (d, e, f) = (a + d, b + e, c + f)**. Escalar vezes vetor: **k·(a, b, c) = (ka, kb, kc)**.",
     "Subtração é soma do oposto: **[[u]] − [[v]] = [[u]] + (−[[v]])**. O menos na frente de um parêntese troca o sinal de tudo que está dentro: **−([[u]] − [[v]]) = −[[u]] + [[v]]**."
@@ -15,7 +20,11 @@
    ]
   },
   {
-   "ids": ["ga-s1-l1q2", "ga-s1-l1q8a", "ga-s1-av1-t1-q09"],
+   "ids": [
+    "ga-s1-l1q2",
+    "ga-s1-l1q8a",
+    "ga-s1-av1-t1-q09"
+   ],
    "decore": [
     "Equação com vetores se resolve como equação com números: o que muda de lado troca de sinal. **[[a]] + [[x]] = [[b]] ⇒ [[x]] = [[b]] − [[a]]**.",
     "Menos na frente de parêntese: **−([[x]] − [[c]]) = −[[x]] + [[c]]**."
@@ -27,7 +36,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-l1q3"],
+   "ids": [
+    "ga-s1-l1q3"
+   ],
    "decore": [
     "Vetor entre dois pontos: **[[AB]] = B − A** (chegada menos partida).",
     "Prolongar de A para B até um ponto P, com o segmento AP medindo k vezes o segmento AB: **P = A + k·[[AB]]**."
@@ -39,7 +50,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-l1q4"],
+   "ids": [
+    "ga-s1-l1q4"
+   ],
    "decore": [
     "No paralelogramo ABCD, lados opostos são iguais e paralelos: **[[AD]] = [[BC]]** e **[[AB]] = [[DC]]**.",
     "Quarto vértice: **D = A + [[BC]] = A + C − B**."
@@ -51,7 +64,11 @@
    ]
   },
   {
-   "ids": ["ga-s1-l1q5a", "ga-s1-l1q5b", "ga-s1-av1-t1-q08"],
+   "ids": [
+    "ga-s1-l1q5a",
+    "ga-s1-l1q5b",
+    "ga-s1-av1-t1-q08"
+   ],
    "decore": [
     "Com [[u]] = [[AB]], [[v]] = [[AD]] e [[w]] = [[AE]], arestas paralelas e de mesmo sentido são o mesmo vetor: **[[DC]] = [[EF]] = [[HG]] = [[u]]**, **[[BC]] = [[FG]] = [[v]]**, **[[BF]] = [[CG]] = [[DH]] = [[w]]** (E sobre A, F sobre B, G sobre C, H sobre D).",
     "Andar contra a seta troca o sinal: **[[BA]] = −[[u]]**, **[[DA]] = −[[v]]**, **[[EA]] = −[[w]]**."
@@ -63,7 +80,11 @@
    ]
   },
   {
-   "ids": ["ga-s1-l1q6a", "ga-s1-l1q6b", "ga-s1-l1q6c"],
+   "ids": [
+    "ga-s1-l1q6a",
+    "ga-s1-l1q6b",
+    "ga-s1-l1q6c"
+   ],
    "decore": [
     "Regra do polígono: **[[AB]] + [[BC]] + [[CD]] = [[AD]]**. Em fila de setas, a soma vai da partida da primeira à chegada da última.",
     "Fila que volta ao ponto de partida: soma igual ao vetor nulo, **[[0]]**."
@@ -75,7 +96,10 @@
    ]
   },
   {
-   "ids": ["ga-s1-l1q6d", "ga-s1-l1q6e"],
+   "ids": [
+    "ga-s1-l1q6d",
+    "ga-s1-l1q6e"
+   ],
    "decore": [
     "Hexágono regular de centro O: cada lado tem o tamanho do raio. Vetor paralelo só é igual se tiver o **mesmo sentido e o mesmo tamanho**: [[AD]] tem o sentido de [[BC]], mas [[AD]] = 2[[BC]]. Ex.: **[[AB]] = [[OC]]** e **[[BC]] = [[OD]]**; já [[AB]] = −[[OF]].",
     "Pontos opostos pelo centro se anulam: **[[OA]] + [[OD]] = [[0]]**, e **[[AO]] = [[OD]]**."
@@ -87,7 +111,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-l1q7"],
+   "ids": [
+    "ga-s1-l1q7"
+   ],
    "decore": [
     "Vetores iguais têm coordenadas iguais: **(a, b, c) = (d, e, f) ⇔ a = d, b = e, c = f**.",
     "Antes de igualar, faça as operações do lado esquerdo: cada coordenada de **[[u]] − 2[[v]]** vira uma expressão em x, y, z."
@@ -99,7 +125,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-l1q8b"],
+   "ids": [
+    "ga-s1-l1q8b"
+   ],
    "decore": [
     "Combinação linear: **[[b]] = a₁[[u]] + a₂[[v]] + a₃[[w]]**, com a₁, a₂, a₃ números.",
     "Igualando coordenada a coordenada, sai um sistema 3 × 3: **a₁u₁ + a₂v₁ + a₃w₁ = b₁**, e o mesmo para a 2ª e a 3ª coordenadas."
@@ -111,7 +139,15 @@
    ]
   },
   {
-   "ids": ["ga-s1-l1q9a", "ga-s1-l1q9b", "ga-s1-l1q9c", "ga-s1-l1q9d", "ga-s1-l1q9e", "ga-s1-av1-t1-q04", "ga-s1-av1-t1-q10"],
+   "ids": [
+    "ga-s1-l1q9a",
+    "ga-s1-l1q9b",
+    "ga-s1-l1q9c",
+    "ga-s1-l1q9d",
+    "ga-s1-l1q9e",
+    "ga-s1-av1-t1-q04",
+    "ga-s1-av1-t1-q10"
+   ],
    "decore": [
     "Norma: **‖[[u]]‖ = √(x² + y² + z²)** (no plano, só x e y). Vetor unitário: norma igual a 1.",
     "Quadrado de fração com raiz: **(a/√k)² = a²/k**, porque (√k)² = k.",
@@ -125,7 +161,11 @@
    ]
   },
   {
-   "ids": ["ga-s1-l1q10a", "ga-s1-l1q10b", "ga-s1-l1q10c"],
+   "ids": [
+    "ga-s1-l1q10a",
+    "ga-s1-l1q10b",
+    "ga-s1-l1q10c"
+   ],
    "decore": [
     "Distância entre pontos: **d(P, Q) = ‖Q − P‖** (subtraia coordenada a coordenada, eleve ao quadrado, some e tire a raiz).",
     "A ordem não muda a distância: **d(P, Q) = d(Q, P)**."
@@ -137,7 +177,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-av1-t1-q05"],
+   "ids": [
+    "ga-s1-av1-t1-q05"
+   ],
    "decore": [
     "Norma de múltiplo: **‖α[[u]]‖ = |α|·‖[[u]]‖**, para qualquer α real.",
     "Versor de [[u]] ≠ [[0]] (unitário, mesma direção e **mesmo sentido** de [[u]]): **[[u]]/‖[[u]]‖**.",
@@ -150,7 +192,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-av1-t1-q06"],
+   "ids": [
+    "ga-s1-av1-t1-q06"
+   ],
    "decore": [
     "Com **[[u]] = α[[v]]**: a direção é sempre a mesma; mesmo sentido se **α > 0**; sentido contrário se **α < 0**.",
     "Comprimento: **‖α[[v]]‖ = |α|·‖[[v]]‖** (módulo de α, nunca α puro)."
@@ -162,7 +206,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-av1-t1-q07"],
+   "ids": [
+    "ga-s1-av1-t1-q07"
+   ],
    "decore": [
     "**[[QP]] = −[[PQ]]**, logo **−[[QP]] = [[PQ]]**. E **[[PQ]] + [[QP]] = [[0]]**.",
     "**‖−[[u]]‖ = ‖[[u]]‖** e **‖[[PQ]]‖ = ‖[[QP]]‖**: norma não tem sentido."
@@ -174,7 +220,19 @@
    ]
   },
   {
-   "ids": ["ga-s2-l2q1a", "ga-s2-l2q1b", "ga-s2-l2q1c", "ga-s2-l2q1d", "ga-s2-l2q1e", "ga-s2-l2q1f", "ga-s2-l2q1g", "ga-s2-l2q1h", "ga-s2-l2q1i", "ga-s2-l2q1j", "ga-s2-l2q2"],
+   "ids": [
+    "ga-s2-l2q1a",
+    "ga-s2-l2q1b",
+    "ga-s2-l2q1c",
+    "ga-s2-l2q1d",
+    "ga-s2-l2q1e",
+    "ga-s2-l2q1f",
+    "ga-s2-l2q1g",
+    "ga-s2-l2q1h",
+    "ga-s2-l2q1i",
+    "ga-s2-l2q1j",
+    "ga-s2-l2q2"
+   ],
    "decore": [
     "Produto escalar: **(a, b, c)·(d, e, f) = ad + be + cf**. O resultado é um NÚMERO, não um vetor.",
     "**[[u]] · [[v]] = 0 ⇔ [[u]] ⊥ [[v]]** (ortogonais, ângulo de 90°).",
@@ -188,21 +246,28 @@
    ]
   },
   {
-   "ids": ["ga-s2-l2q1k", "ga-s2-l2q1l", "ga-s2-l2q1m", "ga-s2-l2q1n"],
+   "ids": [
+    "ga-s2-l2q1k",
+    "ga-s2-l2q1l",
+    "ga-s2-l2q1m",
+    "ga-s2-l2q1n"
+   ],
    "decore": [
-    "Com [[u]] = (x₁, y₁, z₁) e [[v]] = (x₂, y₂, z₂): **[[u]] × [[v]] = (y₁z₂ − z₁y₂, z₁x₂ − x₁z₂, x₁y₂ − y₁x₂)** (determinante com [[i]], [[j]], [[k]] na 1ª linha, [[u]] na 2ª e [[v]] na 3ª).",
+    "Com o 1º vetor (x₁, y₁, z₁) e o 2º (x₂, y₂, z₂), na ordem do produto (o 1º é o que vem antes do ×): **1º × 2º = (y₁z₂ − z₁y₂, z₁x₂ − x₁z₂, x₁y₂ − y₁x₂)** (determinante com [[i]], [[j]], [[k]] na 1ª linha, o 1º vetor na 2ª e o 2º na 3ª).",
     "Troca de ordem: **[[v]] × [[u]] = −([[u]] × [[v]])**.",
     "O resultado é perpendicular aos dois: **([[u]] × [[v]]) · [[u]] = 0** e **([[u]] × [[v]]) · [[v]] = 0**."
    ],
    "dicas": [
     "O menos da posição do meio é o que mais derruba: a 2ª coordenada é z₁x₂ − x₁z₂.",
     "A ordem importa: [[w]] × [[v]] é o OPOSTO de [[v]] × [[w]].",
-    "Conferência: multiplique (escalar) o resultado por cada vetor original. Tem de dar 0 nos dois. Esse teste não pega a ordem trocada: o vetor inteiro com o sinal oposto também dá 0. Para o sinal, refaça uma coordenada pela fórmula do 1º item, por exemplo a 3ª, x₁y₂ − y₁x₂.",
+    "Conferência: multiplique (escalar) o resultado por cada vetor original. Tem de dar 0 nos dois. Esse teste não pega a ordem trocada: o vetor inteiro com o sinal oposto também dá 0. Para o sinal, refaça pela fórmula do 1º item uma coordenada que não dê 0 (por exemplo a 3ª, x₁y₂ − y₁x₂, se ela não der 0) e compare.",
     "Com frações, calcule cada produto como fração e só depois subtraia."
    ]
   },
   {
-   "ids": ["ga-s2-l2q3"],
+   "ids": [
+    "ga-s2-l2q3"
+   ],
    "decore": [
     "Com [[r]] = (x, y, z), cada produto escalar vira uma equação: **[[r]]·[[u]] = a ⇒ u₁x + u₂y + u₃z = a**.",
     "Três produtos escalares dão um sistema 3 × 3 em x, y, z."
@@ -214,7 +279,9 @@
    ]
   },
   {
-   "ids": ["ga-s2-l2q4"],
+   "ids": [
+    "ga-s2-l2q4"
+   ],
    "decore": [
     "**‖[[u]] + [[v]] + [[w]]‖² = ‖[[u]]‖² + ‖[[v]]‖² + ‖[[w]]‖² + 2[[u]]·[[v]] + 2[[u]]·[[w]] + 2[[v]]·[[w]]**.",
     "Ortogonais: **[[u]]·[[v]] = 0**, para vetores diferentes."
@@ -227,7 +294,10 @@
    ]
   },
   {
-   "ids": ["ga-s2-l2q5a", "ga-s2-l2q5b"],
+   "ids": [
+    "ga-s2-l2q5a",
+    "ga-s2-l2q5b"
+   ],
    "decore": [
     "Triângulo retângulo em A: **[[AB]] · [[AC]] = 0** (os dois vetores SAEM de A).",
     "Área do triângulo: **‖[[AB]] × [[AC]]‖/2**. Com ângulo reto em A, também vale **‖[[AB]]‖·‖[[AC]]‖/2** (cateto vezes cateto, dividido por 2)."
@@ -240,7 +310,9 @@
    ]
   },
   {
-   "ids": ["ga-s2-l2q6"],
+   "ids": [
+    "ga-s2-l2q6"
+   ],
    "decore": [
     "Ponto no eixo OZ: **(0, 0, c)**. No eixo OX: (a, 0, 0). No eixo OY: (0, b, 0).",
     "Área do triângulo: **‖[[AB]] × [[AC]]‖/2**. Logo **‖[[AB]] × [[AC]]‖ = 2 · área**."
@@ -249,11 +321,13 @@
     "[[AB]] é fixo; [[AC]] leva o c. O produto vetorial fica com c dentro.",
     "Eleve os dois lados ao quadrado para tirar a raiz: sai uma equação do 2º grau em c, e podem existir dois pontos.",
     "Cuidado com o dobro: a norma do vetorial é 2 vezes a área dada, não a própria área.",
-    "Conferência: cada C tem de ter x = 0 e y = 0 (eixo OZ); com ele, refaça a área e compare com o valor do enunciado. Só a área não basta: há pontos fora do eixo OZ com a mesma área."
+    "Conferência: cada C tem de ter x = 0 e y = 0 (eixo OZ); com ele, refaça a área e compare com o valor do enunciado. Só a área não basta: há pontos fora do eixo OZ com a mesma área. Se a sua conta não deu nenhum C, não marque \"nenhum\" direto: teste nas duas condições os pontos das alternativas; se algum passar, existe C e o erro está na sua conta (confira a metade na fórmula da área)."
    ]
   },
   {
-   "ids": ["ga-s2-l2q7"],
+   "ids": [
+    "ga-s2-l2q7"
+   ],
    "decore": [
     "Paralelo a [[w]]: **[[x]] = t·[[w]]**, com t número.",
     "Calcule **[[x]] × [[u]]** pela fórmula do determinante, com t dentro, e iguale coordenada a coordenada a [[v]].",
@@ -266,7 +340,9 @@
    ]
   },
   {
-   "ids": ["ga-s2-l2q8"],
+   "ids": [
+    "ga-s2-l2q8"
+   ],
    "decore": [
     "Ângulo no vértice A: **cos Â = [[AB]]·[[AC]] / (‖[[AB]]‖·‖[[AC]]‖)**, com os dois vetores saindo de A.",
     "Soma dos ângulos internos de um triângulo: **180°**."
@@ -274,11 +350,17 @@
    "dicas": [
     "Em cada vértice use os dois vetores que SAEM dele: em B, [[BA]] e [[BC]]; em C, [[CA]] e [[CB]].",
     "Faça primeiro o produto escalar. Se der 0, aquele ângulo é reto e dispensa o arccos.",
-    "Conferência: os três ângulos somam 180°; com um ângulo reto, os outros dois somam 90°. A soma não basta: os ângulos de B e de C trocados também somam 90°. Confira também que o ângulo maior fica em frente ao lado maior."
+    "Conferência: os três ângulos somam 180°; com um ângulo reto, os outros dois somam 90°. A soma não basta: os ângulos de B e de C trocados também somam 90°. Compare também os ângulos dois a dois, cada um com o lado em frente dele (o lado em frente a um vértice é o que não passa por ele): o maior ângulo do par fica em frente ao maior lado, e lados diferentes têm ângulos diferentes."
    ]
   },
   {
-   "ids": ["ga-s2-l2q9a", "ga-s2-l2q9b", "ga-s2-l2q9c", "ga-s2-l2q10", "ga-s1-av1-t1-q2-08"],
+   "ids": [
+    "ga-s2-l2q9a",
+    "ga-s2-l2q9b",
+    "ga-s2-l2q9c",
+    "ga-s2-l2q10",
+    "ga-s1-av1-t1-q2-08"
+   ],
    "decore": [
     "Projeção de [[v]] sobre [[u]]: **projᵤ[[v]] = (([[u]]·[[v]])/‖[[u]]‖²)·[[u]]**. O vetor que aparece no fim é o que recebe a sombra.",
     "Decomposição: **[[v₁]] = projᵤ[[v]]** (paralelo a [[u]]) e **[[v₂]] = [[v]] − [[v₁]]** (ortogonal a [[u]])."
@@ -291,7 +373,9 @@
    ]
   },
   {
-   "ids": ["ga-s2-l2q11"],
+   "ids": [
+    "ga-s2-l2q11"
+   ],
    "decore": [
     "Os pontos médios dos lados formam um triângulo com lados de **metade** do tamanho. Lado dobra, área quadruplica: **Área(ABC) = 4 · Área(MNP)**.",
     "Área de MNP: **‖[[MN]] × [[MP]]‖/2**."
@@ -303,7 +387,13 @@
    ]
   },
   {
-   "ids": ["ga-s2-l2q12a", "ga-s2-l2q12b", "ga-s2-l2q12c", "ga-s2-l2q12d", "ga-s1-av1-t1-q2-04"],
+   "ids": [
+    "ga-s2-l2q12a",
+    "ga-s2-l2q12b",
+    "ga-s2-l2q12c",
+    "ga-s2-l2q12d",
+    "ga-s1-av1-t1-q2-04"
+   ],
    "decore": [
     "**[[u]] · [[v]] = ‖[[u]]‖‖[[v]]‖·cos θ** e **‖[[u]] × [[v]]‖ = ‖[[u]]‖‖[[v]]‖·sen θ**.",
     "**‖[[u]] + [[v]]‖² = ‖[[u]]‖² + 2[[u]]·[[v]] + ‖[[v]]‖²**.",
@@ -317,7 +407,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-av1-t1-q2-05"],
+   "ids": [
+    "ga-s1-av1-t1-q2-05"
+   ],
    "decore": [
     "**[[u]] · [[v]] = ‖[[u]]‖‖[[v]]‖·cos θ**, logo **cos θ = ([[u]]·[[v]])/(‖[[u]]‖‖[[v]]‖)**.",
     "**‖[[u]] × [[v]]‖ = ‖[[u]]‖‖[[v]]‖·sen θ** (área do paralelogramo; a do triângulo é a metade).",
@@ -330,7 +422,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-av1-t1-q2-06"],
+   "ids": [
+    "ga-s1-av1-t1-q2-06"
+   ],
    "decore": [
     "Escalar: **[[r]]·[[u]] = x·u₁ + y·u₂ + z·u₃** (número).",
     "Vetorial, com [[r]] = (x, y, z): **[[r]] × [[w]] = (y·w₃ − z·w₂, z·w₁ − x·w₃, x·w₂ − y·w₁)** (vetor)."
@@ -342,7 +436,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-av1-t1-q2-07"],
+   "ids": [
+    "ga-s1-av1-t1-q2-07"
+   ],
    "decore": [
     "Entre vetores: **cos θ = ([[u]]·[[v]])/(‖[[u]]‖‖[[v]]‖)**, com θ em [0, π].",
     "Norma: **‖[[u]]‖ = √(x² + y² + z²)**."

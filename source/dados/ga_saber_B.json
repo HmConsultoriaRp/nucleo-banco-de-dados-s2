@@ -2,7 +2,11 @@
  "disciplina": "ga",
  "saber": [
   {
-   "ids": ["ga-s3-l3q1a", "ga-s3-l3q1b", "ga-s3-l3q1c"],
+   "ids": [
+    "ga-s3-l3q1a",
+    "ga-s3-l3q1b",
+    "ga-s3-l3q1c"
+   ],
    "decore": [
     "Produto misto: **[[u]]·([[v]] × [[w]]) = det**, com [[u]], [[v]] e [[w]] nas linhas, nessa ordem. O resultado é um NÚMERO.",
     "Produto vetorial: **(a, b, c) × (d, e, f) = (bf − ce, cd − af, ae − bd)**, com o 1º vetor (a, b, c) e o 2º (d, e, f)."
@@ -11,11 +15,13 @@
     "Faça em duas etapas: primeiro o vetor do produto vetorial (o que está entre parênteses), depois o escalar com o vetor de fora.",
     "A 2ª coordenada do vetorial é a que mais erra o sinal: é cd − af, e não af − cd.",
     "Frações entram na conta sem arredondar. Negativo vezes negativo dá positivo, inclusive com fração.",
-    "Prova rápida: o vetor do produto vetorial tem escalar 0 com cada um dos dois vetores que você cruzou. Se não deu 0, refaça. Esse teste não pega a ordem trocada (o vetor inteiro com sinal oposto, que troca o sinal do resultado final): para o sinal, refaça pelo determinante, com os vetores nas linhas na ordem do enunciado."
+    "Prova rápida: o vetor do produto vetorial tem escalar 0 com cada um dos dois vetores que entram nele, copiados de novo do enunciado. Se não deu 0, refaça. Esse teste não pega a ordem trocada (o vetor inteiro com sinal oposto, que troca o sinal do resultado final): para o sinal, refaça pelo determinante, com os vetores do enunciado nas linhas, na ordem do enunciado."
    ]
   },
   {
-   "ids": ["ga-s3-l3q2"],
+   "ids": [
+    "ga-s3-l3q2"
+   ],
    "decore": [
     "Volume do paralelepípedo de arestas [[u]], [[v]] e [[w]]: **|[[u]]·([[v]] × [[w]])|**.",
     "Volume do tetraedro: **(1/6)·|[[u]]·([[v]] × [[w]])|**. As três arestas saem do MESMO vértice: [[AB]] = B − A, [[AC]] = C − A, [[AD]] = D − A.",
@@ -29,7 +35,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-l3q3"],
+   "ids": [
+    "ga-s3-l3q3"
+   ],
    "decore": [
     "Quatro pontos A, B, C e D são coplanares quando **[[AB]]·([[AC]] × [[AD]]) = 0**, isto é, **det = 0** com os três vetores nas linhas.",
     "Determinante 3×3 pela 1ª linha, com linhas (a, b, c), (d, e, f) e (g, h, i): **a(ei − fh) − b(di − fg) + c(dh − eg)**."
@@ -42,7 +50,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-l3q4"],
+   "ids": [
+    "ga-s3-l3q4"
+   ],
    "decore": [
     "Vetor ortogonal a [[a]] e [[b]]: tem a direção de **[[a]] × [[b]]**. Os dois sentidos servem: ±([[a]] × [[b]]).",
     "Para dar norma k a um vetor [[w]]: **(k/‖[[w]]‖)·[[w]]**.",
@@ -57,7 +67,10 @@
    ]
   },
   {
-   "ids": ["ga-s3-l3q5a", "ga-s3-l3q5b"],
+   "ids": [
+    "ga-s3-l3q5a",
+    "ga-s3-l3q5b"
+   ],
    "decore": [
     "[[AX]] = k[[XB]] com pontos: **X − A = k(B − X)**, logo **X = (A + kB)/(1 + k)**. Exemplo com outro k: [[AX]] = 3[[XB]] dá X = (1/4)A + (3/4)B.",
     "Quando os pesos somam 1, vale escrever **[[CX]] = X − C = peso₁(A − C) + peso₂(B − C)**, isto é, **[[CX]] = peso₁[[CA]] + peso₂[[CB]]**."
@@ -70,7 +83,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-l3q5c"],
+   "ids": [
+    "ga-s3-l3q5c"
+   ],
    "decore": [
     "Ponto médio: **M = (A + B)/2**. O vetor entre dois pontos é **[[MN]] = N − M**.",
     "Paralelogramo: basta um par de lados opostos **iguais e paralelos**, isto é, com o mesmo vetor."
@@ -82,7 +97,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-l3q5d"],
+   "ids": [
+    "ga-s3-l3q5d"
+   ],
    "decore": [
     "Vetores perpendiculares têm escalar zero: **[[a]]·[[b]] = 0**. O vetor nulo é ortogonal a qualquer vetor.",
     "**[[u]]·[[u]] = ‖[[u]]‖²**. O escalar comuta ([[u]]·[[v]] = [[v]]·[[u]]) e distribui sobre a soma, como na álgebra comum."
@@ -94,7 +111,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-l3q5e"],
+   "ids": [
+    "ga-s3-l3q5e"
+   ],
    "decore": [
     "Ângulo entre vetores: **cos α = [[V]]·[[i]]/(‖[[V]]‖·‖[[i]]‖)**, com [[i]] = (1, 0, 0), [[j]] = (0, 1, 0) e [[k]] = (0, 0, 1).",
     "Se [[V]] = (a, b, c): [[V]]·[[i]] = a, [[V]]·[[j]] = b, [[V]]·[[k]] = c e **‖[[V]]‖² = a² + b² + c²**."
@@ -106,7 +125,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-l3q5f"],
+   "ids": [
+    "ga-s3-l3q5f"
+   ],
    "decore": [
     "Ponto médio: **M = (A + D)/2** e **N = (B + C)/2**. Depois, [[MN]] = N − M.",
     "Vetores paralelos de mesmo sentido: **[[DC]] = t[[AB]] com t > 0**. Só nesse caso o comprimento da soma é a soma dos comprimentos."
@@ -118,7 +139,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-l3q5g"],
+   "ids": [
+    "ga-s3-l3q5g"
+   ],
    "decore": [
     "Dois caminhos de E até F: **[[EF]] = [[EA]] + [[AD]] + [[DF]]** e **[[EF]] = [[EB]] + [[BC]] + [[CF]]**.",
     "E é ponto médio de AB: **[[EA]] + [[EB]] = [[0]]**. F é ponto médio de CD: **[[FC]] + [[FD]] = [[0]]**."
@@ -130,7 +153,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-l3q5h"],
+   "ids": [
+    "ga-s3-l3q5h"
+   ],
    "decore": [
     "**E = (A + B)/2** e **F = (C + D)/2**, então **[[EF]] = F − E = (C + D − A − B)/2**.",
     "As diagonais são **[[AC]] = C − A** e **[[BD]] = D − B**. Os lados são [[AD]] = D − A e [[BC]] = C − B."
@@ -142,7 +167,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-l3q5i"],
+   "ids": [
+    "ga-s3-l3q5i"
+   ],
    "decore": [
     "**‖[[u]] + [[v]]‖² = ‖[[u]]‖² + 2[[u]]·[[v]] + ‖[[v]]‖²**.",
     "**‖[[u]] − [[v]]‖² = ‖[[u]]‖² − 2[[u]]·[[v]] + ‖[[v]]‖²**.",
@@ -155,7 +182,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-l3q5j"],
+   "ids": [
+    "ga-s3-l3q5j"
+   ],
    "decore": [
     "Para cada vértice X: **[[AX]] = [[AO]] + [[OX]]**.",
     "No hexágono regular, os vetores do centro O aos seis vértices somam **[[0]]**: vêm em pares opostos ([[OA]] e [[OD]], [[OB]] e [[OE]], [[OC]] e [[OF]]).",
@@ -168,7 +197,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-av1-t1-q3-04"],
+   "ids": [
+    "ga-s1-av1-t1-q3-04"
+   ],
    "decore": [
     "Volume do paralelepípedo: **|det|**, com [[u]], [[v]] e [[w]] nas linhas.",
     "Equação com módulo: **|A| = k** (com k > 0) vale quando **A = k ou A = −k**."
@@ -181,7 +212,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-av1-t1-q3-05"],
+   "ids": [
+    "ga-s1-av1-t1-q3-05"
+   ],
    "decore": [
     "**Ponto (·) dá NÚMERO; xis (×) dá VETOR.** [[u]]·[[v]] é número; [[u]] × [[v]] é vetor.",
     "O produto misto [[u]]·([[v]] × [[w]]) tem o ponto como operação de fora (a última a ser feita): é número. Seu módulo é o **volume**. **‖[[u]] × [[v]]‖** também é número: a **área** do paralelogramo.",
@@ -195,7 +228,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-av1-t1-q3-06"],
+   "ids": [
+    "ga-s1-av1-t1-q3-06"
+   ],
    "decore": [
     "Vetor é ponto final menos ponto inicial: **[[AB]] = B − A**.",
     "Soma em cadeia: **[[A₁A₂]] + [[A₂A₃]] = [[A₁A₃]]**. Cada ponto do meio entra uma vez com + e uma vez com −."
@@ -207,7 +242,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-av1-t1-q3-07"],
+   "ids": [
+    "ga-s1-av1-t1-q3-07"
+   ],
    "decore": [
     "**‖k[[v]]‖ = |k|·‖[[v]]‖**.",
     "Norma nunca é negativa: ‖[[u]]‖ ≥ 0, então |‖[[u]]‖| = ‖[[u]]‖.",
@@ -220,7 +257,9 @@
    ]
   },
   {
-   "ids": ["ga-s1-av1-t1-q3-08"],
+   "ids": [
+    "ga-s1-av1-t1-q3-08"
+   ],
    "decore": [
     "**[[u]]·[[v]] = ‖[[u]]‖‖[[v]]‖·cos θ** e **‖[[u]] × [[v]]‖ = ‖[[u]]‖‖[[v]]‖·sen θ**.",
     "**sen²θ + cos²θ = 1**, ou seja, sen²θ = 1 − cos²θ.",
@@ -233,7 +272,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-c01"],
+   "ids": [
+    "ga-s3-c01"
+   ],
    "decore": [
     "Sarrus: copie as colunas 1 e 2 à direita da grade. **det = (soma das 3 diagonais que descem) − (soma das 3 diagonais que sobem)**.",
     "Com linhas (a, b, c), (d, e, f) e (g, h, i): **aei + bfg + cdh − ceg − afh − bdi**.",
@@ -246,7 +287,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-c02"],
+   "ids": [
+    "ga-s3-c02"
+   ],
    "decore": [
     "**Rotação cíclica** não muda o valor: [[u]]·([[v]] × [[w]]) = [[v]]·([[w]] × [[u]]) = [[w]]·([[u]] × [[v]]).",
     "**Trocar dois vetores de lugar** troca o sinal. Exemplo com outras letras: [[a]]·([[c]] × [[b]]) = −[[a]]·([[b]] × [[c]]).",
@@ -260,7 +303,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-c03"],
+   "ids": [
+    "ga-s3-c03"
+   ],
    "decore": [
     "Três vetores são coplanares quando **det = 0**, com os vetores nas linhas.",
     "Determinante 3×3 pela 1ª linha, com linhas (a, b, c), (d, e, f) e (g, h, i): **a(ei − fh) − b(di − fg) + c(dh − eg)**."
@@ -272,7 +317,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-c04"],
+   "ids": [
+    "ga-s3-c04"
+   ],
    "decore": [
     "Volume do paralelepípedo de arestas [[u]], [[v]] e [[w]]: **|[[u]]·([[v]] × [[w]])|**.",
     "O produto misto pode ser negativo (orientação). O volume nunca é: leva módulo."
@@ -284,7 +331,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-c05"],
+   "ids": [
+    "ga-s3-c05"
+   ],
    "decore": [
     "Volume do tetraedro: **(1/6)·|[[AB]]·([[AC]] × [[AD]])|**, com [[AB]] = B − A, [[AC]] = C − A e [[AD]] = D − A.",
     "Teste com outros números: A = (0, 0, 0), B = (1, 0, 0), C = (0, 1, 0) e D = (0, 0, 1) dão volume 1/6."
@@ -296,7 +345,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-c06"],
+   "ids": [
+    "ga-s3-c06"
+   ],
    "decore": [
     "Volume = área da base × altura. **Volume = |[[u]]·([[v]] × [[w]])|** e **área da base = ‖[[v]] × [[w]]‖**.",
     "Altura: **h = |[[u]]·([[v]] × [[w]])| / ‖[[v]] × [[w]]‖**.",
@@ -309,7 +360,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-c07"],
+   "ids": [
+    "ga-s3-c07"
+   ],
    "decore": [
     "**[[u]] × [[v]] é perpendicular a [[u]] e a [[v]]**.",
     "Vetores perpendiculares têm escalar zero: **[[a]]·[[b]] = 0**."
@@ -321,7 +374,9 @@
    ]
   },
   {
-   "ids": ["ga-s3-c08"],
+   "ids": [
+    "ga-s3-c08"
+   ],
    "decore": [
     "**|[[u]]·([[v]] × [[w]])| = (área da base) × (altura)**, com área da base = ‖[[v]] × [[w]]‖.",
     "Se [[v]] e [[w]] estão no plano xy, [[v]] × [[w]] é perpendicular a esse plano: fica na direção de **[[k]] = (0, 0, 1)**.",
@@ -334,7 +389,11 @@
    ]
   },
   {
-   "ids": ["ga-s4-l4q1a", "ga-s4-l4q1b", "ga-s4-l4q1c"],
+   "ids": [
+    "ga-s4-l4q1a",
+    "ga-s4-l4q1b",
+    "ga-s4-l4q1c"
+   ],
    "decore": [
     "Vetorial: **X = A + t[[v]]**, com A o ponto e [[v]] o vetor diretor.",
     "Paramétricas: **x = x₀ + at, y = y₀ + bt, z = z₀ + ct**, com A = (x₀, y₀, z₀) e [[v]] = (a, b, c).",
@@ -348,7 +407,9 @@
    ]
   },
   {
-   "ids": ["ga-s4-l4q2"],
+   "ids": [
+    "ga-s4-l4q2"
+   ],
    "decore": [
     "Reta por A e B: ponto A e vetor **[[AB]] = B − A**. **X = A + t[[AB]]**.",
     "P pertence à reta quando existe UM t que dá as três coordenadas de P."
@@ -360,7 +421,9 @@
    ]
   },
   {
-   "ids": ["ga-s4-l4q3"],
+   "ids": [
+    "ga-s4-l4q3"
+   ],
    "decore": [
     "Ponto médio: **M = (A + B)/2**, coordenada por coordenada.",
     "Reta por M e C: ponto C (ou M) e vetor **[[MC]] = C − M**. Qualquer múltiplo não nulo desse vetor também serve.",
@@ -373,7 +436,9 @@
    ]
   },
   {
-   "ids": ["ga-s4-l4q4"],
+   "ids": [
+    "ga-s4-l4q4"
+   ],
    "decore": [
     "Lados paralelos: um vetor é **múltiplo** do outro, como [[PQ]] = k[[RS]].",
     "Lados do trapézio ABCD, em ordem: AB, BC, CD, DA, com [[AB]] = B − A, [[BC]] = C − B, [[CD]] = D − C e [[DA]] = A − D.",
@@ -387,7 +452,9 @@
    ]
   },
   {
-   "ids": ["ga-s4-l4q5"],
+   "ids": [
+    "ga-s4-l4q5"
+   ],
    "decore": [
     "Forma simétrica: **(x − x₀)/a = (y − y₀)/b = (z − z₀)/c**. O ponto é (x₀, y₀, z₀) e o vetor é (a, b, c).",
     "Numerador invertido: **(x₀ − x)/a = (x − x₀)/(−a)**. O sinal do vetor muda.",
@@ -400,7 +467,9 @@
    ]
   },
   {
-   "ids": ["ga-s4-l4q6"],
+   "ids": [
+    "ga-s4-l4q6"
+   ],
    "decore": [
     "Cada reta tem seu parâmetro: use **t** numa e **λ** (outra letra) na outra.",
     "Interseção: iguale x com x, y com y e z com z. Ache os dois parâmetros e use a **terceira equação como prova**.",
@@ -413,7 +482,9 @@
    ]
   },
   {
-   "ids": ["ga-s4-l4q7"],
+   "ids": [
+    "ga-s4-l4q7"
+   ],
    "decore": [
     "Os vértices são as interseções, um por par de retas: r e s, r e t, s e t. Cada par usa parâmetros de letras diferentes.",
     "Área do triângulo PQR: **‖[[PQ]] × [[PR]]‖/2**.",
@@ -427,7 +498,11 @@
    ]
   },
   {
-   "ids": ["ga-s5-l5q1a", "ga-s5-l5q1b", "ga-s5-l5q1c"],
+   "ids": [
+    "ga-s5-l5q1a",
+    "ga-s5-l5q1b",
+    "ga-s5-l5q1c"
+   ],
    "decore": [
     "Plano: **ax + by + cz + d = 0**, com **(a, b, c) = [[n]]**, o vetor normal.",
     "Valor de d: ponha o ponto A = (x₀, y₀, z₀): **d = −(a·x₀ + b·y₀ + c·z₀)**.",
@@ -441,7 +516,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l5q2"],
+   "ids": [
+    "ga-s5-l5q2"
+   ],
    "decore": [
     "Duas setas do mesmo ponto: **[[AB]] = B − A** e **[[AC]] = C − A**.",
     "Vetorial: **X = A + t[[AB]] + s[[AC]]**. Paramétricas: uma equação por coordenada.",
@@ -454,7 +531,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l5q3"],
+   "ids": [
+    "ga-s5-l5q3"
+   ],
    "decore": [
     "Reta de dois planos: resolva o sistema, ou use **direção = [[n₁]] × [[n₂]]** mais um ponto comum.",
     "Duas equações e três incógnitas: **uma incógnita fica livre** e vira o parâmetro.",
@@ -467,7 +546,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l5q4"],
+   "ids": [
+    "ga-s5-l5q4"
+   ],
    "decore": [
     "Plano que contém duas retas: normal **[[n]] = [[v₁]] × [[v₂]]** e ponto de uma delas.",
     "Reta simétrica (x − x₀)/a = (y − y₀)/b = (z − z₀)/c: ponto (x₀, y₀, z₀) e direção (a, b, c) lida nos denominadores.",
@@ -480,7 +561,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l5q5"],
+   "ids": [
+    "ga-s5-l5q5"
+   ],
    "decore": [
     "Ponto médio: **M = (A + B)/2**.",
     "Plano por três pontos: normal **[[M₁M₂]] × [[M₁M₃]]** e ponto M₁. Geral: **ax + by + cz + d = 0**.",
@@ -493,7 +576,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l5q6"],
+   "ids": [
+    "ga-s5-l5q6"
+   ],
    "decore": [
     "Ponto no plano: ao colocar as coordenadas na equação, o resultado tem de ser **0**.",
     "Dois pontos dão duas equações nas duas incógnitas: sistema 2×2, por substituição ou por soma."
@@ -505,7 +590,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l5q7"],
+   "ids": [
+    "ga-s5-l5q7"
+   ],
    "decore": [
     "Geral para paramétricas: **isole uma letra com coeficiente diferente de 0** e deixe as outras duas livres, como parâmetros.",
     "Exemplo com outros números: 2x + y − z − 4 = 0 dá z = 2x + y − 4. Com x = t e y = s: (t, s, 2t + s − 4).",
@@ -518,7 +605,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l5q8"],
+   "ids": [
+    "ga-s5-l5q8"
+   ],
    "decore": [
     "Paramétricas **x = x₀ + a₁t + a₂s, y = y₀ + b₁t + b₂s, z = z₀ + c₁t + c₂s**: ponto (x₀, y₀, z₀) com t = s = 0 e setas (a₁, b₁, c₁) e (a₂, b₂, c₂).",
     "Normal: **[[n]] = [[u]] × [[w]]**, com [[u]] = (a₁, b₁, c₁), a seta do t, e [[w]] = (a₂, b₂, c₂), a seta do s. O d vem de colocar o ponto na equação."
@@ -530,7 +619,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l5q9"],
+   "ids": [
+    "ga-s5-l5q9"
+   ],
    "decore": [
     "O ponto A está no plano das paramétricas quando existem **t e s** que dão as três coordenadas de A.",
     "Resolva duas equações e **teste a terceira**. Ou converta para a geral e coloque A."
@@ -542,7 +633,9 @@
    ]
   },
   {
-   "ids": ["ga-s4-av2-t1-q1-04"],
+   "ids": [
+    "ga-s4-av2-t1-q1-04"
+   ],
    "decore": [
     "Ponto médio: **M = (A + C)/2**.",
     "Reta por M e B: seta **[[MB]] = B − M**. Paramétricas: **x = x₀ + at, y = y₀ + bt, z = z₀ + ct**."
@@ -554,7 +647,9 @@
    ]
   },
   {
-   "ids": ["ga-s4-av2-t1-q1-05"],
+   "ids": [
+    "ga-s4-av2-t1-q1-05"
+   ],
    "decore": [
     "Se [[v]] é vetor diretor de r, **k[[v]] também é, para todo k ≠ 0**.",
     "Direção é a linha; sentido é o lado. Número negativo vira o sentido, não a direção."
@@ -566,7 +661,9 @@
    ]
   },
   {
-   "ids": ["ga-s4-av2-t1-q1-06"],
+   "ids": [
+    "ga-s4-av2-t1-q1-06"
+   ],
    "decore": [
     "Cada reta tem seu parâmetro: use **λ** numa e **t** na outra.",
     "Interseção: iguale x com x, y com y e z com z. Ache λ e t com duas equações e use a **terceira como prova**.",
@@ -579,7 +676,9 @@
    ]
   },
   {
-   "ids": ["ga-s4-av2-t1-q1-07"],
+   "ids": [
+    "ga-s4-av2-t1-q1-07"
+   ],
    "decore": [
     "A equação vetorial, assim como as paramétricas, existe para qualquer reta com um ponto e um vetor não nulo.",
     "Simétricas: **(x − x₀)/a = (y − y₀)/b = (z − z₀)/c** dividem por a, b e c. Exigem os três diferentes de 0."
@@ -591,7 +690,9 @@
    ]
   },
   {
-   "ids": ["ga-s4-av2-t1-q1-08"],
+   "ids": [
+    "ga-s4-av2-t1-q1-08"
+   ],
    "decore": [
     "Paramétricas vêm de **X = A + t[[v]]**. A pode ser qualquer ponto da reta e [[v]] qualquer múltiplo não nulo de um vetor diretor.",
     "Mesma reta com sistemas diferentes: os pontos são os mesmos, mas os valores de t não são."
@@ -603,7 +704,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q2-04"],
+   "ids": [
+    "ga-s5-av2-t1-q2-04"
+   ],
    "decore": [
     "Normal: **[[n]] = [[u]] × [[v]]**, com [[u]] e [[v]] os vetores diretores do plano.",
     "Geral: **ax + by + cz + d = 0**, com (a, b, c) = [[n]] e d pelo ponto."
@@ -615,7 +718,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q2-05"],
+   "ids": [
+    "ga-s5-av2-t1-q2-05"
+   ],
    "decore": [
     "P pertence à reta de dois planos quando **P zera as duas equações**.",
     "Planos que se cortam ('transversais') têm normais que não são múltiplos."
@@ -628,7 +733,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q2-06"],
+   "ids": [
+    "ga-s5-av2-t1-q2-06"
+   ],
    "decore": [
     "Vetor deitado num plano faz 90° com o normal desse plano: **[[d]]·[[n]] = 0**.",
     "Vetor perpendicular a dois vetores: o produto vetorial deles, **[[n₁]] × [[n₂]]**.",
@@ -641,7 +748,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q2-07"],
+   "ids": [
+    "ga-s5-av2-t1-q2-07"
+   ],
    "decore": [
     "Plano por três pontos: normal **[[P₁P₂]] × [[P₁P₃]]**, que precisa ser **diferente de [[0]]**.",
     "Produto vetorial nulo: os vetores são paralelos e os pontos estão **alinhados**."
@@ -653,7 +762,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q2-08"],
+   "ids": [
+    "ga-s5-av2-t1-q2-08"
+   ],
    "decore": [
     "Plano com uma reta e um ponto: duas setas deitadas no plano, a direção **[[v]]** da reta e **[[AP]] = P − A**, com A ponto da reta.",
     "Normal: **[[n]] = [[v]] × [[AP]]**. Geral: **ax + by + cz + d = 0**, com d pelo ponto."
@@ -665,7 +776,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q2-09"],
+   "ids": [
+    "ga-s5-av2-t1-q2-09"
+   ],
    "decore": [
     "Paramétricas do plano: **X = A + t[[u]] + s[[w]]**, com A qualquer ponto do plano e [[u]] e [[w]] duas setas deitadas no plano e não paralelas.",
     "Trocar o ponto ou as setas escreve o mesmo plano de outro jeito."
