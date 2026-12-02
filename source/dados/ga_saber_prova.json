@@ -8,7 +8,7 @@
    ],
    "decore": [
     "Regra do polígono: **[[AB]] + [[BC]] = [[AC]]** (a ponta de uma seta encosta no começo da outra).",
-    "Hexágono regular de centro O: cada lado tem o tamanho do raio, e lado paralelo a raio é o mesmo vetor. Ex.: **[[AB]] = [[OC]]** no hexágono ABCDEF.",
+    "Hexágono regular de centro O: cada lado tem o tamanho do raio, e lado paralelo a um raio **e no mesmo sentido** é o mesmo vetor. Ex.: **[[AB]] = [[OC]]** e **[[BC]] = [[OD]]**; já [[AB]] = −[[OF]] (sentido contrário).",
     "Pontos opostos pelo centro se anulam: **[[OA]] + [[OD]] = [[0]]**."
    ],
    "dicas": [
@@ -28,7 +28,7 @@
    ],
    "dicas": [
     "Faça uma coordenada por vez: primeiro todos os x, depois os y, depois os z.",
-    "O erro clássico é de sinal: 3·(−2) = −6 e −1 + (−4) = −5.",
+    "O erro clássico é de sinal: 3·(−2) = −6 e 4·(−3) = −12.",
     "Prova rápida: some as coordenadas de cada vetor. A mesma combinação dessas somas tem de dar a soma das coordenadas da resposta."
    ]
   },
@@ -44,7 +44,7 @@
    "dicas": [
     "Direção é a reta da seta; sentido é para que lado a ponta aponta.",
     "Ponto menos ponto dá vetor; ponto mais vetor dá ponto.",
-    "Leia com calma se o enunciado pede o mesmo sentido ou o contrário: muda o sinal de tudo."
+    "Leia com calma se o enunciado pede o mesmo sentido ou o contrário: o contrário troca o sinal de todas as coordenadas do vetor (o ponto P não muda)."
    ]
   },
   {
@@ -146,7 +146,7 @@
    ],
    "dicas": [
     "Qualquer ponto da reta serve de A, e qualquer múltiplo não nulo de [[v]] serve de diretor: a mesma reta tem infinitas equações.",
-    "Vetor diretor é qualquer seta paralela à reta, não uma seta única."
+    "Vetor diretor é qualquer seta não nula paralela à reta, não uma seta única."
    ]
   },
   {
@@ -175,7 +175,7 @@
     "O ponto sai com o sinal trocado do numerador: (x + 2) dá x₀ = −2.",
     "Com −y no numerador, passe o menos para o denominador: (−y + 3)/7 = (y − 3)/(−7).",
     "Termo sem denominador, como z − 4, tem denominador 1.",
-    "\"Qual vetor foi usado\" pede exatamente os denominadores escritos, não um múltiplo deles."
+    "\"Qual vetor foi usado\" pede os denominadores depois de deixar cada numerador na forma (letra − número), como na dica anterior: em (x + 2)/5 = (−y + 3)/7 = z − 4, o vetor é **(5, −7, 1)**, e não (5, 7, 1) nem um múltiplo."
    ]
   },
   {
@@ -453,7 +453,7 @@
     "ga-s6-av3-t1-q3-02"
    ],
    "decore": [
-    "x² + y² + z² + Dx + Ey + Fz + G = 0: **R² = D²/4 + E²/4 + F²/4 − G**.",
+    "Com tudo do lado esquerdo, x² + y² + z² + Dx + Ey + Fz + G = 0: **R² = D²/4 + E²/4 + F²/4 − G**. A constante que está à direita troca de sinal ao passar: em … = 2λ − 4, **G = 4 − 2λ** e R² = 2λ + 10.",
     "**R² > 0**: esfera. R² = 0: um ponto. R² < 0: vazio."
    ],
    "dicas": [
@@ -481,7 +481,7 @@
     "ga-s6-av3-t1-q4-01"
    ],
    "decore": [
-    "Elipse: **a² = b² + c²**, com a = semieixo MAIOR (o maior denominador).",
+    "Elipse: **a² = b² + c²**, com a = semieixo MAIOR (**a² é o maior denominador**).",
     "Os focos ficam no eixo do maior denominador, a **c** do centro."
    ],
    "dicas": [
@@ -514,7 +514,7 @@
    ],
    "dicas": [
     "Entre as duas folhas (|z| < c) não há superfície.",
-    "Substitua o plano e olhe o sinal do lado direito: positivo dá elipse, zero dá ponto, negativo dá vazio."
+    "Substitua o plano e deixe x² e y² com sinal de MAIS à esquerda: **x²/a² + y²/b² = k²/c² − 1**. Lado direito positivo dá elipse, zero dá ponto, negativo dá vazio. Ex.: z = 3 em −x²/9 − y²/4 + z²/25 = 1 dá x²/9 + y²/4 = 9/25 − 1 = −16/25, vazio."
    ]
   },
   {
@@ -549,10 +549,10 @@
     "ga-s6-av3-t1-q5-03"
    ],
    "decore": [
-    "Cortes de cada superfície: **elipsoide**: elipses (ou ponto); **paraboloide elíptico**: elipses e parábolas; **paraboloide hiperbólico**: hipérboles e parábolas; **hiperboloides**: elipses e hipérboles."
+    "Cortes de cada superfície: **elipsoide**: elipses (ou ponto); **paraboloide elíptico**: elipses e parábolas; **paraboloide hiperbólico**: hipérboles e parábolas; **hiperboloides**: elipses e hipérboles; **cone**: elipses e hipérboles (ou ponto e duas retas)."
    ],
    "dicas": [
-    "Parábola só aparece quando há uma letra no 1º grau: são os paraboloides.",
+    "Parábola só aparece quando há uma letra no 1º grau: são os paraboloides (e o cilindro parabólico).",
     "Hipérbole aparece quando há sinais opostos entre os quadrados."
    ]
   },
@@ -595,7 +595,7 @@
    ],
    "dicas": [
     "Monte a equação com os coeficientes dados antes de classificar.",
-    "Use os nomes exatos do Moodle: \"2 Planos Paralelos\", \"2 Planos Concorrentes\", \"1 Reta\", \"Conjunto Vazio\"."
+    "Use os nomes exatos do Moodle: \"2 Planos Paralelos\", \"2 Planos Concorrentes\", \"1 Plano\", \"1 Reta\", \"Ponto\", \"Conjunto Vazio\"."
    ]
   }
  ]
