@@ -240,11 +240,11 @@
   {
    "ids": ["ga-s6-av3-t1-q1-05"],
    "decore": [
-    "Elipse (x − h)²/a² + (y − k)²/b² = 1 vai de **h − √A até h + √A** em x e de **k − √B até k + √B** em y. Os semieixos são as RAÍZES dos denominadores (o maior deles é o a).",
+    "Elipse **(x − h)²/A + (y − k)²/B = 1** vai de **h − √A até h + √A** em x e de **k − √B até k + √B** em y. Os semieixos são as RAÍZES dos denominadores (o maior deles é o a).",
     "Tangente ao eixo y (x = 0): a distância do centro ao eixo, |h|, é igual ao semieixo horizontal, √A. Tangente ao eixo x (y = 0): |k| é igual ao semieixo vertical, √B."
    ],
    "dicas": [
-    "Complete os quadrados e divida para ter 1 antes de ler h, k, a e b.",
+    "Complete os quadrados e divida para ter 1 antes de ler h, k, A e B.",
     "Estar no terceiro quadrante não impede de encostar nos eixos: o que decide é a comparação do semieixo com a distância ao eixo.",
     "Exemplo com outros números: (x − 3)²/4 + (y − 2)²/9 = 1 vai de x = 1 a 5 (não toca x = 0) e de y = −1 a 5 (cruza y = 0).",
     "Tangente toca num ponto só: se a faixa passa do eixo, a curva corta; se não chega, não toca."
@@ -616,7 +616,7 @@
   {
    "ids": ["ga-s6-av3-t1-q2-08"],
    "decore": [
-    "Vértice = ponto médio entre foco e diretriz. **p** = distância do vértice ao foco.",
+    "Vértice = ponto médio entre foco e diretriz. A distância do vértice ao foco é **|p|**; o sinal de p vem do lado do foco (veja o segundo item do Decore).",
     "Parábola de eixo horizontal: **(y − k)² = 4p(x − h)**, com **p com sinal**: p positivo abre para a direita, p negativo abre para a esquerda (mesma convenção da Lista 10, Q10 e Q11). A parábola **abre para o lado do foco**, e p = (x do foco) − (x do vértice). Escreva só 4p: o sinal já está dentro do p."
    ],
    "dicas": [

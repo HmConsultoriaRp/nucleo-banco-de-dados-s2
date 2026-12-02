@@ -463,7 +463,7 @@
    "dicas": [
     "Some e subtraia as equações para eliminar uma letra.",
     "Cuidado com o sinal ao isolar a letra que sobrou.",
-    "Prova: um ponto da resposta, com qualquer valor do parâmetro, tem de satisfazer as DUAS equações originais (cada lado esquerdo dá o número do lado direito). Na forma geral, com a constante passada para a esquerda com o sinal trocado, aí sim cada uma zera."
+    "Prova: teste dois valores do parâmetro, por exemplo t = 0 e t = 1, nas DUAS equações originais: nos dois, cada lado esquerdo tem de dar o número do lado direito. Na forma geral, com a constante passada para a esquerda com o sinal trocado, aí sim cada uma zera. Um valor só não basta: uma alternativa errada pode passar no teste de um valor."
    ]
   },
   {
@@ -661,7 +661,7 @@
    "dicas": [
     "[[v]] e [[AP]] não podem ser paralelos. Se fossem, P estaria na reta.",
     "As alternativas diferem em sinais e números (inclusive no coeficiente de x). Cuidado com o sinal do d.",
-    "Prova: [[n]]·[[v]] = 0 e P zera a equação. A também zera."
+    "Prova: [[n]]·[[v]] = 0 e P zera a equação. O ponto A da reta também zera."
    ]
   },
   {

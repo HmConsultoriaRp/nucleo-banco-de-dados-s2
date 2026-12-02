@@ -39,7 +39,7 @@
     "Guarde o sinal de cada coeficiente: −x entra como −1 no normal.",
     "O d do plano dado não serve para o plano novo. Calcule o d de novo com o ponto do enunciado.",
     "Várias alternativas têm o mesmo normal e só diferem no d: a decisão está na conta do d, com o sinal certo.",
-    "Conferência: ponha o ponto do enunciado na equação final. Tem de dar 0."
+    "Conferência: ponha o ponto do enunciado na equação final (tem de dar 0) e confira, sinal por sinal, que os coeficientes de x, y e z são o normal certo. Só o ponto não basta: ele zera qualquer equação cujo d saiu dele, mesmo com o normal errado."
    ]
   },
   {

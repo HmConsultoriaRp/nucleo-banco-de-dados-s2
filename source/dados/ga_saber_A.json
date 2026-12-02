@@ -77,7 +77,7 @@
   {
    "ids": ["ga-s1-l1q6d", "ga-s1-l1q6e"],
    "decore": [
-    "Hexágono regular de centro O: cada lado tem o tamanho do raio. Vetor paralelo só é igual se tiver o **mesmo sentido e o mesmo tamanho**: [[AD]] tem o sentido de [[BC]], mas [[AD]] = 2[[BC]]. Ex.:**[[AB]] = [[OC]]** e **[[BC]] = [[OD]]**; já [[AB]] = −[[OF]].",
+    "Hexágono regular de centro O: cada lado tem o tamanho do raio. Vetor paralelo só é igual se tiver o **mesmo sentido e o mesmo tamanho**: [[AD]] tem o sentido de [[BC]], mas [[AD]] = 2[[BC]]. Ex.: **[[AB]] = [[OC]]** e **[[BC]] = [[OD]]**; já [[AB]] = −[[OF]].",
     "Pontos opostos pelo centro se anulam: **[[OA]] + [[OD]] = [[0]]**, e **[[AO]] = [[OD]]**."
    ],
    "dicas": [
