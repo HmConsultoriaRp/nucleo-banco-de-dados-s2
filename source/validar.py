@@ -245,6 +245,18 @@ def main(paths):
             erros.append(f"{arq}: disciplina deve ser 'ga' ou 'lp'")
         for s in d.get("semanas", []):
             checa_semana(arq, s)
+        # 01/12/2026: quadros "o que você precisa saber" (decore + dicas quentes), ligados a questões por id
+        for i, sb in enumerate(d.get("saber", []) or []):
+            onde = f"{arq}:saber[{i}]"
+            if not isinstance(sb.get("ids"), list) or not sb["ids"]:
+                erros.append(f"{onde}: falta a lista ids")
+            for k, mn, mx in (("decore", 1, 6), ("dicas", 1, 5)):
+                lista = sb.get(k)
+                if not isinstance(lista, list) or not mn <= len(lista) <= mx:
+                    erros.append(f"{onde}: {k} deve ter {mn} a {mx} itens")
+                    continue
+                for j, t in enumerate(lista):
+                    checa_texto(f"{onde}.{k}[{j}]", t)
         qs = d.get("questoes", [])
         if len(qs) > 8:
             avisos.append(f"{arq}: {len(qs)} questões num arquivo (combinado: até 6)")

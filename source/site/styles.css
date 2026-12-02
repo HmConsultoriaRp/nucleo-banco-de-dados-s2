@@ -310,6 +310,17 @@ body[data-subject=lp] .lens-panel{border-left-color:var(--coral)}
 .ouro:before{content:"★";position:absolute;right:18px;top:13px;color:#c68d00;font-size:20px}
 .ouro span{display:block;margin-bottom:7px;color:#775300;font:800 12px var(--font-display);letter-spacing:.1em;text-transform:uppercase}
 .ouro p{margin:0}
+/* quadro "Para a prova: o que você precisa saber" (01/12/2026) */
+.saber{margin:16px 0;max-width:860px;padding:18px 22px 12px;border:1px solid var(--line);border-left:6px solid var(--blue);background:var(--white);font-size:14px;line-height:1.6}
+.saber>span{display:block;margin-bottom:10px;color:var(--blue-deep);font:800 12px var(--font-display);letter-spacing:.1em;text-transform:uppercase}
+.saber-cols{display:grid;grid-template-columns:1.15fr 1fr;gap:18px}
+.saber-rot{display:block;margin-bottom:6px;color:var(--muted);font:700 10px var(--font-body);letter-spacing:.14em;text-transform:uppercase}
+.saber ul{margin:0;padding-left:18px}
+.saber li{margin:0 0 7px}
+.rev-saber{margin-top:8px}
+.rev-saber summary{cursor:pointer;font-size:12px;color:var(--blue-deep);font-weight:700}
+.rev-saber .saber{margin:8px 0 0}
+@media (max-width:640px){.saber-cols{grid-template-columns:1fr;gap:6px}.saber{padding:16px 16px 10px}}
 .outras{margin-top:14px;border:1px solid var(--line);background:var(--white)}
 .outras summary{padding:12px 16px;font-weight:600;font-size:13px;cursor:pointer}
 .outras ul{margin:0;padding:0 16px 12px;list-style:none}

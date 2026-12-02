@@ -37,6 +37,7 @@ function agoraBrasil() {
 function main(saida) {
   const disc = { ga: { semanas: {}, questoes: [], vocabulario: null }, lp: { semanas: {}, questoes: [], vocabulario: null } };
   const ids = new Set();
+  const saberes = [];   // quadros "o que você precisa saber" (01/12/2026), ligados às questões depois
   const arquivos = fs.readdirSync(DADOS).filter((n) => n.endsWith('.json')).sort((a, b) => natural.compare(a, b));
 
   for (const nome of arquivos) {
@@ -55,6 +56,17 @@ function main(saida) {
       if (ids.has(q.id)) throw new Error(`id repetido: ${q.id} (${nome})`);
       ids.add(q.id);
       alvo.questoes.push(q);
+    }
+    for (const sb of d.saber || []) saberes.push({ disc: d.disciplina, nome, sb });
+  }
+
+  // Cada quadro vale para todas as questões de "ids" (a semelhante do simulado e a original do Moodle)
+  for (const { disc: dd, nome, sb } of saberes) {
+    for (const id of sb.ids) {
+      const q = disc[dd].questoes.find((x) => x.id === id);
+      if (!q) throw new Error(`saber em ${nome}: questão ${id} não existe`);
+      if (q.saber) throw new Error(`saber em ${nome}: questão ${id} com dois quadros`);
+      q.saber = { decore: sb.decore, dicas: sb.dicas };
     }
   }
 

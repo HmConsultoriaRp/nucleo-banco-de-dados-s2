@@ -77,7 +77,14 @@
   function grupoProva(q) { return q.origem.split(' · Q')[0].replace('Semelhante à Avaliação', 'Simulado da prova'); }
 
   // ---------- estado da tela ----------
-  var ui = { disc: 'ga', sem: 1, view: 'questao', qid: null, filtro: 'todas', revelado: {}, dica: {}, lente: {}, projeto: false, pf: 'pedido' };
+  var ui = { disc: 'ga', sem: 1, view: 'questao', qid: null, filtro: 'todas', revelado: {}, dica: {}, saber: {}, lente: {}, projeto: false, pf: 'pedido' };
+  // quadro "Para a prova: o que você precisa saber" (01/12/2026): fórmulas para decorar + dicas quentes
+  function htmlSaber(sb) {
+    var lista = function (xs) { return '<ul>' + xs.map(function (x) { return '<li>' + md(x) + '</li>'; }).join('') + '</ul>'; };
+    return '<aside class="saber"><span>Para a prova: o que você precisa saber</span><div class="saber-cols">' +
+      '<div><b class="saber-rot">Decore</b>' + lista(sb.decore || []) + '</div>' +
+      '<div><b class="saber-rot">Dicas quentes</b>' + lista(sb.dicas || []) + '</div></div></aside>';
+  }
   var figuras = [];
 
   // ---------- progresso ----------
@@ -884,6 +891,7 @@
       return '<button class="alt ' + cls + '" data-alt="' + i + '"' + (r ? ' disabled' : '') + '><span class="l">' + 'ABCDE'[i] + '</span><span>' + md(a.t) + '</span><span class="m"></span></button>';
     }).join('') + '</div>';
     h += '<div class="q-actions">' + (!r ? '<button class="ghost" data-acao="dica">Uma dica</button>' : '') +
+      (!aberto && q.saber ? '<button class="ghost" data-acao="saber">' + (ui.saber[q.id] ? 'Esconder o que saber' : 'O que preciso saber') + '</button>' : '') +
       (!aberto ? '<button class="ghost" data-acao="revelar">Ver explicação sem responder</button>' : '') +
       (r ? '<button class="ghost" data-acao="refazer">Refazer esta questão</button>' : '') +
       (r || aberto ? '<button class="ghost" data-nav="1">Próxima questão →</button>' : '') +
@@ -894,6 +902,7 @@
       if (r.ok) h += '<div class="feedback"><strong>Isso: ' + 'ABCDE'[r.e] + '.</strong>' + md(q.resposta) + '</div>';
       else h += '<div class="feedback bad"><strong>Não é ' + 'ABCDE'[r.e] + '. A certa é ' + 'ABCDE'[q.alternativas.indexOf(certa)] + '.</strong>' + md(q.alternativas[r.e].erro || '') + '</div>';
     }
+    if (q.saber && (aberto || ui.saber[q.id])) h += htmlSaber(q.saber);
     if (aberto) {
       h += '<section class="jeitos"><div class="jeitos-head"><h3>Jeitos de entender</h3><p>Cada aba é um caminho diferente para a mesma resposta. Se um não encaixar, tente outro.</p></div>';
       if (q.codigo) h += '<div id="mesa-q"></div>';
@@ -920,6 +929,7 @@
     $$('[data-alt]', el).forEach(function (b) { b.addEventListener('click', function () { responder(q, +b.dataset.alt); }); });
     $$('[data-nav]', el).forEach(function (b) { b.addEventListener('click', function () { navegar(+b.dataset.nav); }); });
     var bd = $('[data-acao="dica"]', el); if (bd) bd.addEventListener('click', function () { ui.dica[q.id] = true; renderQuestao(); });
+    var bsb = $('[data-acao="saber"]', el); if (bsb) bsb.addEventListener('click', function () { ui.saber[q.id] = !ui.saber[q.id]; renderQuestao(); });
     var br = $('[data-acao="revelar"]', el); if (br) br.addEventListener('click', function () { ui.revelado[q.id] = true; renderQuestao(); });
     var bf = $('[data-acao="refazer"]', el); if (bf) bf.addEventListener('click', function () { delete st.resp[q.id]; delete ui.revelado[q.id]; salva(); atualizaTudo(); });
   }
@@ -1601,7 +1611,7 @@
   }
   function renderSimCard() {
     var html = '';
-    [['prova', 'Prova de Geometria'], ['ga', 'Geometria'], ['lp', 'Lógica'], ['misto', 'Misto']].forEach(function (x) {
+    [['prova', 'Prova · básico'], ['ga', 'Geometria · completo'], ['lp', 'Lógica'], ['misto', 'Misto']].forEach(function (x) {
       var r = st.sim[x[0]];
       html += '<div class="sim-row"><span><b>' + x[1] + '</b></span>' + (r ? '<strong>' + fmtNota(r.nota) + '</strong><small>' + r.acertos + ' de ' + r.total + '<br>' + esc(r.data) + '</small>' : '<small>ainda não feito</small>') + '</div>';
     });
@@ -1644,7 +1654,9 @@
       var e = sim.resp[i], ok = q.alternativas[e] && q.alternativas[e].certa;
       var ci = q.alternativas.map(function (a) { return !!a.certa; }).indexOf(true);
       return '<div class="review-item"><span class="mk ' + (ok ? 'ok' : 'bad') + '">' + (ok ? '✓' : '✗') + '</span><div><b>' + esc(NOME[q.disc]) + ' · ' + esc(q.origem) + ' · ' + esc(q.tema) + '</b>' +
-        '<p>' + (ok ? 'Você marcou ' + 'ABCDE'[e] + '. ' + md(q.resposta) : 'Você marcou ' + 'ABCDE'[e] + '; a certa é ' + 'ABCDE'[ci] + '. ' + md(q.alternativas[e].erro || '')) + '</p></div><button class="ghost" data-rever="' + q.id + '">rever</button></div>';
+        '<p>' + (ok ? 'Você marcou ' + 'ABCDE'[e] + '. ' + md(q.resposta) : 'Você marcou ' + 'ABCDE'[e] + '; a certa é ' + 'ABCDE'[ci] + '. ' + md(q.alternativas[e].erro || '')) + '</p>' +
+        (q.saber ? '<details class="rev-saber"' + (ok ? '' : ' open') + '><summary>O que preciso saber</summary>' + htmlSaber(q.saber) + '</details>' : '') +
+        '</div><button class="ghost" data-rever="' + q.id + '">rever</button></div>';
     }).join('');
     $$('[data-rever]').forEach(function (b) {
       b.addEventListener('click', function () {

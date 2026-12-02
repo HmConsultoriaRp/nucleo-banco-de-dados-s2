@@ -1,0 +1,602 @@
+{
+ "disciplina": "ga",
+ "saber": [
+  {
+   "ids": [
+    "ga-s1-sp1-t1-q01",
+    "ga-s1-av1-t1-q01"
+   ],
+   "decore": [
+    "Regra do polígono: **[[AB]] + [[BC]] = [[AC]]** (a ponta de uma seta encosta no começo da outra).",
+    "Hexágono regular de centro O: cada lado tem o tamanho do raio, e lado paralelo a raio é o mesmo vetor. Ex.: **[[AB]] = [[OC]]** no hexágono ABCDEF.",
+    "Pontos opostos pelo centro se anulam: **[[OA]] + [[OD]] = [[0]]**."
+   ],
+   "dicas": [
+    "Troque cada vetor por um igual que comece onde o anterior termina e ande pela figura.",
+    "Vetor não tem endereço fixo: pode deslizar pela figura sem girar e sem esticar.",
+    "Se o caminho volta ao ponto de partida, a soma é o vetor nulo."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s1-sp1-t1-q02",
+    "ga-s1-av1-t1-q02"
+   ],
+   "decore": [
+    "Escalar vezes vetor: **k·(x, y, z) = (kx, ky, kz)**.",
+    "Soma: **(a, b, c) + (d, e, f) = (a + d, b + e, c + f)**."
+   ],
+   "dicas": [
+    "Faça uma coordenada por vez: primeiro todos os x, depois os y, depois os z.",
+    "O erro clássico é de sinal: 3·(−2) = −6 e −1 + (−4) = −5.",
+    "Prova rápida: some as coordenadas de cada vetor. A mesma combinação dessas somas tem de dar a soma das coordenadas da resposta."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s1-sp1-t1-q03",
+    "ga-s1-av1-t1-q03"
+   ],
+   "decore": [
+    "Ponto final: **Q = P + [[v]]** (ponto mais vetor dá ponto).",
+    "Mesma direção, mesma norma e mesmo sentido: **[[v]] = [[u]]**. Sentido contrário: **[[v]] = −[[u]]**."
+   ],
+   "dicas": [
+    "Direção é a reta da seta; sentido é para que lado a ponta aponta.",
+    "Ponto menos ponto dá vetor; ponto mais vetor dá ponto.",
+    "Leia com calma se o enunciado pede o mesmo sentido ou o contrário: muda o sinal de tudo."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s2-sp1-t1-q2-01",
+    "ga-s1-av1-t1-q2-01"
+   ],
+   "decore": [
+    "Área do triângulo ABC: **‖[[AB]] × [[AC]]‖/2**. Área do paralelogramo: **‖[[u]] × [[v]]‖**.",
+    "Produto vetorial: **[[u]] × [[v]] = (y₁z₂ − z₁y₂, z₁x₂ − x₁z₂, x₁y₂ − y₁x₂)**."
+   ],
+   "dicas": [
+    "Os dois vetores saem do MESMO vértice: [[AB]] e [[AC]], ambos a partir de A.",
+    "No triângulo, não esqueça de dividir por 2.",
+    "A 2ª coordenada do vetorial é a que mais erra o sinal: monte o determinante com i, j, k e lembre do menos no meio."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s2-sp1-t1-q2-02",
+    "ga-s1-av1-t1-q2-02"
+   ],
+   "decore": [
+    "**[[u]] · [[v]] = ‖[[u]]‖‖[[v]]‖·cos θ**",
+    "**‖[[u]] × [[v]]‖ = ‖[[u]]‖‖[[v]]‖·sen θ**"
+   ],
+   "dicas": [
+    "Escalar igual a 0: cos θ = 0, então **ortogonais**. Vetorial igual ao vetor nulo: sen θ = 0, então **paralelos**.",
+    "Escalar igual a ‖[[u]]‖‖[[v]]‖: cos θ = 1, paralelos de mesmo sentido. Igual a −‖[[u]]‖‖[[v]]‖: sentidos opostos.",
+    "‖[[u]] × [[v]]‖ igual a ‖[[u]]‖‖[[v]]‖ é o máximo do seno: os vetores são ortogonais."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s2-sp1-t1-q2-03",
+    "ga-s1-av1-t1-q2-03"
+   ],
+   "decore": [
+    "Escalar comuta: **[[u]] · [[v]] = [[v]] · [[u]]**. Vetorial troca o sinal: **[[u]] × [[v]] = −[[v]] × [[u]]**.",
+    "Projeção de [[v]] sobre [[u]]: **projᵤ[[v]] = ([[u]] · [[v]]/‖[[u]]‖²)·[[u]]**.",
+    "Sempre vale **‖[[u]] × [[v]]‖ ≤ ‖[[u]]‖‖[[v]]‖** (o seno não passa de 1)."
+   ],
+   "dicas": [
+    "Vetores não nulos não garantem produto diferente de zero: ortogonais têm escalar 0, paralelos têm vetorial nulo.",
+    "Paralelos: a projeção de [[v]] sobre [[u]] é o próprio [[v]]. Ortogonais: a projeção é o vetor nulo.",
+    "Em \"existe x que torna ortogonais\", iguale o escalar a 0 e veja se a equação tem raiz real."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s3-sp1-t1-q3-01",
+    "ga-s1-av1-t1-q3-01"
+   ],
+   "decore": [
+    "Volume do paralelepípedo: **|[[u]] · ([[v]] × [[w]])|**, o módulo do produto misto.",
+    "Produto misto igual a 0 **↔** os três vetores são coplanares (paralelepípedo achatado, sem volume)."
+   ],
+   "dicas": [
+    "Combinação de [[u]] e [[v]] (como [[u]] + [[v]] ou 2[[u]] − [[v]]) fica no mesmo plano: volume 0.",
+    "[[u]] × [[v]] é perpendicular ao plano de [[u]] e [[v]]: sai do plano e dá volume ‖[[u]] × [[v]]‖², se [[u]] e [[v]] não forem paralelos."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s3-sp1-t1-q3-02",
+    "ga-s1-av1-t1-q3-02"
+   ],
+   "decore": [
+    "Coplanares **↔ det = 0**, com os três vetores nas linhas do determinante.",
+    "Determinante 3×3 pela 1ª linha: **a(ei − fh) − b(di − fg) + c(dh − eg)**."
+   ],
+   "dicas": [
+    "O sinal de menos do termo do meio é o erro número 1.",
+    "Monte a equação em m, iguale a zero e resolva. Confira substituindo o m de volta."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s3-sp1-t1-q3-03",
+    "ga-s1-av1-t1-q3-03"
+   ],
+   "decore": [
+    "Volume do paralelepípedo: **V = |det|**, com [[u]], [[v]] e [[w]] nas linhas.",
+    "Volume do tetraedro com as mesmas arestas: **|det|/6**."
+   ],
+   "dicas": [
+    "Volume nunca é negativo: se o determinante der −18, o volume é 18.",
+    "No paralelepípedo não se divide por nada; o /6 é só do tetraedro (e o /2 é da área do triângulo)."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s4-sp2-t1-q1-01",
+    "ga-s4-av2-t1-q1-01"
+   ],
+   "decore": [
+    "Equação vetorial da reta: **X = A + t·[[v]]**, t ∈ ℝ (A é um ponto da reta, [[v]] é o vetor diretor).",
+    "Paramétricas: **x = x₀ + at, y = y₀ + bt, z = z₀ + ct**."
+   ],
+   "dicas": [
+    "Qualquer ponto da reta serve de A, e qualquer múltiplo não nulo de [[v]] serve de diretor: a mesma reta tem infinitas equações.",
+    "Vetor diretor é qualquer seta paralela à reta, não uma seta única."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s4-sp2-t1-q1-02",
+    "ga-s4-av2-t1-q1-02"
+   ],
+   "decore": [
+    "Reta por A e B: **X = A + t·[[AB]]**, com **[[AB]] = B − A**."
+   ],
+   "dicas": [
+    "Use a coordenada conhecida de P para achar t; depois calcule as outras com o MESMO t.",
+    "Um único t vale para as três coordenadas.",
+    "Confira: P − A tem de ser múltiplo de [[AB]]."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s4-sp2-t1-q1-03",
+    "ga-s4-av2-t1-q1-03"
+   ],
+   "decore": [
+    "Simétrica: **(x − x₀)/a = (y − y₀)/b = (z − z₀)/c** → ponto **(x₀, y₀, z₀)** e diretor **(a, b, c)**."
+   ],
+   "dicas": [
+    "O ponto sai com o sinal trocado do numerador: (x + 2) dá x₀ = −2.",
+    "Com −y no numerador, passe o menos para o denominador: (−y + 3)/7 = (y − 3)/(−7).",
+    "Termo sem denominador, como z − 4, tem denominador 1.",
+    "\"Qual vetor foi usado\" pede exatamente os denominadores escritos, não um múltiplo deles."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s5-sp2-t1-q2-01",
+    "ga-s5-av2-t1-q2-01"
+   ],
+   "decore": [
+    "Equações paramétricas do plano: **X = A + t·[[u]] + s·[[v]]**."
+   ],
+   "dicas": [
+    "Use duas coordenadas para achar t e s (sistema 2×2) e teste a terceira com os mesmos t e s.",
+    "Se a terceira não bater, o ponto está fora do plano. Acertar só duas não basta.",
+    "Caminho alternativo: passe para a equação geral (normal = [[u]] × [[v]]) e substitua o ponto."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s5-sp2-t1-q2-02",
+    "ga-s5-av2-t1-q2-02"
+   ],
+   "decore": [
+    "Normal do plano por A, B e C: **[[n]] = [[AB]] × [[AC]]**.",
+    "Equação geral: **ax + by + cz + d = 0**, com (a, b, c) = [[n]].",
+    "**d = −(a·x₀ + b·y₀ + c·z₀)**, usando um dos pontos."
+   ],
+   "dicas": [
+    "Confira substituindo os TRÊS pontos: todos têm de dar 0.",
+    "A mesma equação multiplicada por um número diferente de zero é o mesmo plano: compare proporções."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s5-sp2-t1-q2-03",
+    "ga-s5-av2-t1-q2-03"
+   ],
+   "decore": [
+    "Plano: **X = A + t·[[u]] + s·[[v]]**, com [[u]] e [[v]] deitados no plano e não paralelos.",
+    "Na equação geral **ax + by + cz + d = 0**, (a, b, c) é um vetor normal."
+   ],
+   "dicas": [
+    "Infinitos pontos de partida e infinitos pares de setas: o plano tem infinitas equações vetoriais.",
+    "Qualquer múltiplo não nulo de um normal também é normal: o normal não é único."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s5-sp2-t1-q3-01",
+    "ga-s5-av2-t1-q3-01"
+   ],
+   "decore": [
+    "Duas retas no espaço: **paralelas** (distintas ou coincidentes), **concorrentes** ou **reversas**.",
+    "Direções não paralelas: produto misto **[[[AB]], [[r]], [[s]]] = 0 → concorrentes; ≠ 0 → reversas** (A em r, B em s)."
+   ],
+   "dicas": [
+    "No plano, retas sem ponto comum são paralelas; no espaço, também podem ser reversas.",
+    "Reversas não se cruzam e não são paralelas: não existe plano que contenha as duas."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s5-sp2-t1-q3-02",
+    "ga-s5-av2-t1-q3-02"
+   ],
+   "decore": [
+    "Ortogonais: **[[r]] · [[s]] = 0** (90° entre as direções, se cruzando ou não).",
+    "Perpendiculares: **ortogonais E concorrentes** (se cortam)."
+   ],
+   "dicas": [
+    "Toda perpendicular é ortogonal; nem toda ortogonal é perpendicular, porque pode ser reversa.",
+    "Essa é a convenção do professor, confirmada na avaliação."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s5-sp2-t1-q3-03",
+    "ga-s5-av2-t1-q3-03"
+   ],
+   "decore": [
+    "Planos paralelos têm o mesmo normal: **mantenha a, b, c e troque só o d**.",
+    "**d = −(a·x₀ + b·y₀ + c·z₀)**, com o ponto dado."
+   ],
+   "dicas": [
+    "A resposta pode vir multiplicada (por −2, por −3): divida para comparar.",
+    "Teste o ponto na alternativa: tem de dar 0.",
+    "Coeficientes que não são proporcionais aos do plano dado: não é paralelo."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s5-sp2-t1-q4-01",
+    "ga-s5-av2-t1-q4-01"
+   ],
+   "decore": [
+    "Reta × plano: **sen θ = |[[v]] · [[n]]|/(‖[[v]]‖‖[[n]]‖)** ([[v]] diretor da reta, [[n]] normal do plano).",
+    "Notáveis: **sen 30° = 1/2, sen 45° = √2/2, sen 60° = √3/2**."
+   ],
+   "dicas": [
+    "Reta × plano usa SENO, porque o normal é perpendicular ao plano.",
+    "Usar cosseno por engano dá o complemento: 60° no lugar de 30°."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s5-sp2-t1-q4-02",
+    "ga-s5-av2-t1-q4-02"
+   ],
+   "decore": [
+    "Entre planos: **cos θ = |[[n₁]] · [[n₂]]|/(‖[[n₁]]‖‖[[n₂]]‖)**.",
+    "Normal por três pontos: **[[AB]] × [[AC]]**. Plano por D e E paralelo ao eixo x: **[[DE]] × (1, 0, 0)**."
+   ],
+   "dicas": [
+    "Entre planos o ângulo fica em [0°, 90°]: use o módulo do produto escalar.",
+    "Plano paralelo a um eixo tem o vetor do eixo deitado nele (eixo y: (0, 1, 0); eixo z: (0, 0, 1))."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s5-sp2-t1-q4-03",
+    "ga-s5-av2-t1-q4-03"
+   ],
+   "decore": [
+    "Ângulo entre vetores: **[0, π]** (cosseno com sinal).",
+    "Entre retas, entre planos e entre reta e plano: **[0, π/2]** (com módulo)."
+   ],
+   "dicas": [
+    "Reta não tem sentido, só direção: por isso o ângulo é sempre o menor, até 90°.",
+    "\"Retas em [0, π]\" é FALSO para o professor (confirmado na nota da avaliação)."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s5-sp2-t1-q5-01",
+    "ga-s5-av2-t1-q5-01"
+   ],
+   "decore": [
+    "Normais com **det ≠ 0** → os três planos têm **um único ponto** comum.",
+    "**det = 0** e nenhum par paralelo → **reta comum** ou **três retas paralelas** (prisma)."
+   ],
+   "dicas": [
+    "Com det = 0, ache um ponto da reta π₁ ∩ π₂ e teste em π₃: satisfaz → reta comum; não satisfaz → três retas paralelas.",
+    "Normais proporcionais: planos paralelos (ou coincidentes, se a equação inteira for proporcional)."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s5-sp2-t1-q5-02",
+    "ga-s5-av2-t1-q5-02"
+   ],
+   "decore": [
+    "Distância entre planos paralelos: **|d₁ − d₂|/√(a² + b² + c²)**, com os mesmos a, b, c nos dois."
+   ],
+   "dicas": [
+    "Antes, deixe os dois planos com os MESMOS a, b, c (multiplique ou divida um deles).",
+    "Na raiz entram os quadrados: √(1 + 4 + 4) = 3, e não 1 + 2 + 2.",
+    "Cuidado com o sinal: |7 − (−5)| = 12."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s5-sp2-t1-q5-03",
+    "ga-s5-av2-t1-q5-03"
+   ],
+   "decore": [
+    "**[[r]] · [[n]] ≠ 0** → reta concorrente ao plano (fura), distância 0.",
+    "**[[r]] · [[n]] = 0** → reta paralela ou contida: teste um ponto da reta no plano."
+   ],
+   "dicas": [
+    "Ponto da reta satisfaz o plano → contida (d = 0); não satisfaz → paralela (d > 0).",
+    "Reta perpendicular ao plano é o caso [[r]] paralelo a [[n]], e não [[r]] · [[n]] = 0."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q1-01",
+    "ga-s6-av3-t1-q1-01"
+   ],
+   "decore": [
+    "Circunferência: **(x − h)² + (y − k)² = r²**, centro (h, k) e raio r.",
+    "Na forma x² + y² + Dx + Ey + F = 0: **centro (−D/2, −E/2)** e **r² = D²/4 + E²/4 − F**."
+   ],
+   "dicas": [
+    "O centro tem o sinal trocado: (x − 3)² dá h = 3; (x + 4)² dá h = −4.",
+    "A equação pede r², não r: raio 6 vira 36.",
+    "Leia com atenção como o novo centro é montado (trocar a com b, mudar sinal) antes de escrever."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q1-02",
+    "ga-s6-av3-t1-q1-02"
+   ],
+   "decore": [
+    "O ponto pertence à elipse **x²/a² + y²/b² = 1** quando a conta dá **exatamente 1** (menor que 1: dentro; maior: fora)."
+   ],
+   "dicas": [
+    "Eleve o número e a raiz separadamente: (2√3)² = 4·3 = 12 e (4√5/3)² = 16·5/9 = 80/9.",
+    "Estar dentro dos limites de x e de y não basta: tem de dar exatamente 1."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q1-03",
+    "ga-s6-av3-t1-q1-03"
+   ],
+   "decore": [
+    "Elipse com **a = b**: x² + y² = a², **circunferência** de raio a.",
+    "Hipérbole com a = b: x² − y² = a², **continua hipérbole**."
+   ],
+   "dicas": [
+    "O sinal entre os termos decide: mais é elipse (ou circunferência); menos é hipérbole."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q2-01",
+    "ga-s6-av3-t1-q2-01"
+   ],
+   "decore": [
+    "**x²/a² − y²/b² = 1** corta só o eixo x, nos vértices **(±a, 0)**.",
+    "**−x²/b² + y²/a² = 1** corta só o eixo y, em **(0, ±a)**."
+   ],
+   "dicas": [
+    "Para saber se corta um eixo, zere a outra letra: se sobrar quadrado igual a número negativo, não corta.",
+    "O termo positivo diz o eixo dos vértices e dos focos."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q2-02",
+    "ga-s6-av3-t1-q2-02"
+   ],
+   "decore": [
+    "Hipérbole: **c² = a² + b²**. Elipse: **a² = b² + c²**.",
+    "Excentricidade: **e = c/a** (hipérbole: e > 1; elipse: 0 ≤ e < 1).",
+    "Na hipérbole, **a² é o denominador do termo POSITIVO**, mesmo que seja o menor."
+   ],
+   "dicas": [
+    "Primeiro deixe igual a 1: x² − 3y² + 3 = 0 vira y²/1 − x²/3 = 1.",
+    "Excentricidade de hipérbole menor que 1 é sinal de conta errada."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q2-03",
+    "ga-s6-av3-t1-q2-03"
+   ],
+   "decore": [
+    "**(y − k)² = 4p(x − h)**: vértice (h, k), **foco (h + p, k)**, diretriz x = h − p.",
+    "**(x − h)² = 4p(y − k)**: vértice (h, k), **foco (h, k + p)**, diretriz y = k − p."
+   ],
+   "dicas": [
+    "Complete o quadrado da letra que está ao quadrado; a outra fica no 1º grau.",
+    "p negativo: a parábola abre para o lado negativo (esquerda ou para baixo).",
+    "O foco fica do lado para onde a parábola abre, a |p| do vértice."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q3-01",
+    "ga-s6-av3-t1-q3-01"
+   ],
+   "decore": [
+    "Esfera: **(x − a)² + (y − b)² + (z − c)² = R²**.",
+    "Corte por plano a distância d do centro: **r² = R² − d²** (Pitágoras)."
+   ],
+   "dicas": [
+    "O centro do círculo do corte é o centro da esfera levado ao plano: no plano x = 0, zere o x do centro.",
+    "Atalho: substitua o plano (x = 0 ou z = 0) e complete os quadrados que sobram."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q3-02",
+    "ga-s6-av3-t1-q3-02"
+   ],
+   "decore": [
+    "x² + y² + z² + Dx + Ey + Fz + G = 0: **R² = D²/4 + E²/4 + F²/4 − G**.",
+    "**R² > 0**: esfera. R² = 0: um ponto. R² < 0: vazio."
+   ],
+   "dicas": [
+    "Complete os quadrados e exija lado direito maior que zero.",
+    "A desigualdade é estrita: \"≥\" inclui o caso em que sobra só um ponto."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q3-03",
+    "ga-s6-av3-t1-q3-03"
+   ],
+   "decore": [
+    "Reta perpendicular ao plano: **diretor = normal do plano (a, b, c)**.",
+    "Reta com um diâmetro passa pelo centro: **X = C + λ·[[n]]**."
+   ],
+   "dicas": [
+    "O centro sai completando quadrados: x² − 4x vira (x − 2)², então o x do centro é 2.",
+    "Ponto = centro da esfera; seta = normal do plano. Não troque os papéis."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q4-01",
+    "ga-s6-av3-t1-q4-01"
+   ],
+   "decore": [
+    "Elipse: **a² = b² + c²**, com a = semieixo MAIOR (o maior denominador).",
+    "Os focos ficam no eixo do maior denominador, a **c** do centro."
+   ],
+   "dicas": [
+    "Substitua o plano do corte, passe o número para a direita e divida para ficar igual a 1.",
+    "O foco mantém a coordenada do plano de corte (por exemplo, y = 6)."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q4-02",
+    "ga-s6-av3-t1-q4-02"
+   ],
+   "decore": [
+    "Elipsoide: **x²/a² + y²/b² + z²/c² = 1**.",
+    "Esfera = elipsoide com **a = b = c** (caso particular)."
+   ],
+   "dicas": [
+    "A esfera é caso particular do elipsoide, e não o contrário.",
+    "Dois denominadores iguais não bastam: precisa dos três."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q4-03",
+    "ga-s6-av3-t1-q4-03"
+   ],
+   "decore": [
+    "Hiperboloide de duas folhas: **−x²/a² − y²/b² + z²/c² = 1** (dois sinais de menos).",
+    "Corte z = k: **elipse se |k| > c**; ponto se |k| = c; vazio se |k| < c."
+   ],
+   "dicas": [
+    "Entre as duas folhas (|z| < c) não há superfície.",
+    "Substitua o plano e olhe o sinal do lado direito: positivo dá elipse, zero dá ponto, negativo dá vazio."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q5-01",
+    "ga-s6-av3-t1-q5-01"
+   ],
+   "decore": [
+    "**Ax² + By² + Cz² = 0** com A, B, C positivos: só a origem, **um ponto**.",
+    "Igual a número positivo: elipsoide. Igual a número negativo: vazio."
+   ],
+   "dicas": [
+    "Quadrado nunca é negativo: soma de termos positivos só dá 0 quando cada um é 0."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q5-02",
+    "ga-s6-av3-t1-q5-02"
+   ],
+   "decore": [
+    "Paraboloide hiperbólico (sela): uma letra no 1º grau e os quadrados com **sinais opostos**, como x = y²/4 − z²/9.",
+    "Fixar uma letra que está ao quadrado: **parábola**. Fixar a letra do 1º grau: **hipérbole** (ou duas retas, se for 0)."
+   ],
+   "dicas": [
+    "Substitua o número e arrume: x = y²/4 − 1 vira x + 1 = y²/4."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q5-03",
+    "ga-s6-av3-t1-q5-03"
+   ],
+   "decore": [
+    "Cortes de cada superfície: **elipsoide**: elipses (ou ponto); **paraboloide elíptico**: elipses e parábolas; **paraboloide hiperbólico**: hipérboles e parábolas; **hiperboloides**: elipses e hipérboles."
+   ],
+   "dicas": [
+    "Parábola só aparece quando há uma letra no 1º grau: são os paraboloides.",
+    "Hipérbole aparece quando há sinais opostos entre os quadrados."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q6-01",
+    "ga-s6-av3-t1-q6-01"
+   ],
+   "decore": [
+    "Falta uma letra: **cilindro**, com o nome da curva (parabólico, elíptico, hiperbólico).",
+    "Três letras ao quadrado, sinais mistos, igualado a 0 (como z² = x²/a² + y²/b²): **cone**."
+   ],
+   "dicas": [
+    "Se a questão diz \"superfície\" ou \"quádrica\", equação sem uma letra é cilindro, não a curva plana.",
+    "O cilindro corre ao longo do eixo da letra que falta."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q6-02",
+    "ga-s6-av3-t1-q6-02"
+   ],
+   "decore": [
+    "Resolva o sistema só com as letras que aparecem; a letra que falta fica livre.",
+    "Cada solução vira **uma reta paralela ao eixo da letra que falta**."
+   ],
+   "dicas": [
+    "Substitua uma equação na outra e fatore: aparece algo como x(x³ − 8) = 0.",
+    "Não divida por x: você perde a solução x = 0 e uma das retas."
+   ]
+  },
+  {
+   "ids": [
+    "ga-s6-sp3-t1-q6-03",
+    "ga-s6-av3-t1-q6-03"
+   ],
+   "decore": [
+    "**x² = k²** (k > 0): 2 planos paralelos. **x² − y² = 0**: 2 planos concorrentes. **x² = 0**: 1 plano.",
+    "**x² + y² = 0**: 1 reta (o eixo da letra que falta). **x² + y² + z² = 0**: 1 ponto. Quadrados iguais a número negativo: vazio."
+   ],
+   "dicas": [
+    "Monte a equação com os coeficientes dados antes de classificar.",
+    "Use os nomes exatos do Moodle: \"2 Planos Paralelos\", \"2 Planos Concorrentes\", \"1 Reta\", \"Conjunto Vazio\"."
+   ]
+  }
+ ]
+}
