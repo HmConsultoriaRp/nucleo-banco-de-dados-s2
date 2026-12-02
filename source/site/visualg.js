@@ -853,6 +853,13 @@
         case 'compr': n1(); if (args[0].tipo !== 's') throw new ErroVA('compr precisa de texto', L); return { tipo: 'i', v: args[0].v.length };
         case 'maiusc': n1(); if (args[0].tipo !== 's') throw new ErroVA('maiusc precisa de texto', L); return { tipo: 's', v: args[0].v.toUpperCase() };
         case 'minusc': n1(); if (args[0].tipo !== 's') throw new ErroVA('minusc precisa de texto', L); return { tipo: 's', v: args[0].v.toLowerCase() };
+        // copia(texto, posição, quantidade): posição começa em 1 (Lista 04; Exemplos Nome_inverso.alg e CHECA_CPF.alg)
+        case 'copia':
+          if (args.length !== 3) throw new ErroVA(e.raw + ' precisa de 3 argumentos (texto, posição, quantidade)', L);
+          if (args[0].tipo !== 's') throw new ErroVA('copia precisa de texto no 1º argumento', L);
+          if (args[1].tipo !== 'i' || args[2].tipo !== 'i') throw new ErroVA('copia precisa de posição e quantidade inteiras', L);
+          if (args[1].v < 1 || args[2].v < 0) return { tipo: 's', v: '' };
+          return { tipo: 's', v: args[0].v.substr(args[1].v - 1, args[2].v) };
         case 'pot': case 'exp':
           if (args.length !== 2) throw new ErroVA(e.raw + ' precisa de 2 argumentos (base, expoente)', L);
           return bin({ op: '^', a: { k: 'lit', val: args[0] }, b: { k: 'lit', val: args[1] }, linha: L });

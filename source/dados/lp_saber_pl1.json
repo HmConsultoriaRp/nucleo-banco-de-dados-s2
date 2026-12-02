@@ -1,0 +1,134 @@
+{
+  "disciplina": "lp",
+  "saber": [
+    {
+      "ids": [
+        "lp-s5-pl1-q01"
+      ],
+      "decore": [
+        "`caractere` guarda texto, `inteiro` guarda número sem casas, `real` guarda número com casas e `logico` guarda **VERDADEIRO ou FALSO**.",
+        "Declaração no `var`: `nome: caractere` (nome da variável, dois pontos, tipo)."
+      ],
+      "dicas": [
+        "Para cada dado pergunte: é texto, contagem exata, medida com fração ou sim/não? Cada resposta aponta para um tipo só.",
+        "O tipo vem do que o dado pode valer, e não de como ele aparece na tela. Um CEP só tem algarismos, mas é `caractere`, porque ninguém faz conta com ele.",
+        "Exemplo com outros números: o preço 19.9 é `real`, a quantidade de filhos (2) é `inteiro`, e \"o cliente é ativo?\" é `logico`."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl1-q02"
+      ],
+      "decore": [
+        "`a div b` é o quociente inteiro e `a mod b` é o resto. Exemplo: 43 div 6 = 7 e 43 mod 6 = 1.",
+        "O resto de uma divisão por `n` está sempre entre **0 e n − 1**.",
+        "`/` sempre dá real; `div` dá inteiro."
+      ],
+      "dicas": [
+        "Prova rápida: quociente × divisor + resto tem de devolver o número lido, e o resto tem de ser menor que o divisor.",
+        "`div` e `mod` andam juntos: o `div` dá a quantidade de blocos cheios, o `mod` dá o que sobrou.",
+        "Exemplo com outros números: 47 dias, com blocos de 30, são 1 mês e 17 dias, porque 1 × 30 + 17 = 47."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl1-q03"
+      ],
+      "decore": [
+        "`x <- valor` apaga o que x tinha e guarda o novo.",
+        "Do lado direito do `<-`, cada nome vale o que tem **naquele instante**, e não o que tinha no começo."
+      ],
+      "dicas": [
+        "Monte uma coluna para cada variável e uma linha para cada comando. Em cada linha, risque o valor antigo da variável que mudou.",
+        "Cada variável vale o que a última atribuição a ela deixou. Leia os nomes do lado direito um a um, sem trocar um pelo outro, e lembre que o `escreval` mostra os valores na ordem em que aparecem.",
+        "Exemplo com outros números: x <- 2; y <- x + 1; x <- y * 2; y <- x + y. Termina com x = 6 e y = 9."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl1-q04"
+      ],
+      "decore": [
+        "Ordem das contas: `^`, depois `*`, `/`, `div`, `mod`, depois `+` e `-`. **Parênteses mandam em tudo.**",
+        "Média de três notas: `(n1 + n2 + n3) / 3`, com os parênteses."
+      ],
+      "dicas": [
+        "Procure parênteses na linha. Sem eles, a divisão só pega o número colado nela, e as outras parcelas entram inteiras.",
+        "Faça a conta do programa como está escrito, e não como o programador queria que fosse.",
+        "Exemplo com outros números: 10 + 20 + 30 / 5 dá 36, e (10 + 20 + 30) / 5 dá 12."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl1-q05"
+      ],
+      "decore": [
+        "Média: `(n1 + n2 + n3) / 3`. Desvio padrão: some os quadrados de (nota − média), divida a soma por n − 1 (amostral) ou por n (populacional) e só depois tire a raiz. Quando o código está na questão, vale a divisão que está escrita nele.",
+        "Uma variável só tem o valor certo **depois** da linha que a calcula."
+      ],
+      "dicas": [
+        "Em V ou F, julgue cada afirmação sozinha, com conta ou teste de mesa. Uma afirmação errada derruba a alternativa inteira.",
+        "Quando o programa calcula uma variável a partir de outra, a ordem das linhas importa.",
+        "Exemplo com outros números: com os valores 1, 10 e 19, a média é 10 e a soma dos quadrados dos desvios é 162."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl1-q06"
+      ],
+      "decore": [
+        "Nota que falta = (número de provas × média) − soma das notas já tiradas.",
+        "Nota acima de 10 não existe: o `se` decide **qual mensagem sai**."
+      ],
+      "dicas": [
+        "Teste rápido: nota que falta + notas já tiradas tem de somar média × número de provas.",
+        "Confira o número e o `se` juntos: a saída leva o aviso que o `se` escolheu, e não só o valor da conta.",
+        "Exemplo com outros números: 5 provas, média 8 e notas 9, 9, 9 e 5. A nota que falta é 5 × 8 − 32 = 8."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl1-q07"
+      ],
+      "decore": [
+        "`div` pega as unidades cheias e `mod` guarda a sobra. A sobra segue para a próxima unidade menor.",
+        "Em cadeia: anos = dias div 365; sobra = dias mod 365; meses = sobra div 30; dias = sobra mod 30."
+      ],
+      "dicas": [
+        "Em cada passo use a **sobra do passo anterior**, e não o total de novo.",
+        "Prova: anos × 365 + meses × 30 + dias devolve o total lido. E meses ficam entre 0 e 12, dias entre 0 e 29.",
+        "Exemplo com outros números: 500 dias são 1 ano e sobram 135; 135 são 4 meses e 15 dias."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl1-q08"
+      ],
+      "decore": [
+        "`leia(a, b)` guarda a 1ª entrada em `a` e a 2ª em `b`, na ordem.",
+        "`/` sempre dá real, mesmo entre dois inteiros; `div` dá só a parte inteira.",
+        "Comparação (`>=`, `=`, `<`) produz **VERDADEIRO ou FALSO**."
+      ],
+      "dicas": [
+        "Antes de julgar, rode o programa no papel com as entradas dadas e anote o valor de cada variável.",
+        "Julgue as quatro afirmações em cima dessa tabela, uma por vez.",
+        "Exemplo com outros números: entradas Beto e 20. A média seria 5, e `5 >= 6` dá FALSO."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl1-q09"
+      ],
+      "decore": [
+        "`a ^ 2` é a ao quadrado e `raizq(x)` é a raiz quadrada de x. A potência vem antes da soma. O `raizq` age sobre tudo o que está dentro dos parênteses dele: a conta de dentro é feita primeiro e a raiz por último.",
+        "Hipotenusa de catetos a e b: `raizq(a ^ 2 + b ^ 2)`.",
+        "No `escreval`, uma conta é calculada ali mesmo."
+      ],
+      "dicas": [
+        "Prova do `h`: h elevado a 2 tem de devolver a ^ 2 + b ^ 2.",
+        "O segundo número do `escreval` é uma soma de três valores: some todos eles com o h já calculado.",
+        "Exemplo com outros números: catetos 5 e 12. A hipotenusa é 13, e a soma dos três lados é 30."
+      ]
+    }
+  ]
+}

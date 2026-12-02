@@ -1,0 +1,377 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-pl3-q06",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Vetor: maior e média",
+      "origem": "Prova de Lógica · Lista 3 · Q06",
+      "enunciado": "Com as entradas 12, 7, 25, 9 e 17, o que o programa escreve? (primeira linha o maior, segunda linha a média)",
+      "codigo": "algoritmo \"vetor_inteiros\"\nvar\n   v: vetor[1..5] de inteiro\n   i, maior, soma: inteiro\ninicio\n   soma <- 0\n   para i de 1 ate 5 faca\n      leia(v[i])\n      soma <- soma + v[i]\n   fimpara\n   maior <- v[1]\n   para i de 2 ate 5 faca\n      se v[i] > maior entao\n         maior <- v[i]\n      fimse\n   fimpara\n   escreval(maior)\n   escreval(soma / 5)\nfimalgoritmo",
+      "entradas": [
+        "12",
+        "7",
+        "25",
+        "9",
+        "17"
+      ],
+      "saida": "25\n14",
+      "alternativas": [
+        {
+          "t": "25 e 70",
+          "certa": false,
+          "erro": "Você parou na soma. O `escreval(soma / 5)` divide por 5 antes de escrever: 70 / 5 = 14."
+        },
+        {
+          "t": "14 e 25",
+          "certa": false,
+          "erro": "Você trocou a ordem das linhas. O programa escreve primeiro o `maior` (25) e depois a média (14)."
+        },
+        {
+          "t": "25 e 17.5",
+          "certa": false,
+          "erro": "Você dividiu por 4, as voltas do segundo laço (de 2 até 5). A média usa a quantidade de elementos do vetor, que é 5: 70 / 5 = 14."
+        },
+        {
+          "t": "25 e 14",
+          "certa": true
+        },
+        {
+          "t": "12 e 14",
+          "certa": false,
+          "erro": "Você ficou com o primeiro valor como maior. O `maior <- v[1]` é só o ponto de partida; o `se` dentro do segundo laço troca o maior quando aparece um valor maior."
+        }
+      ],
+      "dica": "O primeiro laço preenche e soma; o segundo compara. A média divide a soma por quantos elementos o vetor tem.",
+      "resposta": "25 e 14 (maior = 25; soma = 70; 70 / 5 = 14)",
+      "jeitos": {
+        "visual": "Veja o vetor como cinco gavetas numeradas de 1 a 5: 12, 7, 25, 9, 17. No primeiro laço, uma mão enche cada gaveta e vai somando num bloquinho que termina em 70. No segundo, um olho passa da gaveta 2 à 5 comparando com um cartão `maior`, que começou com o 12. O cartão vira 25 na gaveta 3 e não muda mais. A média é o bloquinho dividido por 5.",
+        "receita": [
+          "O primeiro laço lê os cinco valores: v = 12, 7, 25, 9, 17. A soma fecha em 12 + 7 + 25 + 9 + 17 = 70.",
+          "`maior <- v[1]` coloca 12 como ponto de partida.",
+          "O segundo laço compara de i = 2 até 5. 7 não passa de 12; 25 passa, maior = 25; 9 e 17 não passam de 25.",
+          "`escreval(maior)` escreve 25.",
+          "`escreval(soma / 5)` escreve 70 / 5 = 14. Saída: 25 e 14."
+        ],
+        "cotidiano": "É como a gerente que anota cinco vendas do dia e quer saber a maior e a média. Ela soma tudo enquanto anota, que dá 70. Depois pega a primeira venda como recorde provisório e compara com cada uma das outras, trocando o recorde quando acha uma melhor. A média ela tira dividindo o total pelas cinco vendas, não pelas quatro que comparou.",
+        "trabalho": "No Excel, para os cinco valores em A1:A5, `=MÁXIMO(A1:A5)` dá 25 e `=MÉDIA(A1:A5)` dá 14. Em SQL, `SELECT MAX(valor), AVG(valor) FROM vendas`. O laço do vetor faz na mão o que essas funções fazem prontas, e a média é `SUM / COUNT`, onde o COUNT conta todas as linhas.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A média deu 17.5, porque o segundo laço roda 4 vezes."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O segundo laço compara, mas quem soma é o primeiro. Quantos valores entraram na soma?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Cinco, de 1 até 5. A soma é 70."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então 70 dividido por quê?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Por 5, o número de elementos. Dá 14."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o maior, qual é?"
+          },
+          {
+            "quem": "Você",
+            "fala": "25, porque o `se` troca o `maior` quando aparece um valor maior que o guardado."
+          }
+        ],
+        "erro": "Misturar as duas contas do programa. O segundo laço começa em 2 porque o `maior` já nasceu com v[1], mas isso não muda o tamanho do vetor: a média é a soma dos 5 elementos dividida por 5. Quem usa 4 como divisor contou as voltas do segundo laço. Outro erro é esquecer a divisão e escrever 70, ou achar que o `maior` fica com o primeiro valor.",
+        "confira": "Refaça por outro caminho: ordene os cinco valores (7, 9, 12, 17, 25) e veja que o último é o maior. Para a média, a soma 70 vem de 12 + 7 + 25 + 9 + 17 e 70 / 5 = 14. O valor médio fica entre o menor e o maior, e 14 cabe entre 7 e 25.",
+        "atalho": "O maior precisa ser um dos números lidos e ser o maior de todos: só 25 serve. Isso elimina 14 e 12 na primeira linha. Na segunda, a média tem de ficar entre 7 e 25, o que corta o 70. Entre 14 e 17.5, lembre que o divisor é o tamanho do vetor, 5, e não as voltas do segundo laço."
+      }
+    },
+    {
+      "id": "lp-s6-pl3-q07",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Interrompa no código de parada",
+      "origem": "Prova de Lógica · Lista 3 · Q07",
+      "enunciado": "Com as entradas 8, 5, 12, −1, 30, 7, 2, 9, 4 e 6, o que o programa escreve? (primeira linha cont, segunda linha soma)",
+      "codigo": "algoritmo \"busca_com_parada\"\nvar\n   i, x, soma, cont: inteiro\ninicio\n   soma <- 0\n   cont <- 0\n   para i de 1 ate 10 faca\n      leia(x)\n      se x = -1 entao\n         interrompa\n      fimse\n      soma <- soma + x\n      cont <- cont + 1\n   fimpara\n   escreval(cont)\n   escreval(soma)\nfimalgoritmo",
+      "entradas": [
+        "8",
+        "5",
+        "12",
+        "-1",
+        "30",
+        "7",
+        "2",
+        "9",
+        "4",
+        "6"
+      ],
+      "saida": "3\n25",
+      "alternativas": [
+        {
+          "t": "4 e 24",
+          "certa": false,
+          "erro": "Você contou e somou o −1. Mas o `se x = -1` vem antes das duas linhas de acumular, e o `interrompa` sai do laço sem somar nem contar o −1."
+        },
+        {
+          "t": "4 e 25",
+          "certa": false,
+          "erro": "Você contou o −1 no contador e o deixou fora da soma. Nenhuma das duas linhas roda para o −1: o `interrompa` vem antes delas."
+        },
+        {
+          "t": "10 e 82",
+          "certa": false,
+          "erro": "Você ignorou o `interrompa` e rodou as 10 voltas. O `interrompa` sai do laço na hora, e depois do −1 nenhum valor é lido."
+        },
+        {
+          "t": "3 e 24",
+          "certa": false,
+          "erro": "Você somou o −1 e contou só 3. Isso só aconteceria com a soma antes do `se`; no código, o `interrompa` vem antes, e a soma fecha em 25."
+        },
+        {
+          "t": "3 e 25",
+          "certa": true
+        }
+      ],
+      "dica": "Olhe a ordem: o `se x = -1` vem antes ou depois das linhas que somam e contam? Depois do `interrompa`, nada mais roda dentro do laço.",
+      "resposta": "3 e 25 (conta 8, 5 e 12; o −1 encerra o laço antes de somar)",
+      "jeitos": {
+        "visual": "Veja a esteira de uma fábrica com 10 posições, e na quarta chega uma peça marcada com −1. Antes de pôr qualquer peça no balde, um fiscal olha a marca. As três primeiras peças (8, 5 e 12) são contadas e somadas. Ao ver o −1, o fiscal puxa o freio: a esteira para e a peça marcada nunca entra no balde. O balde fica com 3 peças e 25.",
+        "receita": [
+          "soma = 0 e cont = 0. O `para` pode dar até 10 voltas.",
+          "i = 1: x = 8, não é −1. soma = 8, cont = 1.",
+          "i = 2: x = 5. soma = 13, cont = 2. i = 3: x = 12. soma = 25, cont = 3.",
+          "i = 4: x = −1. O `se` é verdadeiro e o `interrompa` sai do `para` antes de somar e de contar.",
+          "As entradas 30, 7, 2, 9, 4 e 6 nunca são lidas.",
+          "O programa escreve cont = 3 e soma = 25."
+        ],
+        "cotidiano": "É o caixa de supermercado que passa as compras e, ao ver a placa de fechamento do caixa, para tudo. Ele não registra a placa como mercadoria: a fila inteira que sobrou fica sem ser passada. Quem esquece isso acha que a placa entrou na conta como um item a mais.",
+        "trabalho": "É a leitura de um arquivo de lançamentos que termina com uma linha-código de fim, o −1. Essa linha não entra no total, e nada depois dela é lido. Em SQL, um `WHERE valor <> -1` não faz isso: ele tira só a linha do −1 e ainda soma as de depois. O `interrompa` para a leitura ali mesmo.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Soma 8, 5, 12 e −1, dá 24. E cont é 4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Olhe onde está o `se x = -1`. Ele vem antes ou depois de `soma <- soma + x`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Antes. E o `interrompa` sai do laço na hora."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o −1 chega a ser somado ou contado?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. Só 8, 5 e 12 entram: soma 25 e cont 3."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E os números depois do −1?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não são lidos, porque o laço terminou."
+          }
+        ],
+        "erro": "Tratar o −1 como um número a mais. O `interrompa` sai do laço antes das duas linhas de acumular, então o −1 não vai nem para a soma nem para o contador. Quem marca 4 ou 24 incluiu o −1 em algum lugar; quem marca 10 e 82 ignorou o `interrompa` e rodou o laço todo.",
+        "confira": "Faça o teste de mesa com três colunas: i, x e as variáveis. Na linha do i = 4, risque as linhas de soma e contagem, porque o `interrompa` corta antes. Confira por fora: 8 + 5 + 12 = 25 e são três valores. Se der 24 ou 4, o −1 entrou onde não devia.",
+        "atalho": "Conte quantos números vêm antes do −1: são 3. Isso dá `cont` e elimina 4 e 10. A soma é a dos mesmos três: 8 + 5 + 12 = 25. A alternativa com soma 24 só existe se o −1 for somado, e o código não faz isso. Para provas, desenhe sempre onde o `interrompa` corta o corpo do laço."
+      }
+    },
+    {
+      "id": "lp-s6-pl3-q08",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "V ou F: laço infinito e interrompa",
+      "origem": "Prova de Lógica · Lista 3 · Q08",
+      "enunciado": "Julgue as afirmações sobre o programa.\nI. Sem o `se c < 0` com o `interrompa`, o laço nunca terminaria.\nII. O `interrompa` sai apenas do `se`, e o `enquanto` continua rodando.\nIII. O programa escreve 7 na primeira linha e −1 na segunda.\nIV. Se o c começasse com 21, o `interrompa` seria executado.",
+      "codigo": "algoritmo \"descida\"\nvar\n   c, n: inteiro\ninicio\n   c <- 20\n   n <- 0\n   enquanto c <> 0 faca\n      c <- c - 3\n      n <- n + 1\n      se c < 0 entao\n         interrompa\n      fimse\n   fimenquanto\n   escreval(n)\n   escreval(c)\nfimalgoritmo",
+      "entradas": [],
+      "saida": "7\n-1",
+      "alternativas": [
+        {
+          "t": "F, F, V, F",
+          "certa": false,
+          "erro": "A afirmação I é verdadeira. O c vai por 17, 14, 11, 8, 5, 2, −1, −4 e nunca vale 0, então o `c <> 0` nunca fica falso e o laço seguiria para sempre."
+        },
+        {
+          "t": "V, F, V, F",
+          "certa": true
+        },
+        {
+          "t": "V, V, V, F",
+          "certa": false,
+          "erro": "A afirmação II é falsa. O `interrompa` sai do laço mais próximo, o `enquanto`, e não só do `se` onde está escrito."
+        },
+        {
+          "t": "V, F, F, F",
+          "certa": false,
+          "erro": "A afirmação III é verdadeira. O laço roda 7 vezes (c chega a −1), então escreve 7 e −1."
+        },
+        {
+          "t": "V, F, V, V",
+          "certa": false,
+          "erro": "A afirmação IV é falsa. Com c = 21 o c desce 18, 15, 12, 9, 6, 3 e 0, e o `c <> 0` fica falso sozinho; o c nunca é negativo, então o `interrompa` não roda."
+        }
+      ],
+      "dica": "Refaça o teste de mesa a partir de c = 20 e depois a partir de c = 21. Veja onde o c cai em relação ao 0.",
+      "resposta": "V, F, V, F",
+      "jeitos": {
+        "visual": "Imagine uma escada que o c desce de 3 em 3 degraus. A escada tem um degrau 0 marcado como saída. Partindo de 20, os pés caem em 17, 14, 11, 8, 5, 2 e depois pulam por cima do 0, caindo em −1. O teste `c <> 0` nunca vê o 0 e a escada seria infinita. O `interrompa` é a trava de emergência que corta no −1.",
+        "receita": [
+          "I: com c = 20 descendo de 3 em 3, o c é 17, 14, 11, 8, 5, 2, −1, −4... Nunca vale 0, então sem a trava o laço é infinito. Verdadeiro.",
+          "II: o `interrompa` sai do laço em que está, o `enquanto`, e não só do `se`. Falso.",
+          "III: c vai a −1 na sétima volta, então n = 7 e c = −1. A saída é 7 e −1. Verdadeiro.",
+          "IV: com c = 21, o c cai 18, 15, 12, 9, 6, 3, 0, e o laço termina sozinho com 7 voltas. O `se c < 0` nunca fica verdadeiro. Falso.",
+          "Sequência: V, F, V, F."
+        ],
+        "cotidiano": "É um despertador que só toca se o relógio marcar exatamente 0 h 00, mas o relógio anda de 3 em 3 minutos a partir de 20 minutos antes. Ele passa por 0 h 01 sem tocar e nunca para. O botão `interrompa` é o desligamento manual: ele para tudo, e não só a soneca. Se o relógio começasse 21 minutos antes, tocaria no zero e ninguém precisaria apertar nada.",
+        "trabalho": "É o clássico erro de comparar igualdade com um passo que pula o alvo, como uma rotina que quita parcelas de 3 em 3 até o saldo ser exatamente 0. Com saldo 20 ela nunca fecha. A auditoria de um laço assim pede uma saída de segurança para o saldo negativo: no código, o `se c < 0 entao interrompa`. O zero exato já é tratado pelo `c <> 0`.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A IV é verdadeira: partindo de 21, o c também chega no `interrompa`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Desça o c a partir de 21, de 3 em 3, até o 0. Ele passa por números negativos?"
+          },
+          {
+            "quem": "Você",
+            "fala": "21, 18, 15, 12, 9, 6, 3, 0. Cai no 0 e para. Nunca fica negativo."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o `se c < 0` chega a ser verdadeiro?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. A IV é falsa. E a II? O `interrompa` sai só do `se`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Ele sai do `se` ou do laço em que está?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Do laço. Então a II é falsa também."
+          }
+        ],
+        "erro": "O erro mais comum está na II: achar que o `interrompa` só sai do `se`. Ele sai do laço mais próximo, o `enquanto`. O segundo tropeço é a IV, quando o aluno esquece de refazer a conta com o novo valor inicial: partindo de 21, o c cai exatamente no 0 e o laço termina sozinho, sem precisar da trava.",
+        "confira": "Para cada afirmação, faça o teste de mesa com os números dela. Para a I, apague o `se` e veja que c nunca é 0: 20, 17, 14, ..., 2, −1. Para a III, conte as linhas da coluna do c: sete valores, o último −1. Para a IV, repita com c = 21 e veja o 0 aparecendo na sétima volta.",
+        "atalho": "Aqui cada afirmação derruba uma alternativa só: a I derruba a A, a II derruba a C, a III derruba a D e a IV derruba a E. Então julgue as quatro. Comece pelas que mais enganam: a II (o `interrompa` sai do laço) e a IV (21 é múltiplo de 3, então o c cai no 0)."
+      }
+    },
+    {
+      "id": "lp-s6-pl3-q09",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Registro com vetor: estoque",
+      "origem": "Prova de Lógica · Lista 3 · Q09",
+      "enunciado": "Com os quatro produtos lidos nesta ordem (Cola, preço 4.5, quantidade 6; Fita, 3, 10; Lixa, 1.5, 8; Cabo, 12, 2), o que o programa escreve? (primeira linha o total, segunda linha o nome)",
+      "codigo": "algoritmo \"estoque_loja\"\ntipo\n   Produto = registro\n      nome: caractere\n      preco: real\n      qtd: inteiro\n   fimregistro\nvar\n   p: vetor[1..4] de Produto\n   i: inteiro\n   total, valor, maior: real\n   quem: caractere\ninicio\n   para i de 1 ate 4 faca\n      leia(p[i].nome, p[i].preco, p[i].qtd)\n   fimpara\n   total <- 0\n   maior <- 0\n   para i de 1 ate 4 faca\n      valor <- p[i].preco * p[i].qtd\n      total <- total + valor\n      se valor > maior entao\n         maior <- valor\n         quem <- p[i].nome\n      fimse\n   fimpara\n   escreval(total)\n   escreval(quem)\nfimalgoritmo",
+      "entradas": [
+        "Cola",
+        "4.5",
+        "6",
+        "Fita",
+        "3",
+        "10",
+        "Lixa",
+        "1.5",
+        "8",
+        "Cabo",
+        "12",
+        "2"
+      ],
+      "saida": "93\nFita",
+      "alternativas": [
+        {
+          "t": "21 e Fita",
+          "certa": false,
+          "erro": "Você somou só os preços: 4.5 + 3 + 1.5 + 12 = 21. O total do estoque é a soma de preço × quantidade de cada produto: 27 + 30 + 12 + 24 = 93."
+        },
+        {
+          "t": "26 e Fita",
+          "certa": false,
+          "erro": "Você somou só as quantidades: 6 + 10 + 8 + 2 = 26. O total do estoque multiplica cada quantidade pelo seu preço antes de somar, e dá 93."
+        },
+        {
+          "t": "93 e Cabo",
+          "certa": false,
+          "erro": "Você escolheu o produto de maior preço unitário (Cabo, 12). O programa compara o valor do item, preço × quantidade: o Cabo vale 24, e a Fita vale 30."
+        },
+        {
+          "t": "93 e Fita",
+          "certa": true
+        },
+        {
+          "t": "93 e Cola",
+          "certa": false,
+          "erro": "Você ficou com o primeiro produto. O `se valor > maior` troca o nome sempre que aparece um valor maior: Cola 27, depois Fita 30, e ninguém passa de 30."
+        }
+      ],
+      "dica": "Calcule preço × quantidade de cada produto antes de somar. O nome guardado é o do item de maior valor, não o de maior preço.",
+      "resposta": "93 e Fita (a Fita vale 3 × 10 = 30, o maior valor do estoque)",
+      "jeitos": {
+        "visual": "Veja o vetor como quatro prateleiras, e cada prateleira como uma ficha com três campos: nome, preço e quantidade. A mão passa por elas calculando o valor de cada uma: Cola 27, Fita 30, Lixa 12, Cabo 24. Um bloco de notas soma tudo e chega a 93. Um cartão `quem` fica com o nome da prateleira de maior valor, que é a Fita, com 30.",
+        "receita": [
+          "O primeiro laço lê 4 registros: `p[i].nome`, `p[i].preco` e `p[i].qtd`.",
+          "No segundo laço, `valor` é preço × quantidade: Cola 4.5 × 6 = 27, Fita 3 × 10 = 30, Lixa 1.5 × 8 = 12, Cabo 12 × 2 = 24.",
+          "O total acumula 27 + 30 = 57, depois 57 + 12 = 69, depois 69 + 24 = 93.",
+          "O `maior` começa em 0: Cola (27) passa e vira o recorde; Fita (30) passa e toma o lugar; Lixa (12) e Cabo (24) não passam de 30.",
+          "O programa escreve 93 e Fita."
+        ],
+        "cotidiano": "É a lista de uma papelaria em que cada produto tem uma ficha com nome, preço e quantas unidades há na prateleira. A dona calcula quanto dinheiro está parado em cada prateleira, multiplicando preço por unidades. O produto que mais prende dinheiro não é o mais caro: pode ser o barato que tem muita unidade.",
+        "trabalho": "No Excel, o total do estoque é `=SOMARPRODUTO(B2:B5; C2:C5)`, com os preços em B e as quantidades em C, e dá 93. Em SQL, `SELECT SUM(preco * qtd) FROM produtos`. O registro é a linha da tabela, `p[i].preco` é a coluna `preco` da linha i, e o `se valor > maior` faz o papel de um `ORDER BY valor DESC LIMIT 1`.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O Cabo é o produto mais valioso, porque o preço dele é 12, o maior."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O programa compara o preço ou a variável `valor`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A `valor`, que é preço vezes quantidade. Cabo dá 12 × 2 = 24."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E os outros?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Cola 27, Fita 30 e Lixa 12. A Fita ganha, com 30."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o total, que é a soma de quê?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Dos valores de cada produto: 27 + 30 + 12 + 24 = 93."
+          }
+        ],
+        "erro": "Comparar ou somar o campo errado. Quem marca 21 somou só os preços, quem marca 26 somou só as quantidades, e quem escolhe o Cabo olhou o maior preço unitário. O programa trabalha sempre com `valor`, que é preço × quantidade. Quem marca a Cola ficou com o primeiro nome e esqueceu que o `se` troca o `quem` quando aparece um valor maior.",
+        "confira": "Monte uma tabelinha com quatro linhas e as colunas nome, preço, quantidade e valor. Preencha a coluna valor: 27, 30, 12, 24. Some a coluna: 93. Marque o maior valor, 30, e leia o nome ao lado, Fita. Se a soma de preços (21) ou a de quantidades (26) aparecer, a multiplicação foi esquecida.",
+        "atalho": "Calcule o valor de cada item de cabeça: 27, 30, 12 e 24. O maior é o 30, da Fita, o que derruba Cabo e Cola. Para o total, a soma desses quatro passa de 90, e isso derruba 21 e 26 sem precisar fechar a conta."
+      }
+    }
+  ]
+}

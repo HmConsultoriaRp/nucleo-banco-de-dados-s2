@@ -1,0 +1,97 @@
+{"disciplina": "lp", "saber": [
+  {"ids": ["lp-s6-pl3-q01"],
+   "decore": [
+     "`para s de a ate b passo -1` **desce** de a até b, e o **valor final também entra**.",
+     "Voltas com passo negativo: **(a − b) div |passo| + 1**.",
+     "O que está depois do `fimpara` roda **uma vez só**, fora da contagem."
+   ],
+   "dicas": [
+     "Conte as voltas do laço pela fórmula e depois some, à parte, as linhas escritas fora dele.",
+     "A pergunta é de quantas linhas, não da soma dos valores de s.",
+     "Exemplo com outros números: `para s de 19 ate 9 passo -1` dá 19 − 9 + 1 = 11 voltas."
+   ]},
+  {"ids": ["lp-s6-pl3-q02"],
+   "decore": [
+     "**`repita ... ate cond`** testa **no fim**: o corpo roda **pelo menos 1 vez**, e o `ate` traz a condição de **parar**.",
+     "**`enquanto cond faca ... fimenquanto`** testa **no início**: o corpo pode rodar 0 vezes."
+   ],
+   "dicas": [
+     "Olhe primeiro a palavra que fecha o laço: `ate` ou `fimenquanto`. Ela diz onde está o teste.",
+     "Depois faça o teste de mesa da primeira volta e aplique a condição com os valores novos.",
+     "Exemplo com outros números: `x <- 0` e `repita x <- x + 3 ate x >= 9` roda 3 vezes."
+   ]},
+  {"ids": ["lp-s6-pl3-q03"],
+   "decore": [
+     "`para k de a ate b passo p` anda de p em p a partir de a e **nunca passa de b**.",
+     "Voltas: **(b − a) div p + 1**. Último valor: **a + (voltas − 1) × p**.",
+     "O valor final b só aparece se a sequência cair exatamente nele."
+   ],
+   "dicas": [
+     "Veja se a pergunta é pelo valor do k ou pela quantidade de voltas: são números diferentes.",
+     "Confira o último valor somando o passo mais uma vez: o resultado tem de passar de b.",
+     "Exemplo com outros números: `para k de 2 ate 12 passo 6` escreve 2 e 8, com 2 voltas; o próximo, 14, já passa de 12."
+   ]},
+  {"ids": ["lp-s6-pl3-q04"],
+   "decore": [
+     "O **`enquanto` testa antes de cada volta**, com a soma que já existe.",
+     "A caixa que fecha o limite **ainda é lida e somada**; só então a condição fica falsa.",
+     "Com **`soma < limite`**, uma soma igual ao limite já faz o laço parar."
+   ],
+   "dicas": [
+     "Monte uma coluna com p, soma e o resultado de `soma < 500` a cada volta, e pare na primeira linha falsa.",
+     "Os pesos que sobram nas entradas depois que o laço para não são lidos.",
+     "Exemplo com outros números: limite 100 e pesos 60 e 55 dão 2 caixas e 115 kg."
+   ]},
+  {"ids": ["lp-s6-pl3-q05"],
+   "decore": [
+     "No **`repita`**, a condição do **`ate` é a de parar**: o laço repete enquanto ela é falsa.",
+     "**`e`** exige as duas partes verdadeiras; **`ou`** basta uma."
+   ],
+   "dicas": [
+     "Em V ou F de código, faça o teste de mesa com as entradas dadas e julgue cada afirmação em separado.",
+     "Antes de marcar uma afirmação sobre troca de operador, refaça só a primeira leitura com o operador novo.",
+     "Exemplo com outros números: `repita leia(n) ate n > 0` com entradas 0 e 4 lê 2 vezes."
+   ]},
+  {"ids": ["lp-s6-pl3-q06"],
+   "decore": [
+     "`v[1..5]` tem as posições 1, 2, 3, 4 e 5. Um `para` **preenche**, e outro **percorre**.",
+     "**Maior**: parte do primeiro valor e o `se` troca quando aparece um maior.",
+     "**Média = soma / quantidade de elementos do vetor**, e `/` dá real."
+   ],
+   "dicas": [
+     "O divisor da média é o tamanho do vetor, e não quantas voltas o segundo laço dá.",
+     "Para conferir, o maior não pode ficar abaixo de nenhum valor lido, e a média vezes 5 tem de voltar à soma dos cinco valores.",
+     "Exemplo com outros números: vetor 4, 9 e 2 tem maior 9 e média 15 / 3 = 5."
+   ]},
+  {"ids": ["lp-s6-pl3-q07"],
+   "decore": [
+     "**`interrompa` sai do laço na hora**; o que vem depois dele dentro do laço não roda.",
+     "Um valor de parada só entra na soma e na contagem se as linhas de acumular vierem **antes** do `se`."
+   ],
+   "dicas": [
+     "Olhe a ordem das linhas: o `se` do valor de parada vem antes ou depois de somar e contar?",
+     "As entradas que sobram depois da parada não são lidas.",
+     "Exemplo com outros números: com a mesma ordem de linhas, entradas 11, 20 e −1 dão 2 contados e soma 31."
+   ]},
+  {"ids": ["lp-s6-pl3-q08"],
+   "decore": [
+     "Laço infinito: a condição de saída **nunca fica falsa**. Cuidado com `<>` e `=` quando o passo **pula** o alvo.",
+     "**`interrompa` sai do laço** em que está, e não só do `se`."
+   ],
+   "dicas": [
+     "Para cada afirmação, refaça o teste de mesa com os números dela, inclusive quando ela muda o valor inicial.",
+     "Veja em que valor o c fica quando a condição é testada: cai no alvo ou passa por cima dele?",
+     "Exemplo com outros números: `c <- 10`, `enquanto c <> 0`, c descendo de 4 em 4 (6, 2, −2, ...) nunca vale 0."
+   ]},
+  {"ids": ["lp-s6-pl3-q09"],
+   "decore": [
+     "**Registro** agrupa campos; **`p[i].preco`** é o campo `preco` da posição i do vetor.",
+     "Valor de um item: **preço × quantidade**. Total do estoque: **soma desses valores**.",
+     "Para guardar o nome do maior, o `se` troca o nome **junto** com o valor."
+   ],
+   "dicas": [
+     "O maior valor de estoque é uma conta, preço × quantidade, e não o maior preço unitário.",
+     "Some os valores dos itens, e não os preços nem as quantidades separados.",
+     "Exemplo com outros números: Régua 2.5 × 18 = 45 e Tesoura 15 × 1 = 15 dão total 60, e o maior valor é da Régua, embora a Tesoura seja mais cara."
+   ]}
+]}

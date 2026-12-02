@@ -150,6 +150,8 @@ def checa_questao(arq, q, disc):
             re.fullmatch(r"Avaliação · Semana \d+(?: e \d+)? · T\d+(?:-Q\d+)? · Q\d+", org) or
             # 01/12/2026: simulado da prova = questão nova, irmã de uma das primeiras de cada questionário
             re.fullmatch(r"Semelhante à Avaliação · Semana \d+(?: e \d+)? · T\d+-Q\d+ · Q\d+", org) or
+            # 02/12/2026: simulado da prova de Lógica = questão nova sobre o assunto de cada lista do professor
+            re.fullmatch(r"Prova de Lógica · Lista [1-5] · Q0[1-9]", org) or
             org in ("Construída · conferida", "Prévia · ementa")):
         erros.append(f"{onde}: origem fora do padrão: '{org}'")
     tem_codigo = bool(q.get("codigo"))
@@ -220,7 +222,9 @@ def checa_questao(arq, q, disc):
             erros.append(f"{onde}: código deve começar com algoritmo")
         if "fimalgoritmo" not in c:
             erros.append(f"{onde}: código sem fimalgoritmo")
-        for ruim in ("procedimento", "funcao ", "função ", "aleatorio", "cronometro", "arquivo "):
+        # 02/12/2026: procedimento e funcao liberados (o interpretador roda os dois desde 17/11; Lista 05).
+        # "função" com acento não é palavra do VisuAlg: o certo é funcao.
+        for ruim in ("função ", "aleatorio", "cronometro", "arquivo "):
             if ruim in c:
                 erros.append(f"{onde}: código usa '{ruim.strip()}', fora do subconjunto")
         if re.search(r"escreva?l?\s*\([^)]*:\s*\d", c):

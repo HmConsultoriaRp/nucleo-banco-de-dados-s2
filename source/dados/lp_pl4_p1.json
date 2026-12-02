@@ -1,0 +1,446 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-pl4-q01",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Vetor em ordem inversa",
+      "origem": "Prova de Lógica · Lista 4 · Q01",
+      "enunciado": "O programa lê 5 valores e depois os escreve de trás para a frente, um por linha. Com as entradas 6, 3, 8, 1 e 5, quais valores saem, na ordem em que aparecem?",
+      "codigo": "algoritmo \"ordem_inversa\"\nvar\n   v: vetor[1..5] de inteiro\n   i: inteiro\ninicio\n   para i de 1 ate 5 faca\n      leia(v[i])\n   fimpara\n   para i de 5 ate 1 passo -1 faca\n      escreval(v[i])\n   fimpara\nfimalgoritmo",
+      "entradas": [
+        "6",
+        "3",
+        "8",
+        "1",
+        "5"
+      ],
+      "saida": "5\n1\n8\n3\n6",
+      "alternativas": [
+        {
+          "t": "6, 3, 8, 1, 5",
+          "certa": false,
+          "erro": "Esta é a ordem de digitação. Você leu o primeiro laço, o de leitura, em vez do segundo `para`, que desce do índice 5 ao 1."
+        },
+        {
+          "t": "5, 1, 8, 3, 6",
+          "certa": true
+        },
+        {
+          "t": "1, 8, 3, 6",
+          "certa": false,
+          "erro": "Você começou o laço no índice 4 e deixou o valor da posição 5 de fora. O segundo `para` começa em 5 e escreve `v[5]`."
+        },
+        {
+          "t": "8, 6, 5, 3, 1",
+          "certa": false,
+          "erro": "Você ordenou do maior para o menor. O programa não ordena nada: só percorre as posições de trás para a frente."
+        },
+        {
+          "t": "5, 1, 8, 3",
+          "certa": false,
+          "erro": "Você parou no índice 2 e perdeu o valor da posição 1. O laço desce até i = 1, inclusive."
+        }
+      ],
+      "dica": "Monte uma tabela com a posição e o valor de cada gaveta e depois leia a tabela de baixo para cima.",
+      "resposta": "5, 1, 8, 3, 6",
+      "jeitos": {
+        "visual": "Imagine cinco gavetas numeradas de 1 a 5, cada uma com um número dentro: 6, 3, 8, 1 e 5. O primeiro `para` abre as gavetas na ordem e guarda o valor lido. O segundo `para` começa na gaveta 5 e anda para trás, de uma em uma, até a gaveta 1. Em cada parada, `escreval` mostra o que está na gaveta. O sentido da leitura muda, mas o conteúdo de cada gaveta continua o mesmo.",
+        "receita": [
+          "Primeiro laço, i de 1 a 5: guarda v[1] = 6, v[2] = 3, v[3] = 8, v[4] = 1 e v[5] = 5.",
+          "O segundo laço começa em i = 5, e o `passo -1` faz o i descer uma posição por volta.",
+          "i = 5: escreve v[5] = 5. i = 4: escreve v[4] = 1.",
+          "i = 3: escreve 8. i = 2: escreve 3. i = 1: escreve 6.",
+          "Depois do i = 1, o próximo valor seria 0, que passa do limite, e o laço termina.",
+          "A saída, uma linha por valor, é 5, 1, 8, 3, 6."
+        ],
+        "cotidiano": "É ler uma pilha de cartas de baixo para cima. Você colocou as cartas na mesa na ordem 6, 3, 8, 1, 5, cada uma numa posição fixa. Para percorrer a pilha de trás para a frente, começa pela última carta e vai voltando até a primeira. A ordem das cartas na mesa não mudou, só o seu caminho de leitura. Se parar na carta da posição 2, a primeira fica sem ser lida.",
+        "trabalho": "É a mesma ideia de ler um extrato do último lançamento para o primeiro: no Excel, você começa na linha 5, a mais recente, e sobe até a linha 1. Em SQL seria um ORDER BY posicao DESC. O vetor é a coluna de valores, o índice i é o número da linha e `v[i]` é a célula. Mudar o sentido da leitura não altera os valores guardados, só a ordem em que eles aparecem.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Digitei 6, 3, 8, 1, 5. A tela mostra os valores na mesma ordem, não é?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Olhe o segundo `para`. De onde ele começa?"
+          },
+          {
+            "quem": "Você",
+            "fala": "De 5, e desce até 1. Então o primeiro a sair é o `v[5]`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o `v[5]` vale quanto?"
+          },
+          {
+            "quem": "Você",
+            "fala": "5, o último que digitei. Depois vem 1, 8, 3 e 6."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Se o passo fosse positivo, esse laço nem rodaria, porque 5 já passa de 1."
+          }
+        ],
+        "erro": "Três tropeços. Escrever os valores na ordem digitada, 6, 3, 8, 1, 5, porque olhou o laço de leitura e não o de saída. Parar no índice 2 e perder o primeiro valor: o laço de trás para a frente vai até o 1, inclusive. E ordenar os valores do maior para o menor: inverter a ordem não é ordenar. Se o primeiro valor que sai não é o último que você digitou, algo foi lido errado.",
+        "confira": "Tire a prova pelo contrário: pegue a saída e leia de baixo para cima. Você deve recuperar a ordem das entradas, 6, 3, 8, 1, 5. Confira também a quantidade: 5 entradas pedem 5 linhas na saída. E a soma não muda, porque 6 + 3 + 8 + 1 + 5 = 23 tanto na entrada quanto na saída.",
+        "atalho": "Olhe a primeira e a última linha de cada alternativa. O primeiro valor que sai tem de ser o último digitado, o 5, e o último a sair tem de ser o primeiro digitado, o 6. Isso derruba a ordem direta e a lista que começa em 8. Depois conte os valores: a saída tem cinco, não quatro."
+      }
+    },
+    {
+      "id": "lp-s6-pl4-q02",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 3,
+      "tema": "Média e acima da média",
+      "origem": "Prova de Lógica · Lista 4 · Q02",
+      "enunciado": "O programa lê 5 notas, calcula a média e conta quantas notas ficaram estritamente acima dela. Com as entradas 7, 5, 9, 6 e 3, o que ele escreve? (Duas linhas: a média e a contagem, que as alternativas mostram separadas por \"e\".)",
+      "codigo": "algoritmo \"acima_da_media\"\nvar\n   nota: vetor[1..5] de real\n   i, q: inteiro\n   s, m: real\ninicio\n   s <- 0\n   q <- 0\n   para i de 1 ate 5 faca\n      leia(nota[i])\n      s <- s + nota[i]\n   fimpara\n   m <- s / 5\n   para i de 1 ate 5 faca\n      se nota[i] > m entao\n         q <- q + 1\n      fimse\n   fimpara\n   escreval(m)\n   escreval(q)\nfimalgoritmo",
+      "entradas": [
+        "7",
+        "5",
+        "9",
+        "6",
+        "3"
+      ],
+      "saida": "6\n2",
+      "alternativas": [
+        {
+          "t": "6 e 2",
+          "certa": true
+        },
+        {
+          "t": "6 e 3",
+          "certa": false,
+          "erro": "Você contou a nota 6, que é igual à média. A condição é `>`, estritamente maior, e o 6 não passa."
+        },
+        {
+          "t": "30 e 0",
+          "certa": false,
+          "erro": "Você escreveu a soma no lugar da média. Faltou dividir por 5; com `m` valendo 30, nenhuma nota passa dela."
+        },
+        {
+          "t": "6 e 5",
+          "certa": false,
+          "erro": "Você contou todas as notas. O `q <- q + 1` está dentro do `se`, então só soma quando a nota passa da média."
+        },
+        {
+          "t": "7.5 e 1",
+          "certa": false,
+          "erro": "Você dividiu 30 por 4 e achou 7.5. São 5 notas, então a divisão é por 5; com a média certa, o 7 e o 9 passam."
+        }
+      ],
+      "dica": "Descubra a média antes de olhar o segundo laço, e lembre que quem é igual à média não está acima dela.",
+      "resposta": "6 e 2 (média 6; passam o 7 e o 9)",
+      "jeitos": {
+        "visual": "Imagine as cinco notas em cinco cartões: 7, 5, 9, 6 e 3. O primeiro laço passa por todos juntando as notas num balde, que fica com 30. Dividido por 5, dá a média, 6. Agora desenhe uma linha horizontal na altura 6. O segundo laço passa de novo pelos cartões e põe um X só nos que passam da linha: o 7 e o 9. O 6 está em cima da linha, não acima dela. Dois X.",
+        "receita": [
+          "Primeiro laço: lê as 5 notas e soma. s = 7 + 5 + 9 + 6 + 3 = 30.",
+          "`m <- s / 5`, então m = 6.",
+          "Segundo laço, teste `nota[i] > m`: 7 > 6 é sim e q = 1; 5 > 6 é não.",
+          "9 > 6 é sim e q = 2; 6 > 6 é não, porque igual não passa de `>`.",
+          "3 > 6 é não. O laço termina com q = 2.",
+          "`escreval(m)` escreve 6 e `escreval(q)` escreve 2: a resposta é 6 e 2."
+        ],
+        "cotidiano": "Pense numa turma que fez uma prova e o professor quer saber quantos alunos ficaram acima da média. Primeiro ele precisa da média, e para isso passa por todas as provas somando. Só depois, com a média na mão, passa de novo pelas provas contando quem ficou na frente. Quem tirou exatamente a média está empatado, não está na frente. Sem a média pronta, não há como comparar.",
+        "trabalho": "No Excel, o primeiro laço é =MÉDIA(A1:A5), que dá 6. O segundo é =CONT.SE(A1:A5;\">\"&B1), com a média em B1, e conta 2. O sinal `>` do CONT.SE é o mesmo do `se`: estritamente maior. No Power BI seria uma medida para a média e outra para contar as linhas acima dela. Na análise de vendas, é saber quantos clientes compraram acima do ticket médio.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Somei as notas e deu 30. Então a média é 30?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "30 é a soma. A média responde: se todos tivessem a mesma nota, qual seria?"
+          },
+          {
+            "quem": "Você",
+            "fala": "30 dividido por 5. Seis."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o 6 conta como acima da média?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não, é igual. Só o 7 e o 9 contam."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então a saída tem duas linhas: a média, 6, e a quantidade, 2."
+          }
+        ],
+        "erro": "O erro mais comum é trocar o `>` por `>=`: aí a nota 6 entra e a contagem vira 3. Outro é esquecer de dividir e escrever a soma, 30. Também há quem conte todos os alunos porque entendeu o `q <- q + 1` como solto no laço, e saem 5. E tem a divisão pelo número errado: dividir por 4 dá 7.5 e muda a contagem, porque o vetor tem 5 posições.",
+        "confira": "Confira a média multiplicando de volta: 6 × 5 = 30, que é a soma das notas. Depois marque, nota a nota, quem é maior que 6: 7 sim, 5 não, 9 sim, 6 não, 3 não. Dois marcados. Um terceiro teste: ao menos uma nota tem de ficar de fora da contagem, porque nem todas as notas podem estar acima da média.",
+        "atalho": "Resolva a média primeiro. A soma 7 + 5 + 9 + 6 + 3 é rápida de fazer de cabeça e dá 30, o que derruba as alternativas com 7.5 e a que escreve a soma como média. Das que sobram, a pergunta é só se o 6 conta: com `>`, não conta, e a que conta as 5 notas também cai."
+      }
+    },
+    {
+      "id": "lp-s6-pl4-q03",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 1,
+      "tema": "Tamanho da matriz",
+      "origem": "Prova de Lógica · Lista 4 · Q03",
+      "enunciado": "No exercício da sala de cinema, o mapa de assentos fica na variável `assento: vetor[1..5, 1..6] de caractere`. Quantas posições (quantos assentos) essa variável tem?",
+      "alternativas": [
+        {
+          "t": "11",
+          "certa": false,
+          "erro": "Você somou 5 + 6. A matriz tem uma posição para cada par (fileira, cadeira), então os tamanhos se multiplicam."
+        },
+        {
+          "t": "20",
+          "certa": false,
+          "erro": "Você tirou 1 de cada intervalo: achou que `1..5` tem 4 posições e `1..6` tem 5. O intervalo 1..N tem N posições."
+        },
+        {
+          "t": "30",
+          "certa": true
+        },
+        {
+          "t": "36",
+          "certa": false,
+          "erro": "Você usou 6 × 6. A primeira dimensão, `1..5`, tem 5 posições, não 6."
+        },
+        {
+          "t": "25",
+          "certa": false,
+          "erro": "Você usou 5 × 5. A segunda dimensão, `1..6`, tem 6 posições."
+        }
+      ],
+      "dica": "Veja quantos intervalos a declaração tem e calcule o tamanho de cada um; depois pense em linhas e colunas.",
+      "resposta": "30 (5 fileiras × 6 cadeiras)",
+      "jeitos": {
+        "visual": "Desenhe uma grade: 5 linhas, as fileiras, e 6 colunas, as cadeiras de cada fileira. Cada quadradinho guarda uma letra, L de livre ou X de ocupado. Conte os quadradinhos de uma fileira: 6. Repita para as 5 fileiras: 6 + 6 + 6 + 6 + 6. A grade toda tem 30 quadradinhos, e `assento[3, 4]` aponta para um só deles: fileira 3, cadeira 4.",
+        "receita": [
+          "Veja que a declaração tem dois intervalos, `1..5` e `1..6`. Isso já diz que é uma matriz.",
+          "O primeiro vai de 1 a 5: 5 − 1 + 1 = 5 linhas.",
+          "O segundo vai de 1 a 6: 6 − 1 + 1 = 6 colunas.",
+          "O total de posições é linhas × colunas.",
+          "5 × 6 = 30 assentos."
+        ],
+        "cotidiano": "É a mesma conta dos lugares numa sala: 5 fileiras com 6 cadeiras cada. Ninguém conta cadeira por cadeira, multiplica. Somar 5 + 6 daria o número de cadeiras de uma fileira mais o número de fileiras, que não é nada que exista na sala. Para saber a lotação, multiplica-se fileiras por cadeiras de cada fileira.",
+        "trabalho": "Uma matriz é uma planilha: um intervalo com 5 linhas e 6 colunas tem 30 células, e `assento[3, 4]` é a célula da linha 3, coluna 4, como =ÍNDICE(A1:F5; 3; 4). Em banco de dados, é uma tabela de 5 registros e 6 colunas de um mesmo tipo, aqui caractere. A contagem de células é sempre linhas vezes colunas.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei 11, porque 5 mais 6 dá 11."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Quantos assentos tem a fileira 1?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Seis."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a fileira 2?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Também seis. Ah, todas as cinco fileiras têm seis."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então a conta é de soma ou de multiplicação?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Multiplicação: cinco vezes seis, 30."
+          }
+        ],
+        "erro": "O deslize mais frequente é somar os dois tamanhos em vez de multiplicar e marcar 11. Outro é errar o tamanho do intervalo, achando que `1..5` tem 4 posições (5 − 1) e fazer 4 × 5 = 20. Também aparece o quadrado de um lado só, 6 × 6 = 36 ou 5 × 5 = 25. Quem erra assim esqueceu que as duas dimensões são diferentes.",
+        "confira": "Tire a prova contando de outro jeito: 6 assentos por fileira, 5 fileiras, some seis cinco vezes: 6 + 6 + 6 + 6 + 6 = 30. Outra conferência: o último assento é `assento[5, 6]`, e numerando de 1 em 1, fileira por fileira, ele leva o número 30. E o resultado tem de ser múltiplo de 5 e de 6.",
+        "atalho": "Não faça conta de intervalo: em `1..N`, o tamanho é N. Multiplique os dois números da declaração, 5 e 6. A resposta tem de ser múltipla de 5 e de 6 ao mesmo tempo, o que derruba 11, 20, 25 e 36 de uma vez."
+      }
+    },
+    {
+      "id": "lp-s6-pl4-q04",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Busca linear com posições",
+      "origem": "Prova de Lógica · Lista 4 · Q04",
+      "enunciado": "O programa lê 6 valores para o vetor e depois o valor a procurar. Com as entradas 4, 7, 4, 1, 4, 9 (vetor) e 4 (busca), quais números ele escreve, na ordem?",
+      "codigo": "algoritmo \"busca_posicoes\"\nvar\n   v: vetor[1..6] de inteiro\n   i, x, achou: inteiro\ninicio\n   para i de 1 ate 6 faca\n      leia(v[i])\n   fimpara\n   leia(x)\n   achou <- 0\n   para i de 1 ate 6 faca\n      se v[i] = x entao\n         escreval(i)\n         achou <- achou + 1\n      fimse\n   fimpara\n   se achou = 0 entao\n      escreval(\"Valor não encontrado\")\n   fimse\nfimalgoritmo",
+      "entradas": [
+        "4",
+        "7",
+        "4",
+        "1",
+        "4",
+        "9",
+        "4"
+      ],
+      "saida": "1\n3\n5",
+      "alternativas": [
+        {
+          "t": "1",
+          "certa": false,
+          "erro": "Você parou na primeira ocorrência, como se houvesse `interrompa`. Sem ele, o laço vai até a posição 6 e escreve todas as posições encontradas."
+        },
+        {
+          "t": "4, 4 e 4",
+          "certa": false,
+          "erro": "Você escreveu o valor guardado, `v[i]`. O comando é `escreval(i)`, que escreve a posição."
+        },
+        {
+          "t": "1, 3 e 5",
+          "certa": true
+        },
+        {
+          "t": "3",
+          "certa": false,
+          "erro": "Três é quantas vezes o 4 aparece e é o valor final de `achou`, mas esse contador não é escrito. O que sai são as posições."
+        },
+        {
+          "t": "0, 2 e 4",
+          "certa": false,
+          "erro": "Você contou as posições a partir de 0. Aqui o vetor vai de 1 a 6, e o 4 está nas posições 1, 3 e 5."
+        }
+      ],
+      "dica": "O comando de escrita está dentro do `se`: veja se ele mostra o valor ou o índice, e se algum comando interrompe o laço.",
+      "resposta": "1, 3 e 5 (uma posição por linha)",
+      "jeitos": {
+        "visual": "Veja o vetor como seis gavetas numeradas: 4, 7, 4, 1, 4, 9. O segundo `para` passa gaveta por gaveta com uma lanterna e pergunta: aqui tem um 4? Nas gavetas 1, 3 e 5 a resposta é sim, e o programa escreve o número da gaveta, não o valor. O contador `achou` sobe a cada acerto. No fim, `achou` vale 3, e a mensagem de falha fica de fora.",
+        "receita": [
+          "Leitura: v[1] = 4, v[2] = 7, v[3] = 4, v[4] = 1, v[5] = 4, v[6] = 9. A busca é x = 4 e `achou` começa em 0.",
+          "i = 1: v[1] = 4 é igual a x. Escreve 1; achou = 1.",
+          "i = 2: 7 não é 4. Nada acontece.",
+          "i = 3: v[3] = 4. Escreve 3; achou = 2. i = 4: vale 1, nada.",
+          "i = 5: v[5] = 4. Escreve 5; achou = 3. i = 6: vale 9, nada.",
+          "Como achou = 3, a mensagem não aparece. A saída é 1, 3 e 5, cada número em uma linha."
+        ],
+        "cotidiano": "É procurar uma meia na gaveta de roupas: você mexe uma a uma e, cada vez que encontra a cor que procurava, anota em que posição estava. Não para na primeira, porque quer todas. A anotação é o número da posição, a 1ª, a 3ª e a 5ª, e não a cor. Só se você passou por todas e não achou nenhuma é que diz que não encontrou.",
+        "trabalho": "Em SQL seria `SELECT posicao FROM vetor WHERE valor = 4`: o resultado é a coluna da posição, não a do valor. No Excel, é filtrar a coluna pelo valor e olhar o número das linhas que sobram. O contador `achou` faz o papel do COUNT: se der zero, vem a mensagem de que o valor não foi encontrado.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Achei que ia sair 4, porque é o valor que eu procuro."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual variável vai dentro do `escreval`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O i, o índice. Então sai a posição."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o laço para na primeira vez que acha?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não tem `interrompa`, então ele vai até o 6."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então quantas linhas saem?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Três: 1, 3 e 5."
+          }
+        ],
+        "erro": "Quatro armadilhas. Escrever `v[i]` no lugar de `i`, e sair 4, 4, 4. Contar a posição a partir de 0, como em outras linguagens, e sair 0, 2, 4: aqui o vetor começa em 1. Escrever só a quantidade, 3, confundindo `achou` com a posição. E achar que o laço para no primeiro acerto, como se houvesse `interrompa`, e sair só 1.",
+        "confira": "Tire a prova olhando o vetor: marque com um traço cada 4 e escreva embaixo o número da posição de cada traço. Três traços, posições 1, 3 e 5. Confira que `achou` ficaria em 3, igual ao número de linhas escritas, e que nenhuma posição é 0 nem passa de 6.",
+        "atalho": "O programa escreve índices, então qualquer alternativa com o 0 ou com o valor repetido de v cai. Conte quantas vezes o 4 aparece no vetor: são três, e cada ocorrência gera uma linha. Isso derruba a alternativa de uma linha só e a que traz apenas o total."
+      }
+    },
+    {
+      "id": "lp-s6-pl4-q05",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Contar vogais com copia",
+      "origem": "Prova de Lógica · Lista 4 · Q05",
+      "enunciado": "O programa lê uma palavra e conta as vogais letra por letra. Com a entrada Beterraba, o que ele escreve?",
+      "codigo": "algoritmo \"conta_vogais\"\nvar\n   t, c: caractere\n   i, n: inteiro\ninicio\n   leia(t)\n   n <- 0\n   para i de 1 ate compr(t) faca\n      c <- maiusc(copia(t, i, 1))\n      se (c = \"A\") ou (c = \"E\") ou (c = \"I\") ou (c = \"O\") ou (c = \"U\") entao\n         n <- n + 1\n      fimse\n   fimpara\n   escreval(n)\nfimalgoritmo",
+      "entradas": [
+        "Beterraba"
+      ],
+      "saida": "4",
+      "alternativas": [
+        {
+          "t": "9",
+          "certa": false,
+          "erro": "Esse é o valor de `compr(t)`, o tamanho da palavra. O `n` só sobe quando a letra é vogal."
+        },
+        {
+          "t": "5",
+          "certa": false,
+          "erro": "Você contou as consoantes (B, t, r, r, b). O `se` compara com A, E, I, O e U."
+        },
+        {
+          "t": "3",
+          "certa": false,
+          "erro": "Você deixou a última letra, um a, de fora. O `para` vai até `compr(t)`, e não até `compr(t) - 1`."
+        },
+        {
+          "t": "2",
+          "certa": false,
+          "erro": "Você contou as vogais diferentes (e e a). O programa soma uma vez por ocorrência, então cada e e cada a contam."
+        },
+        {
+          "t": "4",
+          "certa": true
+        }
+      ],
+      "dica": "Veja o que `copia(t, i, 1)` entrega a cada volta e quando o `n` aumenta.",
+      "resposta": "4 (e, e, a, a)",
+      "jeitos": {
+        "visual": "A palavra Beterraba vira uma fila de nove quadrinhos, um por letra: B, e, t, e, r, r, a, b, a. O `copia(t, i, 1)` é uma lupa que mostra um quadrinho de cada vez, e `maiusc` a escreve em maiúscula, deixando a regra explícita (o VisuAlg já ignora maiúsculas ao comparar). Um fiscal só deixa passar A, E, I, O e U: passam e, e, a, a. Cada passagem soma 1 em `n`, que termina em 4.",
+        "receita": [
+          "`compr(t)` vale 9, então o `para` vai de 1 a 9.",
+          "i = 1: `copia` dá B, que não é vogal. i = 2: e vira E, vogal; n = 1.",
+          "i = 3: t não. i = 4: e vira E; n = 2.",
+          "i = 5 e i = 6: r e r, não.",
+          "i = 7: a vira A; n = 3. i = 8: b não.",
+          "i = 9: a vira A; n = 4. O laço acaba e `escreval(n)` mostra 4."
+        ],
+        "cotidiano": "É como contar as bolinhas vermelhas num colar de contas de cores diferentes: você passa a mão conta por conta e, a cada vermelha, risca um traço. Não importa se ela é igual a outra que já passou, cada uma vale um traço. Letra maiúscula e minúscula é como a bolinha vermelha clara e a escura: o `maiusc` deixa as duas no mesmo tom. No VisuAlg, o `=` entre textos já trata as duas como iguais; o `maiusc` só deixa isso explícito.",
+        "trabalho": "É um CONT.SE sobre as letras da célula. No Excel, você pegaria cada letra com EXT.TEXTO(A1; posição; 1) e contaria as que são vogais; em SQL, é contar os caracteres de SUBSTRING(texto, n, 1) que estão IN ('A', 'E', 'I', 'O', 'U'). O `maiusc` é o UPPER. No VisuAlg, o `=` entre textos já não diferencia maiúsculas de minúsculas: o manual diz que 'ABC' é igual a 'abc'. Aqui o `maiusc` deixa a regra explícita. Em linguagens que diferenciam, como Python, é ele que faz 'São Paulo' e 'SÃO PAULO' valerem o mesmo.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O texto tem 9 letras, então o n termina em 9?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O `n <- n + 1` está solto no laço ou dentro do `se`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Dentro do `se`. Só soma se for vogal."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o n conta o quê?"
+          },
+          {
+            "quem": "Você",
+            "fala": "As vogais: e, e, a, a. Quatro."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o a, que aparece duas vezes, conta duas vezes?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Conta, o programa não separa as repetidas."
+          }
+        ],
+        "erro": "Quem marca 9 trata o `n` como se somasse a cada letra, mas o `n <- n + 1` está dentro do `se`. Quem marca 5 contou as consoantes (B, t, r, r, b). Quem marca 3 esqueceu a última letra, que é vogal: o laço vai até `compr(t)`. E quem marca 2 contou as vogais diferentes (e e a) e ignorou as repetidas, mas o programa conta cada ocorrência.",
+        "confira": "Tire a prova por outro caminho: conte as consoantes e subtraia. As consoantes de Beterraba são B, t, r, r e b, cinco. Nove letras menos cinco consoantes dá quatro vogais, o mesmo resultado do teste de mesa. A soma de vogais e consoantes tem de dar `compr(t)`.",
+        "atalho": "Uma conferência rápida derruba o 9: a palavra tem consoantes, então nem toda letra conta. Depois conte as vogais devagar, até a última letra, que aqui é vogal, e sem pular a repetida."
+      }
+    }
+  ]
+}

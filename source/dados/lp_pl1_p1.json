@@ -1,0 +1,454 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s5-pl1-q01",
+      "semana": 5,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Tipo certo para cada dado",
+      "origem": "Prova de Lógica · Lista 1 · Q01",
+      "enunciado": "Um programa precisa guardar quatro dados de um aluno: o nome completo, a idade em anos completos (30, por exemplo), a média das notas (como 7.5) e se ele foi aprovado ou não. Qual declaração usa o tipo adequado para cada dado?",
+      "alternativas": [
+        {
+          "t": "nome: caractere; idade: inteiro; media: inteiro; aprovado: logico",
+          "certa": false,
+          "erro": "Uma média como 7.5 tem casa decimal e `inteiro` não guarda isso: a parte .5 se perde ou o programa dá erro. Número com casas pede `real`."
+        },
+        {
+          "t": "nome: caractere; idade: inteiro; media: real; aprovado: caractere",
+          "certa": false,
+          "erro": "`caractere` guarda texto, então daria para escrever \"sim\" ou \"não\", mas o programa teria de comparar texto e aceitaria qualquer palavra. O dado que só tem dois valores, sim ou não, é `logico`."
+        },
+        {
+          "t": "nome: caractere; idade: real; media: real; aprovado: logico",
+          "certa": false,
+          "erro": "Idade em anos completos não tem casas decimais. `real` é para valor que pode ter fração; para contagem exata, o tipo é `inteiro`."
+        },
+        {
+          "t": "nome: caractere; idade: inteiro; media: logico; aprovado: real",
+          "certa": false,
+          "erro": "Você trocou os dois últimos. `logico` guarda só VERDADEIRO ou FALSO, e 7.5 não é isso; `real` guarda 7.5, mas não faz sentido para aprovado ou não."
+        },
+        {
+          "t": "nome: caractere; idade: inteiro; media: real; aprovado: logico",
+          "certa": true
+        }
+      ],
+      "dica": "Para cada dado, pergunte: é texto, contagem exata, medida com fração ou sim/não?",
+      "resposta": "nome: caractere; idade: inteiro; media: real; aprovado: logico",
+      "jeitos": {
+        "visual": "Pense em quatro gavetas com etiqueta. A gaveta `nome` guarda letras. A `idade` guarda um número sem vírgula. A `media` guarda um número que pode ter casas. A `aprovado` guarda só duas fichas: verdadeiro ou falso. A etiqueta de cada gaveta é o tipo. Se você põe 7.5 numa gaveta de inteiros, a peça não entra.",
+        "receita": [
+          "Nome é texto: tipo `caractere`.",
+          "Idade em anos completos (30) não tem casas decimais: tipo `inteiro`.",
+          "Média como 7.5 tem casas decimais: tipo `real`.",
+          "Aprovado só tem dois valores, sim ou não: tipo `logico`.",
+          "Junte na ordem do enunciado: `nome: caractere`, `idade: inteiro`, `media: real`, `aprovado: logico`."
+        ],
+        "cotidiano": "É escolher o recipiente certo na cozinha. Sal vai no pote, água vai na jarra, e ninguém mede água numa colher de sal. O tipo é o recipiente: `caractere` para texto, `inteiro` para contagem exata, `real` para medida com fração, `logico` para uma chave de ligado ou desligado. Recipiente errado pode até servir uma vez, mas derrama na seguinte.",
+        "trabalho": "No Excel, é a diferença entre texto, número e VERDADEIRO/FALSO: uma célula com texto não entra numa soma, e um número formatado como texto também dá problema. No banco de dados, cada coluna também tem um tipo, e a escolha segue o mesmo raciocínio: pela natureza do dado, não por como ele aparece na tela.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Posso guardar `aprovado` como caractere, com \"sim\" e \"não\"?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Guardar, pode. Como você escreveria o `se` para testar?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`se aprovado = \"sim\" entao`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E se alguém digitar \"sin\" por engano?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O programa aceita e o teste falha sem aviso. Com `logico` só existem dois valores."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então `se aprovado entao` é mais curto e mais seguro."
+          },
+          {
+            "quem": "Você",
+            "fala": "Isso. O tipo também protege o dado."
+          }
+        ],
+        "erro": "Dois tropeços. O primeiro é pôr a média em `inteiro`, porque ela parece \"só um número\": o 7.5 perde a parte decimal. O segundo é tratar sim/não como texto, que deixa passar qualquer palavra. A regra é olhar a natureza do dado (texto, contagem exata, medida com fração, sim/não), e não como ele aparece na tela.",
+        "confira": "Teste cada dado com um valor de exemplo: \"Ana\" cabe em `caractere`, 30 em `inteiro`, 7.5 em `real`, VERDADEIRO em `logico`. Depois troque: 7.5 em `inteiro` não cabe, VERDADEIRO em `real` não faz sentido. Faça isso nas quatro linhas da alternativa antes de marcar.",
+        "atalho": "Comece pela média: 7.5 tem casa decimal, então só `real` serve, e isso derruba as alternativas com `inteiro` ou `logico` na média. Das que sobram, olhe o aprovado: sim/não é `logico`. A última diferença é a idade: anos completos são `inteiro`."
+      }
+    },
+    {
+      "id": "lp-s5-pl1-q02",
+      "semana": 5,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "div e mod com dias",
+      "origem": "Prova de Lógica · Lista 1 · Q02",
+      "enunciado": "Com a entrada 95, o que o programa escreve?",
+      "codigo": "algoritmo \"meses_e_dias\"\nvar\n   dias, m, d: inteiro\ninicio\n   leia(dias)\n   m <- dias div 30\n   d <- dias mod 30\n   escreval(m, \" meses e \", d, \" dias\")\nfimalgoritmo",
+      "entradas": [
+        "95"
+      ],
+      "saida": "3 meses e 5 dias",
+      "alternativas": [
+        {
+          "t": "5 meses e 3 dias",
+          "certa": false,
+          "erro": "Você trocou `div` e `mod`. O `div` dá o quociente (3 blocos de 30) e vai para os meses; o `mod` dá a sobra (5) e vai para os dias."
+        },
+        {
+          "t": "3 meses e 95 dias",
+          "certa": false,
+          "erro": "Você pôs o total em `d`. A linha é `dias mod 30`, que guarda só o resto da divisão, e não os 95 dias de volta."
+        },
+        {
+          "t": "3 meses e 5 dias",
+          "certa": true
+        },
+        {
+          "t": "2 meses e 35 dias",
+          "certa": false,
+          "erro": "Você tirou um bloco de 30 a menos: 95 − 60 = 35. O resto de uma divisão por 30 nunca chega a 30, e o 30 cabe 3 vezes em 95 (3 × 30 = 90)."
+        },
+        {
+          "t": "3 meses e 2 dias",
+          "certa": false,
+          "erro": "Você usou 31 no lugar de 30: 95 div 31 = 3 e 95 mod 31 = 2. O código divide por 30."
+        }
+      ],
+      "dica": "O `div` conta quantos blocos de 30 cabem; o `mod` é o que sobra.",
+      "resposta": "3 meses e 5 dias (95 = 3 × 30 + 5)",
+      "jeitos": {
+        "visual": "Imagine 95 dias enfileirados e cortados em blocos de 30. Cabem 3 blocos inteiros (90 dias) e sobram 5 dias soltos. O `div` conta os blocos cheios. O `mod` mede a sobra. Nada some: 3 blocos de 30 mais 5 soltos fazem os 95 de volta.",
+        "receita": [
+          "`leia(dias)` guarda 95 em dias.",
+          "`m <- dias div 30`: em 95 cabem 3 grupos de 30. m vale 3.",
+          "`d <- dias mod 30`: 95 − 90 = 5. d vale 5.",
+          "O `escreval` junta os pedaços na ordem: m, o texto \" meses e \", d, o texto \" dias\".",
+          "Sai `3 meses e 5 dias`."
+        ],
+        "cotidiano": "É o troco de uma máquina de moedas: você tem 95 centavos e só moedas de 30. Cabem 3 moedas inteiras (90) e sobram 5 centavos. A quantidade de moedas é o `div`. O que sobra na mão é o `mod`. Ninguém fala em 3,17 moedas, porque moeda partida não existe, e por isso o `div` não devolve fração.",
+        "trabalho": "No Excel, a mesma conta é =INT(95/30) para os meses e =MOD(95;30) para os dias, com resultado 3 e 5. Em SQL, `95 % 30` dá o resto. Serve para quebrar um prazo em meses e dias, ou um total de parcelas em anos e meses: sempre uma unidade maior em pedaços cheios, mais a sobra.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei 5 meses e 3 dias. Troquei só a ordem?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O que o `div` devolve?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Quantos grupos de 30 cabem em 95. São 3."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o `mod`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O que sobra depois de tirar os grupos: 5."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então qual vai na casa dos meses?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O 3, que é o `div`. Eu tinha trocado os dois."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Confira: 3 vezes 30 mais 5 volta para 95?"
+          }
+        ],
+        "erro": "Trocar `div` e `mod` e marcar 5 meses e 3 dias. Outros caminhos: escrever o total na casa dos dias e marcar 95 dias, ou usar 31 no lugar de 30 e chegar a 3 meses e 2 dias. Para perceber a queda, faça a prova: meses × 30 + dias tem de devolver 95.",
+        "confira": "Multiplique de volta: 3 × 30 + 5 = 95. Se a conta não devolve o número lido, algum pedaço está errado. Confira também o limite: o resto de uma divisão por 30 só vai de 0 a 29, então 35 ou 95 nunca podem aparecer na casa dos dias.",
+        "atalho": "Olhe o resto: dividindo por 30, ele só pode ir de 0 a 29. Isso derruba 95 dias e 35 dias de uma vez. Sobram trocar a ordem ou usar 31. Faça 3 × 30 = 90: cabe, então o `div` é 3 e a sobra é 5."
+      }
+    },
+    {
+      "id": "lp-s5-pl1-q03",
+      "semana": 5,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Valor final de cada variável",
+      "origem": "Prova de Lógica · Lista 1 · Q03",
+      "enunciado": "Qual é a saída do programa?",
+      "codigo": "algoritmo \"atribuicao_em_sequencia\"\nvar\n   a, b: inteiro\ninicio\n   a <- 4\n   b <- a * 2\n   a <- b - 3\n   b <- a + b\n   escreval(a, \" \", b)\nfimalgoritmo",
+      "entradas": [],
+      "saida": "5 13",
+      "alternativas": [
+        {
+          "t": "5 8",
+          "certa": false,
+          "erro": "Você parou antes da última atribuição. `b <- a + b` ainda manda: o b troca de 8 para 5 + 8 = 13."
+        },
+        {
+          "t": "4 12",
+          "certa": false,
+          "erro": "Você deixou o a em 4. A linha `a <- b - 3` troca o a para 5, e só então `b <- a + b` usa esse a novo."
+        },
+        {
+          "t": "5 13",
+          "certa": true
+        },
+        {
+          "t": "13 5",
+          "certa": false,
+          "erro": "Você inverteu a ordem. O `escreval` mostra primeiro o a e depois o b: 5 e 13."
+        },
+        {
+          "t": "5 10",
+          "certa": false,
+          "erro": "Você somou o a com ele mesmo (5 + 5). A linha soma o a com o b que valia 8 naquele momento: 5 + 8."
+        }
+      ],
+      "dica": "Cada `<-` apaga o valor antigo da variável da esquerda. Faça uma coluna para o a e outra para o b.",
+      "resposta": "5 13",
+      "jeitos": {
+        "visual": "Duas caixas, a e b. Cada linha apaga o que estava na caixa da esquerda e põe o resultado novo. Linha 1: a vira 4. Linha 2: b vira 8. Linha 3: a vira 5 e o 4 some. Linha 4: b vira 5 + 8 = 13. As caixas terminam com 5 e 13.",
+        "receita": [
+          "`a <- 4`: a vale 4.",
+          "`b <- a * 2`: b vale 8.",
+          "`a <- b - 3`: usa o b que vale 8, e a passa a valer 5. O 4 foi apagado.",
+          "`b <- a + b`: usa o a novo (5) e o b velho (8). b passa a valer 13.",
+          "`escreval(a, \" \", b)` escreve 5 13."
+        ],
+        "cotidiano": "É um saldo de conta: cada lançamento muda o saldo na hora, e o próximo cálculo parte do saldo novo, não do de ontem. Na terceira linha o a muda de 4 para 5. Quando a quarta linha pede a + b, o a que entra na soma é o de agora, 5, e o b é o que estava na caixa antes de mudar.",
+        "trabalho": "É o saldo corrente do extrato: cada linha usa o valor deixado pela anterior. No Excel é como uma coluna em que cada célula depende da de cima. No VisuAlg, a ordem das linhas é o que manda, porque cada atribuição escreve por cima do valor que a variável tinha.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei 4 12. O a continua 4, não?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual linha mexe no a depois da primeira?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A terceira: `a <- b - 3`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Quanto vale o b nessa hora?"
+          },
+          {
+            "quem": "Você",
+            "fala": "8. Então o a fica 5."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E na quarta linha, o a vale quanto?"
+          },
+          {
+            "quem": "Você",
+            "fala": "5. E o b vira 5 + 8 = 13."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Agora sim. O 4 já tinha sido apagado."
+          }
+        ],
+        "erro": "Não atualizar a variável depois de reatribuir. Quem marca 4 12 esqueceu que o a perdeu o valor 4 na terceira linha. Quem marca 5 8 parou uma linha antes. Quem marca 13 5 inverteu a ordem do `escreval`. A regra: o `<-` apaga o valor antigo da variável da esquerda.",
+        "confira": "Faça uma tabela com duas colunas, a e b, e uma linha por comando. Em cada linha, risque o valor antigo da variável que mudou e escreva o novo. Na última linha, leia os dois valores. O resultado é 5 e 13.",
+        "atalho": "Depois da linha 1, o a só muda na linha 3 e vira 8 − 3 = 5; o b muda nas linhas 2 e 4. Isso derruba 4 12 e 13 5. Sobram 5 8, 5 10 e 5 13. Na linha 4, o b recebe o a novo mais o b antigo: 5 + 8 = 13."
+      }
+    },
+    {
+      "id": "lp-s5-pl1-q04",
+      "semana": 5,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Média sem parênteses",
+      "origem": "Prova de Lógica · Lista 1 · Q04",
+      "enunciado": "Com as entradas 6, 9 e 3, o que o programa escreve?",
+      "codigo": "algoritmo \"media_tres_notas\"\nvar\n   n1, n2, n3, m: real\ninicio\n   leia(n1, n2, n3)\n   m <- n1 + n2 + n3 / 3\n   escreval(m)\nfimalgoritmo",
+      "entradas": [
+        "6",
+        "9",
+        "3"
+      ],
+      "saida": "16",
+      "alternativas": [
+        {
+          "t": "6",
+          "certa": false,
+          "erro": "6 é a média certa, (6 + 9 + 3) / 3, mas o código não tem parênteses. A divisão acontece só com o n3."
+        },
+        {
+          "t": "18",
+          "certa": false,
+          "erro": "18 é a soma das três notas. A linha ainda tem uma divisão, que roda antes das somas."
+        },
+        {
+          "t": "7.5",
+          "certa": false,
+          "erro": "7.5 seria a média de duas notas, (6 + 9) / 2. A linha lê três notas e só o n3 é dividido, por 3."
+        },
+        {
+          "t": "16",
+          "certa": true
+        },
+        {
+          "t": "1",
+          "certa": false,
+          "erro": "1 é só o resultado de 3 / 3. As somas com n1 e n2 também entram em m."
+        }
+      ],
+      "dica": "Procure parênteses na linha. Sem eles, a divisão só pega o número colado nela.",
+      "resposta": "16 (6 + 9 + 3 / 3 = 6 + 9 + 1)",
+      "jeitos": {
+        "visual": "Veja a linha como uma fila em que a divisão fura a fila: o `/` tem prioridade sobre o `+`. O computador faz primeiro 3 / 3 = 1 e só depois soma da esquerda para a direita: 6 + 9 = 15, e 15 + 1 = 16. Os parênteses seriam a cerca que obriga a soma a vir primeiro.",
+        "receita": [
+          "Ache os operadores da linha: `+`, `+` e `/`.",
+          "A divisão tem prioridade: n3 / 3 = 3 / 3 = 1.",
+          "Sobram duas somas, da esquerda para a direita: 6 + 9 = 15.",
+          "15 + 1 = 16.",
+          "m guarda 16 e o `escreval` mostra 16."
+        ],
+        "cotidiano": "É como dizer \"compre 6 maçãs, 9 peras e 3 kiwis divididos por 3\". O \"divididos por 3\" vale só para os kiwis ou para tudo? O computador decide sozinho: só para o último item. Para valer para o total, você precisa dizer \"o total, dividido por 3\", que na linguagem do programa são os parênteses.",
+        "trabalho": "No Excel acontece igual: =A1+B1+C1/3 dá 16 com essas notas, e a média certa exige =(A1+B1+C1)/3 ou MÉDIA(A1:C1). É um dos erros mais comuns de planilha: a fórmula roda sem aviso e entrega número errado. Num relatório, ninguém desconfia, porque a conta não quebrou.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Deu 6, que é a média."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Olhe a linha de novo. Tem parênteses?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não tem."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Quem manda primeiro, a soma ou a divisão?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A divisão. Então 3 / 3 = 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E depois?"
+          },
+          {
+            "quem": "Você",
+            "fala": "6 + 9 + 1 = 16."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Para dar 6, faltariam parênteses em volta das três somas."
+          }
+        ],
+        "erro": "Ler a linha como se o programador tivesse querido calcular a média. O computador não adivinha intenção, só segue a ordem: divisão e multiplicação antes de soma e subtração. Quem marca 6 respondeu o que o programa deveria fazer, e não o que ele faz.",
+        "confira": "Rode a linha em duas versões no papel. Sem parênteses: 6 + 9 + (3 / 3) = 16. Com parênteses: (6 + 9 + 3) / 3 = 6. Os números são diferentes, então a falta dos parênteses muda o resultado. O programa do enunciado é a primeira versão.",
+        "atalho": "Procure parênteses na linha. Sem eles, a divisão só pega o número colado, o n3, e as duas primeiras notas entram inteiras: m é pelo menos 6 + 9 = 15. Isso derruba 6, 7.5 e 1. Entre 16 e 18, lembre que a divisão ainda acontece: 18 seria a soma sem dividir nada."
+      }
+    },
+    {
+      "id": "lp-s5-pl1-q05",
+      "semana": 5,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "V ou F: média e desvio padrão",
+      "origem": "Prova de Lógica · Lista 1 · Q05",
+      "enunciado": "Com as entradas 4, 6 e 8, julgue as afirmações sobre o programa:\nI. A média guardada em `m` é 6.\nII. A linha que calcula `dp` poderia vir antes da linha que calcula `m`, e o resultado seria o mesmo.\nIII. O programa escreve 2 na segunda linha de saída.\nIV. Se as três notas lidas fossem 5, o desvio padrão escrito seria 5.\nQual sequência, de I a IV, está correta?",
+      "codigo": "algoritmo \"desvio_padrao\"\nvar\n   n1, n2, n3, m, dp: real\ninicio\n   leia(n1, n2, n3)\n   m <- (n1 + n2 + n3) / 3\n   dp <- raizq(((n1 - m) ^ 2 + (n2 - m) ^ 2 + (n3 - m) ^ 2) / 2)\n   escreval(m)\n   escreval(dp)\nfimalgoritmo",
+      "entradas": [
+        "4",
+        "6",
+        "8"
+      ],
+      "saida": "6\n2",
+      "alternativas": [
+        {
+          "t": "V, F, V, F",
+          "certa": true
+        },
+        {
+          "t": "V, V, F, F",
+          "certa": false,
+          "erro": "Você julgou II verdadeira e III falsa. II é falsa: sem a média pronta, `m` vale 0 e a conta do `dp` sai outra. III é verdadeira: raizq(8 / 2) = 2."
+        },
+        {
+          "t": "F, F, V, V",
+          "certa": false,
+          "erro": "Você julgou I falsa e IV verdadeira. I é verdadeira: (4 + 6 + 8) / 3 = 6. IV é falsa: com notas iguais, cada diferença para a média é 0 e o `dp` é 0, não 5."
+        },
+        {
+          "t": "V, F, F, V",
+          "certa": false,
+          "erro": "Você julgou III falsa e IV verdadeira. III é verdadeira: (4 − 6)² + (6 − 6)² + (8 − 6)² = 8, 8 / 2 = 4 e raizq(4) = 2. IV é falsa: o `dp` seria 0."
+        },
+        {
+          "t": "F, V, V, F",
+          "certa": false,
+          "erro": "Você julgou I falsa e II verdadeira. I é verdadeira: a média é 6. II é falsa: a linha do `dp` usa `m`, que precisa estar calculado antes."
+        }
+      ],
+      "dica": "Calcule a média e depois cada desvio. Julgue uma afirmação de cada vez.",
+      "resposta": "V, F, V, F",
+      "jeitos": {
+        "visual": "Veja as notas 4, 6 e 8 sobre uma régua: a média 6 fica no meio, e as notas 4 e 8 estão a 2 dela, uma de cada lado. O desvio padrão mede essa distância típica até a média. A linha do `dp` olha para `m` como uma seta que aponta para trás: se `m` ainda não foi calculado, a seta aponta para o 0 com que a variável começa.",
+        "receita": [
+          "I: m = (4 + 6 + 8) / 3 = 18 / 3 = 6. Verdadeira.",
+          "II: o `dp` usa `m`. Se a linha vier antes, `m` ainda não tem a média: começa valendo 0, e o `dp` sai raiz de 58, perto de 7.6, e não 2. Falsa.",
+          "III: (4 − 6)² = 4, (6 − 6)² = 0, (8 − 6)² = 4. Soma 8. 8 / 2 = 4. raizq(4) = 2. Verdadeira.",
+          "IV: com 5, 5 e 5 a média é 5, as três diferenças são 0 e o `dp` é 0, não 5. Falsa.",
+          "Sequência: V, F, V, F."
+        ],
+        "cotidiano": "É como acertar a hora: o desvio padrão mede o quanto os relógios da sala se afastam da hora média. Primeiro você precisa saber a hora média; só então mede o quanto cada um erra. Se todos os relógios marcam a mesma hora, o erro entre eles é zero, mesmo que a hora seja 5.",
+        "trabalho": "É o que se faz com as vendas de três meses: primeiro a média mensal, depois o quanto cada mês se afasta dela. Em Excel, DESVPAD.A usa n − 1, como esta linha. Num relatório, desvio alto sinaliza receita instável. Média igual com desvios diferentes conta histórias diferentes.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei II verdadeira. O computador calcula o m sozinho, não?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Em que linha o m recebe valor?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Na que vem antes do dp."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E se a linha do dp vier primeiro, qual valor o m tem?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Ainda não recebeu a média. Vale 0, o valor com que começa."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então a conta do dp usa 0 como média. O resultado muda?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Muda. Falsa."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Faça o mesmo cuidado com a IV: quanto vale cada nota menos a média?"
+          }
+        ],
+        "erro": "Julgar afirmação por impressão. A II parece natural porque a ordem das linhas não \"deveria\" importar, e na IV o 5 parece falar de tudo. Cada afirmação pede conta ou teste de mesa. A dica de prova: em V ou F, uma afirmação errada já derruba a alternativa inteira.",
+        "confira": "Refaça a conta do `dp` com as três notas: diferenças −2, 0 e 2, quadrados 4, 0 e 4, soma 8, dividida por 2 dá 4, raiz 2. Para II, troque a ordem das linhas no papel e veja que `m` seria 0. Para IV, com notas iguais todas as diferenças são 0.",
+        "atalho": "Calcule a média e o `dp` uma vez, para fechar I e III: as duas saem verdadeiras. Toda sequência com F na primeira ou na terceira posição cai. Sobra uma só."
+      }
+    }
+  ]
+}

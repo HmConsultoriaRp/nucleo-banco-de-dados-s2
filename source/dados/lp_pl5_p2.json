@@ -1,0 +1,342 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-pl5-q06",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "Fatorial com laço dentro da função",
+      "origem": "Prova de Lógica · Lista 5 · Q06",
+      "enunciado": "O que o programa escreve?",
+      "codigo": "algoritmo \"fatorial\"\nvar\n\nfuncao Fatorial(n: inteiro): inteiro\nvar\n   i, f: inteiro\ninicio\n   f <- 1\n   para i de 1 ate n faca\n      f <- f * i\n   fimpara\n   retorne f\nfimfuncao\n\ninicio\n   escreval(Fatorial(4) + Fatorial(0))\nfimalgoritmo",
+      "entradas": [],
+      "saida": "25",
+      "alternativas": [
+        {
+          "t": "24",
+          "certa": false,
+          "erro": "Você tomou 0! como 0 e fez 24 + 0. O fatorial de 0 vale 1: `f` começa em 1 e, com `n = 0`, o `para` não roda nenhuma volta."
+        },
+        {
+          "t": "25",
+          "certa": true
+        },
+        {
+          "t": "10",
+          "certa": false,
+          "erro": "Você trocou o produto por soma e começou do zero: 1 + 2 + 3 + 4 = 10, e o Fatorial(0) virou 0. O fatorial multiplica (`f <- f * i`) e parte de 1: 24 + 1 = 25."
+        },
+        {
+          "t": "121",
+          "certa": false,
+          "erro": "Você contou uma volta a mais: `ate n + 1` daria 5!, que é 120, mais 1. O laço vai só até `n`."
+        },
+        {
+          "t": "0",
+          "certa": false,
+          "erro": "Você começou `f` em 0. Qualquer número multiplicado por 0 dá 0. O acumulador do produto começa em 1."
+        }
+      ],
+      "dica": "Calcule Fatorial(4) e Fatorial(0) separadamente e some. Para o zero, conte quantas voltas o `para i de 1 ate n` dá.",
+      "resposta": "25 (4! = 24, 0! = 1)",
+      "jeitos": {
+        "visual": "Imagine `f` como um carrinho que começa valendo 1. A cada volta do `para`, ele multiplica pelo `i` que passa. Para n = 4 passam 1, 2, 3 e 4, e o carrinho termina em 24. Para n = 0, o `para` começa já passado do fim: ninguém passa, e o carrinho sai do jeito que entrou, valendo 1. A soma das duas chamadas é a resposta.",
+        "receita": [
+          "`Fatorial(4)`: `f` começa em 1 e o `para` roda de 1 até 4.",
+          "Voltas: f = 1·1 = 1; f = 1·2 = 2; f = 2·3 = 6; f = 6·4 = 24.",
+          "`Fatorial(0)`: o `para i de 1 ate 0` não roda nenhuma volta, e `f` continua 1.",
+          "A expressão fica 24 + 1.",
+          "O `escreval` escreve 25."
+        ],
+        "cotidiano": "É empilhar caixas multiplicando: cada nova caixa multiplica o que já está na pilha. Para começar, a pilha vale 1, o elemento neutro da multiplicação, porque 1 não altera nada. Se não há caixa nenhuma para empilhar, a pilha fica valendo o 1 do início. Se ela começasse em 0, nada que você empilhasse mudaria o resultado.",
+        "trabalho": "Em Excel, `=FATORIAL(4)+FATORIAL(0)` também dá 25, porque 0! = 1 por definição. A lógica é a de um acumulador de produto, igual ao fator de reajuste composto: você multiplica os fatores (1 + taxa) mês a mês, e o ponto de partida é 1 (100%), nunca 0.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Deu 24, porque 0 fatorial é zero."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Rode o código: com `n = 0`, quantas voltas o `para i de 1 ate 0` dá?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Nenhuma. O 1 já passa do 0."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então `f` fica com o valor que tinha antes do laço."
+          },
+          {
+            "quem": "Você",
+            "fala": "Que é 1. Então 0! é 1 e a soma é 24 + 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Por isso o `f <- 1` antes do laço importa."
+          }
+        ],
+        "erro": "O tropeço central é o zero: muita gente acha que 0! = 0. A matemática define 0! = 1, e o código faz isso sozinho, porque `f` começa em 1 e o laço não roda. Os outros erros são trocar o produto por soma, começar o acumulador em 0 e passar o limite do laço em uma volta.",
+        "confira": "Calcule por fora: 4! = 4 × 3 × 2 × 1 = 24, e 0! = 1 pela definição. A soma é 25. Depois confira no código a linha `f <- 1` antes do `para` e a linha `f <- f * i` dentro dele. Se o produto não parte de 1, o resultado todo muda.",
+        "atalho": "Pergunte duas coisas ao código: o acumulador começa em 1 ou em 0? A conta é produto ou soma? Isso elimina duas alternativas. Para o resto, o zero decide: um `para` com início maior que o fim roda zero vezes."
+      }
+    },
+    {
+      "id": "lp-s6-pl5-q07",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Troca com var e sem var",
+      "origem": "Prova de Lógica · Lista 5 · Q07",
+      "enunciado": "O programa escreve quatro linhas: `x`, `y`, `z` e `w`, nessa ordem. Quais valores aparecem?",
+      "codigo": "algoritmo \"trocas\"\nvar\n   x, y, z, w: inteiro\n\nprocedimento trocaRef(var a, b: inteiro)\nvar\n   t: inteiro\ninicio\n   t <- a\n   a <- b\n   b <- t\nfimprocedimento\n\nprocedimento trocaVal(a, b: inteiro)\nvar\n   t: inteiro\ninicio\n   t <- a\n   a <- b\n   b <- t\nfimprocedimento\n\ninicio\n   x <- 1\n   y <- 2\n   z <- 3\n   w <- 4\n   trocaRef(x, y)\n   trocaVal(z, w)\n   escreval(x)\n   escreval(y)\n   escreval(z)\n   escreval(w)\nfimalgoritmo",
+      "entradas": [],
+      "saida": "2\n1\n3\n4",
+      "alternativas": [
+        {
+          "t": "2, 1, 3, 4",
+          "certa": true
+        },
+        {
+          "t": "1, 2, 3, 4",
+          "certa": false,
+          "erro": "Você achou que nenhuma das duas trocas vale. A `trocaRef` tem `var` nos parâmetros, então ela muda `x` e `y` de verdade."
+        },
+        {
+          "t": "2, 1, 4, 3",
+          "certa": false,
+          "erro": "Você achou que as duas trocas valem. A `trocaVal` não tem `var`: ela troca só as cópias, e `z` e `w` ficam como estavam."
+        },
+        {
+          "t": "1, 2, 4, 3",
+          "certa": false,
+          "erro": "Você inverteu os papéis: pensou que o procedimento por valor troca e o com `var` não. É o contrário: quem tem `var` altera o original."
+        },
+        {
+          "t": "2, 2, 3, 4",
+          "certa": false,
+          "erro": "Você achou que o `var` vale só para `a`. Aí x recebe 2, mas y, que seria uma cópia, continua 2. Em `var a, b: inteiro`, o `var` vale para os dois: x e y trocam."
+        }
+      ],
+      "dica": "Olhe os cabeçalhos: qual deles tem `var` antes dos parâmetros? Só esse altera o que o principal enxerga.",
+      "resposta": "2, 1, 3, 4",
+      "jeitos": {
+        "visual": "Veja quatro gavetas: x=1, y=2, z=3, w=4. Na chamada `trocaRef(x, y)`, o procedimento recebe as próprias gavetas, com uma etiqueta `var` dizendo \"pode mexer\"; troca o conteúdo e x vira 2, y vira 1. Em `trocaVal(z, w)`, ele recebe fotocópias dos papéis. Troca as fotocópias, joga fora e as gavetas z e w continuam 3 e 4.",
+        "receita": [
+          "Início: x = 1, y = 2, z = 3, w = 4.",
+          "`trocaRef(x, y)`: tem `var`, então `a` e `b` são os próprios `x` e `y`. Com `t <- a`, `a <- b`, `b <- t`: x = 2 e y = 1.",
+          "`trocaVal(z, w)`: sem `var`, `a` e `b` são cópias de 3 e 4. Elas trocam entre si e somem ao fim.",
+          "Depois da chamada, z continua 3 e w continua 4.",
+          "As linhas escritas são 2, 1, 3, 4."
+        ],
+        "cotidiano": "É a diferença entre trocar de lugar dois livros na sua estante e trocar a posição de duas fotos dos livros. Com `var`, você pega os livros e os inverte na prateleira: a estante muda. Sem `var`, você inverte duas fotos numa mesa: a estante fica como estava.",
+        "trabalho": "Pense em dois lançamentos de uma planilha de conciliação. Corrigir o valor na própria planilha (referência) muda o relatório. Corrigir numa cópia colada em outra aba (valor) não muda o relatório original. A passagem por referência é editar a fonte; por valor, é editar a cópia.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "As duas trocas têm o mesmo corpo, então as duas funcionam."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O corpo é igual. O cabeçalho é igual?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. Um tem `var a, b` e o outro só `a, b`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O que muda para quem chamou?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Com `var` a troca chega no x e no y. Sem `var`, só nas cópias."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então como ficam z e w?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Iguais ao começo: 3 e 4. A resposta é 2, 1, 3, 4."
+          }
+        ],
+        "erro": "O corpo das duas trocas é idêntico, e isso engana: parece que o resultado também será igual. O que muda é o `var` no cabeçalho. Quem marcou 2, 1, 4, 3 olhou só o corpo. Quem marcou 1, 2, 4, 3 trocou os papéis de valor e de referência. Quem marcou 2, 2, 3, 4 achou que o `var` alcança só o primeiro nome da lista.",
+        "confira": "Rode o teste de mesa e acompanhe as colunas x, y, z, w. Depois da chamada a `trocaRef`, x e y mudaram. Depois da chamada a `trocaVal`, z e w não mudaram. Confirme também que o corpo guarda `a` em `t` antes de sobrescrever: sem isso, os dois valores ficam iguais.",
+        "atalho": "Procure `var` e marque quais variáveis do principal são afetadas: só x e y. As alternativas em que z ou w mudam saem. Das que sobram, a única em que x e y estão trocados e as outras duas intactas é a certa."
+      }
+    },
+    {
+      "id": "lp-s6-pl5-q08",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Saque com taxa",
+      "origem": "Prova de Lógica · Lista 5 · Q08",
+      "enunciado": "Quantas vezes aparece a mensagem \"Saque realizado com sucesso!\" e qual é o último valor escrito (o saldo)?",
+      "codigo": "algoritmo \"saques\"\nvar\n   saldo: real\n\nprocedimento realizarSaque(var s: real; valor: real)\ninicio\n   se s >= valor + 2.5 entao\n      s <- s - valor - 2.5\n      escreval(\"Saque realizado com sucesso!\")\n   senao\n      escreval(\"Saldo insuficiente para operacao.\")\n   fimse\nfimprocedimento\n\ninicio\n   saldo <- 100\n   realizarSaque(saldo, 50)\n   realizarSaque(saldo, 45)\n   escreval(saldo)\nfimalgoritmo",
+      "entradas": [],
+      "saida": "Saque realizado com sucesso!\nSaque realizado com sucesso!\n0",
+      "alternativas": [
+        {
+          "t": "2 vezes; saldo 0",
+          "certa": true
+        },
+        {
+          "t": "1 vez; saldo 47.5",
+          "certa": false,
+          "erro": "Você usou `>` em vez de `>=`. A segunda tentativa precisa de 45 + 2.5 = 47.5 e o saldo é exatamente 47.5; com `>=`, o igual passa."
+        },
+        {
+          "t": "2 vezes; saldo 5",
+          "certa": false,
+          "erro": "Você esqueceu a taxa de 2.5 em cada saque: 100 − 50 − 45 = 5. O código subtrai o valor e a taxa."
+        },
+        {
+          "t": "2 vezes; saldo 100",
+          "certa": false,
+          "erro": "Você achou que o saldo não muda. Como o parâmetro `s` tem `var`, o procedimento altera o `saldo` do principal."
+        },
+        {
+          "t": "2 vezes; saldo 2.5",
+          "certa": false,
+          "erro": "Você cobrou a taxa só no primeiro saque. O código cobra os 2.5 em todo saque que dá certo: 47.5 − 45 − 2.5 = 0."
+        }
+      ],
+      "dica": "Faça duas contas em ordem. Em cada tentativa, compare `s` com `valor + 2.5`. Se passar, tire os dois valores e use o saldo novo na próxima.",
+      "resposta": "2 vezes; saldo 0",
+      "jeitos": {
+        "visual": "Imagine um cofre com R$ 100. Em cada saque, o guarda confere se há o valor pedido mais R$ 2,50 de tarifa. Primeiro pedido, 50: o guarda confere 52.5, tem, e tira. Sobram 47.5. Segundo pedido, 45: a tarifa faz 47.5, e o cofre tem exatamente 47.5. O guarda deixa passar, porque a regra é \"maior ou igual\". O cofre fica vazio.",
+        "receita": [
+          "`saldo <- 100`.",
+          "1º saque, valor 50: o teste é `100 >= 50 + 2.5`, ou seja, 100 >= 52.5. Verdadeiro.",
+          "O saldo vira 100 − 50 − 2.5 = 47.5 (e como `s` tem `var`, vale no principal). Escreve a mensagem de sucesso.",
+          "2º saque, valor 45: `47.5 >= 45 + 2.5`, isto é, 47.5 >= 47.5. Verdadeiro, porque `>=` aceita o igual.",
+          "O saldo vira 47.5 − 45 − 2.5 = 0. A mensagem aparece pela segunda vez, e o `escreval(saldo)` escreve 0."
+        ],
+        "cotidiano": "É sacar no caixa eletrônico com tarifa. O caixa só libera se o saldo cobre o valor mais a tarifa. Cada saque deixa o saldo menor para o próximo, e a tarifa vale para todos eles. No segundo saque, o saldo cobre o total exatamente, sem sobra, e mesmo assim o caixa libera.",
+        "trabalho": "É um saldo corrente de extrato: cada lançamento de saque cai sobre o saldo anterior, e a regra de crítica é `saldo >= saque + tarifa`. Em Excel, `=SE(B2>=C2+2,5;B2-C2-2,5;B2)`. A passagem por referência é o saldo da coluna que vai sendo atualizada linha a linha.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "No segundo saque o saldo é 47.5 e eu preciso de 47.5. Falta, não é?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Que sinal está no `se`: `>` ou `>=`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`>=`. Então o igual passa."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o que sobra no saldo depois desse saque?"
+          },
+          {
+            "quem": "Você",
+            "fala": "47.5 − 45 − 2.5 = 0."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o `saldo` do principal mudou mesmo? Olhe o cabeçalho."
+          },
+          {
+            "quem": "Você",
+            "fala": "Tem `var` antes do `s`. Mudou. A resposta é 2 vezes e saldo 0."
+          }
+        ],
+        "erro": "Dois tropeços principais. O primeiro é a fronteira: quando o saldo é exatamente igual ao total pedido, o `>=` deixa o saque passar, e quem lê `>` perde a segunda mensagem. O segundo é esquecer o `var`, ou a taxa, e chegar a saldo 100 ou 5. Você caiu nisso se não fez a segunda conta com o saldo já atualizado.",
+        "confira": "Troque de ponto de vista: some tudo o que saiu. 50 + 2.5 + 45 + 2.5 = 100, que é todo o saldo inicial. Se tudo saiu, sobra 0. Isso confere a resposta sem refazer cada passo, e mostra que os dois saques couberam.",
+        "atalho": "Vá direto ao segundo saque, que é onde está a pegadinha: some `valor + 2.5` e compare com o saldo atualizado. Se for igual, o `>=` aprova. Alternativas com saldo 100 ou 5 saem por causa do `var` e da taxa."
+      }
+    },
+    {
+      "id": "lp-s6-pl5-q09",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "V ou F: registro e escopo",
+      "origem": "Prova de Lógica · Lista 5 · Q09",
+      "enunciado": "O programa guarda dois funcionários no vetor `f` e escreve nome e salário líquido de cada um. Julgue:\nI. `liquido` usa o vetor `f` sem recebê-lo como parâmetro, porque `f` é global.\nII. Para o funcionário 2 (base 2000 e 10 horas extras), `liquido(2)` chama `extra(10)` dentro da conta do bruto e devolve 2254.\nIII. `liquido(1)` devolve 1000, porque o funcionário 1 não tem horas extras.\nIV. `bruto` é local de `liquido`: se o programa principal tentasse escrever `bruto`, daria erro.\nQual sequência está correta, de I a IV?",
+      "codigo": "algoritmo \"folha\"\ntipo\n   Funcionario = registro\n   nome: caractere\n   base: real\n   horas: inteiro\n   fimregistro\nvar\n   f: vetor[1..2] de Funcionario\n\nfuncao extra(qtd: inteiro): real\ninicio\n   retorne qtd * 45\nfimfuncao\n\nfuncao liquido(k: inteiro): real\nvar\n   bruto: real\ninicio\n   bruto <- f[k].base + extra(f[k].horas)\n   retorne bruto * 92 / 100\nfimfuncao\n\ninicio\n   f[1].nome <- \"Ana\"\n   f[1].base <- 1000\n   f[1].horas <- 0\n   f[2].nome <- \"Beto\"\n   f[2].base <- 2000\n   f[2].horas <- 10\n   escreval(f[1].nome)\n   escreval(liquido(1))\n   escreval(f[2].nome)\n   escreval(liquido(2))\nfimalgoritmo",
+      "entradas": [],
+      "saida": "Ana\n920\nBeto\n2254",
+      "alternativas": [
+        {
+          "t": "V, V, V, V",
+          "certa": false,
+          "erro": "Você julgou III verdadeira. Sem horas extras o bruto é 1000, mas o desconto de 8% ainda se aplica: 1000 × 92 / 100 = 920."
+        },
+        {
+          "t": "F, V, F, V",
+          "certa": false,
+          "erro": "Você julgou I falsa. Variável global, declarada no `var` do programa, é visível dentro de qualquer função, sem parâmetro."
+        },
+        {
+          "t": "V, F, F, V",
+          "certa": false,
+          "erro": "Você julgou II falsa. `extra(10)` devolve 10 × 45 = 450; o bruto é 2000 + 450 = 2450, e 2450 × 92 / 100 = 2254."
+        },
+        {
+          "t": "V, V, F, F",
+          "certa": false,
+          "erro": "Você julgou IV falsa. `bruto` é declarada no `var` de `liquido`, então só existe ali: escrever `bruto` no principal dá erro de variável não declarada."
+        },
+        {
+          "t": "V, V, F, V",
+          "certa": true
+        }
+      ],
+      "dica": "Faça a conta do funcionário 2: extra, bruto, desconto. Depois confira o desconto no funcionário 1 e onde cada variável foi declarada.",
+      "resposta": "V, V, F, V",
+      "jeitos": {
+        "visual": "Desenhe a caixa do programa com o vetor `f` dentro, duas fichas com nome, base e horas. Dentro dela, duas caixas pequenas: `extra`, e `liquido`, que tem a gaveta `bruto` só dela. As caixas pequenas veem a ficha `f` da caixa grande. A gaveta `bruto` não aparece do lado de fora. É esse mapa de quem vê quem que julga I e IV.",
+        "receita": [
+          "I: `f` está no `var` do programa, antes das funções. É global, e `liquido` o usa sem parâmetro. V.",
+          "II: `extra(10)` = 10 × 45 = 450. Bruto = 2000 + 450 = 2450. Líquido = 2450 × 92 / 100 = 2254. V.",
+          "III: funcionário 1, bruto = 1000 + 0 = 1000. O desconto continua valendo: 1000 × 92 / 100 = 920, não 1000. F.",
+          "IV: `bruto` está no `var` de `liquido`, é local. Fora da função ela não existe; usar no principal dá erro. V.",
+          "Sequência: V, V, F, V."
+        ],
+        "cotidiano": "É a folha de pagamento de um escritório. O arquivo com as fichas dos funcionários fica na sala de todos, e qualquer setor consulta sem pedir cópia. Já o rascunho de cálculo do bruto é papel do setor de folha, que fica na mesa dele. Quem está fora da sala não tem acesso ao rascunho.",
+        "trabalho": "É um modelo de folha em Excel: a aba com os dados dos funcionários é global, qualquer fórmula a consulta. A coluna auxiliar do bruto é cálculo intermediário de uma fórmula. Em SQL, é uma CTE: existe só dentro da consulta que a define. O desconto de 8% sobre o bruto faz o papel do INSS da lista, aplicado no final. É um percentual fixo do exercício, não a tabela real.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Na III eu pus V, porque o funcionário 1 não tem hora extra."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Sem hora extra, o que a função ainda faz com o bruto?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Multiplica por 92 e divide por 100. O desconto vale para todos."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então quanto dá o líquido do funcionário 1?"
+          },
+          {
+            "quem": "Você",
+            "fala": "1000 × 92 / 100 = 920. A III é falsa."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a IV? O que acontece se o principal usar `bruto`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Dá erro, porque `bruto` só existe dentro de `liquido`."
+          }
+        ],
+        "erro": "Em V ou F com código, o erro típico é julgar sem refazer a conta. A III é a pegadinha: tirar as horas extras não tira o desconto. Outro tropeço é achar que a função só enxerga o que chega por parâmetro (I) ou que variável local aparece fora dela (IV). Você caiu nisso se não fez o teste de mesa de cada afirmação.",
+        "confira": "Rode o programa no teste de mesa e compare as linhas escritas: 920 para a Ana e 2254 para o Beto. Isso resolve II e III de uma vez. Para I e IV, procure no código onde cada nome foi declarado: `f` no `var` de cima, `bruto` no `var` da função.",
+        "atalho": "Resolva primeiro as afirmações que se decidem com uma consulta ao código: I e IV, pela posição do `var`. Depois a III, só olhando se o desconto sobra mesmo sem hora extra. Com três julgamentos, sobra uma única letra com a combinação certa."
+      }
+    }
+  ]
+}

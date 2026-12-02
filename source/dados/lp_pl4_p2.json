@@ -1,0 +1,352 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-pl4-q06",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 5,
+      "tema": "Palíndromo: verdadeiro ou falso",
+      "origem": "Prova de Lógica · Lista 4 · Q06",
+      "enunciado": "O programa lê uma palavra e escreve VERDADEIRO se ela é palíndromo (lê-se igual de trás para a frente) e FALSO se não é. Com a entrada Arara, ele escreve VERDADEIRO. Julgue as afirmações e marque a sequência correta (V, verdadeira; F, falsa).\nI. Com essa entrada, o `para` roda 5 vezes.\nII. Ao fim do laço, `inv` vale \"ararA\".\nIII. A linha `inv <- copia(p, i, 1) + inv` coloca cada letra nova depois das que já estavam em `inv`.\nIV. Se a entrada fosse ARARAS, o programa escreveria VERDADEIRO.",
+      "codigo": "algoritmo \"palindromo\"\nvar\n   p, inv: caractere\n   i: inteiro\n   eh: logico\ninicio\n   leia(p)\n   inv <- \"\"\n   para i de 1 ate compr(p) faca\n      inv <- copia(p, i, 1) + inv\n   fimpara\n   eh <- (maiusc(p) = maiusc(inv))\n   escreval(eh)\nfimalgoritmo",
+      "entradas": [
+        "Arara"
+      ],
+      "saida": "VERDADEIRO",
+      "alternativas": [
+        {
+          "t": "V, F, F, F",
+          "certa": false,
+          "erro": "Você julgou a II falsa. O `inv` termina como \"ararA\": cada letra nova entra na frente, então o A do começo da palavra vai parar no fim."
+        },
+        {
+          "t": "V, V, F, F",
+          "certa": true
+        },
+        {
+          "t": "F, V, F, F",
+          "certa": false,
+          "erro": "Você julgou a I falsa. Arara tem 5 letras, `compr(p)` vale 5 e o laço roda 5 vezes."
+        },
+        {
+          "t": "V, V, V, F",
+          "certa": false,
+          "erro": "Você julgou a III verdadeira. Como o `+ inv` vem depois da letra nova, a letra nova fica na frente das anteriores, e é por isso que o texto se inverte."
+        },
+        {
+          "t": "V, V, F, V",
+          "certa": false,
+          "erro": "Você julgou a IV verdadeira. ARARAS invertida é SARARA, diferente da original, e o programa escreveria FALSO."
+        }
+      ],
+      "dica": "Monte o valor de `inv` volta a volta antes de julgar a II e a III, e inverta ARARAS no papel para a IV.",
+      "resposta": "V, V, F, F",
+      "jeitos": {
+        "visual": "Pense em inv como uma fita onde cada letra nova é colada na ponta esquerda, e não na direita. Com Arara, a fita vai crescendo: A, depois rA, depois arA, depois rarA, depois ararA. A primeira letra da palavra termina no fim da fita. No fim do laço, o programa compara a palavra com a fita; o `maiusc` só deixa as duas em maiúsculas, e o VisuAlg já ignora maiúsculas ao comparar.",
+        "receita": [
+          "I: `compr(\"Arara\")` vale 5, então o `para` de 1 até 5 roda 5 vezes. Verdadeira.",
+          "II: i = 1 dá inv = \"A\"; i = 2 dá \"rA\"; i = 3 dá \"arA\"; i = 4 dá \"rarA\"; i = 5 dá \"ararA\". Verdadeira.",
+          "III: em `copia(p, i, 1) + inv`, a letra nova vem antes de `inv`, então fica na frente. Falsa.",
+          "IV: ARARAS invertida é SARARA, que é diferente de ARARAS. O programa escreveria FALSO. A afirmação é falsa.",
+          "Sequência na ordem I a IV: V, V, F, F."
+        ],
+        "cotidiano": "Inverter uma palavra no papel é como empilhar pratos: o primeiro prato lavado vai para o fundo e o último fica em cima. Quando você desempilha, sai primeiro o último que entrou. Cada letra nova entra na frente, como o prato novo que vai por cima, e é por isso que a palavra sai de trás para a frente. Um palíndromo é a pilha que tem a mesma sequência de cima para baixo e de baixo para cima.",
+        "trabalho": "Em Excel, a ideia é comparar o texto com o texto invertido, como numa conferência de código de barras lido nos dois sentidos. O `maiusc` é o MAIÚSCULA. No VisuAlg, o `=` entre textos já não diferencia maiúsculas de minúsculas: o manual diz que \"ABC\" é igual a \"abc\". Por isso, aqui, Arara daria VERDADEIRO mesmo sem o `maiusc`; ele só deixa a intenção clara. Em linguagens que diferenciam, como Python, é ele que faz \"Ana\" e \"ANA\" valerem o mesmo. Numa conferência de lançamentos, o teste de mesa linha a linha é o que mostra em qual volta o texto saiu errado.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei a III como verdadeira: a letra nova vai depois das outras, né?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Olhe a ordem das parcelas: `copia(p, i, 1) + inv`. O que vem primeiro no texto final?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A letra nova. Então ela fica na frente."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o que acontece com a primeira letra da palavra?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Vai sendo empurrada para o fim. Por isso o `inv` é \"ararA\", e a II é verdadeira."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. E ARARAS invertida?"
+          },
+          {
+            "quem": "Você",
+            "fala": "SARARA. Diferente, então a IV é falsa."
+          }
+        ],
+        "erro": "A armadilha é ler `copia(p, i, 1) + inv` como se fosse `inv + copia(p, i, 1)`. A ordem das parcelas é a ordem das letras no resultado. Quem erra isso julga a III verdadeira, e a II falsa, porque monta no papel o `inv` na ordem direta. Outro tropeço é testar a IV de cabeça sem inverter a palavra letra por letra: ARARAS parece simétrica, mas termina em S.",
+        "confira": "Faça o teste de mesa da variável inv, uma linha por volta, até o fim do laço. Depois confira cada afirmação nele: a I conta as linhas do teste (5), a II compara a última linha com \"ararA\", a III olha onde a letra nova entra, e a IV pede inverter ARARAS. Ainda dá para checar a saída: ARARA e \"ararA\" têm as mesmas letras, então VERDADEIRO.",
+        "atalho": "Em V ou F, comece pelas afirmações que se resolvem em dez segundos. A I é só contar as letras de Arara. A IV é inverter uma palavra de seis letras. Com essas duas resolvidas, já dá para cortar duas alternativas. A II e a III separam as três que sobram: dependem da ordem das parcelas no `+`, e a III é o ponto que mais derruba."
+      }
+    },
+    {
+      "id": "lp-s6-pl4-q07",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Último sobrenome em maiúsculas",
+      "origem": "Prova de Lógica · Lista 4 · Q07",
+      "enunciado": "O programa guarda um nome completo na variável `nome` e o escreve no padrão de referência bibliográfica. Com `nome <- \"Carlos Eduardo Lima\"`, o que ele escreve?",
+      "codigo": "algoritmo \"citacao\"\nvar\n   nome, sobre, resto: caractere\n   i, ult: inteiro\ninicio\n   nome <- \"Carlos Eduardo Lima\"\n   ult <- 0\n   para i de 1 ate compr(nome) faca\n      se copia(nome, i, 1) = \" \" entao\n         ult <- i\n      fimse\n   fimpara\n   sobre <- maiusc(copia(nome, ult + 1, compr(nome) - ult))\n   resto <- copia(nome, 1, ult - 1)\n   escreval(sobre, \", \", resto)\nfimalgoritmo",
+      "entradas": [],
+      "saida": "LIMA, Carlos Eduardo",
+      "alternativas": [
+        {
+          "t": "Lima, Carlos Eduardo",
+          "certa": false,
+          "erro": "Você esqueceu o `maiusc`. A linha `sobre <- maiusc(...)` deixa o sobrenome em letras maiúsculas."
+        },
+        {
+          "t": "EDUARDO LIMA, Carlos",
+          "certa": false,
+          "erro": "Você parou no primeiro espaço. O `ult <- i` é regravado em cada espaço e termina no último; só um `interrompa` pararia no primeiro."
+        },
+        {
+          "t": "LIMA, Carlos Eduardo",
+          "certa": true
+        },
+        {
+          "t": "LIMA, CARLOS EDUARDO",
+          "certa": false,
+          "erro": "Você aplicou `maiusc` no resto também. Só o sobrenome passa por `maiusc`; `resto` é um recorte do nome como está guardado."
+        },
+        {
+          "t": "LIMA, Carlos Eduardo Lima",
+          "certa": false,
+          "erro": "O resto ficou com o nome inteiro. `copia(nome, 1, ult - 1)` corta antes do último espaço e deixa o sobrenome de fora."
+        }
+      ],
+      "dica": "Descubra quanto vale `ult` no fim do laço: o laço para no primeiro espaço ou continua até a última letra?",
+      "resposta": "LIMA, Carlos Eduardo",
+      "jeitos": {
+        "visual": "O nome é uma fila de letras, e os espaços são as divisórias: Carlos, divisória, Eduardo, divisória, Lima. O primeiro `para` passa por todas as posições e, cada vez que vê uma divisória, anota o número dela em `ult`. A última anotação é a que fica: a divisória antes de Lima. Dali para a frente, `copia` recorta o sobrenome e `maiusc` o põe em letras grandes. O recorte da frente, até a divisória anterior, é o resto do nome.",
+        "receita": [
+          "`compr(nome)` vale 19. O laço olha as posições de 1 a 19.",
+          "Na posição 7 há um espaço: ult = 7.",
+          "Na posição 15 há outro espaço: ult = 15. Não há mais espaços.",
+          "`sobre` recebe `copia(nome, 16, 4)`, que é Lima, e `maiusc` o transforma em LIMA. O 4 vem de 19 − 15.",
+          "`resto` recebe `copia(nome, 1, 14)`, que é Carlos Eduardo.",
+          "O `escreval` junta LIMA, a vírgula com espaço e Carlos Eduardo: LIMA, Carlos Eduardo."
+        ],
+        "cotidiano": "É como achar o último vagão de um trem lendo da frente para trás: você passa por todas as junções entre vagões, e a última que anotou é a que vale. O sobrenome é esse último vagão, e o resto é o trem sem ele. Se você parasse na primeira junção, teria só a locomotiva de um lado e todo o resto do outro.",
+        "trabalho": "Na planilha, é separar nome e sobrenome de uma coluna de cadastro. O Excel acha o último espaço com uma fórmula e pega o que vem depois com DIREITA; o `maiusc` é o MAIÚSCULA. O formato da saída é o de uma lista de clientes em ordem de sobrenome. Se o nome tiver dois sobrenomes, o programa trata só o último, e essa é uma regra de negócio que alguém precisa decidir.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O sobrenome vem depois do primeiro espaço, então saiu EDUARDO LIMA?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O laço para no primeiro espaço?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não, não tem `interrompa`. Ele continua e o `ult` é regravado."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o `ult` guarda qual espaço no fim?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O da posição 15, o último."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o que vem depois dele?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Lima. Em maiúsculas, LIMA, e o resto é Carlos Eduardo."
+          }
+        ],
+        "erro": "A pegadinha é o laço sem `interrompa`: ele não para no primeiro espaço, então `ult` termina no último e o sobrenome é Lima. Quem esquece isso responde EDUARDO LIMA, Carlos. Há também quem aplique `maiusc` no nome todo (LIMA, CARLOS EDUARDO), ou não aplique em lugar nenhum (Lima, Carlos Eduardo), ou deixe o sobrenome repetido no resto, como em LIMA, Carlos Eduardo Lima.",
+        "confira": "Faça o teste de mesa só da variável `ult`: ela vale 0, depois 7, depois 15. Com 15, a conta do recorte fecha: 19 − 15 = 4 letras de sobrenome, que são Lima. E o resto tem 15 − 1 = 14 letras, o tamanho de Carlos Eduardo (6 + 1 + 7). Se as contas fecham, o recorte está certo.",
+        "atalho": "Compare as alternativas pelas diferenças: a caixa do sobrenome, qual nome vai para a frente e se Lima se repete. O laço sem `interrompa` leva ao último espaço, então o nome da frente é LIMA. Só o sobrenome vai em maiúsculas, o que derruba as que escrevem Lima, ou CARLOS EDUARDO em maiúsculas."
+      }
+    },
+    {
+      "id": "lp-s6-pl4-q08",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Soma total e diagonal",
+      "origem": "Prova de Lógica · Lista 4 · Q08",
+      "enunciado": "O programa preenche uma matriz 4 por 4, em que cada célula vale linha × coluna, e escreve duas linhas: a soma de todos os elementos e a soma da diagonal principal. O que ele escreve? (As alternativas mostram as duas linhas separadas por \"e\".)",
+      "codigo": "algoritmo \"soma_diagonal\"\nvar\n   m: vetor[1..4, 1..4] de inteiro\n   i, j, total, diag: inteiro\ninicio\n   total <- 0\n   diag <- 0\n   para i de 1 ate 4 faca\n      para j de 1 ate 4 faca\n         m[i, j] <- i * j\n         total <- total + m[i, j]\n         se i = j entao\n            diag <- diag + m[i, j]\n         fimse\n      fimpara\n   fimpara\n   escreval(total)\n   escreval(diag)\nfimalgoritmo",
+      "entradas": [],
+      "saida": "100\n30",
+      "alternativas": [
+        {
+          "t": "100 e 20",
+          "certa": false,
+          "erro": "Você somou a diagonal secundária (i + j = 5): 4 + 6 + 6 + 4 = 20. A principal é a que tem i = j."
+        },
+        {
+          "t": "70 e 30",
+          "certa": false,
+          "erro": "Você deixou a diagonal fora do total. O total soma todas as 16 células, e a diagonal também entra nele."
+        },
+        {
+          "t": "100 e 10",
+          "certa": false,
+          "erro": "Você somou só a coluna 1 (1 + 2 + 3 + 4). A diagonal pega a coluna igual à linha."
+        },
+        {
+          "t": "100 e 4",
+          "certa": false,
+          "erro": "Você contou as células da diagonal em vez de somar os valores. Contador soma 1; acumulador soma `m[i, j]`."
+        },
+        {
+          "t": "100 e 30",
+          "certa": true
+        }
+      ],
+      "dica": "Escreva a grade 4 por 4 no papel e marque quais células têm i = j antes de somar qualquer coisa.",
+      "resposta": "100 e 30 (total 100; diagonal 1 + 4 + 9 + 16)",
+      "jeitos": {
+        "visual": "Desenhe uma grade 4 por 4 e escreva em cada célula o produto da linha pela coluna: a primeira linha é 1, 2, 3, 4; a segunda, 2, 4, 6, 8; e assim por diante. O laço de fora escolhe a linha e o de dentro anda pelas colunas. Cada célula entra no total. Só as células em que linha e coluna são iguais, do canto de cima à esquerda ao canto de baixo à direita, entram também em `diag`: 1, 4, 9 e 16.",
+        "receita": [
+          "A grade de i × j tem as linhas 1 2 3 4, 2 4 6 8, 3 6 9 12 e 4 8 12 16.",
+          "`total` soma as 16 células: 10 + 20 + 30 + 40 = 100.",
+          "O `se i = j` deixa passar só as células (1,1), (2,2), (3,3) e (4,4).",
+          "Os valores delas são 1, 4, 9 e 16, e diag = 1 + 4 + 9 + 16 = 30.",
+          "`escreval(total)` escreve 100 e `escreval(diag)` escreve 30."
+        ],
+        "cotidiano": "Numa folha quadriculada de 4 por 4 com um número em cada quadradinho, somar tudo é passar o dedo por todos. A diagonal é o risco que você faria com a régua do canto de cima, à esquerda, ao canto de baixo, à direita: só os quadradinhos cortados pela régua. O risco do canto de cima, à direita, ao de baixo, à esquerda, é outra diagonal e dá outra soma.",
+        "trabalho": "Uma matriz é como um quadro de vendas por filial (linha) e mês (coluna). A soma total é =SOMA(B2:E5). A diagonal é o que você obteria somando B2, C3, D4 e E5, uma célula de cada vez. No Power BI, o total é a linha de total da matriz, e a diagonal não vem pronta: precisa de um filtro em que linha = coluna, o mesmo `se i = j` do programa.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A diagonal sai 4, não é? São quatro células."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A linha dentro do `se` é `diag <- diag + 1` ou `diag <- diag + m[i, j]`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Soma `m[i, j]`. Então soma o valor, e não a quantidade."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Quais são os valores quando i = j?"
+          },
+          {
+            "quem": "Você",
+            "fala": "1, 4, 9 e 16. Dá 30."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o total?"
+          },
+          {
+            "quem": "Você",
+            "fala": "As 16 células somadas, 100."
+          }
+        ],
+        "erro": "Três armadilhas. Trocar a diagonal principal pela secundária: a principal é onde i = j, e a secundária, onde i + j = 5, dá 20. Tirar a diagonal do total e escrever 70, quando o total soma todas as células. E confundir contador com acumulador na diagonal: contar as células dá 4, somar os valores dá 30. Quem soma só a coluna 1 chega em 10.",
+        "confira": "Confira o total por outro caminho: a grade é uma tabela de multiplicar, e a soma de todas as células é (1 + 2 + 3 + 4) × (1 + 2 + 3 + 4) = 10 × 10 = 100. A diagonal é a soma dos quadrados de 1 a 4: 1 + 4 + 9 + 16 = 30. São dois cálculos feitos fora do programa que batem com o teste de mesa.",
+        "atalho": "Quatro das cinco alternativas têm 100 no total; a de 70 deixou a diagonal fora e cai. A decisão está na diagonal: onde i = j, a célula vale i × i, os quadrados 1, 4, 9 e 16. Somar valores e não contar células elimina a de 4, e olhar a coluna igual à linha elimina a de 10."
+      }
+    },
+    {
+      "id": "lp-s6-pl4-q09",
+      "semana": 6,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Matriz transposta de notas",
+      "origem": "Prova de Lógica · Lista 4 · Q09",
+      "enunciado": "O programa lê as notas de 2 alunos em 3 avaliações (as três primeiras entradas são do aluno 1) e escreve a matriz transposta. Entradas: 6, 8, 7, 9, 5 e 10. Julgue as afirmações e marque a sequência correta (V, verdadeira; F, falsa).\nI. `a` é uma matriz com 2 linhas e 3 colunas.\nII. `t` tem 2 linhas e 3 colunas.\nIII. As notas do aluno 1 (6, 8 e 7) ficam na primeira coluna de `t`.\nIV. O comando `escreval(t[3, 1])` escreveria 7.",
+      "codigo": "algoritmo \"boletim_transposto\"\nvar\n   a: vetor[1..2, 1..3] de real\n   t: vetor[1..3, 1..2] de real\n   i, j: inteiro\ninicio\n   para i de 1 ate 2 faca\n      para j de 1 ate 3 faca\n         leia(a[i, j])\n         t[j, i] <- a[i, j]\n      fimpara\n   fimpara\n   para i de 1 ate 3 faca\n      para j de 1 ate 2 faca\n         escreval(t[i, j])\n      fimpara\n   fimpara\nfimalgoritmo",
+      "entradas": [
+        "6",
+        "8",
+        "7",
+        "9",
+        "5",
+        "10"
+      ],
+      "saida": "6\n9\n8\n5\n7\n10",
+      "alternativas": [
+        {
+          "t": "F, F, V, V",
+          "certa": false,
+          "erro": "Você julgou a I falsa. `a: vetor[1..2, 1..3]` tem 2 linhas e 3 colunas."
+        },
+        {
+          "t": "V, V, V, V",
+          "certa": false,
+          "erro": "Você julgou a II verdadeira. `t` é declarada `vetor[1..3, 1..2]`: tem 3 linhas e 2 colunas, o inverso de `a`."
+        },
+        {
+          "t": "V, F, F, V",
+          "certa": false,
+          "erro": "Você julgou a III falsa. Em `t[j, i] <- a[i, j]`, a linha do aluno 1 (i = 1) vai para a coluna 1 de `t`."
+        },
+        {
+          "t": "V, F, V, F",
+          "certa": false,
+          "erro": "Você julgou a IV falsa. `t[3, 1]` recebeu `a[1, 3]`, que é a terceira nota do aluno 1, o 7."
+        },
+        {
+          "t": "V, F, V, V",
+          "certa": true
+        }
+      ],
+      "dica": "Desenhe a grade de `a` e a grade de `t` lado a lado, preencha `t` célula a célula e só então julgue cada afirmação.",
+      "resposta": "V, F, V, V",
+      "jeitos": {
+        "visual": "Desenhe duas grades. A de `a` tem 2 linhas e 3 colunas: 6 8 7 na primeira linha e 9 5 10 na segunda. Agora espelhe a grade na linha inclinada que sai do canto superior esquerdo e desce para a direita: cada linha vira coluna. A de `t` fica com 3 linhas e 2 colunas, com 6 9 na primeira, 8 5 na segunda e 7 10 na terceira. O 6, que estava no canto superior esquerdo, continua lá, porque está em cima dessa linha. As três notas do aluno 1 agora descem em fila, na primeira coluna.",
+        "receita": [
+          "I: `a: vetor[1..2, 1..3]` tem 2 linhas e 3 colunas. Verdadeira.",
+          "II: `t: vetor[1..3, 1..2]` tem 3 linhas e 2 colunas, e não 2 e 3. Falsa.",
+          "III: `t[j, i] <- a[i, j]` leva a linha 1 de `a` (6, 8, 7) para a coluna 1 de `t`, em `t[1, 1]`, `t[2, 1]` e `t[3, 1]`. Verdadeira.",
+          "IV: `t[3, 1]` recebe `a[1, 3]`, que é 7. Verdadeira.",
+          "Sequência na ordem I a IV: V, F, V, V."
+        ],
+        "cotidiano": "É trocar linhas por colunas numa tabela de notas: a folha com alunos nas linhas e avaliações nas colunas passa a ter avaliações nas linhas e alunos nas colunas. As notas continuam as mesmas, só mudam de lugar. Se a folha era mais larga que alta, passa a ser mais alta que larga, e é por isso que o formato 2 por 3 vira 3 por 2.",
+        "trabalho": "É a operação de transpor do Excel (colar especial com transpor, ou =TRANSPOR(A1:C2)). Linhas viram colunas, e o formato 2 por 3 vira 3 por 2. No Power BI, é o botão Transpor do Power Query. No dia a dia, serve para trocar uma tabela de aluno por avaliação em avaliação por aluno, ou filial por mês em mês por filial, sem perder nenhum valor.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei a II como verdadeira: a transposta tem as mesmas dimensões, não?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Olhe como `t` foi declarada."
+          },
+          {
+            "quem": "Você",
+            "fala": "`vetor[1..3, 1..2]`. Três linhas e duas colunas."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E `a`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`vetor[1..2, 1..3]`. Duas linhas e três colunas. Então inverte, e a II é falsa."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "As outras você confere pela atribuição `t[j, i] <- a[i, j]`: o primeiro índice de t é a coluna de a."
+          }
+        ],
+        "erro": "O erro clássico é achar que a transposta mantém as dimensões, que é o caso da II. Também erram os que leem `a[i, j]` e `t[j, i]` como se fossem a mesma posição, esquecendo que trocar os índices leva o elemento para outro lugar. E há quem julgue de memória e não desenhe: a primeira coluna de `t` é a primeira linha de `a`, e `t[3, 1]` é a terceira nota do aluno 1.",
+        "confira": "Escreva `t` por inteiro e confira cada afirmação nela: 6 9 na linha 1, 8 5 na linha 2 e 7 10 na linha 3. São 3 linhas e 2 colunas (II falsa), a primeira coluna é 6, 8, 7 (III verdadeira) e a célula da linha 3, coluna 1, é 7 (IV verdadeira). A conferência final é a saída do programa: 6, 9, 8, 5, 7 e 10, linha por linha de `t`.",
+        "atalho": "Julgue primeiro as afirmações que só olham a declaração, como a I e a II. A declaração de cada matriz diz o formato: `a` é `1..2, 1..3` e `t` é `1..3, 1..2`. Duas afirmações resolvidas já eliminam duas alternativas. A III e a IV você confere na grade preenchida, e são elas que separam as três que sobram."
+      }
+    }
+  ]
+}

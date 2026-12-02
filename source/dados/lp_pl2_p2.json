@@ -1,0 +1,365 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s5-pl2-q06",
+      "semana": 5,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Escolha com letra e reajuste",
+      "origem": "Prova de Lógica · Lista 2 · Q06",
+      "enunciado": "Com as entradas 2000 (salário) e C (categoria), o que o programa escreve?",
+      "codigo": "algoritmo \"reajuste\"\nvar\n   sal, novo: real\n   cat: caractere\ninicio\n   leia(sal, cat)\n   escolha cat\n      caso \"A\"\n         novo <- sal * 1.1\n      caso \"B\"\n         novo <- sal * 1.15\n      caso \"C\"\n         novo <- sal * 1.2\n      caso \"D\"\n         novo <- sal + 350\n      outrocaso\n         novo <- sal\n         escreval(\"Categoria invalida\")\n   fimescolha\n   escreval(\"Novo salario: \", novo)\nfimalgoritmo",
+      "entradas": [
+        "2000",
+        "C"
+      ],
+      "saida": "Novo salario: 2400",
+      "alternativas": [
+        {
+          "t": "Novo salario: 2200",
+          "certa": false,
+          "erro": "Você aplicou os 10% da categoria A. A letra lida é C, que reajusta em 20%."
+        },
+        {
+          "t": "Novo salario: 2350",
+          "certa": false,
+          "erro": "Você usou o bônus fixo de 350 da categoria D (2000 + 350). A letra lida é C."
+        },
+        {
+          "t": "Novo salario: 400",
+          "certa": false,
+          "erro": "400 é só o valor do aumento (20% de 2000). A linha `novo <- sal * 1.2` já inclui o salário atual."
+        },
+        {
+          "t": "Novo salario: 2300",
+          "certa": false,
+          "erro": "Você aplicou os 15% da categoria B (2000 × 1,15). A letra lida é C."
+        },
+        {
+          "t": "Novo salario: 2400",
+          "certa": true
+        }
+      ],
+      "dica": "Ache o `caso` da letra lida e ignore os outros. Depois veja se a conta dele já inclui o salário.",
+      "resposta": "Novo salario: 2400",
+      "jeitos": {
+        "visual": "Pense num painel com quatro gavetas marcadas A, B, C e D, mais uma gaveta sem rótulo para o resto. A entrada C abre só a gaveta C, onde está `novo <- sal * 1.2`. As outras ficam fechadas. Com sal igual a 2000, a conta 2000 × 1,2 dá 2400, e a última linha mostra esse número.",
+        "receita": [
+          "`leia` guarda 2000 em `sal` e C em `cat`.",
+          "`escolha cat` procura o `caso` igual a C.",
+          "O `caso \"C\"` roda `novo <- sal * 1.2`.",
+          "2000 × 1,2 = 2400.",
+          "O `outrocaso` não roda; o `escreval` final escreve Novo salario: 2400."
+        ],
+        "cotidiano": "Na folha do RH, cada faixa tem a sua regra de aumento. A pessoa da faixa C recebe 20% a mais, e a regra da A ou da B não se aplica a ela. Multiplicar por 1,2 é o mesmo que somar o salário e mais 20% dele, tudo num passo só.",
+        "trabalho": "No Excel: `=SE(B1=\"A\";A1*1,1;SE(B1=\"B\";A1*1,15;SE(B1=\"C\";A1*1,2;SE(B1=\"D\";A1+350;A1))))`, ou um `PROCV` numa tabela de índices. Em SQL: `CASE cat WHEN 'A' THEN sal * 1.1 ... ELSE sal END`. Multiplicar por 1,2 já devolve o salário reajustado. Calcular só o aumento é outra coluna (`sal * 0.2`) e exige somar depois.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Deu 400. Fiz 20% de 2000."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "20% de 2000 é 400, certo. E o que a linha do `caso \"C\"` guarda em `novo`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`sal * 1.2`. Isso é o salário mais 20%."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então 400 é o aumento ou o novo salário?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O aumento. O novo salário é 2400."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E por que não 2200?"
+          },
+          {
+            "quem": "Você",
+            "fala": "2200 é a categoria A, 10%. A letra é C."
+          }
+        ],
+        "erro": "Dois tropeços. O primeiro é errar o `caso`: pegar a taxa da categoria vizinha (A, B ou D), porque as linhas são parecidas. O segundo é confundir aumento com novo salário. `sal * 1.2` já inclui o salário; 400 é só a parte somada. No caso D, o 350 é valor fixo, sem percentual.",
+        "confira": "Confira por outro caminho: 20% de 2000 é 400, e 2000 + 400 = 2400. As duas formas, `sal * 1.2` e `sal + sal * 0.2`, devem coincidir. Depois confira o `caso` com a letra da entrada: a letra é C, o terceiro caso, e não o primeiro nem o segundo.",
+        "atalho": "Ache primeiro o `caso` da letra lida. Só a linha dele vale. Depois use a taxa dessa linha. Se a alternativa é o valor de outra categoria (2200, 2300, 2350), cai. Se é um número muito menor que o salário, é o aumento sozinho, e `novo` guarda o salário reajustado."
+      }
+    },
+    {
+      "id": "lp-s5-pl2-q07",
+      "semana": 5,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "V ou F: e, ou e nao",
+      "origem": "Prova de Lógica · Lista 2 · Q07",
+      "enunciado": "O programa lê a e b e escreve r. Julgue cada afirmação, usando as entradas que ela mesma cita.\nI. Com a = 12 e b = 8, o primeiro `se` não soma nada a r.\nII. Com a = 12 e b = 8, o terceiro `se` soma 100 a r.\nIII. Com a = 3 e b = 2, o programa escreve 110.\nIV. Se o `ou` do segundo `se` for trocado por `e`, a saída com a = 12 e b = 8 continua a mesma.",
+      "codigo": "algoritmo \"regras\"\nvar\n   a, b, r: inteiro\ninicio\n   leia(a, b)\n   r <- 0\n   se (a > 10) e (b < 5) entao\n      r <- r + 1\n   fimse\n   se (a > 10) ou (b < 5) entao\n      r <- r + 10\n   fimse\n   se nao (a > 10) entao\n      r <- r + 100\n   senao\n      r <- r + 1000\n   fimse\n   escreval(r)\nfimalgoritmo",
+      "entradas": [
+        "12",
+        "8"
+      ],
+      "saida": "1010",
+      "alternativas": [
+        {
+          "t": "V, V, V, F",
+          "certa": false,
+          "erro": "Você julgou a II como verdadeira. Com a = 12, `a > 10` é verdadeiro e o `nao` o inverte para falso: roda o `senao`, que soma 1000, e não 100."
+        },
+        {
+          "t": "V, F, V, F",
+          "certa": true
+        },
+        {
+          "t": "F, F, V, F",
+          "certa": false,
+          "erro": "Você julgou a I como falsa. Com 12 e 8, `a > 10` é verdadeiro, mas `b < 5` é falso, e o `e` exige os dois. O primeiro `se` não soma nada."
+        },
+        {
+          "t": "V, F, F, F",
+          "certa": false,
+          "erro": "Você julgou a III como falsa. Com a = 3 e b = 2: o primeiro `se` é falso, o segundo soma 10 (b < 5), e `nao (3 > 10)` é verdadeiro, somando 100. Total 110."
+        },
+        {
+          "t": "V, F, V, V",
+          "certa": false,
+          "erro": "Você julgou a IV como verdadeira. Com `e` no segundo `se`, o teste com 12 e 8 passa a ser falso, a soma de 10 some e r termina em 1000, não em 1010."
+        }
+      ],
+      "dica": "Anote o valor de r depois de cada `se`, como numa tabela de mesa, para cada par de entradas citado.",
+      "resposta": "V, F, V, F",
+      "jeitos": {
+        "visual": "Imagine r como um marcador que três placas podem mexer. A primeira, com `e`, acende só com a e b juntos. A segunda, com `ou`, acende se um dos dois serve. A terceira soma 100 quando a é pequeno e 1000 quando a é grande. Com 12 e 8, acendem a segunda e a face de 1000: 10 mais 1000.",
+        "receita": [
+          "Entradas 12 e 8, r começa em 0.",
+          "1º `se`: `12 > 10` é V, `8 < 5` é F; o `e` dá F. Nada soma. A I é V.",
+          "2º `se`: o `ou` com V e F dá V. r = 10.",
+          "3º `se`: `nao (12 > 10)` é F, vai para o `senao`: r = 10 + 1000 = 1010. Soma 1000, e não 100: a II é F.",
+          "Com 3 e 2: 1º falso, 2º verdadeiro (r = 10), `nao (3 > 10)` verdadeiro (r = 110). A III é V.",
+          "IV: com `e` no 2º `se`, 12 e 8 dão F e r fica em 1000, não em 1010. A IV é F. Sequência: V, F, V, F."
+        ],
+        "cotidiano": "Numa portaria de condomínio, a visita entra se tem convite e documento (`e`). Na entrada de serviço, basta crachá ou convite (`ou`). O `nao` inverte: quem não é morador usa a portaria. Cada pessoa passa pelas três regras, e o porteiro anota o que cada uma rendeu.",
+        "trabalho": "Em SQL, os três `se` viram três colunas calculadas: `CASE WHEN a > 10 AND b < 5 THEN 1 ELSE 0 END`, o mesmo com OR e outro com NOT. A soma 1, 10 e 100 ou 1000 é um código de classificação, como uma coluna de flags numa base de clientes. Trocar AND por OR numa flag muda quem entra em cada grupo.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Na II, o `senao` soma 1000 ou 100?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual valor o `nao (a > 10)` recebe com a = 12?"
+          },
+          {
+            "quem": "Você",
+            "fala": "12 é maior que 10, então `a > 10` é V. Com o `nao`, vira F."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E se a condição do `se` é F, qual bloco roda?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O `senao`. Soma 1000."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o que a II afirma sobre o 100?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Está errada: é 1000. A II é falsa."
+          }
+        ],
+        "erro": "Misturar o que cada conector faz. Quem julga a I falsa confundiu `e` com `ou`: com `e`, o b = 8 derruba o teste. Quem julga a II verdadeira esqueceu que o `nao` inverte o resultado e que o `senao` soma 1000. A IV exige refazer a conta: com `e` no segundo `se`, sai 1000, não 1010.",
+        "confira": "Faça o teste de mesa com 12 e 8: r vale 0 no início, 0 depois do 1º `se`, 10 depois do 2º e 1010 depois do 3º. Com 3 e 2: 0, 0, 10 e 110. Para a IV, troque `ou` por `e` no segundo `se` e rode de novo com 12 e 8: r termina em 1000. Compare cada resultado com a afirmação antes de marcar V ou F.",
+        "atalho": "Em V ou F, julgue as afirmações de que você tem certeza e elimine as sequências que as contrariam. Os `se` daqui são independentes e somam em r, então conte parcela por parcela: 1, 10 e depois 100 ou 1000. A afirmação que cita um valor de r pede só essa soma."
+      }
+    },
+    {
+      "id": "lp-s5-pl2-q08",
+      "semana": 5,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "Cofre com três tentativas",
+      "origem": "Prova de Lógica · Lista 2 · Q08",
+      "enunciado": "Com as entradas 7000, 8000 e 9000 (todas erradas), o que o programa escreve? Responda com as linhas na ordem em que saem.",
+      "codigo": "algoritmo \"cofre\"\nvar\n   senha, tent, dig: inteiro\n   aberto: logico\ninicio\n   senha <- 8421\n   tent <- 0\n   aberto <- falso\n   enquanto (tent < 3) e (nao aberto) faca\n      leia(dig)\n      tent <- tent + 1\n      se dig = senha entao\n         aberto <- verdadeiro\n         escreval(\"Aberto\")\n      senao\n         escreval(\"Restam \", 3 - tent)\n      fimse\n   fimenquanto\n   se nao aberto entao\n      escreval(\"Bloqueado\")\n   fimse\nfimalgoritmo",
+      "entradas": [
+        "7000",
+        "8000",
+        "9000"
+      ],
+      "saida": "Restam 2\nRestam 1\nRestam 0\nBloqueado",
+      "alternativas": [
+        {
+          "t": "Restam 2 / Restam 1 / Restam 0 / Bloqueado",
+          "certa": true
+        },
+        {
+          "t": "Restam 3 / Restam 2 / Restam 1 / Bloqueado",
+          "certa": false,
+          "erro": "Você calculou o restante antes de somar a tentativa. Como `tent <- tent + 1` vem antes do `escreval`, na 1ª volta `tent` já vale 1 e restam 2."
+        },
+        {
+          "t": "Restam 2 / Restam 1 / Bloqueado",
+          "certa": false,
+          "erro": "Você parou o laço depois de duas tentativas. Com `tent < 3` e início em 0, o laço roda com tent valendo 0, 1 e 2: são três voltas, e a terceira escreve Restam 0."
+        },
+        {
+          "t": "Restam 2 / Restam 1 / Restam 0",
+          "certa": false,
+          "erro": "Você esqueceu o `se nao aberto` depois do laço. Como ninguém acertou, `aberto` continua falso e Bloqueado sai."
+        },
+        {
+          "t": "Restam 2 / Restam 1 / Restam 0 / Restam -1 / Bloqueado",
+          "certa": false,
+          "erro": "Você contou uma volta a mais. Quando `tent` chega a 3, o teste `tent < 3` fica falso e o laço termina, antes de uma quarta leitura."
+        }
+      ],
+      "dica": "Faça uma coluna para `tent` e uma para o que sai. Veja se o `tent` sobe antes ou depois do `escreval`.",
+      "resposta": "Restam 2 / Restam 1 / Restam 0 / Bloqueado",
+      "jeitos": {
+        "visual": "Pense no cofre como uma porta com três chances em fila. Cada leitura gasta uma chance e acende um aviso com as que restam: 2, depois 1, depois 0. Quando a terceira chance acaba, o laço fecha. Como ninguém abriu a porta, o aviso Bloqueado aparece depois do laço, na quarta e última linha.",
+        "receita": [
+          "`tent` começa em 0 e `aberto` em falso. O laço roda enquanto `tent < 3` e a porta não está aberta.",
+          "Volta 1: lê 7000, `tent` = 1, errou, escreve Restam 2.",
+          "Volta 2: lê 8000, `tent` = 2, errou, escreve Restam 1.",
+          "Volta 3: lê 9000, `tent` = 3, errou, escreve Restam 0.",
+          "`tent < 3` agora é falso: o laço termina.",
+          "`aberto` continua falso, então `se nao aberto` escreve Bloqueado."
+        ],
+        "cotidiano": "No caixa eletrônico, o cartão é bloqueado na terceira senha errada. A tela mostra quantas tentativas restam e, quando elas acabam, avisa do bloqueio. O aviso de bloqueio só sai quando as chances acabam sem acerto. Se você acertasse na segunda, esse aviso nem apareceria.",
+        "trabalho": "É um contador de tentativas com uma flag de saída, como numa rotina que reprocessa um arquivo até 3 vezes e marca sucesso. O laço roda enquanto há tentativa e não há sucesso. Depois do laço, uma checagem (`se nao aberto`) trata o caso de as tentativas terminarem sem acerto, como um log de erro após o último retry.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Escreve Restam 3, Restam 2, Restam 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O `tent` aumenta antes ou depois do `escreval`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Antes. Então na primeira volta `tent` já é 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o `3 - tent` vale quanto?"
+          },
+          {
+            "quem": "Você",
+            "fala": "2. Então começa em 2."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Depois da terceira volta, o que ainda falta escrever?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O `se nao aberto`. Escreve Bloqueado."
+          }
+        ],
+        "erro": "Quatro tropeços. Calcular o restante antes de somar a tentativa gera Restam 3. Contar uma volta a mais, achando que o laço tem quatro chances, gera Restam -1. Esquecer o `se nao aberto` depois do laço apaga a linha Bloqueado. E parar uma volta antes tira o Restam 0.",
+        "confira": "Faça uma coluna para `tent`, uma para a leitura e uma para o que sai. Linha 1: 1, 7000, Restam 2. Linha 2: 2, 8000, Restam 1. Linha 3: 3, 9000, Restam 0. Aí `tent < 3` é falso e o laço sai; vem Bloqueado. São três leituras e quatro linhas escritas.",
+        "atalho": "Conte as linhas esperadas: três tentativas erradas geram três linhas Restam e mais a de Bloqueado, quatro no total. Isso elimina as respostas com três linhas e a com cinco. Depois olhe o primeiro número: `tent` sobe antes do `escreval`, então a primeira linha é Restam 2."
+      }
+    },
+    {
+      "id": "lp-s5-pl2-q09",
+      "semana": 5,
+      "nivel": 3,
+      "minutos": 6,
+      "tema": "Caixa: ignora negativo e para no zero",
+      "origem": "Prova de Lógica · Lista 2 · Q09",
+      "enunciado": "Com as entradas 120, -50, 200, 0 e 80, qual é a última linha que o programa escreve?",
+      "codigo": "algoritmo \"caixa\"\nvar\n   v, total: real\ninicio\n   total <- 0\n   leia(v)\n   enquanto v <> 0 faca\n      se v < 0 entao\n         escreval(\"Valor invalido!\")\n      senao\n         total <- total + v\n      fimse\n      leia(v)\n   fimenquanto\n   se total > 300 entao\n      escreval(\"Final: \", total - total / 10)\n   senao\n      escreval(\"Final: \", total)\n   fimse\nfimalgoritmo",
+      "entradas": [
+        "120",
+        "-50",
+        "200",
+        "0",
+        "80"
+      ],
+      "saida": "Valor invalido!\nFinal: 288",
+      "alternativas": [
+        {
+          "t": "Final: 270",
+          "certa": false,
+          "erro": "Você somou o -50 ao total. O `se v < 0` manda o valor para o aviso e só o `senao` soma. O total certo é 120 + 200 = 320."
+        },
+        {
+          "t": "Final: 320",
+          "certa": false,
+          "erro": "Você chegou ao total certo e esqueceu o desconto. 320 é maior que 300, então sai `total - total / 10`."
+        },
+        {
+          "t": "Final: 360",
+          "certa": false,
+          "erro": "Você leu o 80 que vem depois do 0. O laço termina quando v vale 0, e o 80 nunca é lido. (320 + 80) menos 10% daria 360."
+        },
+        {
+          "t": "Final: 288",
+          "certa": true
+        },
+        {
+          "t": "Final: 315",
+          "certa": false,
+          "erro": "Você somou o -50 e o 80: 120 - 50 + 200 + 80 = 350, menos 10% dá 315. São dois erros juntos: o negativo é ignorado e o 80 vem depois do 0."
+        }
+      ],
+      "dica": "Risque da lista o que não entra no total e o que vem depois do 0. Depois compare o total com o limite do desconto.",
+      "resposta": "Final: 288",
+      "jeitos": {
+        "visual": "Veja a esteira do caixa: cada produto passa pelo leitor. Um valor negativo bate numa cancela e volta com o aviso Valor invalido!, sem entrar no total. O 0 é o fim da fila: quando ele chega, a esteira para. O 80 que está depois do 0 ficou do outro lado e nunca é lido.",
+        "receita": [
+          "`total` começa em 0. Lê 120: positivo, total = 120.",
+          "Lê -50: negativo, escreve Valor invalido! e o total continua 120.",
+          "Lê 200: total = 320.",
+          "Lê 0: o `enquanto v <> 0` falha. O 80 nunca é lido.",
+          "`320 > 300` é verdadeiro: escreve `total - total / 10`.",
+          "320 - 32 = 288. A última linha é Final: 288."
+        ],
+        "cotidiano": "No caixa do mercado, o operador passa as compras e, ao terminar, digita 0 para fechar a conta. Uma leitura negativa não vale como produto: o caixa apita e a compra segue sem ela. O que vem depois de fechar a conta é a próxima pessoa da fila e não entra nesta compra.",
+        "trabalho": "É um acumulador condicional com sentinela. Lembra o `SOMASE` do Excel com o critério \">0\", mas aplicado só às linhas antes do 0: o 0 marca o fim da leitura, e o que vem depois não entra. Na DRE, a ideia é parecida: somar só as linhas válidas do período e aplicar uma regra no total. Aqui, desconto de 10% se passar de 300.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Deu 270. Somei 120, menos 50 e 200."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O código soma o -50?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Tem o `se v < 0`, que escreve o aviso."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o total entra nesse ramo?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. A soma está no `senao`. Então 320."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Aí 320 passa de 300?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Passa. Com desconto de 10%, 288."
+          }
+        ],
+        "erro": "Quatro tropeços. Somar o negativo dá 270 e perde o desconto. Esquecer o desconto deixa 320. Ler o 80 depois do 0 dá 360. E juntar o negativo e o 80 dá 315. A regra é ler até o 0, e o 0 interrompe a leitura: nada depois dele entra. O `senao` do `se v < 0` protege o total.",
+        "confira": "Some por fora só os valores válidos antes do 0: 120 + 200 = 320. Depois aplique a regra: 320 passa de 300, então desconta 10%: 320 - 32 = 288. Por outro caminho, 320 × 0,9 também dá 288. Veja se o seu resultado usou o -50 ou o 80.",
+        "atalho": "Olhe as entradas antes da conta: o -50 é ignorado e o 80 vem depois do 0. Sobram 120 e 200, soma 320. Isso elimina 270, 360 e 315. Falta decidir se o desconto se aplica: 320 passa de 300, e o 320 sem desconto cai."
+      }
+    }
+  ]
+}

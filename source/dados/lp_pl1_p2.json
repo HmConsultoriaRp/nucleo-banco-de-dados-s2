@@ -1,0 +1,368 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s5-pl1-q06",
+      "semana": 5,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Nota necessária na 3ª prova",
+      "origem": "Prova de Lógica · Lista 1 · Q06",
+      "enunciado": "Com as entradas 4, 6 e 7 (duas notas e a média para aprovação), o que o programa escreve?",
+      "codigo": "algoritmo \"nota_necessaria\"\nvar\n   n1, n2, media, n3: real\ninicio\n   leia(n1, n2, media)\n   n3 <- 3 * media - n1 - n2\n   se n3 > 10 entao\n      escreval(\"Impossível: precisa de \", n3)\n   senao\n      escreval(\"Precisa de \", n3)\n   fimse\nfimalgoritmo",
+      "entradas": [
+        "4",
+        "6",
+        "7"
+      ],
+      "saida": "Impossível: precisa de 11",
+      "alternativas": [
+        {
+          "t": "Precisa de 4",
+          "certa": false,
+          "erro": "Você calculou como se fossem duas provas: 2 × 7 − 4 − 6 = 4. O código usa 3 × media, porque a média é de três provas."
+        },
+        {
+          "t": "Precisa de 7",
+          "certa": false,
+          "erro": "Você copiou a média. A nota que falta é o total pedido menos as notas já tiradas, e não a própria média."
+        },
+        {
+          "t": "Precisa de 11",
+          "certa": false,
+          "erro": "O 11 está certo, mas você ignorou o `se`: 11 > 10 é verdadeiro e o programa escolhe a mensagem \"Impossível\". Nota acima de 10 não existe."
+        },
+        {
+          "t": "Impossível: precisa de 21",
+          "certa": false,
+          "erro": "21 é a soma total pedida (3 × 7). Falta tirar as notas já tiradas: 21 − 4 − 6 = 11."
+        },
+        {
+          "t": "Impossível: precisa de 11",
+          "certa": true
+        }
+      ],
+      "dica": "Calcule o total que as três provas precisam somar e tire as duas notas que já existem. Depois passe pelo `se`.",
+      "resposta": "Impossível: precisa de 11 (3 × 7 − 4 − 6 = 11, e 11 > 10)",
+      "jeitos": {
+        "visual": "Imagine uma balança: de um lado, o total que as três provas têm de somar para dar média 7, que é 21. Do outro, as notas já tiradas, 4 e 6, que pesam 10. A nota que falta é o peso que completa a balança: 11. O `se` é o fiscal na porta: nota máxima é 10, então 11 não passa.",
+        "receita": [
+          "`leia` guarda n1 = 4, n2 = 6 e media = 7.",
+          "`n3 <- 3 * media - n1 - n2`: 3 × 7 = 21.",
+          "21 − 4 = 17 e 17 − 6 = 11. n3 vale 11.",
+          "`se n3 > 10`: 11 > 10 é verdadeiro.",
+          "Entra no primeiro bloco e escreve `Impossível: precisa de 11`."
+        ],
+        "cotidiano": "É a conta de quem quer fechar a média do semestre: se a média é 7 em três provas, os pontos somados têm de dar 21. Você já tem 10, e faltam 11. Como a prova vale no máximo 10, ninguém consegue esses 11 pontos: a conta fecha no papel, mas não fecha na vida real.",
+        "trabalho": "É a mesma ideia de atingir uma meta no fim do período: meta do trimestre, menos o realizado nos dois primeiros meses, dá o que falta no terceiro. Se o que falta passa da capacidade máxima, a conta avisa que a meta é inalcançável. O `se` é a regra de validação do limite, como num campo de formulário.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Calculei 2 × 7 − 4 − 6 e deu 4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A média é de quantas provas?"
+          },
+          {
+            "quem": "Você",
+            "fala": "De três. Então o total é 3 × 7 = 21."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o que já foi tirado?"
+          },
+          {
+            "quem": "Você",
+            "fala": "4 e 6, que somam 10. Faltam 11."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O `se` deixa passar uma nota 11?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não, 11 é maior que 10. Cai na mensagem de impossível."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. O número e o aviso andam juntos na saída."
+          }
+        ],
+        "erro": "Esquecer que a média é de três provas e multiplicar por 2, ou copiar a média como se fosse a nota. O outro tropeço é ler só a conta e esquecer o `se`: quem marca \"Precisa de 11\" acertou o número e errou a mensagem que o programa escolhe.",
+        "confira": "Confira somando: nota que falta + notas já tiradas deve dar média × 3. Com 11 + 4 + 6 = 21 e 3 × 7 = 21, bate. Depois passe o 11 pelo `se`: 11 > 10, então vale a mensagem de impossível.",
+        "atalho": "Use a prova da soma: a nota que falta mais 4 e 6 tem de dar 3 × 7 = 21. Só o 11 fecha (11 + 4 + 6 = 21); 4, 7 e 21 não fecham. Como 11 passa de 10, a mensagem é a de impossível."
+      }
+    },
+    {
+      "id": "lp-s5-pl1-q07",
+      "semana": 5,
+      "nivel": 3,
+      "minutos": 4,
+      "tema": "Dias em anos, meses e dias",
+      "origem": "Prova de Lógica · Lista 1 · Q07",
+      "enunciado": "Com a entrada 900, o que o programa escreve?",
+      "codigo": "algoritmo \"dias_de_vida\"\nvar\n   dias, a, r, m, d: inteiro\ninicio\n   leia(dias)\n   a <- dias div 365\n   r <- dias mod 365\n   m <- r div 30\n   d <- r mod 30\n   escreval(a, \" anos, \", m, \" meses e \", d, \" dias\")\nfimalgoritmo",
+      "entradas": [
+        "900"
+      ],
+      "saida": "2 anos, 5 meses e 20 dias",
+      "alternativas": [
+        {
+          "t": "2 anos, 30 meses e 0 dias",
+          "certa": false,
+          "erro": "Você calculou os meses a partir do total, 900 div 30 = 30. O código usa `r`, a sobra depois de tirar os anos: 170 div 30 = 5."
+        },
+        {
+          "t": "2 anos, 5 meses e 170 dias",
+          "certa": false,
+          "erro": "Você deixou `d` com o valor de `r`. A linha é `r mod 30`: os 170 dias ainda precisam ser quebrados em meses cheios e sobra."
+        },
+        {
+          "t": "2 anos, 5 meses e 20 dias",
+          "certa": true
+        },
+        {
+          "t": "2 anos, 6 meses e 0 dias",
+          "certa": false,
+          "erro": "Você tomou o ano como 360 dias: 900 div 360 = 2, sobra 180 e 6 meses. O código usa 365, e a sobra é 170."
+        },
+        {
+          "t": "2 anos, 20 meses e 5 dias",
+          "certa": false,
+          "erro": "Você trocou `div` e `mod` na linha dos meses: 170 mod 30 = 20 e 170 div 30 = 5. Os meses são o `div`; a sobra é o `mod`."
+        }
+      ],
+      "dica": "Primeiro tire os anos cheios. A sobra segue para os meses, e a nova sobra são os dias.",
+      "resposta": "2 anos, 5 meses e 20 dias (900 = 2 × 365 + 170; 170 = 5 × 30 + 20)",
+      "jeitos": {
+        "visual": "Pense em três réguas encaixadas. A maior tem 365 dias e cabe 2 vezes em 900: sobram 170. A régua média tem 30 dias e cabe 5 vezes em 170: sobram 20. Esses 20 já não cabem em nenhuma régua inteira e viram os dias. Cada sobra é a matéria-prima da régua seguinte.",
+        "receita": [
+          "`leia(dias)` guarda 900.",
+          "`a <- dias div 365`: 365 × 2 = 730 cabe, 365 × 3 = 1095 não cabe. a = 2.",
+          "`r <- dias mod 365`: 900 − 730 = 170.",
+          "`m <- r div 30`: em 170 cabem 5 grupos de 30 (150). m = 5.",
+          "`d <- r mod 30`: 170 − 150 = 20. d = 20.",
+          "Sai `2 anos, 5 meses e 20 dias`."
+        ],
+        "cotidiano": "É contar dinheiro em notas de 100, 10 e 1: no valor 534 você separa as notas maiores primeiro e leva a sobra para as menores. Cinco notas de 100 e sobram 34; três de 10 e sobram 4. Aqui as notas são anos de 365 dias, meses de 30 e dias soltos.",
+        "trabalho": "É o mesmo raciocínio de quebrar um prazo em faixas de vencimento ou de converter um total de parcelas em anos, meses e dias. No Excel seria uma coluna com INT(A1/365), outra com MOD(A1;365), e a seguinte sempre usando o resto da anterior. A cadeia é o que importa: cada passo recebe a sobra do anterior.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Meu resultado foi 2 anos, 30 meses e 0 dias. Os meses estão altos, né?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "De onde você tirou os meses?"
+          },
+          {
+            "quem": "Você",
+            "fala": "De 900 div 30."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Os anos já não foram contados?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Foram, 2 anos. Então os meses saem do que sobrou."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Quanto sobrou?"
+          },
+          {
+            "quem": "Você",
+            "fala": "900 mod 365, que é 170. Então 170 div 30 = 5 meses e sobram 20 dias."
+          }
+        ],
+        "erro": "Esquecer a cadeia e usar o total em todas as linhas. Quem marca 2 anos, 30 meses e 0 dias calculou os meses de novo a partir de 900 e contou os dois anos duas vezes. Outro erro: marcar 170 dias, que é a sobra dos anos, sem passá-la pela divisão por 30.",
+        "confira": "Faça a prova no sentido contrário: 2 × 365 + 5 × 30 + 20 = 730 + 150 + 20 = 900. Se a soma não volta ao número lido, algum pedaço está errado. Confira também os limites: meses de 0 a 12 e dias de 0 a 29.",
+        "atalho": "Olhe os limites. Meses não passam de 12 e dias, com divisor 30, ficam entre 0 e 29. Isso derruba 30 meses, 170 dias e 20 meses. Sobram 6 meses e 0 dias e 5 meses e 20 dias. Faça 2 × 365 + 6 × 30 = 910: passa de 900, então a primeira não serve."
+      }
+    },
+    {
+      "id": "lp-s5-pl1-q08",
+      "semana": 5,
+      "nivel": 3,
+      "minutos": 5,
+      "tema": "V ou F: declaração, atribuição e leia",
+      "origem": "Prova de Lógica · Lista 1 · Q08",
+      "enunciado": "Com as entradas Ana e 30, julgue as afirmações sobre o programa:\nI. A linha `ok <- media >= 6` guarda um valor lógico em `ok`: VERDADEIRO ou FALSO.\nII. `leia(nome, idade)` guarda Ana em `nome` e 30 em `idade`.\nIII. O programa escreve `Ana 7 FALSO`.\nIV. Escrever `idade <- 30` e executar `leia(idade)` com a entrada 30 deixam a variável com o mesmo valor, mas só o `leia` pede um dado de fora.\nQual sequência, de I a IV, está correta?",
+      "codigo": "algoritmo \"cadastro_nota\"\nvar\n   nome: caractere\n   idade: inteiro\n   media: real\n   ok: logico\ninicio\n   leia(nome, idade)\n   media <- idade / 4\n   ok <- media >= 6\n   escreval(nome, \" \", media, \" \", ok)\nfimalgoritmo",
+      "entradas": [
+        "Ana",
+        "30"
+      ],
+      "saida": "Ana 7.5 VERDADEIRO",
+      "alternativas": [
+        {
+          "t": "F, V, F, V",
+          "certa": false,
+          "erro": "Você julgou I falsa. Ela é verdadeira: uma comparação como `media >= 6` produz VERDADEIRO ou FALSO, e `ok` foi declarada `logico` justamente para isso."
+        },
+        {
+          "t": "V, V, F, V",
+          "certa": true
+        },
+        {
+          "t": "V, F, F, V",
+          "certa": false,
+          "erro": "Você julgou II falsa. O `leia` guarda as entradas na ordem: a primeira (Ana) em `nome`, a segunda (30) em `idade`."
+        },
+        {
+          "t": "V, V, V, F",
+          "certa": false,
+          "erro": "Você julgou III verdadeira e IV falsa. III é falsa: 30 / 4 = 7.5, 7.5 >= 6 é VERDADEIRO, então sai `Ana 7.5 VERDADEIRO`. IV é verdadeira: as duas deixam 30 em `idade`."
+        },
+        {
+          "t": "F, F, V, V",
+          "certa": false,
+          "erro": "Você julgou I, II e III erradas. I e II são verdadeiras. III é falsa: a saída é `Ana 7.5 VERDADEIRO`, e não `Ana 7 FALSO`."
+        }
+      ],
+      "dica": "Rode o programa no papel com as entradas Ana e 30. Depois julgue cada afirmação.",
+      "resposta": "V, V, F, V",
+      "jeitos": {
+        "visual": "Veja o programa como uma esteira. As entradas chegam em fila: Ana primeiro, 30 depois. O `leia` pega da fila na ordem e põe nas gavetas `nome` e `idade`. A conta 30 / 4 cai na gaveta `media` e vale 7.5. A comparação 7.5 >= 6 cai na gaveta `ok` e vale VERDADEIRO. O `escreval` lê as três gavetas em ordem.",
+        "receita": [
+          "`leia(nome, idade)`: nome = Ana e idade = 30. Isso confirma a II.",
+          "`media <- idade / 4`: 30 / 4 = 7.5.",
+          "`ok <- media >= 6`: 7.5 >= 6 é verdadeiro. ok = VERDADEIRO. Isso confirma a I.",
+          "O `escreval` escreve `Ana 7.5 VERDADEIRO`. A III diz `Ana 7 FALSO`, que é falsa.",
+          "IV: `idade <- 30` e `leia(idade)` com 30 deixam 30 na variável; só o `leia` espera o dado. Verdadeira.",
+          "Sequência: V, V, F, V."
+        ],
+        "cotidiano": "É a diferença entre preencher um formulário e receber a resposta de alguém. `idade <- 30` é você mesmo escrevendo o 30 no papel. `leia(idade)` é perguntar ao cliente e anotar o que ele disser. No papel fica igual, mas só um dos dois depende de quem está do outro lado.",
+        "trabalho": "É o que acontece num formulário ligado ao banco: o campo recebe o dado digitado (leia) ou um valor padrão (atribuição). O tipo da coluna decide o que o campo aceita. Uma comparação vira um campo sim/não, como a coluna booleana \"aprovado\" calculada por uma regra, sem ninguém digitar.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A III parece certa: Ana, nota 7 e FALSO."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Quanto dá 30 / 4?"
+          },
+          {
+            "quem": "Você",
+            "fala": "7.5. Não é 7."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E 7.5 >= 6 é verdadeiro ou falso?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Verdadeiro. Então sai VERDADEIRO."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o que sai na tela, então?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`Ana 7.5 VERDADEIRO`. A III é falsa, e a II vale porque o `leia` segue a ordem das entradas."
+          }
+        ],
+        "erro": "Julgar sem rodar o programa. A III engana quem acha que `/` entre dois inteiros corta a fração: 30 / 4 dá 7.5, e não 7. A I assusta quem acha que ok \"deveria\" ser texto. Em V ou F, faça o teste de mesa uma vez e julgue as quatro em cima dele.",
+        "confira": "Faça a tabela de mesa com nome, idade, media e ok depois de cada linha: Ana, 30, 7.5, VERDADEIRO. Compare cada afirmação com a tabela. A I e a II batem, a III não bate, e a IV é sobre a diferença entre atribuir e ler.",
+        "atalho": "Faça o teste de mesa uma vez e feche a III: ela é falsa. Isso derruba as alternativas com V na terceira posição, V, V, V, F e F, F, V, V. Sobram três: F, V, F, V; V, F, F, V; V, V, F, V. A I e a II são verdadeiras, e só a última tem os dois V no começo."
+      }
+    },
+    {
+      "id": "lp-s5-pl1-q09",
+      "semana": 5,
+      "nivel": 3,
+      "minutos": 4,
+      "tema": "raizq, potência e conta no escreval",
+      "origem": "Prova de Lógica · Lista 1 · Q09",
+      "enunciado": "Com as entradas 6 e 8, o que o programa escreve?",
+      "codigo": "algoritmo \"hipotenusa\"\nvar\n   a, b, h: real\ninicio\n   leia(a, b)\n   h <- raizq(a ^ 2 + b ^ 2)\n   escreval(h, \" e \", a + b + h)\nfimalgoritmo",
+      "entradas": [
+        "6",
+        "8"
+      ],
+      "saida": "10 e 24",
+      "alternativas": [
+        {
+          "t": "100 e 114",
+          "certa": false,
+          "erro": "Você esqueceu o `raizq`: a ^ 2 + b ^ 2 = 36 + 64 = 100, e o perímetro seria 6 + 8 + 100 = 114. O `raizq` tira a raiz desse 100."
+        },
+        {
+          "t": "14 e 28",
+          "certa": false,
+          "erro": "Você trocou a raiz da soma dos quadrados por a + b. Mas raizq(36 + 64) = 10, e não 6 + 8 = 14."
+        },
+        {
+          "t": "10 e 14",
+          "certa": false,
+          "erro": "Você esqueceu o h na segunda conta. O `escreval` soma a + b + h, e não só a + b."
+        },
+        {
+          "t": "10 e 48",
+          "certa": false,
+          "erro": "Você dobrou o perímetro. A conta do `escreval` soma a + b + h uma vez só: 6 + 8 + 10 = 24."
+        },
+        {
+          "t": "10 e 24",
+          "certa": true
+        }
+      ],
+      "dica": "Resolva primeiro o `h`. A segunda conta do `escreval` usa o h já calculado.",
+      "resposta": "10 e 24 (h = 10 e 6 + 8 + 10 = 24)",
+      "jeitos": {
+        "visual": "Imagine um triângulo com catetos 6 e 8. O `^ 2` constrói um quadrado sobre cada cateto: um de área 36 e outro de área 64. Somados, 100. O `raizq` pergunta qual é o lado de um quadrado de área 100: 10. Esse 10 é o terceiro lado. O `escreval` mostra esse lado e a volta completa do triângulo.",
+        "receita": [
+          "`leia(a, b)`: a = 6 e b = 8.",
+          "`a ^ 2` = 36 e `b ^ 2` = 64.",
+          "36 + 64 = 100, e `raizq(100)` = 10. h = 10.",
+          "No `escreval`, a segunda conta é a + b + h = 6 + 8 + 10 = 24.",
+          "Sai `10 e 24`."
+        ],
+        "cotidiano": "É medir o caminho em linha reta numa praça retangular de 6 por 8 passos: andar pelos lados dá 14 passos, mas a diagonal, que corta o terreno, dá 10. A raiz da soma dos quadrados é o atalho. Já o perímetro soma os três lados do triângulo: 6, 8 e o atalho de 10.",
+        "trabalho": "No Excel, seria =RAIZ(A1^2+B1^2) para a distância e =A1+B1+C1 para o total. É a mesma conta que mede quão diferentes são dois itens em dois indicadores: eleva ao quadrado cada diferença, soma e tira a raiz. A diferença está em lembrar a ordem: primeiro os quadrados, depois a soma e, por último, a raiz.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Deu 100 e 114. Calculei a ^ 2 + b ^ 2."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E depois do 100, o que a linha faz?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Tem um `raizq` em volta."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual é a raiz de 100?"
+          },
+          {
+            "quem": "Você",
+            "fala": "10. Então h = 10, e não 100."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a segunda conta do `escreval`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "6 + 8 + 10 = 24."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Agora o par bate: 10 e 24."
+          }
+        ],
+        "erro": "Esquecer o `raizq` e ficar com 100, ou esquecer que a segunda conta usa o h. Também é comum trocar a raiz da soma dos quadrados por a + b, que parece natural e dá 14. A pegadinha é a conta dentro do `escreval`: ela é calculada ali mesmo, sem variável.",
+        "confira": "Tire a prova do h: 10 ao quadrado é 100, que é 36 + 64. Se o h elevado a 2 não devolve a soma dos quadrados, o h está errado. Depois some os três números: 6 + 8 + 10 = 24, e compare com a segunda parte da saída.",
+        "atalho": "Dois testes rápidos. Primeiro, h ao quadrado tem de dar 36 + 64 = 100: isso derruba h = 100, que ao quadrado dá 10000, e h = 14, que dá 196. Sobram três respostas com h = 10. A segunda parte tem de ser a soma 6 + 8 + 10, que é 24, e não 14 nem 48."
+      }
+    }
+  ]
+}

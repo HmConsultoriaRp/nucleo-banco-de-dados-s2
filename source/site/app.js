@@ -67,14 +67,20 @@
     var s = q.id.split('-').pop();
     return s.toUpperCase();
   }
-  function tipoOrigem(q) { return /^Avaliação/.test(q.origem) ? 'avaliacao' : (/^Lista/.test(q.origem) ? 'lista' : (/Construída/.test(q.origem) ? 'constr' : (/^Semelhante/.test(q.origem) ? 'prova' : 'previa'))); }
+  function tipoOrigem(q) { return /^Avaliação/.test(q.origem) ? 'avaliacao' : (/^Lista/.test(q.origem) ? 'lista' : (/Construída/.test(q.origem) ? 'constr' : (/^(Semelhante|Prova de Lógica)/.test(q.origem) ? 'prova' : 'previa'))); }
   // simulado da prova (01/12/2026): "Semelhante à Avaliação · Semana B · T1-Qk · Qnn" = questão nova, irmã da
   // questão nn do questionário k da semana B do Moodle (só as 3 primeiras de cada questionário, as básicas)
   function infoProva(q) {
     var m = /^Semelhante à Avaliação · Semana (.+?) · T\d+-Q(\d+) · Q0?(\d+)$/.exec(q.origem || '');
     return m ? { bloco: m[1], av: +m[2], n: +m[3] } : null;
   }
-  function grupoProva(q) { return q.origem.split(' · Q')[0].replace('Semelhante à Avaliação', 'Simulado da prova'); }
+  function grupoProva(q) { return q.origem.split(' · Q')[0].replace('Semelhante à Avaliação', 'Simulado da prova').replace('Prova de Lógica', 'Simulado da prova'); }
+  // simulado da prova de Lógica (02/12/2026): "Prova de Lógica · Lista N · Qnn" = questão nova sobre o assunto
+  // da lista N do professor; Q01–Q03 nível 1, Q04–Q06 nível 2, Q07–Q09 nível 3
+  function infoProvaLp(q) {
+    var m = /^Prova de Lógica · Lista (\d) · Q0?(\d+)$/.exec(q.origem || '');
+    return m ? { lista: +m[1], n: +m[2] } : null;
+  }
 
   // ---------- estado da tela ----------
   var ui = { disc: 'ga', sem: 1, view: 'questao', qid: null, filtro: 'todas', revelado: {}, dica: {}, saber: {}, lente: {}, projeto: false, pf: 'pedido' };
@@ -198,7 +204,7 @@
   function topoDaAula() { topoDoPainel($('.lesson-shell:not(#projeto-shell)')); }
   // Geometria pelas semanas do Moodle (UFTM). Cada semana do Moodle junta semanas do site, que viram partes.
   // Datas: Semana 1 = 26/10 a 02/11, Semana 2 e 3 = 02/11 a 16/11 e Semana 4 e 5 = 16/11 a 30/11, "Conicas e
-  // Quadricas" (medido no Moodle em 28/11). O Moodle nao tem Semana 6 (Helio, 28/11): a aba "6 - a confirmar"
+  // Quadricas" (medido no Moodle em 28/11). O Moodle nao tem Semana 6 (aluno, 28/11): a aba "6 - a confirmar"
   // saiu em 01/12/2026, a pedido dele.
   var GRUPOS = { ga: [
     { rot: '1', titulo: 'Vetores', semanas: [1, 2, 3], ini: '2026-10-26' },
@@ -1587,10 +1593,54 @@
     });
     return lista;
   }
+  // Prova de Lógica (02/12/2026): o professor avisou múltipla escolha, com V ou F, código e "qual o resultado".
+  // Sorteio: 15 questões, 3 de cada lista (1 de cada nível, do básico ao difícil). Cada lista tem 3 questões
+  // por nível; as já feitas num simulado concluído ficam em st.simCiclo.provalp e só voltam quando o nível
+  // daquela lista se esgota. Assim os 3 primeiros simulados não repetem questão.
+  function montaProvaLp(anteriores) {
+    var todas = D.disc.lp.questoes.filter(function (q) { return !!infoProvaLp(q); });
+    var ciclo = (st.simCiclo && st.simCiclo.provalp) || [];
+    var lista = [];
+    [1, 2, 3, 4, 5].forEach(function (L) {
+      var daLista = todas.filter(function (q) { return infoProvaLp(q).lista === L; });
+      [1, 2, 3].forEach(function (n) {
+        var cands = daLista.filter(function (q) { return q.nivel === n && lista.indexOf(q) < 0; });
+        if (!cands.length) cands = daLista.filter(function (q) { return lista.indexOf(q) < 0; });
+        if (!cands.length) return;
+        // preferência: fora do ciclo E fora do último simulado; depois só fora do ciclo; depois só fora do último
+        var foraCiclo = cands.filter(function (q) { return ciclo.indexOf(q.id) < 0; });
+        var foraUltimo = cands.filter(function (q) { return anteriores.indexOf(q.id) < 0; });
+        var ambos = foraCiclo.filter(function (q) { return foraUltimo.indexOf(q) >= 0; });
+        lista.push(sorteia(ambos.length ? ambos : (foraCiclo.length ? foraCiclo : (foraUltimo.length ? foraUltimo : cands))));
+      });
+    });
+    lista.sort(function (a, b) {
+      var x = infoProvaLp(a), y = infoProvaLp(b);
+      return x.lista - y.lista || a.nivel - b.nivel || x.n - y.n;
+    });
+    return lista;
+  }
+  // guarda no ciclo as questões do simulado concluído; um nível de uma lista que já foi todo feito recomeça
+  function guardaCicloLp(lista) {
+    st.simCiclo = st.simCiclo || {};
+    var ciclo = (st.simCiclo.provalp || []).slice();
+    lista.forEach(function (q) { if (ciclo.indexOf(q.id) < 0) ciclo.push(q.id); });
+    var todas = D.disc.lp.questoes.filter(function (q) { return !!infoProvaLp(q); });
+    [1, 2, 3, 4, 5].forEach(function (L) {
+      [1, 2, 3].forEach(function (n) {
+        var grupo = todas.filter(function (q) { return infoProvaLp(q).lista === L && q.nivel === n; });
+        if (grupo.length && grupo.every(function (q) { return ciclo.indexOf(q.id) >= 0; })) {
+          ciclo = ciclo.filter(function (id) { return !grupo.some(function (q) { return q.id === id; }); });
+        }
+      });
+    });
+    st.simCiclo.provalp = ciclo;
+  }
   function montaSim(tipo, soMaterial) {
     var lista = [];
     var anteriores = st.simUltimas && st.simUltimas[tipo] ? st.simUltimas[tipo] : [];
     if (tipo === 'prova') return montaProva(anteriores);
+    if (tipo === 'provalp') return montaProvaLp(anteriores);
     var discs = tipo === 'misto' ? ['ga', 'lp'] : [tipo];
     discs.forEach(function (d) {
       for (var w = 1; w <= 6; w++) {
@@ -1611,7 +1661,7 @@
   }
   function renderSimCard() {
     var html = '';
-    [['prova', 'Prova · básico'], ['ga', 'Geometria · completo'], ['lp', 'Lógica'], ['misto', 'Misto']].forEach(function (x) {
+    [['prova', 'Prova · Geometria (básico)'], ['provalp', 'Prova · Lógica'], ['ga', 'Geometria · completo'], ['lp', 'Lógica'], ['misto', 'Misto']].forEach(function (x) {
       var r = st.sim[x[0]];
       html += '<div class="sim-row"><span><b>' + x[1] + '</b></span>' + (r ? '<strong>' + fmtNota(r.nota) + '</strong><small>' + r.acertos + ' de ' + r.total + '<br>' + esc(r.data) + '</small>' : '<small>ainda não feito</small>') + '</div>';
     });
@@ -1623,7 +1673,8 @@
     $('#quiz-label').textContent = 'Questão ' + (sim.i + 1) + ' de ' + sim.lista.length;
     $('#quiz-bar').style.width = ((sim.i + 1) / sim.lista.length * 100) + '%';
     var gq = grupoDe(q.disc, q.semana);   // Geometria: a semana do Moodle, como nas abas
-    $('#quiz-topic').textContent = NOME[q.disc] + ' · Semana ' + (gq ? gq.rot + ' do Moodle' : q.semana) + ' · ' + q.tema;
+    var lpq = infoProvaLp(q);              // Lógica, simulado da prova: a lista do professor
+    $('#quiz-topic').textContent = NOME[q.disc] + (lpq ? ' · Lista ' + lpq.lista + ' do professor' : ' · Semana ' + (gq ? gq.rot + ' do Moodle' : q.semana)) + ' · ' + q.tema;
     var h = '<p class="q-enunciado">' + md(q.enunciado) + '</p>';
     if (q.codigo) { h += htmlCodigo(q.codigo); if (q.entradas && q.entradas.length) h += '<p class="entradas-chip">Entradas: ' + q.entradas.map(function (x) { return '<code>' + esc(x) + '</code>'; }).join(' ') + '</p>'; }
     if (q.figura && q.figura.onde === 'enunciado') h += htmlFigura(q.figura);
@@ -1669,6 +1720,7 @@
     st.sim[sim.tipo] = { acertos: ac, total: sim.lista.length, nota: nota, data: n2(d.getDate()) + '/' + n2(d.getMonth() + 1) + '/' + d.getFullYear() };
     st.simUltimas = st.simUltimas || {};
     st.simUltimas[sim.tipo] = sim.lista.map(function (q) { return q.id; });
+    if (sim.tipo === 'provalp') guardaCicloLp(sim.lista);
     salva(); renderSimCard();
   }
   function comecaSim() {
@@ -1677,7 +1729,7 @@
     var aviso = $('#sim-msg');
     if (!sim.lista.length) {
       aviso.hidden = false;
-      aviso.textContent = sim.tipo === 'prova' ? 'O simulado da prova ainda não tem questões.' : 'Lógica ainda não tem material do professor: todas as semanas são prévia. Desmarque "Só semanas com material" para incluir as prévias.';
+      aviso.textContent = sim.tipo === 'prova' || sim.tipo === 'provalp' ? 'O simulado da prova ainda não tem questões.' : 'Lógica ainda não tem material do professor: todas as semanas são prévia. Desmarque "Só semanas com material" para incluir as prévias.';
       $('#sim-setup').hidden = false; $('#quiz-area').hidden = true; $('#quiz-result').hidden = true;
       return;
     }
@@ -1720,7 +1772,7 @@
     });
     document.body.classList.toggle('dark', st.tema === 'escuro');
     // "Só semanas com material" não vale para a prova (só tem questões novas, todas de material do professor)
-    function chkMaterial() { $('#sim-so-material').closest('label').style.display = sim.tipo === 'prova' ? 'none' : ''; }
+    function chkMaterial() { $('#sim-so-material').closest('label').style.display = sim.tipo === 'prova' || sim.tipo === 'provalp' ? 'none' : ''; }
     $('#start-sim').addEventListener('click', function () {
       $('#sim-dialog').showModal(); $('#sim-setup').hidden = false; $('#quiz-area').hidden = true; $('#quiz-result').hidden = true;
       chkMaterial();

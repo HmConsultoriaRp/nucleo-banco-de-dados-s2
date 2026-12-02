@@ -1,0 +1,136 @@
+{
+  "disciplina": "lp",
+  "saber": [
+    {
+      "ids": [
+        "lp-s5-pl2-q01"
+      ],
+      "decore": [
+        "`se cond entao ... senao ... fimse` roda **um só** dos dois blocos.",
+        "`<` e `>` **não** incluem o valor do limite; `<=` e `>=` incluem."
+      ],
+      "dicas": [
+        "Quando a entrada é igual ao número da condição, resolva essa comparação primeiro e só depois olhe as mensagens.",
+        "Um `se/senao` escreve exatamente uma das duas mensagens: nunca as duas, nunca nenhuma.",
+        "Exemplo com outros números: com `x < 50` e entrada 50, a condição é falsa e roda o `senao`; com `x <= 50`, seria verdadeira."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl2-q02"
+      ],
+      "decore": [
+        "`ou`: **pelo menos um** lado verdadeiro. `e`: **os dois** lados verdadeiros.",
+        "Só o que está dentro do `se` muda a variável; o que está nos testes apenas compara."
+      ],
+      "dicas": [
+        "Resolva cada lado do `ou` separado (V ou F) e só depois junte.",
+        "Veja qual variável o bloco do `se` altera e com que conta.",
+        "Exemplo com outros números: com `x > 5 ou y > 9`, as entradas 7 e 2 dão verdadeiro, porque o primeiro lado basta."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl2-q03"
+      ],
+      "decore": [
+        "Sintaxe: `escolha x` / `caso 1` / `caso 2, 3` / `outrocaso` / `fimescolha`. Roda **um caso só**, uma vez, sem repetir.",
+        "Valor que não está em nenhum `caso`: com `outrocaso`, roda o bloco dele; **sem `outrocaso`, nada roda**."
+      ],
+      "dicas": [
+        "Pergunte se o programa repete alguma coisa. `para`, `enquanto` e `repita` existem para repetir.",
+        "Teste a alternativa com um valor que não está na lista e veja se ainda aparece uma mensagem.",
+        "Exemplo com outros números: um menu com as opções 10, 20 e 30 e mensagem de erro usa `caso 10`, `caso 20`, `caso 30` e um `outrocaso`."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl2-q04"
+      ],
+      "decore": [
+        "`se` dentro de `senao`: o teste de dentro **só roda** se o de fora foi falso.",
+        "`>` não inclui o valor do limite; `>=` inclui.",
+        "Percentual: **p% de x = x * p / 100**."
+      ],
+      "dicas": [
+        "Calcule o limite antes de comparar e use o sinal exato do código.",
+        "Num `se/senao` completo, **sempre** roda exatamente um dos blocos.",
+        "Exemplo com outros números: renda 5000 e parcela 1501 (limite 1500): a parcela passa do limite."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl2-q05"
+      ],
+      "decore": [
+        "`se` dentro de `se`: o teste de dentro **só roda** se o de fora foi verdadeiro.",
+        "`ou`: basta um lado verdadeiro. `e`: os dois precisam ser verdadeiros.",
+        "`<` e `>` não aceitam o igual; `<=` e `>=` aceitam."
+      ],
+      "dicas": [
+        "Em afirmação com números, rode o programa no papel: teste de fora primeiro, de dentro depois.",
+        "Para um `e`, pergunte se existe algum valor que cumpre os dois lados ao mesmo tempo.",
+        "Exemplo com outros números: com `t >= 38` e idade `< 10 ou >= 65`, o par 40 e 10 dá Media."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl2-q06"
+      ],
+      "decore": [
+        "`escolha cat` / `caso \"A\"` / `outrocaso` / `fimescolha`: texto entre aspas, e roda **só um** caso.",
+        "Reajuste de p%: **sal * (1 + p / 100)**. Por exemplo, 30% é `sal * 1.3`."
+      ],
+      "dicas": [
+        "Procure a linha do `caso` da letra lida e ignore as outras.",
+        "Veja se a alternativa é o salário novo ou só o valor do aumento.",
+        "Exemplo com outros números: salário 1000 na categoria B do mesmo código dá 1150."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl2-q07"
+      ],
+      "decore": [
+        "`e`: **os dois** lados verdadeiros. `ou`: **pelo menos um**. `nao` inverte o valor.",
+        "`se` seguidos, sem `senao` entre eles, **são independentes**: cada um testa de novo e r acumula.",
+        "`se nao (c) entao A senao B`: o bloco A roda quando c é falsa."
+      ],
+      "dicas": [
+        "Anote r depois de cada `se`, como numa tabela de mesa.",
+        "Na afirmação que troca `ou` por `e`, refaça a conta inteira com o conector novo.",
+        "Exemplo com outros números: com a = 20 e b = 1, tanto o `e` quanto o `ou` desse código dão verdadeiro, e o `nao (a > 10)` dá falso."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl2-q08"
+      ],
+      "decore": [
+        "`enquanto cond faca` testa **antes** de cada volta; `e` exige as duas condições verdadeiras.",
+        "Contador: `tent <- tent + 1` uma vez por volta. Com `tent < N` e início em 0, o laço roda **no máximo N vezes**; roda as N quando nenhuma outra condição o para antes (aqui, acertar a senha).",
+        "A mensagem de fim, depois do `fimenquanto`, roda uma vez só, fora do laço."
+      ],
+      "dicas": [
+        "Faça o teste de mesa com uma coluna para `tent` e outra para o que sai.",
+        "Veja se o `tent <- tent + 1` vem antes ou depois do `escreval`: isso muda o número escrito.",
+        "Exemplo com outros números: com limite 5 e `tent < 5`, o laço roda 5 vezes (tent de 0 a 4)."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s5-pl2-q09"
+      ],
+      "decore": [
+        "`enquanto v <> 0 faca`: o valor **0 só serve de parada**; o que vem depois dele não é lido.",
+        "Acumulador: `total <- total + v`, com `total <- 0` **antes** do laço.",
+        "`se/senao` dentro do laço: só um bloco roda a cada leitura."
+      ],
+      "dicas": [
+        "Risque da lista o que não entra no total (negativos) e o que vem depois do 0.",
+        "Só depois compare o total com o limite do desconto para ver se ele se aplica.",
+        "Exemplo com outros números: com 100, -10, 150, 0 e 40, só 100 e 150 entram, e a soma é 250."
+      ]
+    }
+  ]
+}

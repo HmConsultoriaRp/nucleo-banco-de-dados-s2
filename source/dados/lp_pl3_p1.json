@@ -1,0 +1,445 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-pl3-q01",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Contagem regressiva com para",
+      "origem": "Prova de Lógica · Lista 3 · Q01",
+      "enunciado": "Com a entrada 4, quantas linhas o programa escreve na tela, contando a mensagem final?",
+      "codigo": "algoritmo \"contagem_foguete\"\nvar\n   n, s: inteiro\ninicio\n   leia(n)\n   para s de n ate 0 passo -1 faca\n      escreval(\"Contagem: \", s)\n   fimpara\n   escreval(\"Lancamento\")\nfimalgoritmo",
+      "entradas": [
+        "4"
+      ],
+      "saida": "Contagem: 4\nContagem: 3\nContagem: 2\nContagem: 1\nContagem: 0\nLancamento",
+      "alternativas": [
+        {
+          "t": "4",
+          "certa": false,
+          "erro": "Você contou só 4, 3, 2, 1. Em `para s de n ate 0`, o 0 também é uma volta, então a contagem tem 5 linhas e ainda sobra a mensagem final."
+        },
+        {
+          "t": "6",
+          "certa": true
+        },
+        {
+          "t": "5",
+          "certa": false,
+          "erro": "Você acertou as 5 voltas do laço (4, 3, 2, 1 e 0) e esqueceu a linha `Lancamento`, que fica depois do `fimpara` e roda uma vez."
+        },
+        {
+          "t": "7",
+          "certa": false,
+          "erro": "Você contou o -1 como volta: 4, 3, 2, 1, 0 e -1 dariam 6 linhas e, com a mensagem final, 7. Quando o próximo valor seria -1, o laço acaba sem rodar o corpo. São 5 linhas de contagem e 1 de mensagem: 6."
+        },
+        {
+          "t": "10",
+          "certa": false,
+          "erro": "Você somou os valores 4 + 3 + 2 + 1 + 0 = 10. A pergunta é quantas linhas saem, e cada volta escreve uma só."
+        }
+      ],
+      "dica": "Em `para s de n ate 0 passo -1`, o valor final 0 também entra. Liste os valores de s e depois some o que sai fora do laço.",
+      "resposta": "6 linhas (cinco de contagem, de 4 até 0, e a mensagem final)",
+      "jeitos": {
+        "visual": "Imagine uma escada descendo: os degraus são 4, 3, 2, 1 e 0, e o `para` pisa em todos, inclusive no último. Cada pisada escreve uma linha de contagem. Quando o s tenta passar do 0 para -1, o laço para e o programa segue para a mensagem final. Na tela ficam cinco degraus e mais uma linha solta no fim.",
+        "receita": [
+          "O `leia(n)` guarda 4 em n.",
+          "O `para` começa com s = 4 e desce 1 a cada volta, até chegar em 0.",
+          "Os valores de s são 4, 3, 2, 1 e 0: cinco voltas, cinco linhas `Contagem: ...`.",
+          "Quando o próximo valor seria -1, o laço acaba. Nada mais é escrito dentro dele.",
+          "Depois do `fimpara`, o `escreval(\"Lancamento\")` escreve mais uma linha.",
+          "Total: 5 + 1 = 6 linhas."
+        ],
+        "cotidiano": "É a contagem do painel de um elevador que desce do 4º andar até o térreo. O painel acende 4, 3, 2, 1 e depois o térreo, que é o 0: cinco luzes, não quatro. Quando a porta abre, o aviso sonoro toca uma vez. Quem conta só os andares com número esquece que o térreo também acende.",
+        "trabalho": "Em SQL, os valores de 4 até 0 são 5 linhas: `SELECT COUNT(*) FROM numeros WHERE n BETWEEN 0 AND 4` devolve 5, porque o BETWEEN inclui os dois extremos, como o `ate` do `para`. A mensagem final é uma linha à parte, como o total que se acrescenta no fim de um relatório. Contar as linhas do relatório dá 5 + 1.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "São 4 linhas, porque a entrada é 4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Escreva os valores de s um embaixo do outro, começando em 4 e descendo de 1 em 1. Onde você para?"
+          },
+          {
+            "quem": "Você",
+            "fala": "No 1. Não, o `ate` é 0. Então o 0 também aparece."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Quantos valores deu a coluna?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Cinco: 4, 3, 2, 1 e 0."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Falta olhar o que vem depois do `fimpara`."
+          },
+          {
+            "quem": "Você",
+            "fala": "A mensagem final. Então são 5 mais 1, ou seja, 6."
+          }
+        ],
+        "erro": "Esquecer que o valor final do `para` entra no laço. Em `para s de 4 ate 0`, o 0 ainda é uma volta, então são 5 voltas e não 4. O segundo tropeço é esquecer a mensagem que fica fora do laço: ela soma uma linha e leva o total a 6. Quem marca 4 ou 5 caiu num desses dois; quem marca 10 somou os valores em vez de contar linhas.",
+        "confira": "Use a fórmula das voltas com passo negativo: (início − fim) div |passo| + 1 = (4 − 0) div 1 + 1 = 5. Some 1 da mensagem final e chega a 6. Outro caminho: escreva a saída inteira no papel, de `Contagem: 4` até `Contagem: 0` e depois `Lancamento`, e numere as linhas. Os dois caminhos dão o mesmo número.",
+        "atalho": "Olhe o `ate 0`: o zero entra, então a contagem tem 5 linhas, uma a mais que a entrada. A linha fora do laço leva o total a 6. Isso derruba 4 e 5. O 10 é a soma dos valores, e a pergunta é de linhas. Entre 6 e 7, só o 6 vem da conta 5 + 1."
+      }
+    },
+    {
+      "id": "lp-s6-pl3-q02",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Identificar a estrutura de repetição",
+      "origem": "Prova de Lógica · Lista 3 · Q02",
+      "enunciado": "Que estrutura de repetição o trecho usa, e quantas vezes o corpo do laço roda?",
+      "codigo": "algoritmo \"teste_no_fim\"\nvar\n   x, voltas: inteiro\ninicio\n   x <- 10\n   voltas <- 0\n   repita\n      x <- x + 1\n      voltas <- voltas + 1\n   ate x > 5\n   escreval(voltas)\nfimalgoritmo",
+      "entradas": [],
+      "saida": "1",
+      "alternativas": [
+        {
+          "t": "`repita`, 1 vez",
+          "certa": true
+        },
+        {
+          "t": "`enquanto`, 0 vezes",
+          "certa": false,
+          "erro": "O trecho não tem `enquanto`. A palavra `repita` e o `ate` no fim mostram que o teste vem depois do corpo, então o corpo nunca roda zero vezes."
+        },
+        {
+          "t": "`enquanto`, 1 vez",
+          "certa": false,
+          "erro": "Você acertou as voltas, mas errou a estrutura. `enquanto` testa antes e fecha com `fimenquanto`; aqui o laço abre com `repita` e fecha com `ate`."
+        },
+        {
+          "t": "`repita`, 0 vezes",
+          "certa": false,
+          "erro": "Você acertou a estrutura e errou as voltas. O `repita` roda o corpo antes de olhar o `ate`, então o mínimo é 1 volta, mesmo com a condição já verdadeira."
+        },
+        {
+          "t": "`repita`, 5 vezes",
+          "certa": false,
+          "erro": "Você tratou o x como se descesse de 10 até 5. Mas a linha `x <- x + 1` faz o x subir, e depois da primeira volta ele vale 11, que já é maior que 5."
+        }
+      ],
+      "dica": "Veja como o laço fecha: `fimenquanto` ou `ate`. Depois faça o teste de mesa da primeira volta e aplique o `ate`.",
+      "resposta": "`repita`, 1 vez (o x vai a 11 e o `ate x > 5` já é verdadeiro)",
+      "jeitos": {
+        "visual": "Veja o laço como uma porta giratória de hotel. No `repita`, você entra primeiro e só depois alguém pergunta se pode sair. Aqui o x começa em 10, entra, vira 11, e a pergunta `x > 5` é respondida com sim. A porta dá uma volta só e o programa escreve 1. A palavra `ate` no fim da porta é o sinal de que a pergunta vem por último.",
+        "receita": [
+          "Procure a abertura e o fechamento do laço: abre com `repita` e fecha com `ate x > 5`. É o laço que testa no fim.",
+          "Antes do laço, x vale 10 e voltas vale 0.",
+          "O corpo roda uma vez: x vira 11 e voltas vira 1.",
+          "Só agora vem o `ate x > 5`: 11 > 5 é verdadeiro, e no `repita` verdadeiro significa parar.",
+          "O programa escreve `voltas`, que vale 1. Resposta: `repita`, 1 vez."
+        ],
+        "cotidiano": "É a diferença entre uma festa com porteiro e uma loja com conferência na saída. Na festa (`enquanto`), o porteiro olha o convite antes: sem convite, você nem entra. Na loja (`repita`), você entra, dá a volta e só na saída alguém confere a nota. Mesmo com tudo em ordem, você já deu uma volta lá dentro.",
+        "trabalho": "Pense numa rotina de conciliação que sempre lê pelo menos uma linha do extrato antes de decidir se há mais. No Excel isso lembra preencher a primeira célula e só depois testar se acabou a lista. No `repita`, o corpo é essa primeira leitura garantida, e o `ate` é o teste de fim de arquivo, feito depois.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O x já começa em 10 e a condição é `x > 5`. Então nem entra no laço: zero vezes."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual é a palavra que abre o laço?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`repita`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o `repita` testa quando, antes ou depois do corpo?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Depois. Então o corpo roda uma vez e só então o `ate` é olhado."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E esse `ate x > 5`, com x valendo 11, manda parar ou repetir?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Manda parar, porque ficou verdadeiro. Uma volta, `repita`."
+          }
+        ],
+        "erro": "Julgar o laço pela condição e não pela estrutura. Quem vê `x > 5` já verdadeiro pensa em zero voltas, como num `enquanto x <= 5 faca`, que testa antes e nem entra. No `repita` a condição só é testada depois do corpo, e é a de parar. Por isso quem acha 0 vezes confundiu `repita` com `enquanto`.",
+        "confira": "Troque a estrutura e veja o contraste. Se fosse `enquanto x <= 5 faca`, com x = 10 a condição começa falsa e o corpo roda 0 vezes. Com o `repita` do trecho, o corpo roda antes do teste e o contador sai com 1. Escrever as duas versões lado a lado mostra por que a estrutura muda a resposta.",
+        "atalho": "Olhe só a última linha do laço. Se for `ate`, o teste é no fim e as voltas são pelo menos 1, o que elimina as alternativas com 0 vezes. Se fosse `fimenquanto`, o teste seria no início. Com a estrutura definida, sobra uma conta de uma volta."
+      }
+    },
+    {
+      "id": "lp-s6-pl3-q03",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Para com passo: último valor",
+      "origem": "Prova de Lógica · Lista 3 · Q03",
+      "enunciado": "Qual é a última linha que o programa escreve?",
+      "codigo": "algoritmo \"passo_de_quatro\"\nvar\n   k: inteiro\ninicio\n   para k de 3 ate 20 passo 4 faca\n      escreval(k)\n   fimpara\nfimalgoritmo",
+      "entradas": [],
+      "saida": "3\n7\n11\n15\n19",
+      "alternativas": [
+        {
+          "t": "20",
+          "certa": false,
+          "erro": "Você tratou o 20 como o valor que o laço alcança. O k só assume 3, 7, 11, 15 e 19; o 20 é o limite, e a sequência não cai nele."
+        },
+        {
+          "t": "23",
+          "certa": false,
+          "erro": "Você fez uma volta a mais: 19 + 4 = 23. Mas 23 passa de 20, e quando o k passa do valor final o laço já terminou."
+        },
+        {
+          "t": "19",
+          "certa": true
+        },
+        {
+          "t": "15",
+          "certa": false,
+          "erro": "Você calculou (20 − 3) div 4 = 4 e parou. Faltou somar 1: são 5 voltas, e a quinta é 3 + 4 × 4 = 19."
+        },
+        {
+          "t": "5",
+          "certa": false,
+          "erro": "Cinco é quantas voltas o laço dá, não o valor do k. A pergunta é qual número aparece na última linha."
+        }
+      ],
+      "dica": "O k anda de 4 em 4 a partir de 3 e nunca passa de 20. Liste os valores e escolha o último.",
+      "resposta": "19 (o k assume 3, 7, 11, 15 e 19)",
+      "jeitos": {
+        "visual": "Pense numa régua de 0 a 20 com marcas de 4 em 4, começando no 3. O k pula de marca em marca: 3, 7, 11, 15, 19. A próxima marca seria 23, mas ela cai fora da régua e o laço se encerra. O 20 existe na régua, só que nenhuma pisada cai nele.",
+        "receita": [
+          "O `para` começa com k = 3 e soma 4 a cada volta.",
+          "Primeira volta: k = 3, escreve 3.",
+          "Voltas seguintes: 7, 11, 15 e 19, todos menores ou iguais a 20.",
+          "O próximo valor seria 23. Como 23 > 20, o laço termina.",
+          "A última linha escrita é 19."
+        ],
+        "cotidiano": "É como um ônibus que sai do km 3 e para a cada 4 km, numa linha que termina no km 20. Ele para nos km 3, 7, 11, 15 e 19. A próxima parada seria no km 23, depois do fim da linha. Não adianta esperar no km 20: o ônibus não para lá.",
+        "trabalho": "Pense em parcelas de uma cobrança a cada 4 dias, com a primeira no dia 3 e o contrato terminando no dia 20. Os vencimentos caem nos dias 3, 7, 11, 15 e 19. O dia 20 é o fim do contrato, mas nenhuma parcela vence nele. No Excel, uma sequência `=3+4*(LIN()-1)` mostra os mesmos valores.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O laço vai até 20, então a última linha é 20."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O 20 é o limite. O k chega nele se somar 4 de cada vez a partir de 3?"
+          },
+          {
+            "quem": "Você",
+            "fala": "3, 7, 11, 15, 19... não, pula o 20."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o próximo depois do 19?"
+          },
+          {
+            "quem": "Você",
+            "fala": "23. Passou de 20, então o laço acaba."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então qual foi a última linha escrita?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A do 19."
+          }
+        ],
+        "erro": "Achar que o valor final do `para` sempre aparece. O `ate 20` é um teto: o k para quando passa dele, e só escreve o 20 se a sequência cair exatamente nele. Quem marca 15 contou voltas sem somar 1; quem marca 23 deu uma volta a mais; quem marca 5 respondeu quantas voltas, e não qual valor.",
+        "confira": "Calcule as voltas: (20 − 3) div 4 + 1 = 4 + 1 = 5. O último valor é início + (voltas − 1) × passo = 3 + 4 × 4 = 19. Confirme também que o próximo, 19 + 4 = 23, passa de 20. Se algum desses testes falhar, o valor escolhido está errado.",
+        "atalho": "O valor escrito nunca passa de 20, e isso derruba o 23. O 5 é a quantidade de voltas, e a pergunta é pelo valor. Para decidir entre 19, 15 e 20, lembre que o k só pode ser 3 mais um múltiplo de 4: 15 é cedo demais (ainda cabe o 19) e 20 não é 3 mais múltiplo de 4."
+      }
+    },
+    {
+      "id": "lp-s6-pl3-q04",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Enquanto acumulando peso",
+      "origem": "Prova de Lógica · Lista 3 · Q04",
+      "enunciado": "Com as entradas 150, 120, 90, 140, 100 e 80, quantas caixas são lidas e qual peso total aparece? (o programa escreve primeiro n e depois soma)",
+      "codigo": "algoritmo \"caixas_no_piso\"\nvar\n   p, soma, n: inteiro\ninicio\n   soma <- 0\n   n <- 0\n   enquanto soma < 500 faca\n      leia(p)\n      soma <- soma + p\n      n <- n + 1\n   fimenquanto\n   escreval(n)\n   escreval(soma)\nfimalgoritmo",
+      "entradas": [
+        "150",
+        "120",
+        "90",
+        "140",
+        "100",
+        "80"
+      ],
+      "saida": "4\n500",
+      "alternativas": [
+        {
+          "t": "4 caixas e 500 kg",
+          "certa": true
+        },
+        {
+          "t": "3 caixas e 360 kg",
+          "certa": false,
+          "erro": "Você parou antes da quarta caixa. O `enquanto` testa `soma < 500` antes de cada volta: com 360, a condição ainda é verdadeira e o laço lê mais um peso."
+        },
+        {
+          "t": "5 caixas e 600 kg",
+          "certa": false,
+          "erro": "Você deixou o laço continuar com soma = 500. Mas a condição é `soma < 500`, estritamente menor; 500 é falso e o laço para na quarta caixa. Com `<=` seria 5 e 600."
+        },
+        {
+          "t": "6 caixas e 680 kg",
+          "certa": false,
+          "erro": "Você leu todos os pesos. O `enquanto` sai assim que a condição fica falsa, então as duas últimas entradas nem chegam a ser lidas."
+        },
+        {
+          "t": "4 caixas e 360 kg",
+          "certa": false,
+          "erro": "Você contou 4 caixas, mas pegou a soma de antes da quarta. A quarta caixa já foi somada (360 + 140 = 500) antes de `escreval(soma)`."
+        }
+      ],
+      "dica": "Monte uma coluna com p, soma e `soma < 500?` a cada volta. O `enquanto` testa antes de cada volta, com a soma que já existe.",
+      "resposta": "4 caixas e 500 kg (a soma chega a 500 e `500 < 500` é falso)",
+      "jeitos": {
+        "visual": "Veja o piso do galpão como uma balança que sobe a cada caixa: 150, 270, 360, 500. Depois de cada caixa, um fiscal pergunta se a balança ainda marca menos que 500. Nas três primeiras, sim. Na quarta, a agulha marca exatamente 500, e o fiscal diz que não é menos. O laço para ali, com 4 caixas lidas.",
+        "receita": [
+          "Antes do laço, soma = 0 e n = 0. Como 0 < 500, o laço entra.",
+          "Volta 1: p = 150, soma = 150, n = 1. Ainda 150 < 500.",
+          "Volta 2: p = 120, soma = 270, n = 2. Volta 3: p = 90, soma = 360, n = 3. Ainda menor que 500.",
+          "Volta 4: p = 140, soma = 500, n = 4. Agora 500 < 500 é falso e o laço termina.",
+          "O programa escreve 4 e depois 500. Os pesos 100 e 80 ficam sem ser lidos."
+        ],
+        "cotidiano": "É o elevador de carga com limite de 500 kg e um ascensorista que só confere o peso depois de cada caixa entrar. Ele deixa entrar caixa enquanto a balança marca menos que 500. A quarta caixa leva a balança a exatamente 500, e aí ele fecha a porta. Quem sobrou na fila nem foi pesado.",
+        "trabalho": "É o saldo corrente do extrato: você soma lançamento a lançamento e para quando o acumulado atinge a meta. Em SQL, `SUM() OVER (ORDER BY ...)` mostra o acumulado linha a linha: 150, 270, 360, 500. O laço lê mais uma linha sempre que o acumulado de antes é menor que 500. Por isso a linha que chega a 500 também entra: são 4.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Soma 150, 270, 360. Aí já passou perto de 500, então para em 3 caixas."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Quando o `enquanto` faz o teste, antes ou depois de ler a caixa?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Antes de cada volta. Com 360, ainda é menor que 500, então lê mais uma."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o que dá 360 mais a próxima caixa?"
+          },
+          {
+            "quem": "Você",
+            "fala": "140, que fecha em 500. Aí `500 < 500` é falso e para."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então quantas caixas foram lidas?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Quatro, com 500 kg."
+          }
+        ],
+        "erro": "Parar a conta antes da hora, olhando só se o número está perto de 500. O `enquanto` testa a soma que já existe: enquanto ela é menor que 500, entra mais uma caixa. A caixa que leva a soma a 500 ou mais ainda é lida e somada, e é ela que fecha o laço. Quem marca 3 caixas ou 360 kg esqueceu esse detalhe.",
+        "confira": "Some só os quatro primeiros pesos: 150 + 120 + 90 + 140 = 500. Depois confirme que com três pesos a soma, 360, ainda é menor que 500. Se a quarta caixa tivesse pesado 139, a soma seria 499 e o laço leria a quinta. Esse teste mostra que o limite é a quarta caixa.",
+        "atalho": "Vá somando em ordem até a soma ser maior ou igual a 500, e conte quantos pesos usou. Pare ali: o resto das entradas não conta. Isso derruba 5 e 6 caixas na hora. Entre as de 4 caixas, o peso impresso é a soma de todas as caixas lidas, não a de antes da última."
+      }
+    },
+    {
+      "id": "lp-s6-pl3-q05",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "V ou F: repita com validação",
+      "origem": "Prova de Lógica · Lista 3 · Q05",
+      "enunciado": "Com as entradas -2, 15 e 7.5, julgue as afirmações sobre o programa.\nI. O corpo do `repita` roda pelo menos uma vez, mesmo que a primeira nota já seja válida.\nII. O programa lê três valores e escreve 3 na segunda linha da saída.\nIII. A condição depois do `ate` é a de continuar lendo: enquanto ela for verdadeira, o laço repete.\nIV. Se o `e` da condição fosse trocado por `ou`, a leitura do -2 já encerraria o laço.",
+      "codigo": "algoritmo \"validacao_nota\"\nvar\n   nota: real\n   tent: inteiro\ninicio\n   tent <- 0\n   repita\n      leia(nota)\n      tent <- tent + 1\n   ate (nota >= 0) e (nota <= 10)\n   escreval(nota)\n   escreval(tent)\nfimalgoritmo",
+      "entradas": [
+        "-2",
+        "15",
+        "7.5"
+      ],
+      "saida": "7.5\n3",
+      "alternativas": [
+        {
+          "t": "V, F, F, V",
+          "certa": false,
+          "erro": "A afirmação II é verdadeira. O -2 e o 15 são recusados e o 7.5 é aceito na terceira leitura, então `tent` vale 3."
+        },
+        {
+          "t": "V, V, V, V",
+          "certa": false,
+          "erro": "A afirmação III é falsa. No `repita`, o `ate` traz a condição de parar: o laço repete enquanto ela é falsa e termina quando fica verdadeira."
+        },
+        {
+          "t": "F, V, F, V",
+          "certa": false,
+          "erro": "A afirmação I é verdadeira. O `repita` roda o corpo antes de testar o `ate`, então são sempre pelo menos uma volta."
+        },
+        {
+          "t": "V, V, F, V",
+          "certa": true
+        },
+        {
+          "t": "V, V, F, F",
+          "certa": false,
+          "erro": "A afirmação IV é verdadeira. Com `ou`, basta uma das duas partes ser verdadeira: -2 >= 0 é falso, mas -2 <= 10 é verdadeiro, e o laço para na primeira leitura."
+        }
+      ],
+      "dica": "Faça o teste de mesa com -2, 15 e 7.5 e lembre o que o `ate` significa no `repita`.",
+      "resposta": "V, V, F, V",
+      "jeitos": {
+        "visual": "Pense numa porta de validação com duas travas, `nota >= 0` e `nota <= 10`. O `e` exige as duas abertas. O -2 trava na primeira, o 15 trava na segunda, o 7.5 passa nas duas. Cada tentativa é uma volta do laço, e o contador sobe 1, 2 e 3. A porta só abre quando a condição do `ate` fica verdadeira, e é isso que faz o laço parar.",
+        "receita": [
+          "I: o `repita` testa no fim, então o corpo roda antes de qualquer teste. Verdadeiro.",
+          "II: leitura 1 recusa o -2, leitura 2 recusa o 15, leitura 3 aceita o 7.5. `tent` vale 3. Verdadeiro.",
+          "III: o `ate` guarda a condição de parar. O laço continua enquanto ela é falsa. Falso.",
+          "IV: com `ou`, -2 >= 0 é falso, mas -2 <= 10 é verdadeiro, então a condição fecha na primeira volta. Verdadeiro.",
+          "Sequência: V, V, F, V."
+        ],
+        "cotidiano": "É o caixa eletrônico que pede o valor do saque e só aceita se for múltiplo de 10 e menor que o saldo. Ele pergunta sempre uma vez, mesmo que você acerte de primeira. Você tenta de novo até a máquina dizer que serviu. O `ate` é a luz verde que acende quando o valor serve, não a luz que manda insistir.",
+        "trabalho": "É a validação de uma célula no Excel com a regra `E(A1>=0; A1<=10)`. A nota inválida é rejeitada e o sistema pede de novo. Trocar `E` por `OU` faz qualquer número passar, porque todo número é maior ou igual a 0 ou menor ou igual a 10. Para uma nota entre 0 e 10, o certo é o `E`; com `OU`, o -2 entra.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Na III, o `ate` diz até quando continuar. Então a condição é a de continuar. Marco verdadeiro."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Quando o `ate` é verdadeiro, o `repita` continua ou para?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Para. Então a condição é a de parar, e a III é falsa."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Certo. E a IV: com `ou`, o -2 passa?"
+          },
+          {
+            "quem": "Você",
+            "fala": "-2 >= 0 é falso, e -2 <= 10 é verdadeiro. Com `ou` basta um, então para na primeira leitura. Verdadeiro."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a II, quantas leituras?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Três: recusa -2, recusa 15 e aceita 7.5."
+          }
+        ],
+        "erro": "A afirmação III é a que derruba. Quem sai do `enquanto` costuma ler o `ate` como condição de continuar, mas no `repita` ela é a de parar. Outro tropeço é julgar a IV com `ou` pensando que ele é mais rígido: o `ou` é mais fácil de satisfazer que o `e`, e por isso deixa o -2 passar.",
+        "confira": "Escreva o teste de mesa com três colunas: nota, tent e `ate` (V ou F). Linha 1: -2, 1, F. Linha 2: 15, 2, F. Linha 3: 7.5, 3, V. Isso confirma I e II. Para IV, refaça só a primeira linha com `ou` e veja que o `ate` fica verdadeiro já com -2.",
+        "atalho": "Julgue primeiro as que são regra de memória. A I: o `repita` roda ao menos uma vez. A III: o `ate` é a condição de parar. Com essas duas, sobram A, D e E. A II separa a A, e a IV separa a E: teste as duas."
+      }
+    }
+  ]
+}

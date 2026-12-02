@@ -26,7 +26,10 @@ const casos = [
   ['ctrl-passo-neg', 'algoritmo "a"\nvar\ni: inteiro\ninicio\npara i de 10 ate 1 passo -3 faca\nescreva(i, " ")\nfimpara\nfimalgoritmo', [], '10 7 4 1'],
   ['ctrl-divmod', 'algoritmo "a"\nvar\nn: inteiro\ninicio\nn <- 347\nescreval(n div 100, n mod 100 div 10, n mod 10, 7 \\ 2, -7 mod 3)\nfimalgoritmo', [], '3 4 7 3 -1'],
   ['ctrl-real', 'algoritmo "a"\nvar\nm: real\ninicio\nm <- (7 + 8) / 2\nescreval(m)\nm <- 10 / 2\nescreval(m)\nfimalgoritmo', [], '7.5\n5'],
-  ['ctrl-leia', 'algoritmo "a"\nvar\na, b: inteiro\nnome: caractere\ninicio\nleia(nome)\nleia(a, b)\nse a > b entao\nescreval(nome, " maior: ", a)\nsenao\nescreval(nome, " maior: ", b)\nfimse\nfimalgoritmo', ['Ana', '3', '9'], 'Ana maior: 9'],
+  // 02/12/2026: copia (Lista 04) e matriz com dois índices (Lista 04, ex. 7 e 9)
+  ['ctrl-copia', 'algoritmo "a"\nvar\ns, r: caractere\ni: inteiro\ninicio\ns <- "RADAR"\npara i de compr(s) ate 1 passo -1 faca\nr <- r + copia(s, i, 1)\nfimpara\nescreval(r, " ", copia("Lima", 2, 3), " ", maiusc(copia("abc", 3, 5)))\nfimalgoritmo', [], 'RADAR ima C'],
+  ['ctrl-matriz', 'algoritmo "a"\nvar\nm: vetor[1..3, 1..3] de inteiro\ni, j, d: inteiro\ninicio\npara i de 1 ate 3 faca\npara j de 1 ate 3 faca\nm[i, j] <- i * 10 + j\nfimpara\nfimpara\npara i de 1 ate 3 faca\nd <- d + m[i, i]\nfimpara\nescreval(d, " ", m[3, 1])\nfimalgoritmo', [], '66 31'],
+  ['ctrl-leia','algoritmo "a"\nvar\na, b: inteiro\nnome: caractere\ninicio\nleia(nome)\nleia(a, b)\nse a > b entao\nescreval(nome, " maior: ", a)\nsenao\nescreval(nome, " maior: ", b)\nfimse\nfimalgoritmo', ['Ana', '3', '9'], 'Ana maior: 9'],
   ['ctrl-repita', 'algoritmo "a"\nvar\nx: inteiro\ninicio\nx <- 10\nrepita\nx <- x - 3\nate x < 0\nescreval(x)\nfimalgoritmo', [], '-2'],
   ['ctrl-enquanto0', 'algoritmo "a"\nvar\nx: inteiro\ninicio\nx <- 5\nenquanto x < 3 faca\nx <- x + 1\nfimenquanto\nescreval(x)\nfimalgoritmo', [], '5'],
   ['ctrl-escolha', 'algoritmo "a"\nvar\nd: inteiro\ninicio\nd <- 6\nescolha d\ncaso 1, 7\nescreval("fim de semana")\ncaso 2 ate 6\nescreval("dia útil")\noutrocaso\nescreval("?")\nfimescolha\nfimalgoritmo', [], 'dia útil'],

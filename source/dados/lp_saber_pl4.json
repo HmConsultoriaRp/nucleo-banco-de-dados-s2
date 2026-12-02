@@ -1,0 +1,98 @@
+{"disciplina": "lp", "saber": [
+  {"ids": ["lp-s6-pl4-q01"],
+   "decore": [
+     "**`para i de 5 ate 1 passo -1`** percorre o vetor de trás para a frente: com passo negativo, o i desce.",
+     "`v[i]` é o valor guardado na posição i. Mudar o sentido do laço muda a ordem em que os valores aparecem, não os valores."
+   ],
+   "dicas": [
+     "Antes de rodar, faça uma tabela com duas linhas: posição e valor. Depois leia a tabela da última posição para a primeira.",
+     "Teste rápido: o primeiro valor que sai é o da última posição. E, se o laço visita todas as posições, a saída tem tantos valores quanto o vetor tem posições. Isso reprova as alternativas que começam por outro valor ou que têm um valor a menos.",
+     "Exemplo com outros números: com as entradas 2, 9 e 4 num vetor de 3 posições, o laço de trás para a frente escreve 4, 9, 2."
+   ]},
+  {"ids": ["lp-s6-pl4-q02"],
+   "decore": [
+     "**Média = soma ÷ quantidade de notas**: `m <- s / n`, com n igual ao número de posições do vetor.",
+     "Estritamente acima da média é `>`. Com `>=`, quem tem nota igual à média também entra.",
+     "A média só existe depois de somar tudo: por isso são dois laços, um para somar e outro para comparar e contar."
+   ],
+   "dicas": [
+     "O contador `q <- q + 1` tem de ficar dentro do `se`; fora dele, conta todo mundo.",
+     "Teste rápido: média × quantidade de notas tem de dar a soma das notas; quem tem nota igual à média não entra na contagem; e nunca todas as notas ficam acima da média. Isso reprova a média errada, a contagem com `>=` e a contagem de todos.",
+     "Exemplo com outros números: as notas 10, 10, 10, 10 e 4 somam 44; a média é 8.8 e quatro notas ficam acima dela."
+   ]},
+  {"ids": ["lp-s6-pl4-q03"],
+   "decore": [
+     "`m: vetor[1..L, 1..C]` é **matriz**: dois intervalos. O primeiro é o das linhas e o segundo, o das colunas. Um intervalo só é vetor.",
+     "O intervalo `a..b` tem **b − a + 1** posições. O total da matriz é **linhas × colunas**."
+   ],
+   "dicas": [
+     "Conte os intervalos da declaração para saber se é vetor (um) ou matriz (dois).",
+     "Teste rápido: desenhe a grade e conte uma linha; o total é essa quantidade repetida em todas as linhas, então é múltiplo do número de linhas e do número de colunas. Isso reprova somas e produtos com uma dimensão errada.",
+     "Exemplo com outros números: `vetor[1..3, 1..4]` tem 3 linhas, 4 colunas e 12 posições."
+   ]},
+  {"ids": ["lp-s6-pl4-q04"],
+   "decore": [
+     "Busca linear: um `para` do primeiro ao último índice e um `se v[i] = x` dentro. Para mostrar a **posição**, escreva `i`; para mostrar o valor, `v[i]`.",
+     "Sem `interrompa`, o laço passa por todas as posições e acha **todas** as ocorrências; com `interrompa`, para na primeira.",
+     "A mensagem de falha vem depois do laço, quando o contador `achou` continua em 0."
+   ],
+   "dicas": [
+     "Olhe o que está dentro do `escreval` do `se`: variável de posição ou de valor.",
+     "Teste rápido: conte quantas vezes o valor buscado aparece no vetor. Cada ocorrência gera uma linha de saída, o número escrito fica entre o primeiro e o último índice do vetor, e duas ocorrências nunca têm a mesma posição. Isso reprova as alternativas com linhas a menos, com índice fora do intervalo ou com números repetidos.",
+     "Exemplo com outros números: num vetor de 10 posições em que o valor buscado está nas posições 8 e 10, saem as linhas 8 e 10."
+   ]},
+  {"ids": ["lp-s6-pl4-q05"],
+   "decore": [
+     "`compr(t)` é o número de letras; `copia(t, i, 1)` é a letra da posição i; `maiusc(...)` a põe em maiúscula.",
+     "O laço `para i de 1 ate compr(t)` visita **cada letra, da primeira à última**, e o contador sobe uma vez por ocorrência.",
+     "Depois do `maiusc`, basta comparar com A, E, I, O e U."
+   ],
+   "dicas": [
+     "Marque, letra a letra, vogal ou não, sem pular a última letra e contando de novo a que se repete.",
+     "Teste rápido: vogais + consoantes = `compr(t)`. Conte as consoantes pelo outro lado e confira a soma. Isso reprova o tamanho da palavra, a contagem de consoantes e as contagens que pulam letra ou juntam as repetidas.",
+     "Exemplo com outra palavra: em Sol, só o O é vogal, e a contagem é 1."
+   ]},
+  {"ids": ["lp-s6-pl4-q06"],
+   "decore": [
+     "`a + b` junta os textos na ordem em que estão escritos: `a` fica antes de `b`.",
+     "`copia(p, i, 1)` é a letra da posição i; `compr(p)` diz quantas letras há, e o `para` roda esse número de vezes.",
+     "Palíndromo é a palavra que, invertida, fica igual à original (RADAR, OSSO)."
+   ],
+   "dicas": [
+     "Em V ou F, julgue uma afirmação de cada vez e monte `inv` volta a volta, numa tabela com uma linha por volta.",
+     "Teste rápido: a tabela de `inv` tem uma linha por volta, então o número de linhas é `compr(p)`; na linha com `+`, veja se a letra nova entra na frente ou atrás de `inv`; se a afirmação fala de outra entrada, inverta essa palavra no papel, letra a letra. Isso reprova a sequência com a contagem de voltas errada, as que montam `inv` na ordem direta e a que julga a outra entrada de cabeça.",
+     "Exemplo com outra palavra: com a entrada Sol, `inv` vale S, depois oS, depois loS."
+   ]},
+  {"ids": ["lp-s6-pl4-q07"],
+   "decore": [
+     "`copia(texto, início, quantidade)` recorta um pedaço; o último sobrenome começa **depois do último espaço**.",
+     "Um `para` sem `interrompa` percorre o texto todo; se `ult <- i` está dentro do `se` do espaço, no fim `ult` guarda o **último** espaço.",
+     "`maiusc` vale só para o pedaço em que foi aplicado: aqui, o sobrenome."
+   ],
+   "dicas": [
+     "Faça o teste de mesa só da variável `ult`: ela muda a cada espaço encontrado.",
+     "Teste rápido: o resultado tem as mesmas palavras do nome guardado, nenhuma a mais ou a menos, com só a última palavra na frente; e só essa palavra está em maiúsculas. Isso reprova as alternativas com palavra repetida, com mais de uma palavra maiúscula, sem maiúscula ou com outra palavra na frente.",
+     "Exemplo com outro nome: Ana Maria Souza ficaria SOUZA, Ana Maria."
+   ]},
+  {"ids": ["lp-s6-pl4-q08"],
+   "decore": [
+     "Dois `para` aninhados: o de fora é a linha (i) e o de dentro é a coluna (j). `m[i, j]` é a célula da linha i, coluna j.",
+     "**Diagonal principal: i = j.** A secundária é a que tem i + j igual ao tamanho da matriz mais 1.",
+     "Acumulador soma o valor (`d <- d + m[i, j]`); contador soma 1 (`c <- c + 1`)."
+   ],
+   "dicas": [
+     "Escreva a grade no papel antes de somar e marque as células da diagonal.",
+     "Teste rápido, em três pontos: a diagonal principal passa por (1,1), (2,2), (3,3) e (4,4); o total soma todas as células, nenhuma fica de fora; e a diagonal soma os valores das células marcadas, sem contar quantas são e sem pegar sempre a mesma coluna. Isso reprova as quatro alternativas erradas.",
+     "Exemplo com outros números: numa matriz 2 por 2 em que a célula vale i × j + 1, as células são 2, 3, 3 e 5; a diagonal soma 2 + 5 = 7 e o total é 13."
+   ]},
+  {"ids": ["lp-s6-pl4-q09"],
+   "decore": [
+     "Na declaração `vetor[1..L, 1..C]`, o primeiro intervalo é o das **linhas** e o segundo, o das **colunas**.",
+     "Transposta: `t[j, i] <- a[i, j]`. O que estava na linha i, coluna j vai para a linha j, coluna i."
+   ],
+   "dicas": [
+     "Desenhe a grade de `a`, preencha a de `t` célula a célula pela atribuição e só depois julgue cada afirmação.",
+     "Teste rápido: confira cada afirmação na grade desenhada, e não na lembrança. As que falam de tamanho se resolvem na declaração; as que citam uma célula se resolvem achando a linha e a coluna na grade de `t`. Isso reprova as sequências em que alguma afirmação foi julgada sem conferir.",
+     "Exemplo com outros números: `vetor[1..1, 1..4]` tem 1 linha e 4 colunas; a sua transposta tem 4 linhas e 1 coluna."
+   ]}
+]}

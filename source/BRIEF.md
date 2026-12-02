@@ -115,13 +115,19 @@ o teste de mesa linha a linha, então use SÓ este subconjunto:
 - Atribuição `<-`. Aritméticos `+ - * /` (a barra `/` sempre dá real), `\` e `div` (divisão inteira),
   `mod` e `%` (resto), `^` (potência). Relacionais `= <> < > <= >=`. Lógicos `e ou nao xou`.
   Literais `verdadeiro` e `falso`; texto entre aspas duplas; `+` junta textos.
-- Funções: `raizq abs int quad compr maiusc minusc`.
+- Funções: `raizq abs int quad compr maiusc minusc copia` (`copia(texto, posição, quantidade)`, posição a partir de 1).
+- Matriz: `m: vetor[1..3, 1..4] de real`, acesso `m[i, j]`. Registro, antes do `var`, no formato dos Exemplos
+  do VisuAlg 3.0.7 (REGISTROS.ALG, MEDIA_REGISTRO.ALG): `tipo` sozinho numa linha; embaixo `Produto = registro`,
+  os campos e `fimregistro`. Depois `p: vetor[1..5] de Produto`, `p[i].preco`.
+- Procedimento e função (desde 17/11/2026; liberados no validador em 02/12/2026): `funcao f(n: inteiro): inteiro`
+  / `inicio` / `retorne ...` / `fimfuncao`; `procedimento p(var a, b: inteiro)` / `var t: inteiro` / `inicio` /
+  `fimprocedimento`, depois do `var` do programa e antes do `inicio` principal. `var` no parâmetro = referência.
 - `leia(a, b)` lê de `entradas` (lista de textos, na ordem). `escreva(...)` e `escreval(...)` com
   vários argumentos separados por vírgula.
 - `se cond entao ... senao ... fimse`; `escolha x` / `caso 1, 2` / `caso 3` / `outrocaso` / `fimescolha`;
   `para i de 1 ate 10 passo 2 faca ... fimpara`; `enquanto cond faca ... fimenquanto`;
   `repita ... ate cond`; `interrompa`.
-- Fora do subconjunto: procedimento, função, arquivo, aleatório, cronômetro, formatação `x:5:2`.
+- Fora do subconjunto: arquivo, aleatório, cronômetro, formatação `x:5:2`.
 - `saida`: o texto exato que o programa escreve, linhas separadas por "\n". O site compara ignorando
   espaços repetidos e espaços nas pontas. Real sai com ponto ("2.5"); real de valor inteiro sai sem casas
   ("5"); lógico sai "VERDADEIRO" ou "FALSO".

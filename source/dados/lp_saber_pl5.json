@@ -1,0 +1,140 @@
+{
+  "disciplina": "lp",
+  "saber": [
+    {
+      "ids": [
+        "lp-s6-pl5-q01"
+      ],
+      "decore": [
+        "**Chamar** um procedimento é escrever o nome dele numa linha de comando, como `aviso()`. Cada chamada executa o corpo **uma vez**.",
+        "A definição (`procedimento ... fimprocedimento`) **não executa nada** sozinha.",
+        "Procedimento não tem `retorne`: é chamado numa linha só dele."
+      ],
+      "dicas": [
+        "Conte chamadas em execução, não linhas do código: chamada dentro de `para` vale uma por volta.",
+        "Confira o texto que a pergunta pede: um `escreval` com outra mensagem não entra na contagem.",
+        "Exemplo com outros números: uma chamada antes e outra dentro de `para i de 1 ate 6` dão 7 execuções do corpo."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s6-pl5-q02"
+      ],
+      "decore": [
+        "**Por valor** (sem `var`): o procedimento recebe uma **cópia**; a variável de quem chamou não muda.",
+        "Dentro do procedimento, a cópia pode mudar e o que ele escreve mostra o valor já mudado.",
+        "O parâmetro é declarado no cabeçalho do procedimento, não no `var` do programa."
+      ],
+      "dicas": [
+        "Monte duas colunas no teste de mesa: a variável do principal e o parâmetro. Só a segunda muda na conta feita dentro do procedimento.",
+        "Leia o cabeçalho antes do corpo: sem `var`, o que o principal escreve depois é o valor que ele tinha antes da chamada.",
+        "Exemplo com outros números: `triplicar(a)` por valor, com `a = 4`, escreve 12 dentro do procedimento e depois escreve 4 no principal."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s6-pl5-q03"
+      ],
+      "decore": [
+        "**Função** devolve um valor com `retorne` e é usada dentro de outro comando; **procedimento** não devolve valor.",
+        "Variável declarada no `var` do **programa** é **global**: todo subprograma a vê, inclusive vetor, sem parâmetro.",
+        "Ter ou não ter parâmetro **não** decide se é função ou procedimento."
+      ],
+      "dicas": [
+        "Primeiro olhar: existe `retorne` dentro do subprograma? Depois: a chamada aparece dentro de uma conta ou de um `escreval`?",
+        "Para o vetor, vá ao `var` de cima do programa: se o nome está lá, ele é global.",
+        "Exemplo com outros números: `funcao total(): inteiro` que soma um vetor global `v` de 5 posições é função e dispensa o parâmetro."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s6-pl5-q04"
+      ],
+      "decore": [
+        "Em `se ... senao` encadeado, vale o **primeiro** teste verdadeiro, de cima para baixo; os `senao` de baixo são pulados.",
+        "`>=` aceita o **igual**; `>` não aceita.",
+        "A função `caractere` devolve uma **letra**, e quem escreve é o `escreval` do principal."
+      ],
+      "dicas": [
+        "Antes de olhar as faixas, calcule o valor que realmente entra na função: média, e não uma das notas.",
+        "Na fronteira de uma faixa, leia o sinal do `se`: `>=` ou `>` muda a letra.",
+        "Exemplo com outros números: com faixas 8, 5 e 3 e média 5, o primeiro `>=` verdadeiro é o da segunda faixa (5 >= 5)."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s6-pl5-q05"
+      ],
+      "decore": [
+        "Função do tipo `logico` vale VERDADEIRO ou FALSO e pode ser a condição inteira do `se`, como em `se maiorDeIdade(idade) entao`.",
+        "`n mod 2 = 0` é teste de par: o resto da divisão por 2 é 0.",
+        "Quem decide entre função e procedimento é o cabeçalho: `funcao nome(...): tipo` devolve valor com `retorne`; `procedimento` não devolve."
+      ],
+      "dicas": [
+        "Em V ou F, aponte a linha do código que prova ou derruba cada afirmação antes de marcar.",
+        "Se uma afirmação diz que algo é \"obrigatório\", teste se o código funciona sem esse algo.",
+        "Exemplo com outros números: com a entrada 10, `10 mod 2` é 0, a função devolve VERDADEIRO e o `se` segue pelo `entao`."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s6-pl5-q06"
+      ],
+      "decore": [
+        "**Fatorial**: acumulador de produto, começa em **1**, e o `para i de 1 ate n` faz `f <- f * i`.",
+        "`para i de a ate b` roda **b − a + 1** vezes; se `a > b`, roda **zero** vezes e o acumulador fica como entrou.",
+        "Cada chamada de função tem o seu próprio `f` e o seu próprio `i`, locais."
+      ],
+      "dicas": [
+        "Calcule cada chamada separado e só depois some. Anote quantas voltas cada uma dá.",
+        "Teste o código: o acumulador começa em 1 ou em 0? A conta dentro do laço é `*` ou `+`? O limite é `ate n`?",
+        "Exemplo com outros números: `Fatorial(3) + Fatorial(1)` dá 6 + 1 = 7; confira volta por volta."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s6-pl5-q07"
+      ],
+      "decore": [
+        "`var` antes do parâmetro = **referência**: o procedimento mexe na variável de quem chamou.",
+        "Sem `var` = **valor**: só uma cópia é trocada.",
+        "Em `var a, b: inteiro`, o `var` vale para **todos** os nomes da lista até o tipo: `a` e `b` são por referência. Por valor fica só o que vem depois de um `;` sem `var`."
+      ],
+      "dicas": [
+        "Para cada procedimento chamado, pergunte: o cabeçalho tem `var`? Só quem tem altera o principal.",
+        "Corpos iguais não garantem resultados iguais: o que muda é o cabeçalho.",
+        "Exemplo com outros números: `procedimento zera(var k: inteiro)` com `k <- 0` deixa em 0 a variável passada (p = 7 vira 0). Sem o `var`, p continua 7."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s6-pl5-q08"
+      ],
+      "decore": [
+        "Parâmetro com `var` (`var s: real`) altera a variável do principal; sem `var`, só uma cópia.",
+        "Condição do saque: `saldo >= valor + taxa`. Cada saque que passa tira **valor + taxa**.",
+        "O saldo novo de uma tentativa é o saldo de partida da seguinte."
+      ],
+      "dicas": [
+        "Faça uma conta por tentativa, na ordem, e atualize o saldo antes da próxima.",
+        "Quando o saldo e o total pedido podem ser iguais, leia o sinal do `se`: `>=` e `>` divergem exatamente nesse caso.",
+        "Exemplo com outros números: saldo 90, saques de 20 e depois 70: o primeiro passa e deixa 67.5; o segundo pede 72.5 e é recusado."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s6-pl5-q09"
+      ],
+      "decore": [
+        "Variável do `var` do programa é **global** (vista por todas as funções); a do `var` da função é **local** (só existe nela).",
+        "**Registro**: `f[k].base` é o campo `base` da posição `k` do vetor.",
+        "Função pode chamar outra função dentro da própria conta: `base + extra(horas)`."
+      ],
+      "dicas": [
+        "Em V ou F, decida cada afirmação sozinha, com conta ou com o lugar do `var`, antes de olhar as letras.",
+        "Cuidado com afirmação que muda uma parte da conta e esquece outra: refaça o cálculo completo com os números dela.",
+        "Exemplo com outros números: base 1500 e 4 horas extras de 30: bruto 1620; com desconto de 5% sobre o bruto, o líquido seria 1539."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s5-pl2-q01",
+      "semana": 5,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Fronteira do menor que",
+      "origem": "Prova de Lógica · Lista 2 · Q01",
+      "enunciado": "Com a entrada 30, o que o programa escreve?",
+      "codigo": "algoritmo \"umidade\"\nvar\n   u: inteiro\ninicio\n   leia(u)\n   se u < 30 entao\n      escreval(\"Ligar bombas\")\n   senao\n      escreval(\"Solo adequado\")\n   fimse\nfimalgoritmo",
+      "entradas": [
+        "30"
+      ],
+      "saida": "Solo adequado",
+      "alternativas": [
+        {
+          "t": "Ligar bombas",
+          "certa": false,
+          "erro": "Você tratou 30 como menor que 30. O `<` é falso quando os dois lados são iguais, então quem roda é o `senao`."
+        },
+        {
+          "t": "Ligar bombas e, na linha de baixo, Solo adequado",
+          "certa": false,
+          "erro": "Você achou que os dois blocos rodam. O `se/senao` escolhe um só: ou o bloco do `entao`, ou o do `senao`."
+        },
+        {
+          "t": "Solo adequado",
+          "certa": true
+        },
+        {
+          "t": "O programa não escreve nada",
+          "certa": false,
+          "erro": "Você achou que 30 não cai em nenhum caso. Com `senao`, tudo que não é menor que 30 cai no segundo bloco, inclusive o próprio 30."
+        },
+        {
+          "t": "30",
+          "certa": false,
+          "erro": "O programa não escreve a entrada. Os dois `escreval` mostram só texto fixo."
+        }
+      ],
+      "dica": "Compare 30 com 30 usando o `<`: dá verdadeiro ou falso? Depois veja qual bloco sobra.",
+      "resposta": "Solo adequado",
+      "jeitos": {
+        "visual": "Imagine uma porteira com uma régua marcada em 30. Quem chega abaixo da régua vai para a esquerda, onde as bombas ligam. Quem chega na régua ou passa dela vai para a direita. O valor 30 chega exatamente em cima da régua: não está abaixo, então vai para a direita e o programa escreve Solo adequado.",
+        "receita": [
+          "O `leia` guarda 30 em u.",
+          "A condição é `u < 30`, ou seja, `30 < 30`.",
+          "Um número não é menor que ele mesmo: a condição é falsa.",
+          "Condição falsa pula o bloco do `entao` e roda o do `senao`.",
+          "O `escreval` do `senao` escreve Solo adequado."
+        ],
+        "cotidiano": "Numa balança de aeroporto, a regra diz que paga excesso quem passa de 23 kg. A mala com exatamente 23 kg não paga, porque o aviso só vale para quem passa do limite. Aqui é o mesmo raciocínio: a regra diz menor que 30, e quem tem exatamente 30 fica fora dela e cai na outra.",
+        "trabalho": "No Excel é `=SE(A1<30;\"Ligar bombas\";\"Solo adequado\")`. Com 30 na célula, o resultado é Solo adequado. Em SQL, `CASE WHEN umidade < 30 THEN ... ELSE ... END` se comporta igual. Em auditoria, o erro de fronteira (`<` no lugar de `<=`) joga o registro que está exatamente no limite no grupo errado.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O 30 é o limite, então deve ligar as bombas."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O limite está no texto do problema ou no código? Leia a condição do `se`."
+          },
+          {
+            "quem": "Você",
+            "fala": "`u < 30`. Então 30 menor que 30."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Essa comparação dá verdadeiro ou falso?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Falso. Vai para o `senao`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E para o 30 ligar as bombas, o que mudaria no código?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Trocar `<` por `<=`."
+          }
+        ],
+        "erro": "Tropeçar na fronteira. O aluno vê o mesmo 30 na entrada e na condição e esquece que `<` exclui o próprio valor. Quem marca Ligar bombas leu `<=`. Quem marca as duas linhas esqueceu que `se/senao` escolhe um bloco só. Quando o valor está exatamente no limite, resolva a comparação antes de olhar as mensagens.",
+        "confira": "Rode o teste de mesa com 29 e com 31. Com 29, `29 < 30` é verdadeiro e liga as bombas. Com 31, é falso. O programa só muda de lado quando o valor chega ao limite, então vale testar o 30 sozinho: `30 < 30` é falso, e sai Solo adequado.",
+        "atalho": "Em questão de se/senão, olhe primeiro o sinal e depois o número da entrada. Se a entrada é igual ao número da condição, só `<=` e `>=` dão verdadeiro. Aqui o sinal é `<`, então a condição é falsa. Isso elimina Ligar bombas e as duas linhas juntas, porque o programa nunca escreve duas mensagens."
+      }
+    },
+    {
+      "id": "lp-s5-pl2-q02",
+      "semana": 5,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Conector ou no frete",
+      "origem": "Prova de Lógica · Lista 2 · Q02",
+      "enunciado": "Com as entradas 18 (peso) e 140 (distância), o que o programa escreve?",
+      "codigo": "algoritmo \"frete\"\nvar\n   peso, dist, valor: inteiro\ninicio\n   leia(peso, dist)\n   valor <- 30\n   se (peso > 20) ou (dist > 100) entao\n      valor <- valor + 50\n   fimse\n   escreval(\"Total: \", valor)\nfimalgoritmo",
+      "entradas": [
+        "18",
+        "140"
+      ],
+      "saida": "Total: 80",
+      "alternativas": [
+        {
+          "t": "Total: 30",
+          "certa": false,
+          "erro": "Você tratou o `ou` como `e`. Com `e`, as duas condições precisariam ser verdadeiras, e o peso 18 não passa de 20. Com `ou`, basta uma, e a distância 140 passa de 100."
+        },
+        {
+          "t": "Total: 50",
+          "certa": false,
+          "erro": "Você esqueceu o valor inicial. A taxa soma 50 ao que `valor` já tem, que é 30; ela não substitui."
+        },
+        {
+          "t": "Total: 98",
+          "certa": false,
+          "erro": "Você somou o peso junto: 30 + 18 + 50. O `valor` só recebe a taxa; peso e distância são usados apenas nos testes."
+        },
+        {
+          "t": "Total: 80",
+          "certa": true
+        },
+        {
+          "t": "Total: 170",
+          "certa": false,
+          "erro": "Você somou a distância: 30 + 140. O que entra em `valor` é a taxa fixa de 50, não a distância."
+        }
+      ],
+      "dica": "Resolva cada lado do `ou` separado, com 18 e depois com 140, e só então junte os dois.",
+      "resposta": "Total: 80",
+      "jeitos": {
+        "visual": "Pense em duas lâmpadas ligadas em paralelo, uma para o peso e outra para a distância. Com `ou`, basta uma acender para a taxa entrar. A do peso fica apagada, porque 18 não passa de 20. A da distância acende, porque 140 passa de 100. Uma lâmpada acesa já basta: o valor sai de 30 para 80.",
+        "receita": [
+          "`valor` começa em 30.",
+          "Teste do peso: `18 > 20` é falso.",
+          "Teste da distância: `140 > 100` é verdadeiro.",
+          "Com `ou`, falso e verdadeiro dão verdadeiro: o bloco roda.",
+          "`valor <- 30 + 50` deixa 80 em `valor`.",
+          "O `escreval` mostra Total: 80."
+        ],
+        "cotidiano": "Uma loja dá frete grátis a quem compra acima de R$ 200 ou mora no mesmo bairro. Basta uma das duas regras; ninguém precisa cumprir as duas. O frete daqui funciona assim: peso alto ou distância alta já ativa a taxa; não é preciso ter os dois.",
+        "trabalho": "No Excel, `=SE(OU(A1>20;B1>100);C1+50;C1)`. A função OU devolve verdadeiro quando um dos testes é verdadeiro. Em SQL, a mesma regra é `WHERE peso > 20 OR distancia > 100`. Trocar OR por AND é erro comum em filtro: o resultado encolhe e some linha que deveria entrar. Aqui, AND deixaria de fora a entrada 18 e 140.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Deu 30. O peso é 18, não passa de 20."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a distância? Ela passa de 100?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Passa, 140. Mas o peso falhou."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O programa usa `e` ou `ou` entre os dois testes?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`ou`. Então basta a distância."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então a taxa entra. Quanto fica o valor?"
+          },
+          {
+            "quem": "Você",
+            "fala": "30 mais 50, 80."
+          }
+        ],
+        "erro": "Trocar `ou` por `e` na cabeça. Com `e`, as duas condições precisam ser verdadeiras, e a resposta seria 30. O segundo tropeço é jogar fora o valor base (ficar com 50) ou misturar peso e distância na conta. Os dois só entram nos testes. Quem marca 98 ou 170 somou uma das entradas.",
+        "confira": "Monte uma tabela de duas colunas: o peso passa? a distância passa? Com 18 e 140 a linha é não e sim. No `ou`, só a combinação não e não dá falso. Como há um sim, a taxa entra. Teste também 18 e 90: aí sai 30. Se o seu raciocínio dá 30 para 18 e 140, você usou `e`.",
+        "atalho": "Olhe primeiro o conector. Com `ou`, um teste verdadeiro já basta, e você só confere se existe um. Com `140 > 100`, existe. Isso elimina 30. Depois lembre que `valor` começa em 30 e recebe mais 50: o final é maior que 50, o que elimina 50."
+      }
+    },
+    {
+      "id": "lp-s5-pl2-q03",
+      "semana": 5,
+      "nivel": 1,
+      "minutos": 3,
+      "tema": "Escolha no lugar de se",
+      "origem": "Prova de Lógica · Lista 2 · Q03",
+      "enunciado": "Este programa compara a mesma variável `op` com valores exatos, um depois do outro. Qual estrutura do VisuAlg faz o mesmo de forma mais direta, inclusive para uma entrada como 7?",
+      "codigo": "algoritmo \"menu\"\nvar\n   op: inteiro\ninicio\n   leia(op)\n   se op = 1 entao\n      escreval(\"Saldo\")\n   senao\n      se op = 2 entao\n         escreval(\"Deposito\")\n      senao\n         se op = 3 entao\n            escreval(\"Saque\")\n         senao\n            escreval(\"Opcao invalida\")\n         fimse\n      fimse\n   fimse\nfimalgoritmo",
+      "entradas": [
+        "3"
+      ],
+      "saida": "Saque",
+      "alternativas": [
+        {
+          "t": "`escolha op`, com `caso 1`, `caso 2`, `caso 3` e um `outrocaso` para a mensagem de opção inválida",
+          "certa": true
+        },
+        {
+          "t": "`para op de 1 ate 3`, escrevendo uma mensagem a cada volta",
+          "certa": false,
+          "erro": "O `para` repete o bloco várias vezes. Aqui o programa lê uma opção e escreve uma mensagem só, e ainda precisa tratar o 7."
+        },
+        {
+          "t": "`repita` com `ate op = 3`",
+          "certa": false,
+          "erro": "O `repita` serve para repetir, não para escolher. Ele rodaria o corpo de novo até a condição ficar verdadeira, e o programa não repete nada."
+        },
+        {
+          "t": "`enquanto op < 4`, com a mensagem de inválida depois do laço",
+          "certa": false,
+          "erro": "O `enquanto` repete enquanto a condição for verdadeira. Não há repetição aqui: uma leitura, uma mensagem."
+        },
+        {
+          "t": "`escolha op`, com `caso 1`, `caso 2` e `caso 3`, sem `outrocaso`",
+          "certa": false,
+          "erro": "Quase certo. Para 1, 2 e 3 funciona igual, mas a entrada 7 não cai em nenhum caso e nada é escrito. Falta o `outrocaso`, que faz o papel do último `senao`."
+        }
+      ],
+      "dica": "Pergunte primeiro se o programa repete alguma coisa. Depois veja o que cada alternativa faz com um valor fora da lista.",
+      "resposta": "`escolha op` com os três casos e o `outrocaso`",
+      "jeitos": {
+        "visual": "O `se` encadeado é uma escada: a entrada desce degrau a degrau, perguntando 1? 2? 3? até achar. O `escolha` é um painel de botões: a entrada aperta o botão do próprio valor e pronto. Se nenhum botão serve, o `outrocaso` é o botão de reserva. Escada e painel levam ao mesmo lugar, mas o painel é mais curto de ler.",
+        "receita": [
+          "Veja o que o código compara: sempre `op`, sempre com `=`.",
+          "Comparar uma variável com valores exatos pede `escolha`.",
+          "Cada `se op = n` vira um `caso n`.",
+          "O último `senao`, a mensagem de inválida, vira `outrocaso`.",
+          "Confira a entrada 7: sem `outrocaso`, nada seria escrito."
+        ],
+        "cotidiano": "Num atendimento por telefone, o robô diz: digite 1 para saldo, 2 para depósito, 3 para saque. Qualquer outra tecla ouve que a opção é inválida. Essa última frase é o `outrocaso`. O robô não repete a pergunta três vezes: ele escuta a tecla uma vez e vai para a opção dela.",
+        "trabalho": "No Excel, `SE` dentro de `SE` com valores exatos vira `PARÂMETRO(A1;1;\"Saldo\";2;\"Deposito\";3;\"Saque\";\"Opcao invalida\")`: o último argumento faz o papel do `outrocaso`. O `ESCOLHER` também escolhe pelo número, mas não tem valor padrão: com 7 dá erro. Em SQL, `CASE op WHEN 1 THEN ... WHEN 2 THEN ... ELSE ... END` é o `escolha`, e o `ELSE` é o `outrocaso`. Uma lista longa de `IF` encadeados num relatório é o sinal de que um `CASE` ou uma tabela de-para resolve melhor.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Acho que `para` resolve, de 1 a 3."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O `para` repete. Quantas mensagens o programa escreve por execução?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Uma só."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então ele escolhe entre valores exatos. Qual comando serve?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`escolha`. E o último `senao`?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Vira `outrocaso`. O que acontece com a entrada 7 se você esquecer dele?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Nada é escrito."
+          }
+        ],
+        "erro": "Duas armadilhas. A primeira é confundir escolher com repetir: `para`, `enquanto` e `repita` rodam o corpo várias vezes, e esse programa escreve uma mensagem só. A segunda é o `escolha` sem `outrocaso`: parece igual, mas uma entrada fora da lista não escreve nada, e o `senao` final do original escrevia Opcao invalida.",
+        "confira": "Rode as versões no papel com as entradas 3 e 7. Com 3, o `se` encadeado escreve Saque, e o `escolha` também. Com 7, o encadeado escreve Opcao invalida; o `escolha` com `outrocaso` também, e o sem `outrocaso` não escreve nada. A entrada 7 separa as versões.",
+        "atalho": "Elimine pelas palavras. Se a alternativa traz `para`, `enquanto` ou `repita`, ela repete, e o programa não repete nada: cai. Sobram duas com `escolha`. Entre elas, olhe a ponta: só uma cuida do valor fora da lista. O original tinha um `senao` final; a certa tem o `outrocaso` equivalente."
+      }
+    },
+    {
+      "id": "lp-s5-pl2-q04",
+      "semana": 5,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Se aninhado no empréstimo",
+      "origem": "Prova de Lógica · Lista 2 · Q04",
+      "enunciado": "Com as entradas 4000 (renda) e 1200 (parcela), o que o programa escreve?",
+      "codigo": "algoritmo \"emprestimo\"\nvar\n   renda, parcela, limite: real\ninicio\n   leia(renda, parcela)\n   se renda < 2500 entao\n      escreval(\"Negado: renda\")\n   senao\n      limite <- renda * 30 / 100\n      se parcela > limite entao\n         escreval(\"Negado: parcela\")\n      senao\n         escreval(\"Aprovado\")\n      fimse\n   fimse\nfimalgoritmo",
+      "entradas": [
+        "4000",
+        "1200"
+      ],
+      "saida": "Aprovado",
+      "alternativas": [
+        {
+          "t": "Negado: renda",
+          "certa": false,
+          "erro": "A renda 4000 é maior que 2500, então o primeiro `se` é falso e o programa vai para o `senao` externo."
+        },
+        {
+          "t": "Aprovado",
+          "certa": true
+        },
+        {
+          "t": "Negado: parcela",
+          "certa": false,
+          "erro": "Você usou `>=` no lugar de `>`. A parcela 1200 é exatamente 30% de 4000, igual ao limite, e igual não é maior."
+        },
+        {
+          "t": "Negado: parcela e, na linha de baixo, Aprovado",
+          "certa": false,
+          "erro": "Você achou que o `senao` de dentro roda depois do `entao`. Em cada `se/senao` roda só um dos blocos."
+        },
+        {
+          "t": "Nenhuma linha, porque a parcela é igual ao limite e nenhum bloco roda",
+          "certa": false,
+          "erro": "Todo `se/senao` completo roda um dos blocos. Como `1200 > 1200` é falso, roda o `senao` de dentro."
+        }
+      ],
+      "dica": "Calcule o limite de 30% da renda e compare com a parcela, usando o sinal exato do código.",
+      "resposta": "Aprovado",
+      "jeitos": {
+        "visual": "Imagine dois portões em fila. O primeiro barra quem ganha menos de 2500; com 4000, passa. O segundo tem uma régua em 1200, que é 30% de 4000, e barra quem ultrapassa a régua. A parcela 1200 encosta na régua sem passar, então passa também. Quem atravessa os dois portões ouve Aprovado.",
+        "receita": [
+          "`renda < 2500`: `4000 < 2500` é falso, então vai para o `senao` externo.",
+          "`limite <- 4000 * 30 / 100` dá 1200.",
+          "`parcela > limite` é `1200 > 1200`, que é falso.",
+          "Condição falsa roda o `senao` de dentro.",
+          "Ele escreve Aprovado, e o programa acaba."
+        ],
+        "cotidiano": "É como um porteiro com duas regras em sequência. Primeiro confere a idade. Só quem passa nessa vai para a segunda conferência, a do ingresso. Quem tem o ingresso no valor exato pedido não é barrado, porque pagar o valor exato é pagar. A parcela que bate no limite funciona do mesmo jeito.",
+        "trabalho": "No Excel é um `SE` dentro do outro: `=SE(A1<2500;\"Negado: renda\";SE(B1>A1*0,3;\"Negado: parcela\";\"Aprovado\"))`. Em SQL, `CASE WHEN renda < 2500 THEN ... WHEN parcela > renda * 0.3 THEN ... ELSE ... END`. Na análise de crédito, a ordem das regras importa: a segunda só vale para quem passou na primeira.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Parcela 1200 e limite 1200. Acho que nega, porque estourou."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Estourar é passar do limite. Qual sinal o código usa?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`>`. Maior que."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "1200 é maior que 1200?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. É igual."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então a condição é falsa. Qual bloco roda?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O `senao` de dentro. Aprovado."
+          }
+        ],
+        "erro": "A fronteira, de novo. Quem marca Negado: parcela leu `>=`. O código diz `>`, que deixa passar o valor igual ao limite. Outro erro é achar que os dois `senao` rodam juntos: só roda o bloco do caminho que a condição decidiu. Por último, esquecer que a renda 4000 já passou do primeiro teste.",
+        "confira": "Calcule 30% de 4000 por fora: 4000 × 30 ÷ 100 = 1200. Agora troque a parcela para 1201 e rode no papel: `1201 > 1200` é verdadeiro, então sai Negado: parcela. Com 1200, a condição é falsa. A resposta só muda ao passar de 1200, e isso confirma a fronteira.",
+        "atalho": "Elimine por etapa. Renda 4000 passa dos 2500, o que elimina Negado: renda. Depois compare parcela e limite: são iguais, então o `>` falha, e isso elimina a negativa da parcela. Sobra Aprovado. Confira as alternativas esquisitas: um `se/senao` só escreve uma das mensagens, nunca duas e nunca nenhuma."
+      }
+    },
+    {
+      "id": "lp-s5-pl2-q05",
+      "semana": 5,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "V ou F: triagem com idade",
+      "origem": "Prova de Lógica · Lista 2 · Q05",
+      "enunciado": "O programa lê a temperatura t (em graus inteiros) e a idade. Julgue cada afirmação, usando as entradas que ela mesma cita.\nI. Com t = 39 e idade 12, o programa escreve Media.\nII. Com t = 37 e idade 70, o programa escreve Alta.\nIII. Com t = 38 e idade 60, o programa escreve Alta.\nIV. Se o `ou` da condição de idade for trocado por `e`, o programa nunca escreve Alta, seja qual for a entrada.",
+      "codigo": "algoritmo \"triagem\"\nvar\n   t, idade: inteiro\ninicio\n   leia(t, idade)\n   se t >= 38 entao\n      se (idade < 12) ou (idade >= 60) entao\n         escreval(\"Alta\")\n      senao\n         escreval(\"Media\")\n      fimse\n   senao\n      escreval(\"Sem febre\")\n   fimse\nfimalgoritmo",
+      "entradas": [
+        "39",
+        "12"
+      ],
+      "saida": "Media",
+      "alternativas": [
+        {
+          "t": "V, V, V, V",
+          "certa": false,
+          "erro": "Você julgou a II como verdadeira. Com t = 37, o teste `t >= 38` é falso e o programa vai direto ao `senao` de fora: escreve Sem febre, e a idade nem é testada."
+        },
+        {
+          "t": "V, F, V, V",
+          "certa": true
+        },
+        {
+          "t": "F, F, V, V",
+          "certa": false,
+          "erro": "Você julgou a I como falsa. Com 39 e 12, `t >= 38` é verdadeiro; a idade 12 não é menor que 12 nem maior ou igual a 60, então cai no `senao` de dentro e escreve Media."
+        },
+        {
+          "t": "V, F, F, V",
+          "certa": false,
+          "erro": "Você julgou a III como falsa. Com 38 e 60, `t >= 38` é verdadeiro (o igual conta) e `idade >= 60` também. O programa escreve Alta."
+        },
+        {
+          "t": "V, F, V, F",
+          "certa": false,
+          "erro": "Você julgou a IV como falsa. Com `e`, a idade teria de ser menor que 12 e, ao mesmo tempo, maior ou igual a 60, o que nenhum número atende. Alta nunca sai."
+        }
+      ],
+      "dica": "Para cada afirmação, rode o programa no papel: teste de fora primeiro, teste de dentro depois.",
+      "resposta": "V, F, V, V",
+      "jeitos": {
+        "visual": "Desenhe uma árvore. O primeiro galho pergunta se a temperatura chega a 38. Se não chega, a folha é Sem febre, e a idade nem entra. Se chega, o galho se divide pela idade: menos de 12 ou 60 ou mais vai para Alta, o resto vai para Media. Com a árvore à mão, cada afirmação vira um caminho do tronco até uma folha.",
+        "receita": [
+          "I: t = 39 passa de 38; idade 12 não é menor que 12 nem 60 ou mais, então Media. Verdadeira.",
+          "II: t = 37 falha em `t >= 38`, então sai Sem febre, e não Alta. Falsa.",
+          "III: t = 38 passa (o `>=` aceita o igual) e idade 60 passa em `idade >= 60`. Alta. Verdadeira.",
+          "IV: com `e`, a idade teria de ser menor que 12 e 60 ou mais ao mesmo tempo, o que nenhum número faz. Alta nunca sai. Verdadeira.",
+          "Sequência: V, F, V, V."
+        ],
+        "cotidiano": "É um balcão com duas filas. Na primeira, o atendente só pergunta a idade de quem tem febre. Quem chegou sem febre vai embora, mesmo sendo idoso. Entre os febris, a prioridade alta é de quem é criança pequena ou idoso. Exigir as duas coisas ao mesmo tempo seria uma fila em que ninguém consegue entrar.",
+        "trabalho": "É um filtro em duas camadas, como `WHERE t >= 38 AND (idade < 12 OR idade >= 60)` no SQL. Primeiro o filtro de febre, depois o de idade. No Excel, `=SE(A1>=38;SE(OU(B1<12;B1>=60);\"Alta\";\"Media\");\"Sem febre\")`. Trocar OR por AND no filtro de idade zera o resultado: nenhuma linha passa.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Na II, a pessoa tem 70 anos, então é Alta."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A idade só é testada depois de outra condição. Qual?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A temperatura, `t >= 38`. Mas na II ela é 37."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então a idade chega a ser testada?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. Sai Sem febre. A II é falsa."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E na IV, com `e`, quando a idade serviria?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Teria de ser menor que 12 e 60 ou mais ao mesmo tempo. Nunca. Verdadeira."
+          }
+        ],
+        "erro": "Esquecer a ordem dos testes. O `se` de fora decide se o de dentro chega a rodar. Quem julga a II verdadeira olhou só a idade 70. Outro tropeço é ignorar o igual: 12 não é menor que 12, e 38 e 60 passam nos `>=`. Quem julga a I falsa tratou o 12 como criança; quem julga a III falsa esqueceu o igual.",
+        "confira": "Para cada afirmação, escreva o caminho: teste de fora, teste de dentro, mensagem. I: 39 >= 38 sim; 12 < 12 não e 12 >= 60 não; Media. II: 37 >= 38 não; Sem febre. III: 38 >= 38 sim; 60 >= 60 sim; Alta. Na IV, procure um número que seja menor que 12 e também 60 ou mais: não existe.",
+        "atalho": "Comece pela afirmação de caminho mais curto: a que usa temperatura abaixo do limite termina no `senao` de fora, sem olhar a idade. Depois, nas que têm igualdade (12, 38, 60), confira se o sinal aceita o igual. Com duas ou três julgadas, elimine as sequências que as contrariam."
+      }
+    }
+  ]
+}

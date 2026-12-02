@@ -1,0 +1,432 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-pl5-q01",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Chamadas de procedimento sem parâmetro",
+      "origem": "Prova de Lógica · Lista 5 · Q01",
+      "enunciado": "Quantas vezes a palavra ATENCAO aparece na tela quando o programa roda?",
+      "codigo": "algoritmo \"avisos\"\nvar\n   i: inteiro\n\nprocedimento aviso\ninicio\n   escreval(\"ATENCAO\")\nfimprocedimento\n\ninicio\n   aviso()\n   para i de 1 ate 3 faca\n      aviso()\n   fimpara\n   escreval(\"fim\")\nfimalgoritmo",
+      "entradas": [],
+      "saida": "ATENCAO\nATENCAO\nATENCAO\nATENCAO\nfim",
+      "alternativas": [
+        {
+          "t": "1",
+          "certa": false,
+          "erro": "Você contou só uma chamada. O procedimento roda a cada chamada, e há uma antes do laço e outra dentro dele, que se repete."
+        },
+        {
+          "t": "3",
+          "certa": false,
+          "erro": "Você contou só as voltas do `para` e esqueceu a chamada `aviso()` que vem antes dele."
+        },
+        {
+          "t": "5",
+          "certa": false,
+          "erro": "Você contou também a linha `escreval(\"fim\")`. Ela escreve outra palavra, então não entra nessa conta."
+        },
+        {
+          "t": "4",
+          "certa": true
+        },
+        {
+          "t": "2",
+          "certa": false,
+          "erro": "Você contou a chamada de fora e uma do laço, como se o `para` chamasse só uma vez. Ele chama a cada volta, e são 3 voltas."
+        }
+      ],
+      "dica": "Cada linha `aviso()` é uma chamada. Conte essas linhas e, na que está dentro do `para`, multiplique pelas voltas.",
+      "resposta": "4 vezes (1 chamada antes do laço + 3 voltas)",
+      "jeitos": {
+        "visual": "Imagine `aviso` como um carimbo guardado numa gaveta. A definição só guarda o carimbo; nada é carimbado. Cada linha `aviso()` pega o carimbo e bate uma vez. Há uma batida antes do laço e, depois, o `para` roda 3 voltas, com uma batida por volta. Total: 1 + 3 batidas de ATENCAO, mais a palavra fim no final.",
+        "receita": [
+          "A definição do procedimento não escreve nada; ela só ensina o que fazer.",
+          "A primeira chamada `aviso()` fica fora do laço: ATENCAO aparece 1 vez.",
+          "O `para i de 1 ate 3` roda 3 voltas, e cada volta chama `aviso()`: mais 3 vezes.",
+          "Depois do laço, `escreval(\"fim\")` escreve a palavra fim, que não é ATENCAO.",
+          "Soma: 1 + 3 = 4 vezes."
+        ],
+        "cotidiano": "É a campainha de uma portaria. Instalar a campainha não toca nada; ela só toca quando alguém aperta o botão. Aqui alguém apertou uma vez ao chegar e mais três vezes dentro de uma fila de três pessoas. São 4 toques. O aviso final de fechamento é outra coisa e não conta como toque.",
+        "trabalho": "Pense numa macro do Excel que formata o cabeçalho de uma planilha. Gravar a macro não formata nada; cada clique no botão formata uma vez. Se você clica uma vez e depois roda um laço de 3 abas, o cabeçalho é formatado 4 vezes. O que importa é quantas vezes a macro foi acionada.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Eu vi o `escreval(\"ATENCAO\")` uma vez só no código. Então é 1."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Essa linha está dentro do procedimento. Quantas linhas `aviso()` aparecem no programa principal?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Duas. Uma solta e outra dentro do `para`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a que está dentro do `para` roda quantas vezes?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Três, de 1 até 3. Então 1 + 3 = 4."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. A palavra fim fica de fora porque é outro texto."
+          }
+        ],
+        "erro": "A turma tropeça ao contar linhas do código em vez de chamadas em execução. O `escreval(\"ATENCAO\")` aparece uma vez no papel, mas o procedimento roda várias vezes. Quem responde 1 contou o texto; quem responde 5 contou a palavra fim. Você caiu nisso se sua resposta saiu de olhar o código sem imaginar o laço girando.",
+        "confira": "Rode no teste de mesa do site e conte as linhas ATENCAO que saem. Ou faça por fora: escreva uma coluna com as chamadas na ordem em que acontecem (fora, volta 1, volta 2, volta 3) e conte as linhas dessa coluna. Se der 4, bate com o programa.",
+        "atalho": "Procure primeiro o que está dentro de laço: aquela chamada vale o número de voltas. Depois some as chamadas soltas. Descarte as alternativas que não multiplicam pelas voltas do laço (1 e 2). Depois confira se a contagem incluiu a palavra fim por engano (5)."
+      }
+    },
+    {
+      "id": "lp-s6-pl5-q02",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Passagem por valor",
+      "origem": "Prova de Lógica · Lista 5 · Q02",
+      "enunciado": "O programa escreve duas linhas. Quais são, na ordem?",
+      "codigo": "algoritmo \"dobrar\"\nvar\n   x: inteiro\n\nprocedimento dobrar(n: inteiro)\ninicio\n   n <- n * 2\n   escreval(n)\nfimprocedimento\n\ninicio\n   x <- 5\n   dobrar(x)\n   escreval(x)\nfimalgoritmo",
+      "entradas": [],
+      "saida": "10\n5",
+      "alternativas": [
+        {
+          "t": "10 e depois 10",
+          "certa": false,
+          "erro": "Você achou que `n` e `x` são a mesma variável. Sem `var`, `n` é uma cópia: dobrar `n` não mexe em `x`."
+        },
+        {
+          "t": "5 e depois 5",
+          "certa": false,
+          "erro": "Você achou que a cópia não muda nem dentro do procedimento. Dentro dele, `n` vira 10 e o `escreval(n)` mostra isso."
+        },
+        {
+          "t": "5 e depois 10",
+          "certa": false,
+          "erro": "Você inverteu a ordem: o procedimento roda primeiro e escreve o valor dobrado; só depois o principal escreve o `x`."
+        },
+        {
+          "t": "10 e depois 5",
+          "certa": true
+        },
+        {
+          "t": "Dá erro, porque `n` não foi declarado no `var` do programa",
+          "certa": false,
+          "erro": "O parâmetro `n` é declarado no cabeçalho do procedimento. Ele não precisa estar no `var` do programa principal."
+        }
+      ],
+      "dica": "Sem `var` no parâmetro, o procedimento mexe numa cópia. Pergunte-se: o `x` do programa principal chegou a ser alterado?",
+      "resposta": "10 e depois 5",
+      "jeitos": {
+        "visual": "Veja duas gavetas. A gaveta `x` guarda o 5. Ao chamar `dobrar(x)`, o computador fotocopia o 5 e põe a cópia numa gaveta nova chamada `n`. O procedimento dobra a cópia, que vira 10, e escreve 10. Quando termina, a gaveta `n` some. A gaveta `x` nunca foi tocada e ainda guarda 5.",
+        "receita": [
+          "`x <- 5`: a gaveta x guarda 5.",
+          "`dobrar(x)`: o parâmetro `n` recebe uma cópia do valor, 5.",
+          "Dentro do procedimento, `n <- n * 2` deixa `n` valendo 10.",
+          "`escreval(n)` escreve 10.",
+          "O procedimento acaba e `n` desaparece. De volta ao principal, `escreval(x)` escreve 5."
+        ],
+        "cotidiano": "É mandar uma fotocópia de um documento para o escritório rabiscar. Podem riscar, somar, dobrar o valor na cópia que quiserem. O original continua na sua gaveta do jeito que estava. Para o escritório mexer no original, você teria de entregar o próprio papel, e isso seria a passagem por referência.",
+        "trabalho": "É como copiar uma coluna para outra aba e alterar a cópia: a coluna original não muda. Em SQL, é como trabalhar numa tabela temporária com `SELECT ... INTO`: o UPDATE na temporária não toca a tabela de origem. A passagem por valor protege o dado de quem chamou.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O procedimento dobrou o valor. Então o x também virou 10."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Olhe o cabeçalho: tem `var` antes do `n`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. É só `n: inteiro`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o `n` é uma cópia. Quem foi dobrado?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A cópia. O x continua 5."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o que o procedimento escreve, dentro dele?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O n já dobrado, 10. Depois o principal escreve o x, 5."
+          }
+        ],
+        "erro": "A turma acha que mudar o parâmetro muda a variável de fora. Isso só acontece com `var` antes do parâmetro (referência). Sem ele, é por valor e a variável do chamador fica intacta. Quem marcou 10 e 10 caiu nisso. Quem marcou 5 e 5 esqueceu que dentro do procedimento a cópia realmente vale 10.",
+        "confira": "Faça duas colunas no teste de mesa, uma para `x` e outra para `n`. Na chamada, `n` copia o 5. Depois do `n <- n * 2`, só a coluna `n` muda. Ao terminar o procedimento, risque a coluna `n` e leia a coluna `x`: continua 5.",
+        "atalho": "Olhe o cabeçalho do procedimento antes de ler o corpo. Sem `var`, a variável de fora fica como estava, e a segunda linha é o valor original. Isso elimina «10 e depois 10» e «5 e depois 10». Sobra decidir entre «5 e depois 5» e «10 e depois 5», olhando o que o `escreval` de dentro mostra. A alternativa do erro cai porque o parâmetro já está declarado no cabeçalho."
+      }
+    },
+    {
+      "id": "lp-s6-pl5-q03",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 3,
+      "tema": "Função ou procedimento?",
+      "origem": "Prova de Lógica · Lista 5 · Q03",
+      "enunciado": "Sobre o subprograma `mediaTurma` do código, qual afirmação está certa?",
+      "codigo": "algoritmo \"turma\"\nvar\n   notas: vetor[1..3] de real\n\nfuncao mediaTurma: real\nvar\n   i: inteiro\n   s: real\ninicio\n   s <- 0\n   para i de 1 ate 3 faca\n      s <- s + notas[i]\n   fimpara\n   retorne s / 3\nfimfuncao\n\ninicio\n   notas[1] <- 6\n   notas[2] <- 9\n   notas[3] <- 6\n   escreval(mediaTurma)\nfimalgoritmo",
+      "entradas": [],
+      "saida": "7",
+      "alternativas": [
+        {
+          "t": "É um procedimento, porque não recebe parâmetros.",
+          "certa": false,
+          "erro": "Ter ou não ter parâmetro não define o tipo. O que define é o cabeçalho `funcao ...: real` e o `retorne` que devolve o valor: `mediaTurma` é função."
+        },
+        {
+          "t": "É um procedimento, porque exibe a média na tela.",
+          "certa": false,
+          "erro": "Quem escreve na tela é o `escreval` do programa principal. `mediaTurma` só devolve o valor, e o principal o usa dentro do `escreval`."
+        },
+        {
+          "t": "É uma função: devolve um valor com `retorne`, e enxerga o vetor `notas` porque ele é global.",
+          "certa": true
+        },
+        {
+          "t": "É uma função, mas só funcionaria se o vetor `notas` fosse passado como parâmetro.",
+          "certa": false,
+          "erro": "O vetor `notas` foi declarado no `var` do programa, fora dos subprogramas. Por ser global, a função enxerga o vetor sem receber parâmetro."
+        },
+        {
+          "t": "É um procedimento, porque lê o vetor `notas` sem recebê-lo como parâmetro.",
+          "certa": false,
+          "erro": "Ler uma variável global não torna o subprograma um procedimento. O que decide é o `retorne`, e aqui ele existe."
+        }
+      ],
+      "dica": "Procure a palavra `retorne` e veja onde o resultado é usado. O `notas` foi declarado dentro do subprograma ou no `var` de cima?",
+      "resposta": "Função: devolve com `retorne`; o vetor é global",
+      "jeitos": {
+        "visual": "Desenhe duas caixas. A caixa grande, o programa, guarda o vetor `notas` com três gavetas. Dentro dela há uma caixa menor, `mediaTurma`, com as gavetas `i` e `s` só dela. Da caixa menor sai uma seta de volta com o valor 7, marcada `retorne`. A caixa pequena enxerga as gavetas da grande, e a seta é o que a faz ser função.",
+        "receita": [
+          "Procure o `retorne` dentro de `mediaTurma`: existe, na linha `retorne s / 3`. Ela devolve um valor, então é função.",
+          "Veja o uso: `escreval(mediaTurma)`. A chamada está dentro de outro comando, usada como valor.",
+          "Confira onde `notas` foi declarado: no `var` do programa, antes dos subprogramas. É global.",
+          "Variável global é visível dentro de qualquer subprograma, sem parâmetro.",
+          "A afirmação certa junta as duas coisas: função e vetor global."
+        ],
+        "cotidiano": "É a calculadora de uma loja. Você pergunta a ela quanto deu a soma e ela responde com um número: isso é função. Ela consulta o caderno de preços que fica aberto no balcão, sem que você entregue o caderno a cada pergunta. O caderno no balcão é a variável global.",
+        "trabalho": "No Excel, é a função `MÉDIA(B2:B4)`: ela devolve um valor e é usada dentro de outra fórmula. O intervalo B2:B4 faz o papel do vetor `notas`, que fica na planilha e não é redigitado a cada uso. Já um procedimento seria como uma macro, que executa passos e não devolve valor.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Não tem parâmetro, então é procedimento."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Procedimento pode ter parâmetro, e função também pode não ter. Qual comando devolve algo aqui?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O `retorne s / 3`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então que tipo é?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Função. E o vetor? Se não veio de parâmetro, como ela enxerga?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Onde o `notas` foi declarado?"
+          },
+          {
+            "quem": "Você",
+            "fala": "No `var` do programa. É global, todo subprograma vê."
+          }
+        ],
+        "erro": "Duas confusões. A primeira é decidir o tipo pelos parâmetros, quando o critério é o `retorne`. A segunda é achar que tudo o que a função usa tem de chegar por parâmetro. Variável global dispensa isso. Quem marcou procedimento olhou para os parênteses vazios; quem exigiu parâmetro esqueceu o escopo global.",
+        "confira": "Troque a chamada: tente imaginar `x <- mediaTurma` numa linha. Faz sentido, porque a função vale um número. Agora imagine `x <- mostrar()`, sendo `mostrar` um procedimento: não faz sentido, pois procedimento não devolve nada. Para o vetor, procure o `notas` dentro do `var` de `mediaTurma`: não está lá.",
+        "atalho": "Ache o `retorne`. Se existe, é função, e já saem as alternativas que dizem procedimento. Entre as que sobram, veja qual exige parâmetro para o vetor: o vetor está declarado no `var` de cima, então essa cai."
+      }
+    },
+    {
+      "id": "lp-s6-pl5-q04",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Função com conceito por nota",
+      "origem": "Prova de Lógica · Lista 5 · Q04",
+      "enunciado": "Com as entradas 9.5 e 8.5, o que o programa escreve?",
+      "codigo": "algoritmo \"conceito\"\nvar\n   n1, n2: real\n\nfuncao obterConceito(nota: real): caractere\ninicio\n   se nota >= 9 entao\n      retorne \"A\"\n   senao\n      se nota >= 7.5 entao\n         retorne \"B\"\n      senao\n         se nota >= 6 entao\n            retorne \"C\"\n         senao\n            retorne \"D\"\n         fimse\n      fimse\n   fimse\nfimfuncao\n\ninicio\n   leia(n1, n2)\n   escreval(obterConceito((n1 + n2) / 2))\nfimalgoritmo",
+      "entradas": [
+        "9.5",
+        "8.5"
+      ],
+      "saida": "A",
+      "alternativas": [
+        {
+          "t": "B",
+          "certa": false,
+          "erro": "Você olhou só a nota 8.5, que sozinha daria B. A função recebe a média: (9.5 + 8.5) / 2 = 9."
+        },
+        {
+          "t": "9",
+          "certa": false,
+          "erro": "Você escreveu a média. A função devolve `caractere`, a letra do conceito, e é essa letra que o `escreval` mostra."
+        },
+        {
+          "t": "D",
+          "certa": false,
+          "erro": "Você achou que `nota >= 9` falha com 9 e foi descendo até o último `retorne`. Mas 9 >= 9 é verdadeiro, então os `senao` de baixo nem são lidos."
+        },
+        {
+          "t": "A",
+          "certa": true
+        },
+        {
+          "t": "Nada aparece",
+          "certa": false,
+          "erro": "Quem escreve é o `escreval` do programa principal, que mostra o valor devolvido pela função. Aparece uma linha."
+        }
+      ],
+      "dica": "Calcule primeiro a média que vai para a função. Depois ande pelos `se` de cima para baixo: vale o primeiro verdadeiro, e os `senao` abaixo dele são pulados.",
+      "resposta": "A (média 9, e 9 >= 9)",
+      "jeitos": {
+        "visual": "Veja uma escada de degraus: 9, 7.5, 6. A nota é uma bola que desce do alto e para no primeiro degrau que consegue pisar. A média é 9. O degrau mais alto é o de 9, e a bola cai exatamente nele, porque o `>=` conta o igual como alcançado. A letra daquele degrau é o que a função devolve.",
+        "receita": [
+          "O programa lê n1 = 9.5 e n2 = 8.5.",
+          "A média enviada à função é (9.5 + 8.5) / 2 = 18 / 2 = 9.",
+          "Dentro de `obterConceito`, o parâmetro `nota` vale 9.",
+          "Primeiro `se`: `nota >= 9` é verdadeiro (9 é igual a 9), então executa `retorne \"A\"`.",
+          "Como esse `se` foi verdadeiro, os `senao` de baixo são pulados. O `escreval` do principal escreve A."
+        ],
+        "cotidiano": "É a faixa de preço de uma tabela de frete: de 9 para cima é a faixa premium. Quem tem exatamente 9 entra na premium, porque a regra diz \"maior ou igual\". Você só desce para a faixa de baixo quando não passa pela de cima, então se confere do degrau mais alto para o mais baixo.",
+        "trabalho": "É o `SE` encadeado do Excel: `=SE(A1>=9;\"A\";SE(A1>=7,5;\"B\";SE(A1>=6;\"C\";\"D\")))`. Em SQL seria um `CASE WHEN nota >= 9 THEN 'A' WHEN nota >= 7.5 THEN 'B' ...`. Nos dois, vale a primeira condição verdadeira, e por isso a ordem das faixas importa.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A primeira nota é 9.5, então dá A."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A função recebe a primeira nota ou a média?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A média: (9.5 + 8.5) / 2 = 9."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o 9 passa em `nota >= 9`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Passa, porque o igual conta. Devolve A."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Certo. E o que aparece na tela, a nota ou a letra?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A letra. A função devolve caractere."
+          }
+        ],
+        "erro": "Dois tropeços. Um é calcular com uma nota só em vez da média. O outro é a fronteira: com exatamente 9, o `>=` deixa passar. Quem troca por `>` vai parar no B. Você caiu nisso se escolheu a letra seguinte à esperada, ou se escreveu o número 9 em vez da letra.",
+        "confira": "Troque de lugar: com o valor 9 já calculado, pergunte \"9 é maior ou igual a 9?\". A resposta é sim, e a faixa de cima é a primeira da fila. Faça também o contrário, imaginando média 8.9: não passa em 9, e a próxima condição, 7.5, devolve B. Os dois casos mostram onde está a fronteira.",
+        "atalho": "A pergunta é de função com `caractere`: o resultado é uma letra, não um número, e isso tira o 9. Calcule a média e compare com o primeiro degrau. Se a média está justamente na fronteira, olhe o sinal do `se`: com `>=` o igual entra."
+      }
+    },
+    {
+      "id": "lp-s6-pl5-q05",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 4,
+      "tema": "V ou F: subprograma dentro do se",
+      "origem": "Prova de Lógica · Lista 5 · Q05",
+      "enunciado": "Com a entrada 7, julgue as afirmações sobre o programa:\nI. `ehPar(n)` devolve um valor lógico, por isso pode ser usada sozinha como condição do `se`.\nII. O programa escreve IMPAR.\nIII. Para o `se` funcionar, seria obrigatório escrever `se ehPar(n) = verdadeiro entao`; sem o `= verdadeiro` dá erro.\nIV. `ehPar` é um procedimento, porque ela mesma não escreve nada na tela.\nQual sequência está correta, de I a IV?",
+      "codigo": "algoritmo \"paridade\"\nvar\n   n: inteiro\n\nfuncao ehPar(numero: inteiro): logico\ninicio\n   retorne numero mod 2 = 0\nfimfuncao\n\ninicio\n   leia(n)\n   se ehPar(n) entao\n      escreval(\"PAR\")\n   senao\n      escreval(\"IMPAR\")\n   fimse\nfimalgoritmo",
+      "entradas": [
+        "7"
+      ],
+      "saida": "IMPAR",
+      "alternativas": [
+        {
+          "t": "V, V, F, F",
+          "certa": true
+        },
+        {
+          "t": "V, F, V, F",
+          "certa": false,
+          "erro": "Você julgou II falsa e III verdadeira. Com 7, `7 mod 2` é 1, então `ehPar` devolve FALSO e o programa escreve IMPAR (II é V). E o `= verdadeiro` é opcional (III é F)."
+        },
+        {
+          "t": "F, V, V, F",
+          "certa": false,
+          "erro": "Você julgou I falsa e III verdadeira. Um valor lógico pode ser a condição inteira do `se` (I é V), e o `= verdadeiro` não é obrigatório (III é F)."
+        },
+        {
+          "t": "V, V, F, V",
+          "certa": false,
+          "erro": "Você julgou IV verdadeira. Quem decide entre função e procedimento é o `retorne`: `ehPar` devolve um valor, logo é função, mesmo sem escrever nada na tela."
+        },
+        {
+          "t": "F, F, V, V",
+          "certa": false,
+          "erro": "Você errou as quatro. I é V, II é V (a saída é IMPAR), III é F e IV é F."
+        }
+      ],
+      "dica": "Rode o 7 na função: o resto de 7 por 2 é igual a zero? Depois olhe o `retorne` para decidir função ou procedimento.",
+      "resposta": "V, V, F, F",
+      "jeitos": {
+        "visual": "Pense na função `ehPar` como uma lâmpada que acende (VERDADEIRO) ou apaga (FALSO). O `se` só olha a lâmpada: acesa, vai pelo caminho PAR; apagada, vai pelo caminho IMPAR. Com 7, o resto é 1, a lâmpada apaga e o programa segue pelo `senao`. Não precisa perguntar \"a lâmpada está acesa = verdadeiro?\", porque olhar a lâmpada já basta.",
+        "receita": [
+          "I: `ehPar` é do tipo `logico`, então a chamada vale VERDADEIRO ou FALSO e serve de condição sozinha. V.",
+          "II: `7 mod 2` dá 1, então `1 = 0` é falso, `ehPar(7)` devolve FALSO e entra o `senao`. Escreve IMPAR. V.",
+          "III: `se ehPar(n) entao` é válido; o `= verdadeiro` seria redundante, não obrigatório. F.",
+          "IV: `ehPar` tem `retorne` e é usada dentro do `se`, como valor. É função. Não escrever na tela não faz dela um procedimento. F.",
+          "Sequência: V, V, F, F."
+        ],
+        "cotidiano": "É o porteiro que responde só \"sim\" ou \"não\" à pergunta \"o número é par?\". Você não precisa perguntar de novo \"a resposta dele é sim?\", porque ouvir o sim já é a resposta. E ele continua sendo quem responde, não quem avisa os moradores: quem escreve na tela é outra pessoa, o programa principal.",
+        "trabalho": "No Excel, `=SE(ÉPAR(A1);\"PAR\";\"IMPAR\")`: a função ÉPAR devolve VERDADEIRO ou FALSO e entra no `SE` sozinha, sem `=VERDADEIRO`. Em SQL (PostgreSQL ou MySQL), `WHERE ativo` com uma coluna booleana funciona do mesmo jeito. Um teste lógico já é a condição.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Na III eu marquei V. Se a função devolve lógico, tem de comparar com verdadeiro."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O `se` precisa de quê dentro dele?"
+          },
+          {
+            "quem": "Você",
+            "fala": "De uma condição, algo que dê verdadeiro ou falso."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E `ehPar(n)` já é isso?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Já é. Então o `= verdadeiro` é opcional, e a III é falsa."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. E a IV, quem decide função ou procedimento?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O `retorne`. Ela devolve, então é função."
+          }
+        ],
+        "erro": "Em V ou F, o erro é julgar pelo \"cheiro\" da frase. A III parece verdadeira porque comparar com verdadeiro soa formal, mas não é exigência. A IV parece verdadeira porque funções \"fazem\" coisas, mas o critério é o `retorne`. Você caiu nisso se marcou V em III ou IV sem localizar a linha do código que decide.",
+        "confira": "Teste a III trocando por `se ehPar(n) = verdadeiro entao`: o resultado é igual, e nada dá erro, então a obrigatoriedade é falsa. Teste a II fazendo a conta: 7 mod 2 é 1, diferente de 0. Em cada afirmação, aponte a linha do código que a prova ou a derruba.",
+        "atalho": "Julgue as quatro por ordem e elimine alternativas a cada uma. A I e a II vêm do código lido e confirmam. Se uma letra começa com F para a primeira afirmação, já saiu. Com duas julgadas, restam poucas letras para a III e a IV."
+      }
+    }
+  ]
+}
