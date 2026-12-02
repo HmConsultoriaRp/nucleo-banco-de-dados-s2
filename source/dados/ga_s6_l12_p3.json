@@ -193,14 +193,14 @@
         }
       ],
       "dica": "A elipse menor mostra a cintura. A razão entre as duas elipses diz quanto vale a² no termo −x²/a².",
-      "resposta": "Cintura em x = 0: y²/4 + z²/2 = 1. Em x = √6: y²/(4k) + z²/(2k) = 1 com k = 1 + 6/a² = 2 (de 4k = 8), então a² = 6. Equação: −x²/6 + y²/4 + z²/2 = 1.",
+      "resposta": "Cintura em x = 0: y²/4 + z²/2 = 1. Em x = √6: y²/(4F) + z²/(2F) = 1 com o fator F = 1 + 6/a² = 2 (de 4F = 8), então a² = 6. Equação: −x²/6 + y²/4 + z²/2 = 1.",
       "jeitos": {
         "visual": "Um tubo com cintura apertada em x = 0 que se abre ao longo do eixo x. A elipse da cintura é a menor (semieixos 2 e √2). Quando o plano anda até x = √6, a elipse dobrou de área em escala: os denominadores passaram de 4 e 2 para 8 e 4, isto é, multiplicaram por 2.",
         "receita": [
           "Escreva a forma geral com o eixo x: −x²/a² + y²/b² + z²/c² = 1.",
           "Em x = 0 sobra y²/b² + z²/c² = 1. Compare com y²/4 + z²/2 = 1: b² = 4 e c² = 2.",
           "Em x = √6, o lado direito vira 1 + 6/a²: y²/4 + z²/2 = 1 + 6/a².",
-          "Divida tudo por esse valor k: os denominadores viram 4k e 2k. Compare com 8 e 4: k = 2.",
+          "Chame esse valor de fator F e divida tudo por ele: os denominadores viram 4F e 2F. Compare com 8 e 4: F = 2.",
           "Resolva 1 + 6/a² = 2: a² = 6. Equação: −x²/6 + y²/4 + z²/2 = 1."
         ],
         "cotidiano": "Imagine um tubo de papelão com cintura. O corte na cintura é a menor boca. Quanto mais longe da cintura, maior fica a boca, e a regra de crescimento é dada pelo a² do eixo. Se em x = √6 a boca ficou com o dobro dos denominadores, é porque 6/a² vale 1.",
@@ -233,7 +233,7 @@
         ],
         "erro": "O tropeço mais comum é igualar 6/a² = 2 e achar a² = 3, esquecendo o 1 da cintura. Outro é copiar a elipse maior como se fosse a cintura. Antes de aceitar, teste x = √6 na equação final: 6/6 + 1 = 2, e y²/8 + z²/4 = 1 volta.",
         "confira": "Substitua x = 0 na resposta: y²/4 + z²/2 = 1, igual ao primeiro corte. Substitua x = √6: −6/6 + y²/4 + z²/2 = 1, ou y²/4 + z²/2 = 2, que dividido por 2 vira y²/8 + z²/4 = 1. Os dois cortes batem.",
-        "atalho": "Cintura em x = 0 dá b² e c²; o corte afastado dá o fator k. Com k = 2 e x² = 6, a² = 6/(k − 1) = 6. Qualquer opção com a² = 3 ou com denominadores 8 e 4 sem o fator foi montada sem essa conta."
+        "atalho": "Cintura em x = 0 dá b² e c²; o corte afastado dá o fator F. Com F = 2 e x² = 6, a² = 6/(F − 1) = 6. Qualquer opção com a² = 3 ou com denominadores 8 e 4 sem o fator foi montada sem essa conta."
       }
     },
     {
@@ -271,14 +271,14 @@
         }
       ],
       "dica": "O corte em y = 2 é uma elipse com mais em x² e z², então o menos está em y². Use a forma x²/a² − y²/b² + z²/c² = 1.",
-      "resposta": "Forma x²/a² − y²/b² + z²/c² = 1. Corte y = 2 dá a²·k = 24 e c²·k = 12 com k = 1 + 4/b². Corte z = 4 dá a²·m = 24 e b²·m = 6 com m = 16/c² − 1. Resolvendo: a² = 8, b² = 2, c² = 4.",
+      "resposta": "Forma x²/a² − y²/b² + z²/c² = 1. Corte y = 2 dá a²·F = 24 e c²·F = 12 com o fator F = 1 + 4/b². Corte z = 4 dá a²·m = 24 e b²·m = 6 com m = 16/c² − 1. Resolvendo: a² = 8, b² = 2, c² = 4.",
       "jeitos": {
         "visual": "Um tubo em torno do eixo y, com cintura no plano y = 0. Cortar em y = 2 dá uma elipse (parte larga do tubo), e cortar em z = 4 dá uma hipérbole, um corte no lado do tubo. As duas curvas medem, de dois lados, os mesmos três parâmetros a², b² e c², e o ponto serve de conferência.",
         "receita": [
           "Pela elipse em y = 2, x² e z² têm sinal igual e o menos está em y: x²/a² − y²/b² + z²/c² = 1.",
-          "Em y = 2: x²/a² + z²/c² = 1 + 4/b². Chame k = 1 + 4/b²: a²k = 24 e c²k = 12.",
+          "Em y = 2: x²/a² + z²/c² = 1 + 4/b². Chame de fator F = 1 + 4/b²: a²F = 24 e c²F = 12.",
           "Em z = 4: x²/a² − y²/b² = 1 − 16/c² = −m, com m = 16/c² − 1: a²m = 24 e b²m = 6.",
-          "Daí a² = 2c² e a² = 4b². Em a²k = 24, com a² = 4b² e k = 1 + 4/b², sai 4b² + 16 = 24, então b² = 2.",
+          "Daí a² = 2c² e a² = 4b². Em a²F = 24, com a² = 4b² e F = 1 + 4/b², sai 4b² + 16 = 24, então b² = 2.",
           "Resultado: a² = 8, b² = 2, c² = 4. Conferência com o ponto (4, 2, 2): 2 − 2 + 1 = 1."
         ],
         "cotidiano": "Dois cortes em lados diferentes de um tubo dão duas curvas diferentes, e cada uma carrega parte da informação. O corte horizontal mostra a largura, o corte de lado mostra o estreitamento. Juntando as duas e o ponto de conferência, o tubo fica totalmente determinado.",

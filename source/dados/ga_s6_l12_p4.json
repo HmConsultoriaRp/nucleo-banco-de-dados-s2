@@ -115,15 +115,15 @@
         }
       ],
       "dica": "O eixo é o x. Circunferência pede os denominadores de y e z iguais. O 3 dá os vértices e o corte y = 4 dá o b².",
-      "resposta": "Forma x²/a² − y²/b² − z²/b² = 1 (eixo x, y e z iguais). De |k| ≥ 3: a = 3, a² = 9. Em y = 4: x²/(9k) − z²/(b²k) = 1 com k = 1 + 16/b². De 9k = 18: k = 2, b² = 16. Equação: x²/9 − y²/16 − z²/16 = 1.",
+      "resposta": "Forma x²/a² − y²/b² − z²/b² = 1 (eixo x, y e z iguais). De |k| ≥ 3: a = 3, a² = 9. Em y = 4: x²/(9F) − z²/(b²F) = 1 com o fator F = 1 + 16/b². De 9F = 18: F = 2, b² = 16. Equação: x²/9 − y²/16 − z²/16 = 1.",
       "jeitos": {
         "visual": "Duas tigelas ao longo do eixo x, uma partindo de x = 3 e outra de x = −3. Em cada plano x = k com |k| > 3 o corte é uma circunferência, porque a tigela é redonda (uma cuia de revolução). Ao cortar a tigela de lado em y = 4, sai uma hipérbole.",
         "receita": [
           "Planos x = k só tocam a superfície para |k| ≥ 3: duas folhas, eixo x, vértices em x = ±3. Logo a² = 9.",
           "Cortes x = k são circunferências: os denominadores de y² e z² são iguais, b² = c².",
           "Forma: x²/9 − y²/b² − z²/b² = 1.",
-          "Em y = 4: x²/9 − z²/b² = 1 + 16/b². Divida por k = 1 + 16/b²: denominadores 9k e b²k.",
-          "9k = 18 dá k = 2 e 1 + 16/b² = 2, então b² = 16. Equação: x²/9 − y²/16 − z²/16 = 1."
+          "Em y = 4: x²/9 − z²/b² = 1 + 16/b². Divida pelo fator F = 1 + 16/b²: denominadores 9F e b²F.",
+          "9F = 18 dá F = 2 e 1 + 16/b² = 2, então b² = 16. Equação: x²/9 − y²/16 − z²/16 = 1."
         ],
         "cotidiano": "Uma tigela de salada redonda, de revolução em torno do eixo x. Duas tigelas, uma de cada lado, separadas por 6 unidades. O corte horizontal de qualquer uma delas é um círculo. O corte vertical em y = 4 é uma hipérbole, que foi dada, e dela se tira o raio da tigela.",
         "trabalho": "Duas pistas e um parâmetro oculto. A primeira pista (vértices em ±3) dá a². A segunda (circunferência) diz que y e z têm o mesmo peso. O corte em y = 4 é a evidência numérica, como um relatório que traz o valor já multiplicado por um fator. É preciso dividir o fator para chegar ao b².",
@@ -146,14 +146,14 @@
           },
           {
             "quem": "Você",
-            "fala": "Fica x²/9 − z²/b² = 1 + 16/b². Dividindo por k, os denominadores são 9k = 18 e b²k = 32."
+            "fala": "Fica x²/9 − z²/b² = 1 + 16/b². Dividindo pelo fator F = 1 + 16/b², os denominadores são 9F = 18 e b²F = 32."
           },
           {
             "quem": "Monitor",
-            "fala": "Então k = 2 e b² = 16. Confira: 16 · 2 = 32. Fecha."
+            "fala": "Então F = 2 e b² = 16. Confira: 16 · 2 = 32. Fecha."
           }
         ],
-        "erro": "O erro tentador é copiar 18 e 32 do corte como se fossem os parâmetros. Eles incluem o fator k = 2. Outro é pôr 3 e 4 como denominadores, sem elevar ao quadrado. E há quem use um só sinal de menos, o que seria de uma folha.",
+        "erro": "O erro tentador é copiar 18 e 32 do corte como se fossem os parâmetros. Eles incluem o fator F = 2. Outro é pôr 3 e 4 como denominadores, sem elevar ao quadrado. E há quem use um só sinal de menos, o que seria de uma folha.",
         "confira": "Substitua y = 4 na resposta: x²/9 − 16/16 − z²/16 = 1, então x²/9 − z²/16 = 2. Divida por 2: x²/18 − z²/32 = 1, igual ao enunciado. Em x = 3: 1 − y²/16 − z²/16 = 1, só (3, 0, 0), vértice como pedido.",
         "atalho": "Faça o teste com y = 4 nas opções: só x²/9 − y²/16 − z²/16 reproduz x²/18 − z²/32 = 1. Ela também cumpre as duas propriedades (i) e (ii): vértices em x = ±3 e cortes circulares, porque y e z têm o mesmo denominador."
       }
