@@ -51,7 +51,7 @@
       "jeitos": {
         "visual": "Na figura, o cubo tem a = 2. A diagonal AG atravessa o cubo, de um canto ao canto oposto. A seta escura sai de B e cai na diagonal em 90°. Esse é o caminho mais curto, e é ele que mede a distância. Repare que a seta não chega em A, nem em G, nem no meio: ela cai a um terço do caminho, contado de A.",
         "receita": [
-          "A lista não traz figura. Hipótese: AG é a diagonal que atravessa o cubo. Monte: A = (0, 0, 0), B = (a, 0, 0), G = (a, a, a).",
+          "A lista não traz figura. No cubo ABCDEFGH, G é o vértice oposto a A: AG é a diagonal que atravessa o cubo. Monte: A = (0, 0, 0), B = (a, 0, 0), G = (a, a, a).",
           "Setas: [[AB]] = (a, 0, 0) e [[AG]] = (a, a, a).",
           "Produto vetorial: [[AB]] × [[AG]] = (0, −a², a²), com norma a²√2.",
           "Norma da direção: ‖[[AG]]‖ = a√3.",

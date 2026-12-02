@@ -293,7 +293,7 @@
     "No cubo de aresta a: diagonal da face **a√2**, diagonal do cubo **a√3**."
    ],
    "dicas": [
-    "A lista não traz figura. Hipótese: AG é a diagonal do cubo, de A (origem) até o vértice oposto G = (a, a, a). Pendente de validação com a figura.",
+    "No cubo ABCDEFGH (ABCD embaixo, EFGH em cima, E sobre A), G é o vértice oposto a A: AG é a diagonal do cubo. Com A na origem, G = (a, a, a).",
     "Ponha o cubo nos eixos, com A na origem e B = (a, 0, 0). Faça a conta com a letra a, sem trocá-la por número.",
     "Conferência: o triângulo ABG é retângulo em B. A altura de B até AG é cateto × cateto ÷ hipotenusa.",
     "Racionalize no fim: k/√m = k√m/m."
