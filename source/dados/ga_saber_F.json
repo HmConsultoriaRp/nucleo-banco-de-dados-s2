@@ -177,7 +177,7 @@
    "dicas": [
     "Aqui ‖[[n]]‖² é a soma dos quadrados dos coeficientes, sem raiz.",
     "Cuidado com o sinal em **P = C − (f(C)/‖[[n]]‖²)·[[n]]**: se f(C) for negativo, o passo é somado ao centro.",
-    "Exemplo com outros números: C na origem, r = 5, plano x + 2y + 2z − 9 = 0 dão P = (1, 2, 2), δ = 3 e ρ = 4.",
+    "Exemplo com outros números: C na origem, r = 5, plano 2x + y + 2z − 9 = 0 dão P = (2, 1, 2), δ = 3 e ρ = 4.",
     "Prova rápida: P tem de estar no plano, e ρ não pode passar do raio da esfera (só é igual se o plano passar pelo centro)."
    ]
   },

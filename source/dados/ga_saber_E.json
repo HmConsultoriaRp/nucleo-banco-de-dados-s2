@@ -288,7 +288,7 @@
     "ga-s6-av3-t1-q1-05"
    ],
    "decore": [
-    "Elipse **(x − h)²/A + (y − k)²/B = 1** vai de **h − √A até h + √A** em x e de **k − √B até k + √B** em y. Os semieixos são as RAÍZES dos denominadores (o maior deles é o a).",
+    "Elipse **(x − h)²/A + (y − k)²/B = 1** vai de **h − √A até h + √A** em x e de **k − √B até k + √B** em y. Os semieixos são **√A e √B**, as RAÍZES dos denominadores. O maior semieixo é o a; o maior denominador é o a².",
     "Tangente ao eixo y (x = 0): a distância do centro ao eixo, |h|, é igual ao semieixo horizontal, √A. Tangente ao eixo x (y = 0): |k| é igual ao semieixo vertical, √B."
    ],
    "dicas": [

@@ -2,7 +2,9 @@
  "disciplina": "ga",
  "saber": [
   {
-   "ids": ["ga-s5-l6q1"],
+   "ids": [
+    "ga-s5-l6q1"
+   ],
    "decore": [
     "Reta paralela a outra usa a **mesma direção** [[v]]; só o ponto muda.",
     "Forma simétrica **(x − x₀)/a = (y − y₀)/b = (z − z₀)/c**: a direção é **(a, b, c)**, lida nos números de baixo.",
@@ -15,7 +17,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l6q2"],
+   "ids": [
+    "ga-s5-l6q2"
+   ],
    "decore": [
     "Ponto de interseção de duas retas: iguale as coordenadas, **com parâmetros de nomes diferentes** (aqui k e λ), e ache os dois.",
     "Reta paralela a r tem a **direção de r**: os números que multiplicam o parâmetro de r.",
@@ -28,7 +32,10 @@
    ]
   },
   {
-   "ids": ["ga-s5-l6q3", "ga-s5-l6q4"],
+   "ids": [
+    "ga-s5-l6q3",
+    "ga-s5-l6q4"
+   ],
    "decore": [
     "Plano **ax + by + cz + d = 0** tem vetor normal (o prego) **[[n]] = (a, b, c)**.",
     "Plano paralelo a outro usa o **mesmo [[n]]**; só o d muda.",
@@ -39,11 +46,15 @@
     "Guarde o sinal de cada coeficiente: −x entra como −1 no normal.",
     "O d do plano dado não serve para o plano novo. Calcule o d de novo com o ponto do enunciado.",
     "Várias alternativas têm o mesmo normal e só diferem no d: a decisão está na conta do d, com o sinal certo.",
-    "Conferência: ponha o ponto do enunciado na equação final (tem de dar 0) e confira, sinal por sinal, que os coeficientes de x, y e z são o normal certo. Só o ponto não basta: ele zera qualquer equação cujo d saiu dele, mesmo com o normal errado."
+    "Conferência: ponha o ponto do enunciado na equação final (tem de dar 0) e compare os coeficientes de x, y e z com o normal certo, sinal por sinal. Eles podem vir todos multiplicados pelo mesmo número (se o número for negativo, os três sinais trocam juntos); um sinal trocado sozinho é erro. Só o ponto não basta: ele zera qualquer equação cujo d saiu dele, mesmo com o normal errado."
    ]
   },
   {
-   "ids": ["ga-s5-l6q5a", "ga-s5-l6q6a", "ga-s5-l6q6e"],
+   "ids": [
+    "ga-s5-l6q5a",
+    "ga-s5-l6q6a",
+    "ga-s5-l6q6e"
+   ],
    "decore": [
     "Duas retas com direções [[u]] e [[v]]. Se **[[u]] = α[[v]]** (múltiplas, com o mesmo número α nas três coordenadas): paralelas distintas, ou coincidentes se um ponto de uma estiver na outra.",
     "Direções **não** múltiplas: concorrentes se forem coplanares (**[[AB]]·([[u]] × [[v]]) = 0**, com A em r e B em s); reversas se esse produto for **≠ 0**.",
@@ -57,7 +68,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l6q5b"],
+   "ids": [
+    "ga-s5-l6q5b"
+   ],
    "decore": [
     "Plano que contém duas retas de direções múltiplas: use uma direção [[v]] e o vetor **[[PQ]] = Q − P** entre um ponto de cada reta.",
     "Normal do plano: **[[n]] = [[v]] × [[PQ]]**.",
@@ -71,7 +84,10 @@
    ]
   },
   {
-   "ids": ["ga-s5-l6q6b", "ga-s5-l6q6f"],
+   "ids": [
+    "ga-s5-l6q6b",
+    "ga-s5-l6q6f"
+   ],
    "decore": [
     "Reta de direção [[v]] e plano de normal [[n]]. **[[v]]·[[n]] ≠ 0**: concorrentes (a reta fura o plano).",
     "**[[v]]·[[n]] = 0**: a reta é paralela ao plano ou está contida nele. Teste um ponto da reta na equação do plano: zerou, está contida; não zerou, paralelos sem ponto comum.",
@@ -86,7 +102,10 @@
    ]
   },
   {
-   "ids": ["ga-s5-l6q6c", "ga-s5-l6q6d"],
+   "ids": [
+    "ga-s5-l6q6c",
+    "ga-s5-l6q6d"
+   ],
    "decore": [
     "Planos π₁ e π₂ com normais [[n₁]] e [[n₂]]. **[[n₁]] = λ[[n₂]]** (múltiplos): paralelos distintos ou coincidentes.",
     "Normais múltiplas e **d₁ = λd₂** (mesmo λ): coincidentes. Outro valor: paralelos distintos.",
@@ -99,7 +118,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l6q7"],
+   "ids": [
+    "ga-s5-l6q7"
+   ],
    "decore": [
     "Reta por A com direção [[v]]: **X = A + t[[v]]**.",
     "Paralelas têm a mesma direção; use a da reta dada, com os sinais.",
@@ -112,7 +133,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l6q8"],
+   "ids": [
+    "ga-s5-l6q8"
+   ],
    "decore": [
     "Reta paralela a plano: **[[AB]]·[[n]] = 0**. A mesma conta vale para reta contida: o que separa as duas é A estar ou não no plano.",
     "Plano em forma X = P + h[[u]] + t[[w]]: **[[n]] = [[u]] × [[w]]**.",
@@ -126,7 +149,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l6q9"],
+   "ids": [
+    "ga-s5-l6q9"
+   ],
    "decore": [
     "α contém r: o normal de α é ortogonal à direção [[v]] de r. α perpendicular a π: o normal de α é ortogonal ao normal [[n]] de π.",
     "Então **[[n]]α = [[v]] × [[n]]π**.",
@@ -140,7 +165,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l6q10a"],
+   "ids": [
+    "ga-s5-l6q10a"
+   ],
    "decore": [
     "Plano que contém duas retas concorrentes: **[[n]] = [[v₁]] × [[v₂]]**, produto vetorial das duas direções.",
     "Reta dada por duas igualdades, como x = 2y e z = 7: chame y de s. Fica x = 2s, y = s, z = 7, de direção (2, 1, 0).",
@@ -153,7 +180,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l6q10b"],
+   "ids": [
+    "ga-s5-l6q10b"
+   ],
    "decore": [
     "Parte de [[v]] ortogonal ao plano (na direção do normal): **[[v₂]] = ([[v]]·[[n]]) / ([[n]]·[[n]]) · [[n]]**.",
     "Parte paralela ao plano: **[[v₁]] = [[v]] − [[v₂]]**. Vale **[[v]] = [[v₁]] + [[v₂]]**.",
@@ -166,7 +195,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q3-04"],
+   "ids": [
+    "ga-s5-av2-t1-q3-04"
+   ],
    "decore": [
     "Reta com reta, direções múltiplas: com ponto comum, coincidentes; sem ponto comum, paralelas distintas. Não múltiplas: coplanares, concorrentes; não coplanares, reversas.",
     "Reta com plano: **[[v]]·[[n]] ≠ 0**, concorrentes. **[[v]]·[[n]] = 0** com ponto dentro do plano, contida; com ponto fora, paralelos.",
@@ -179,7 +210,10 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q3-05", "ga-s5-av2-t1-q3-07"],
+   "ids": [
+    "ga-s5-av2-t1-q3-05",
+    "ga-s5-av2-t1-q3-07"
+   ],
    "decore": [
     "Ortogonais: direções com **[[u]]·[[v]] = 0**, se cruzando ou não.",
     "Perpendiculares: ortogonais **e concorrentes** (têm ponto comum).",
@@ -192,7 +226,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q3-06"],
+   "ids": [
+    "ga-s5-av2-t1-q3-06"
+   ],
    "decore": [
     "Reta contida no plano pede **dois testes**: um ponto da reta zera a equação do plano, e **[[v]]·[[n]] = 0**.",
     "Igualdade de frações: chame o valor comum de t e isole x, y e z."
@@ -204,7 +240,10 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q3-08", "ga-s5-av2-t1-q3-09"],
+   "ids": [
+    "ga-s5-av2-t1-q3-08",
+    "ga-s5-av2-t1-q3-09"
+   ],
    "decore": [
     "Planos ortogonais: **[[n₁]]·[[n₂]] = 0**. O termo independente não entra.",
     "Plano perpendicular a dois planos: normal **[[n₁]] × [[n₂]]**.",
@@ -217,7 +256,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q3-10"],
+   "ids": [
+    "ga-s5-av2-t1-q3-10"
+   ],
    "decore": [
     "Reversas: sem ponto comum e não paralelas, com **[[AB]]·([[u]] × [[v]]) ≠ 0**.",
     "Retas coplanares (cabem num mesmo plano): **[[AB]]·([[u]] × [[v]]) = 0**."
@@ -228,7 +269,11 @@
    ]
   },
   {
-   "ids": ["ga-s5-l7q1a", "ga-s5-l7q1e", "ga-s5-av2-t1-q4-07"],
+   "ids": [
+    "ga-s5-l7q1a",
+    "ga-s5-l7q1e",
+    "ga-s5-av2-t1-q4-07"
+   ],
    "decore": [
     "Ângulo entre retas: **cos θ = |[[u]]·[[v]]| / (‖[[u]]‖·‖[[v]]‖)**, com θ entre 0° e 90°.",
     "Só as direções entram. Os pontos de partida não entram.",
@@ -242,7 +287,11 @@
    ]
   },
   {
-   "ids": ["ga-s5-l7q1b", "ga-s5-l7q1f", "ga-s5-l7q8"],
+   "ids": [
+    "ga-s5-l7q1b",
+    "ga-s5-l7q1f",
+    "ga-s5-l7q8"
+   ],
    "decore": [
     "Ângulo entre reta e plano: **sen θ = |[[v]]·[[n]]| / (‖[[v]]‖·‖[[n]]‖)**, com θ entre 0° e 90°. É **seno**, não cosseno.",
     "[[v]] múltiplo de [[n]]: θ = 90°, reta perpendicular ao plano. **[[v]]·[[n]] = 0**: θ = 0°.",
@@ -255,7 +304,11 @@
    ]
   },
   {
-   "ids": ["ga-s5-l7q1c", "ga-s5-l7q1d", "ga-s5-l7q2"],
+   "ids": [
+    "ga-s5-l7q1c",
+    "ga-s5-l7q1d",
+    "ga-s5-l7q2"
+   ],
    "decore": [
     "Ângulo entre planos: **cos θ = |[[n₁]]·[[n₂]]| / (‖[[n₁]]‖·‖[[n₂]]‖)**, com θ entre 0° e 90°.",
     "Plano perpendicular a um vetor [[w]] tem **[[n]] = [[w]]**. O ponto do plano não entra no ângulo.",
@@ -269,7 +322,10 @@
    ]
   },
   {
-   "ids": ["ga-s5-l7q3", "ga-s5-av2-t1-q4-04"],
+   "ids": [
+    "ga-s5-l7q3",
+    "ga-s5-av2-t1-q4-04"
+   ],
    "decore": [
     "Seta de comprimento 1: as coordenadas são os cossenos dos ângulos com os eixos, **(cos α, cos β, cos γ)** para x, y e z.",
     "Os quadrados somam 1: **cos²α + cos²β + cos²γ = 1**.",
@@ -283,7 +339,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l7q4"],
+   "ids": [
+    "ga-s5-l7q4"
+   ],
    "decore": [
     "Ângulo entre reta e plano: **sen θ = |[[v]]·[[n]]| / (‖[[v]]‖·‖[[n]]‖)**.",
     "Normais dos planos coordenados: plano xy, **(0, 0, 1)**; plano xz, **(0, 1, 0)**; plano yz, **(1, 0, 0)**.",
@@ -296,7 +354,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l7q5"],
+   "ids": [
+    "ga-s5-l7q5"
+   ],
    "decore": [
     "Projeção ortogonal no plano xy: **zere o z** dos pontos, (x, y, z) vira (x, y, 0).",
     "O ângulo entre uma reta e a sua projeção no plano é o ângulo da reta com o plano.",
@@ -309,7 +369,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l7q6"],
+   "ids": [
+    "ga-s5-l7q6"
+   ],
    "decore": [
     "Reta dada por dois planos: a direção é **[[v]] = [[n₁]] × [[n₂]]**, porque a reta faz 90° com as duas normais.",
     "Eixo das cotas é o **eixo z**, direção **(0, 0, 1)**. Abscissa é x e ordenada é y.",
@@ -322,7 +384,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-l7q7"],
+   "ids": [
+    "ga-s5-l7q7"
+   ],
    "decore": [
     "Ângulo entre retas: **cos θ = |[[u]]·[[v]]| / (‖[[u]]‖·‖[[v]]‖)**. Valor notável: **cos 30° = √3/2**.",
     "Reta dada como y = ax + b, z = cx + d: a direção é **(1, a, c)**, porque x anda 1.",
@@ -335,7 +399,10 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q4-05", "ga-s5-av2-t1-q4-06"],
+   "ids": [
+    "ga-s5-av2-t1-q4-05",
+    "ga-s5-av2-t1-q4-06"
+   ],
    "decore": [
     "Ângulo entre planos: **cos θ = |[[n₁]]·[[n₂]]| / (‖[[n₁]]‖·‖[[n₂]]‖)**, com θ entre 0 e π/2.",
     "Normais paralelas: **cos = 1**, θ = 0°. Normais perpendiculares: **cos = 0**, θ = 90°."
@@ -347,7 +414,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q4-08"],
+   "ids": [
+    "ga-s5-av2-t1-q4-08"
+   ],
    "decore": [
     "Vetor da diagonal: **final − começo**. Por exemplo, [[EC]] = C − E.",
     "Ângulo entre as retas: **cos θ = |[[u]]·[[v]]| / (‖[[u]]‖·‖[[v]]‖)**, com módulo.",
@@ -360,7 +429,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q5-04"],
+   "ids": [
+    "ga-s5-av2-t1-q5-04"
+   ],
    "decore": [
     "Distância entre retas reversas: **d = |[[AB]]·([[u]] × [[v]])| / ‖[[u]] × [[v]]‖**, com A em r e B em s.",
     "Numerador: volume da caixa. Denominador: área da base.",
@@ -374,7 +445,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q5-05"],
+   "ids": [
+    "ga-s5-av2-t1-q5-05"
+   ],
    "decore": [
     "Normais paralelos: **[[n₂]] = k[[n₁]]**. Dividindo π₂ por k, os dois planos ficam com os mesmos a, b, c.",
     "Se os termos d ficam iguais, é o mesmo plano. Se ficam diferentes, são paralelos distintos.",
@@ -387,7 +460,10 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q5-06", "ga-s5-av2-t1-q5-07"],
+   "ids": [
+    "ga-s5-av2-t1-q5-06",
+    "ga-s5-av2-t1-q5-07"
+   ],
    "decore": [
     "Distância de ponto a plano, com π escrito como ax + by + cz + d = 0 (constante à direita passa trocando o sinal): **d(P, π) = |ax₀ + by₀ + cz₀ + d| / √(a² + b² + c²)**.",
     "Ponto de uma reta, com parâmetro t, tem a forma P(t). Na fórmula, a expressão em t fica dentro do módulo.",
@@ -402,7 +478,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q5-08"],
+   "ids": [
+    "ga-s5-av2-t1-q5-08"
+   ],
    "decore": [
     "Ponto P equidistante de A e B: **|PA|² = |PB|²**. Compare os quadrados, sem raiz.",
     "Ponto da reta com parâmetro: P(t) = ponto + t · direção.",
@@ -415,7 +493,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q5-09"],
+   "ids": [
+    "ga-s5-av2-t1-q5-09"
+   ],
    "decore": [
     "Três planos que se cortam numa reta: **π₃ = α·π₁ + β·π₂**, na linha inteira, inclusive o termo final.",
     "Direção da reta de π₁ e π₂: **[[n₁]] × [[n₂]]**. O normal de π₃ tem de ser perpendicular a ela.",
@@ -429,7 +509,9 @@
    ]
   },
   {
-   "ids": ["ga-s5-av2-t1-q5-10"],
+   "ids": [
+    "ga-s5-av2-t1-q5-10"
+   ],
    "decore": [
     "Ponto P = (x, y, z) equidistante de A e B: **|PA|² = |PB|²**.",
     "Ponto médio de AB: **(A + B)/2**."

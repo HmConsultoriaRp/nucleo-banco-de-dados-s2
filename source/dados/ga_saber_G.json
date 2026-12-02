@@ -458,9 +458,9 @@
         "Hipérbole: o termo positivo vem primeiro, e a letra dele dá o eixo real."
       ],
       "dicas": [
-        "Eleve o número do plano ao quadrado e depois divida pelo denominador: com outros números, 6²/9 = 36/9 = 4, e não 6/9.",
+        "Eleve o número do plano ao quadrado e depois divida pelo denominador: com outros números, 15²/25 = 225/25 = 9, e não 15/25.",
         "Ao dividir por um número N, o denominador de cada termo fica multiplicado por N.",
-        "Exemplo com outros números: x²/9 + y²/25 = z² com x = 6 dá z² − y²/25 = 4, e então z²/4 − y²/100 = 1."
+        "Exemplo com outros números: x²/25 + y²/36 = z² com x = 15 dá z² − y²/36 = 9, e então z²/9 − y²/324 = 1."
       ]
     },
     {
