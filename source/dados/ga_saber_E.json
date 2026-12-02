@@ -1,0 +1,643 @@
+{
+ "disciplina": "ga",
+ "saber": [
+  {
+   "ids": ["ga-s6-l9q1a", "ga-s6-l9q1b", "ga-s6-av3-t1-q1-04"],
+   "decore": [
+    "Equação reduzida da circunferência de centro (a, b) e raio r: **(x − a)² + (y − b)² = r²**.",
+    "Equação geral (tudo do lado esquerdo, igual a zero): **x² + y² − 2ax − 2by + (a² + b² − r²) = 0**. A constante que estava à direita troca de sinal ao passar."
+   ],
+   "dicas": [
+    "O centro entra com o sinal trocado dentro do parêntese: centro com coordenada negativa vira \"+\" no parêntese.",
+    "À direita vai r², não r. Raio 5, por exemplo, deixa 25 do lado direito.",
+    "Conferência rápida: os coeficientes de x e de y na geral são −2a e −2b. Exemplo com outros números: centro (2, −1) e r = 4 dão x² + y² − 4x + 2y − 11 = 0, pois 4 + 1 − 16 = −11."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q1c"],
+   "decore": [
+    "Reduzida: **(x − a)² + (y − b)² = r²**. Com r = √k, o lado direito é **r² = k** (a raiz some ao elevar ao quadrado).",
+    "Geral: **x² + y² − 2ax − 2by + (a² + b² − r²) = 0**."
+   ],
+   "dicas": [
+    "Fração se soma com denominador comum. Exemplo com outros números: centro (1/3, 1/2) e r = 1 dão 1/9 + 1/4 − 1 = 4/36 + 9/36 − 36/36 = −23/36.",
+    "Os coeficientes de x e de y na geral são −2a e −2b: dobre a fração e troque o sinal.",
+    "Não deixe √ no lado direito da reduzida nem na constante da geral."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q2a", "ga-s6-l9q2b", "ga-s6-l9q2c"],
+   "decore": [
+    "Na geral **x² + y² + Dx + Ey + F = 0**, o centro é **(−D/2, −E/2)**.",
+    "O raio vem de **r² = (D/2)² + (E/2)² − F**, e r é a raiz desse número. Vale só com x² e y² de coeficiente 1."
+   ],
+   "dicas": [
+    "O centro é a metade do coeficiente, com o sinal trocado. Termo que não aparece vale zero (centro com essa coordenada 0).",
+    "O F entra com o sinal que tem: F negativo AUMENTA o r². Termo solto positivo diminui.",
+    "O número que você calculou é r², não r. Falta tirar a raiz.",
+    "Exemplo com outros números: x² + y² − 6x + 2y − 6 = 0 dá centro (3, −1) e r² = 9 + 1 + 6 = 16, então r = 4."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q2d", "ga-s6-l9q2e"],
+   "decore": [
+    "Reduzida: **(x − a)² + (y − b)² = r²**. O centro é (a, b) e o raio é a raiz do lado direito."
+   ],
+   "dicas": [
+    "Parêntese com \"+\" esconde centro negativo: (x + 2) = (x − (−2)), logo a = −2. Parêntese com \"−\" mostra o centro como está.",
+    "O número do lado direito é r². O raio é a raiz dele.",
+    "Exemplo com outros números: (x + 2)² + (y − 5)² = 49 dá centro (−2, 5) e raio 7."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q3"],
+   "decore": [
+    "Raio ao quadrado = distância² do centro a um ponto da circunferência: **r² = (x_P − a)² + (y_P − b)²**.",
+    "Reduzida: **(x − a)² + (y − b)² = r²**. Geral: **x² + y² − 2ax − 2by + (a² + b² − r²) = 0**."
+   ],
+   "dicas": [
+    "O ponto dado só serve para medir o raio. O centro continua sendo o que o enunciado deu.",
+    "Não precisa tirar a raiz: a equação pede r². Exemplo com outros números: centro (0, 1) e ponto (3, 5) dão r² = 9 + 16 = 25.",
+    "Conferência: coloque o ponto na equação reduzida. Os dois lados têm de dar o mesmo número."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q4"],
+   "decore": [
+    "Concêntricas = mesmo centro. Na geral x² + y² + Dx + Ey + F = 0: centro **(−D/2, −E/2)** e **r² = (D/2)² + (E/2)² − F**.",
+    "Dobro do raio: **r' = 2r**, e então **r'² = 4r²**."
+   ],
+   "dicas": [
+    "Cada equação fornece uma coisa: o centro vem de uma e o raio vem da outra. Não misture.",
+    "Dobrar o raio multiplica r² por 4, não por 2. Exemplo: raio 5 dobra para 10, e r² vai de 25 para 100.",
+    "Primeiro ache o raio da circunferência de referência, dobre, e só depois eleve ao quadrado."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q5"],
+   "decore": [
+    "Duas circunferências em forma geral, subtraídas, cancelam x² + y² e deixam uma **reta**. Os pontos de interseção estão nessa reta.",
+    "Depois substitua a reta (isole y ou x) em UMA das circunferências e resolva a equação de 2º grau."
+   ],
+   "dicas": [
+    "Desenvolva primeiro a equação que está na forma reduzida, para as duas ficarem na geral.",
+    "Na subtração, mude o sinal de TODOS os termos da segunda equação.",
+    "Confira cada ponto encontrado nas DUAS equações originais. Exemplo com outros números: x² + y² − 4 = 0 e x² + y² − 2x − 4 = 0 dão 2x = 0, logo x = 0 e y = ±2; (0, 2) serve nas duas.",
+    "Duas soluções: 2 pontos. Uma: tangentes. Nenhuma: não se cruzam."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q6"],
+   "decore": [
+    "Centro = ponto médio das extremidades do diâmetro: **((x₁ + x₂)/2, (y₁ + y₂)/2)**.",
+    "Diâmetro d = **√((x₂ − x₁)² + (y₂ − y₁)²)**. Raio é metade: **r = d/2**, e portanto **r² = d²/4**."
+   ],
+   "dicas": [
+    "r² = d²/4: divida por 4, não por 2.",
+    "Cuidado com os sinais ao somar coordenadas negativas no ponto médio.",
+    "Exemplo com outros números: extremidades (0, 0) e (6, 8) dão centro (3, 4), d² = 36 + 64 = 100 e r² = 25.",
+    "Conferência: a distância do centro a cada extremidade tem de ser a mesma."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q7"],
+   "decore": [
+    "O centro está à mesma distância dos três pontos. Caminho 1: ponha cada ponto em **x² + y² + Dx + Ey + F = 0** e resolva o sistema 3 × 3 em D, E e F.",
+    "Caminho 2: o centro está na mediatriz de cada corda. Dois pontos com o mesmo y põem o centro no meio dos x deles.",
+    "Depois: centro **(−D/2, −E/2)** e **r² = (D/2)² + (E/2)² − F**."
+   ],
+   "dicas": [
+    "Procure primeiro pontos com a mesma coordenada: eles entregam uma coordenada do centro sem sistema.",
+    "Exemplo com outros números: pontos (0, 0), (6, 0) e (0, 8) dão F = 0, D = −6 e E = −8, com centro (3, 4) e r = 5.",
+    "Conferência: os três pontos têm de satisfazer a equação final, e o raio é a distância do centro a qualquer um deles."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q8"],
+   "decore": [
+    "Completando quadrados em x² + y² + Dx + Ey + F = 0: **r² = (D/2)² + (E/2)² − F**.",
+    "É circunferência se **r² > 0**. Se r² = 0, é um único ponto. Se r² < 0, é o conjunto vazio."
+   ],
+   "dicas": [
+    "O F é o número solto inteiro, com o k dentro. Aqui F não é só k.",
+    "Ao isolar k na desigualdade, confira o sentido do sinal. Exemplo com outros números: x² + y² − 2x + k = 0 dá r² = 1 − k, e 1 − k > 0 pede k < 1.",
+    "Teste: com um k fora da faixa, o r² dá zero ou negativo."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q9a"],
+   "decore": [
+    "Elipse centrada na origem com focos no eixo x: **x²/a² + y²/b² = 1**, com **a² = b² + c²**.",
+    "Eixo maior = **2a**. Distância focal = **2c**. O a² é o maior denominador."
+   ],
+   "dicas": [
+    "O enunciado dá o comprimento do eixo, que é 2a. Divida por 2 antes de usar.",
+    "Os focos mostram c diretamente (a distância da origem a um foco).",
+    "Exemplo com outros números: focos (±3, 0) e eixo maior 10 dão a = 5, c = 3 e b² = 25 − 9 = 16, ou seja, x²/25 + y²/16 = 1.",
+    "Conferência: a tem de ser maior que c."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q9b"],
+   "decore": [
+    "Vértices (±p, 0) e (0, ±q): **x²/p² + y²/q² = 1**. Os denominadores são os semieixos ao QUADRADO.",
+    "A elipse tem 4 vértices. O maior denominador é o a²."
+   ],
+   "dicas": [
+    "Aqui não há foco: não precisa de c nem de a² = b² + c².",
+    "O vértice sobre o eixo x define o denominador de x². O vértice sobre o eixo y define o denominador de y².",
+    "Exemplo com outros números: vértices (±5, 0) e (0, ±1) dão x²/25 + y²/1 = 1.",
+    "Conferência: cada vértice, colocado na equação, dá 1."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q9c"],
+   "decore": [
+    "Centro = ponto médio dos focos. **c** = distância do centro a um foco. Eixo maior = **2a**.",
+    "**a² = b² + c²**. Com os focos na horizontal: **(x − h)²/a² + (y − k)²/b² = 1**."
+   ],
+   "dicas": [
+    "A distância entre os focos é 2c, não c: divida por 2.",
+    "O a² (o maior) vai sob a variável do eixo onde estão os focos. Aqui, os focos estão na mesma altura.",
+    "Exemplo com outros números: focos (0, 1) e (0, 7), eixo maior 10. Centro (0, 4), c = 3, a = 5 e b² = 16: x²/16 + (y − 4)²/25 = 1."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q9d"],
+   "decore": [
+    "Distância do centro ao vértice do eixo MENOR = **b**. Distância focal = **2c**. **a² = b² + c²**.",
+    "O eixo maior é perpendicular ao eixo menor."
+   ],
+   "dicas": [
+    "O vértice dado é do eixo menor: ele dá b, não a. O a você calcula.",
+    "A direção do centro até esse vértice é a do eixo menor. O eixo maior fica na direção perpendicular, e o a² vai sob essa variável.",
+    "Exemplo com outros números: centro (0, 0), vértice do eixo menor (0, 3) e distância focal 8 dão b = 3, c = 4 e a² = 25. O eixo menor é vertical, então o maior é horizontal: x²/25 + y²/9 = 1."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q9e"],
+   "decore": [
+    "Eixo menor = **2b**, então **b² = (eixo menor/2)²**. **c** = distância do centro ao foco. **a² = b² + c²**.",
+    "Frações: (1/3)² = 1/9. Denominador fracionário é aceito na equação."
+   ],
+   "dicas": [
+    "Divida o comprimento do eixo por 2 ANTES de elevar ao quadrado. Exemplo: eixo menor 3 dá b = 3/2 e b² = 9/4.",
+    "A posição do foco em relação ao centro diz se o eixo maior é horizontal ou vertical, e o a² vai sob essa variável.",
+    "Some frações com denominador comum: se b² = 1/9 e c² = 2, escreva c² como 18/9 antes de somar (dá 19/9)."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q10"],
+   "decore": [
+    "**x²/p² + y²/q² = 1**: vértices (±p, 0) e (0, ±q). O maior denominador diz qual eixo é o maior.",
+    "Focos no eixo maior, a **c = √(maior denominador − menor denominador)** do centro."
+   ],
+   "dicas": [
+    "Os focos ficam no eixo MAIOR e dentro da elipse (c é menor que a).",
+    "Não troque os eixos: o denominador de x² manda na largura, o de y² manda na altura.",
+    "Exemplo com outros números: x²/25 + y²/16 = 1 é deitada, com vértices (±5, 0) e (0, ±4) e focos (±3, 0)."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q11a", "ga-s6-l9q11b"],
+   "decore": [
+    "Forma canônica: igual a 1. Passe o termo solto para a direita e divida tudo por ele: **Ax² + By² = C vira x²/(C/A) + y²/(C/B) = 1**.",
+    "Vértices (±√denominador de x², 0) e (0, ±√denominador de y²). Focos no eixo do maior denominador, com **c² = maior − menor**."
+   ],
+   "dicas": [
+    "O termo solto muda de sinal ao passar para o outro lado.",
+    "O coeficiente maior fica com o denominador MENOR. Exemplo com outros números: 25x² + 4y² − 100 = 0 vira x²/4 + y²/25 = 1 (eixo maior vertical).",
+    "Divida os DOIS termos pelo número, não só um deles.",
+    "Conferência: c² (maior menos menor) tem de dar um número positivo."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q11c", "ga-s6-l9q11d", "ga-s6-av3-t1-q1-07"],
+   "decore": [
+    "Completar quadrado: **A(x² + Dx) = A(x + D/2)² − A·D²/4**. Fatore o coeficiente de x² (e o de y²) antes de completar.",
+    "Depois divida pela constante para ter 1. Centro (h, k). No eixo do maior denominador ficam 2 vértices, a ±a do centro, e os focos, a ±c, com **c² = a² − b²**. No outro eixo ficam os outros 2 vértices, a ±b do centro."
+   ],
+   "dicas": [
+    "Ao completar dentro do parêntese com fator A na frente, o que você somou vale A vezes: compense do outro lado A·(D/2)².",
+    "Exemplo com outros números: 4x² + 9y² − 16x + 18y − 11 = 0 vira 4(x − 2)² + 9(y + 1)² = 36, ou (x − 2)²/9 + (y + 1)²/4 = 1.",
+    "Os focos ficam sobre o eixo maior, somando e subtraindo c da coordenada certa do centro (a que varia ao longo do eixo).",
+    "Conferência: o centro tem de ser o meio entre os dois focos."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l9q12"],
+   "decore": [
+    "Substitua o ponto (x₀, y₀) em x²/p² + y²/q² = 1. Com **u = 1/p²** e **v = 1/q²**, vira **u·x₀² + v·y₀² = 1**, linear em u e v.",
+    "Duas incógnitas, dois pontos: sistema 2 × 2. No fim, **p = 1/√u** e **q = 1/√v**."
+   ],
+   "dicas": [
+    "Eleve ao quadrado a coordenada INTEIRA, com a raiz: (√7/2)² = 7/4.",
+    "Multiplique uma equação por um número para igualar os coeficientes de u e subtraia.",
+    "Depois de achar u e v, não pare: u e v são 1/p² e 1/q², não p e q.",
+    "Conferência: coloque p e q nos dois pontos."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q1-05"],
+   "decore": [
+    "Elipse (x − h)²/a² + (y − k)²/b² = 1 vai de **h − √A até h + √A** em x e de **k − √B até k + √B** em y. Os semieixos são as RAÍZES dos denominadores (o maior deles é o a).",
+    "Tangente ao eixo y (x = 0): a distância do centro ao eixo, |h|, é igual ao semieixo horizontal, √A. Tangente ao eixo x (y = 0): |k| é igual ao semieixo vertical, √B."
+   ],
+   "dicas": [
+    "Complete os quadrados e divida para ter 1 antes de ler h, k, a e b.",
+    "Estar no terceiro quadrante não impede de encostar nos eixos: o que decide é a comparação do semieixo com a distância ao eixo.",
+    "Exemplo com outros números: (x − 3)²/4 + (y − 2)²/9 = 1 vai de x = 1 a 5 (não toca x = 0) e de y = −1 a 5 (cruza y = 0).",
+    "Tangente toca num ponto só: se a faixa passa do eixo, a curva corta; se não chega, não toca."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q1-06"],
+   "decore": [
+    "Elipse na forma reduzida: **(x − h)²/A + (y − k)²/B = 1**. O **a² é o MAIOR denominador**.",
+    "Circunferência de centro C e raio a: **(x − h)² + (y − k)² = a²**."
+   ],
+   "dicas": [
+    "Complete os quadrados e divida o lado direito para ficar 1. Só então escolha o maior denominador.",
+    "O maior denominador pode estar embaixo de y². Não assuma que o primeiro é o a².",
+    "Na equação da circunferência entra r² = a², que já é o próprio denominador. Não tire a raiz de novo.",
+    "Exemplo com outros números: (x − 1)²/16 + (y + 2)²/9 = 1 dá circunferência (x − 1)² + (y + 2)² = 16."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q1-08"],
+   "decore": [
+    "Distância do centro ao vértice do eixo MAIOR = **a**. Distância focal = **2c**. **b² = a² − c²**.",
+    "Para a geral: multiplique a reduzida pelo mmc dos denominadores, desenvolva e passe tudo para a esquerda."
+   ],
+   "dicas": [
+    "Vértice com o mesmo x do centro: eixo maior vertical, e o a² vai sob (y − k)².",
+    "Multiplique TODOS os termos pelo mmc, inclusive o 1 do lado direito.",
+    "Exemplo com outros números: centro (0, 0), vértice (0, 5) e distância focal 6 dão a = 5, c = 3, b² = 16 e x²/16 + y²/25 = 1, isto é, 25x² + 16y² − 400 = 0.",
+    "Conferência: o vértice dado tem de satisfazer a equação final."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q1a"],
+   "decore": [
+    "Hipérbole com focos no eixo x, centro na origem: **x²/a² − y²/b² = 1**, com **c² = a² + b²**.",
+    "Eixo real = **2a**. Distância focal = **2c**."
+   ],
+   "dicas": [
+    "O eixo real dado é 2a. Divida por 2 antes de usar.",
+    "Na hipérbole b² = c² − a² (na elipse é o contrário: a² − c²). Aqui o c é maior que o a.",
+    "Exemplo com outros números: focos (±5, 0) e eixo real 6 dão a = 3, c = 5 e b² = 16: x²/9 − y²/16 = 1."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q1b"],
+   "decore": [
+    "Os vértices REAIS ficam no eixo do termo positivo, a distância **a** do centro. Os imaginários dão **b**.",
+    "Com o eixo real sobre y: **−x²/b² + y²/a² = 1**. Com o eixo real sobre x: **x²/a² − y²/b² = 1**."
+   ],
+   "dicas": [
+    "O a² fica sob o termo positivo, e esse termo é o da variável do eixo dos vértices reais.",
+    "Não decida o formato pela posição na equação, e sim pelo eixo dos vértices reais.",
+    "Exemplo com outros números: vértices reais (±2, 0) e imaginários (0, ±5) dão x²/4 − y²/25 = 1.",
+    "Conferência: um vértice real satisfaz a equação; um imaginário, não."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q1c"],
+   "decore": [
+    "Centro = ponto médio dos focos. **c** = distância do centro a um foco. Eixo transverso (real) = **2a**. **c² = a² + b²**.",
+    "Focos na horizontal: **(x − h)²/a² − (y − k)²/b² = 1**."
+   ],
+   "dicas": [
+    "Eixo transverso é o eixo real: o comprimento dele é 2a.",
+    "Na hipérbole c é maior que a. Se der o contrário, você trocou algo.",
+    "Exemplo com outros números: focos (−1, 4) e (5, 4), eixo transverso 4. Centro (2, 4), c = 3, a = 2 e b² = 5: (x − 2)²/4 − (y − 4)²/5 = 1."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q1d"],
+   "decore": [
+    "Vértice real na mesma vertical do centro: eixo real vertical, **(y − k)²/a² − (x − h)²/b² = 1**.",
+    "**a** = distância centro–vértice. Distância focal = **2c**. **b² = c² − a²**."
+   ],
+   "dicas": [
+    "O termo positivo é o de y. A ordem em que você escreve os dois termos não muda a curva.",
+    "Distância focal é 2c: divida por 2.",
+    "Exemplo com outros números: centro (1, −2), vértice (1, 1) e distância focal 10 dão a = 3, c = 5 e b² = 16: (y + 2)²/9 − (x − 1)²/16 = 1."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q2"],
+   "decore": [
+    "Hipérbole **(x − h)²/a² − (y − k)²/b² = 1**: centro (h, k), vértices (h ± a, k), focos (h ± c, k), com c² = a² + b².",
+    "Assíntotas (eixo real horizontal): **y − k = ±(b/a)(x − h)**."
+   ],
+   "dicas": [
+    "O termo positivo diz para onde os ramos abrem: aqui, para os lados, saindo dos vértices.",
+    "Desenhe a caixa de lados 2a e 2b e trace as diagonais: elas são as assíntotas, passando pelo centro.",
+    "Exemplo com outros números: x²/4 − y²/9 = 1 tem vértices (±2, 0), focos (±√13, 0) e assíntotas y = ±(3/2)x.",
+    "Os ramos se aproximam das assíntotas, mas não cruzam."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q3a", "ga-s6-l10q3b"],
+   "decore": [
+    "Forma canônica: igual a 1. O **termo positivo** manda no eixo real; o a² é o denominador dele. **c² = a² + b²**.",
+    "Vértices reais a distância a do centro, no eixo real; imaginários a distância b, no outro.",
+    "Assíntotas: eixo real horizontal **y = ±(b/a)x**; eixo real vertical **y = ±(a/b)x**."
+   ],
+   "dicas": [
+    "O termo solto passa para a direita com o sinal trocado. Se ficar negativo, multiplique tudo por −1 antes de dividir, para o lado direito ser +1.",
+    "O coeficiente maior vira denominador menor. Exemplo com outros números: 9x² − 16y² − 144 = 0 vira x²/16 − y²/9 = 1, com a = 4, b = 3, c = 5 e assíntotas y = ±(3/4)x.",
+    "Eixo real sobre y: a inclinação das assíntotas é a/b, o inverso do outro caso.",
+    "Hipérbole tem 2 vértices reais; os imaginários não estão na curva."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q3c", "ga-s6-l10q3d"],
+   "decore": [
+    "Complete os quadrados com os coeficientes de fora: **A(x² + Dx) = A(x + D/2)² − A·D²/4**. Com A negativo, o sinal vai junto.",
+    "Depois divida para ter 1. Assíntotas: **y − k = ±(b/a)(x − h)** (eixo real horizontal) ou **y − k = ±(a/b)(x − h)** (vertical)."
+   ],
+   "dicas": [
+    "Fatorar um coeficiente negativo muda o sinal dentro do parêntese. Exemplo com outros números: −2y² + 8y = −2(y² − 4y) = −2(y − 2)² + 8. Ao somar 4 dentro do parêntese, você somou −2·4 = −8 à esquerda, então some −8 também à direita.",
+    "Exemplo com outros números: 4x² − y² − 8x + 2y − 1 = 0 vira 4(x − 1)² − (y − 1)² = 4, ou (x − 1)²/1 − (y − 1)²/4 = 1.",
+    "O sinal de mais fica no termo cuja variável mostra o eixo real: ele diz onde estão os vértices reais.",
+    "Conferência: os vértices reais e os focos ficam alinhados com o centro, na mesma reta do eixo real."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q4"],
+   "decore": [
+    "Com **u = 1/p²** e **v = 1/q²**, a equação −x²/p² + y²/q² = 1 vira **−u·x₀² + v·y₀² = 1** em cada ponto (x₀, y₀).",
+    "Sistema 2 × 2 em u e v. Depois **p = 1/√u** e **q = 1/√v**."
+   ],
+   "dicas": [
+    "Eleve ao quadrado a coordenada inteira: (√45/2)² = 45/4.",
+    "Cuidado com o sinal do u: ele vem negativo na equação.",
+    "Multiplique uma equação para igualar o coeficiente de u, e some ou subtraia para eliminar.",
+    "Tome p e q positivos (raiz positiva). u e v não são p e q."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q5"],
+   "decore": [
+    "Vértices (±a, 0): eixo real horizontal, **x²/a² − y²/b² = 1**, com a lido no vértice.",
+    "Assíntotas **y = ±(b/a)x**: a inclinação é b/a."
+   ],
+   "dicas": [
+    "Isole o y: 3y = 2x vira y = (2/3)x. A inclinação é b/a, não a/b.",
+    "Com a e a inclinação, b = a · inclinação. Exemplo com outros números: vértices (±6, 0) e inclinação 1/3 dão b = 2, e x²/36 − y²/4 = 1.",
+    "Na equação vão a² e b², os quadrados."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q6a"],
+   "decore": [
+    "x²/A + y²/B = 1 é **circunferência** quando **A = B** e os dois são positivos.",
+    "Elipse: A > 0 e B > 0 com A ≠ B. Hipérbole: um positivo e um negativo. Vazio: os dois negativos."
+   ],
+   "dicas": [
+    "Iguale os denominadores e resolva para k. Depois confira o sinal: o denominador tem de ser positivo.",
+    "Exemplo com outros números: x²/(k + 1) + y²/(2k − 3) = 1 pede k + 1 = 2k − 3, logo k = 4 (denominadores 5 e 5, positivos).",
+    "Se der denominadores iguais mas negativos, não é circunferência: é vazio."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q6b"],
+   "decore": [
+    "x²/A + y²/B = 1 é **elipse com focos no eixo x** quando **A > B > 0**.",
+    "Focos no eixo do maior denominador."
+   ],
+   "dicas": [
+    "São duas condições juntas: B positivo (e então A, que é maior, também) e A maior que B.",
+    "Resolva cada desigualdade e fique com o trecho comum.",
+    "Exemplo com outros números: x²/(k + 4) + y²/(2k) = 1 pede 2k > 0 e k + 4 > 2k, ou seja, 0 < k < 4.",
+    "Teste um valor no meio da faixa: o x² deve ter o maior denominador."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q6c"],
+   "decore": [
+    "x²/A + y²/B = 1 é **elipse com focos no eixo y** quando **B > A > 0**.",
+    "Focos no eixo do maior denominador."
+   ],
+   "dicas": [
+    "O denominador do y² deve ser o MAIOR. Confira também a positividade de A, o menor.",
+    "Exemplo com outros números: x²/(k + 4) + y²/(2k) = 1 pede 2k > k + 4 e k + 4 > 0, ou seja, k > 4.",
+    "Teste um valor da faixa: o y² deve ter o maior denominador."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q6d"],
+   "decore": [
+    "x²/A + y²/B = 1 é **hipérbole com focos no eixo x** quando **A > 0 e B < 0** (x² positivo, y² negativo).",
+    "Focos no eixo do termo positivo."
+   ],
+   "dicas": [
+    "Hipérbole: um denominador positivo e o outro negativo.",
+    "Cada denominador dá uma desigualdade: faça as duas e junte o trecho comum.",
+    "Exemplo com outros números: x²/(k + 4) + y²/(2k) = 1 pede k + 4 > 0 e 2k < 0, ou seja, −4 < k < 0.",
+    "Teste um valor da faixa: o sinal do y² fica negativo."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q6e"],
+   "decore": [
+    "x²/A + y²/B = 1 é **hipérbole com focos no eixo y** quando **B > 0 e A < 0** (y² positivo, x² negativo)."
+   ],
+   "dicas": [
+    "Escreva as duas condições em k e veja se alguma faixa de k satisfaz AS DUAS ao mesmo tempo.",
+    "Se as duas faixas não se cruzam, nenhum k serve: a resposta é \"nunca\".",
+    "Exemplo com outros números: x²/(k + 4) + y²/(2k) = 1 pede k < −4 e k > 0: nenhum k cumpre as duas. Mas nem sempre é \"nunca\": x²/(k − 2) + y²/(6 − k) = 1 pede k < 2 e k < 6, e vale para k < 2.",
+    "Os valores que deixam os dois denominadores positivos dão elipse (ou circunferência, se forem iguais). Um de cada sinal, com x² positivo, dá hipérbole com focos em x."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q6f"],
+   "decore": [
+    "x²/A + y²/B = 1 é o **conjunto vazio** quando **A < 0 e B < 0**: a soma de duas partes que nunca são positivas não pode dar 1."
+   ],
+   "dicas": [
+    "Os DOIS denominadores têm de ser negativos ao mesmo tempo. Resolva as duas desigualdades e fique com o trecho comum.",
+    "Exemplo com outros números: x²/(k + 4) + y²/(2k) = 1 pede k < −4 e k < 0, ou seja, k < −4.",
+    "Teste um valor da faixa: aparece x² dividido por negativo mais y² dividido por negativo igualando 1, que não tem solução real."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q7"],
+   "decore": [
+    "Lugares geométricos: **elipse** = soma das distâncias a dois focos constante. **Hipérbole** = módulo da diferença constante.",
+    "**Parábola** = distância a um foco igual à distância a uma reta (diretriz). **Circunferência** = distância a um único ponto constante."
+   ],
+   "dicas": [
+    "Associe soma ao barbante preso em dois pregos, esticado com o lápis: forma uma oval."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q8"],
+   "decore": [
+    "Distância de P = (x, y) a F = (f, g): **√((x − f)² + (y − g)²)**. Ao eixo y: **|x|**. À reta x = c: **|x − c|**.",
+    "Para identificar: depois de elevar ao quadrado e completar quadrados, dois quadrados com mesmo sinal é elipse (ou circunferência); sinais diferentes, hipérbole; um só quadrado, parábola."
+   ],
+   "dicas": [
+    "A distância ao eixo y é |x| (a coordenada x), não y.",
+    "\"O dobro\" multiplica a distância ao foco. Ao elevar ao quadrado, o 2 vira 4 e multiplica a parcela inteira (x − f)² + (y − g)².",
+    "Exemplo com outros números: distância a F = (1, 0) igual à distância à reta x = −1 dá (x − 1)² + y² = (x + 1)², isto é, y² = 4x, uma parábola.",
+    "Depois divida para ter 1 do lado direito antes de ler os denominadores."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q9"],
+   "decore": [
+    "Distância ao ponto F = (f, g): **√((x − f)² + (y − g)²)**. À reta vertical x = c: **|x − c|**.",
+    "Identifique a curva pelos quadrados que sobram: mesmo sinal, elipse; sinais diferentes, hipérbole; um quadrado só, parábola."
+   ],
+   "dicas": [
+    "Veja de que lado está o \"dobro\": o enunciado diz qual distância é duas vezes a outra. Esse 2 vira 4 ao elevar ao quadrado.",
+    "Junte tudo de um lado e complete o quadrado em x antes de dividir.",
+    "Exemplo com outros números: distância a F = (0, 2) igual à distância à reta y = −2 dá x² + (y − 2)² = (y + 2)², isto é, x² = 8y."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q10a", "ga-s6-l10q10b", "ga-s6-l10q10c"],
+   "decore": [
+    "Vértice na origem, eixo x: **y² = 4px**, foco **(p, 0)**, diretriz **x = −p**. Eixo y: **x² = 4py**, foco **(0, p)**, diretriz **y = −p**.",
+    "p negativo: abre para a esquerda (eixo x) ou para baixo (eixo y)."
+   ],
+   "dicas": [
+    "O foco e a diretriz ficam em lados opostos do vértice, à mesma distância. Diretriz dada, foco do outro lado.",
+    "Se der um ponto, substitua-o em y² = 4px (ou x² = 4py) para achar 4p.",
+    "Exemplo com outros números: foco (5, 0) dá y² = 20x. Diretriz x = 1 dá p = −1 e y² = −4x. Ponto (4, 2) com eixo de simetria y dá 16 = 4p · 2, então x² = 8y.",
+    "Para isolar: y² = 4px vira x = y²/(4p)."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q11a", "ga-s6-l10q11b", "ga-s6-l10q11c", "ga-s6-l10q11d", "ga-s6-l10q11e"],
+   "decore": [
+    "Quadrado em y: **(y − k)² = 4p(x − h)**, vértice (h, k), foco **(h + p, k)**, diretriz **x = h − p**.",
+    "Quadrado em x: **(x − h)² = 4p(y − k)**, vértice (h, k), foco **(h, k + p)**, diretriz **y = k − p**."
+   ],
+   "dicas": [
+    "A variável ao quadrado diz para que lado abre: quadrado em y abre para os lados; quadrado em x abre para cima ou para baixo.",
+    "Complete só o quadrado da variável que está ao quadrado. Passe o resto para o outro lado e fatore o coeficiente para ficar 4p(...).",
+    "Exemplo com outros números: x² + 6x − 8y + 1 = 0 vira (x + 3)² = 8(y + 1). Vértice (−3, −1), p = 2, foco (−3, 1) e diretriz y = −3.",
+    "p negativo: esquerda ou baixo. Vértice pode ser fracionário.",
+    "Conferência: o vértice fica no meio entre o foco e a diretriz."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q12"],
+   "decore": [
+    "Distância de P = (x, y) a F = (f, g): **√((x − f)² + (y − g)²)**. Distância ao eixo x: **|y|**.",
+    "Igualadas e elevadas ao quadrado: **(x − f)² + (y − g)² = y²**."
+   ],
+   "dicas": [
+    "O y² dos dois lados se cancela. Sobra um termo de 1º grau em y: é parábola.",
+    "A distância ao eixo x é |y|, não x.",
+    "Exemplo com outros números: F = (0, 2) dá x² + (y − 2)² = y², logo x² + 4 = 4y, ou y = x²/4 + 1.",
+    "Conferência: um ponto da resposta deve ficar à mesma distância do foco e do eixo."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q13"],
+   "decore": [
+    "Reta focal horizontal (eixo paralelo a Ox): **x = a·y² + b·y + c**.",
+    "Vértice em y = **−b/(2a)**. Para a forma reduzida, complete o quadrado em y."
+   ],
+   "dicas": [
+    "Cada ponto dá uma equação em a, b e c: sistema 3 × 3.",
+    "Dois pontos com o mesmo y² (como y = 5 e y = −5) ao serem subtraídos cancelam a e c e entregam b.",
+    "Exemplo com outros números: pontos (0, 0), (1, 1) e (0, 2) dão c = 0, a + b = 1 e 4a + 2b = 0, logo a = −1, b = 2 e x = −y² + 2y.",
+    "Conferência: os três pontos têm de satisfazer a equação final."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l10q14"],
+   "decore": [
+    "Conte os **quadrados**: nenhum quadrado, **reta**; um só quadrado, **parábola**.",
+    "Dois quadrados com sinal de mais (igual a 1): **elipse** (denominadores iguais: circunferência). Dois quadrados com **sinais opostos** (um +, um −): **hipérbole**."
+   ],
+   "dicas": [
+    "Olhe o EXPOENTE de cada letra antes de olhar os denominadores.",
+    "Se só uma letra está ao quadrado, é parábola, mesmo que a equação tenha frações.",
+    "Exemplo com outros números: x²/5 + y/2 = 1 é parábola; x²/3 + y²/3 = 1 é circunferência.",
+    "Para a circunferência, os denominadores têm de ser iguais; senão, é elipse."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q2-04"],
+   "decore": [
+    "**x²/a² − y²/b² = 1** tem assíntotas **y = ±(b/a)x**. **y²/a² − x²/b² = 1** tem **y = ±(a/b)x**."
+   ],
+   "dicas": [
+    "Aqui os denominadores já vêm como 5² e 4². Então a e b são os números dentro dos quadrados.",
+    "O termo positivo mostra o eixo real. Com o eixo real horizontal, o número do y² (o b) fica em cima: inclinação b/a.",
+    "Exemplo com outros números: x²/2² − y²/6² = 1 dá y = ±(6/2)x = ±3x."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q2-05"],
+   "decore": [
+    "Completar quadrados para achar o centro da elipse. O foco da parábola é esse centro.",
+    "A tangente à elipse num ponto extremo do eixo vertical é **horizontal** (y = constante). O **vértice da parábola é o ponto médio** entre foco e diretriz, e **p** é a distância do vértice ao foco.",
+    "Parábola de eixo vertical: **(x − h)² = 4p(y − k)**."
+   ],
+   "dicas": [
+    "A parábola abre do lado do foco, afastando-se da diretriz: com a diretriz abaixo do foco, abre para cima (p positivo).",
+    "Confirme se o ponto dado pertence à elipse e se é o extremo inferior ou superior.",
+    "Exemplo com outros números: foco (0, 0) e diretriz y = −6 dão vértice (0, −3), p = 3 e x² = 12(y + 3)."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q2-06"],
+   "decore": [
+    "Excentricidade **e = c/a**: circunferência e = 0; elipse 0 < e < 1; parábola e = 1; hipérbole e > 1.",
+    "Vértices: elipse 4, hipérbole 2, parábola 1. Elipse: soma das distâncias = 2a, a² = b² + c², a > c. Hipérbole: módulo da diferença = 2a, c² = a² + b², c > a. Parábola: distância ao foco = distância à diretriz. Circunferência: distância ao centro = r."
+   ],
+   "dicas": [
+    "Monte os quatro grupos e leve cada linha para o seu. Ao fim, confira que as 15 linhas foram usadas uma vez cada.",
+    "Comece pelas linhas mais claras (excentricidade e definição por distâncias) e deixe as de a, b, c para depois.",
+    "Linha que compara c com a: c menor que a é elipse; c maior que a é hipérbole."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q2-07"],
+   "decore": [
+    "x²/A + y²/B = 1 é **elipse** quando **A > 0 e B > 0**. Com **focos no eixo y**, **B > A** (o maior denominador fica sob y²).",
+    "Monte as desigualdades uma a uma e junte as faixas."
+   ],
+   "dicas": [
+    "São três condições: A > 0, B > 0 e B > A. A resposta é o trecho comum.",
+    "Ao passar termos com k para o outro lado, confira o sinal. Se dividir por número negativo, inverta o sentido da desigualdade.",
+    "Exemplo com outros números: x²/(k + 1) + y²/(10 − k) = 1 pede k > −1, k < 10 e 10 − k > k + 1 (k < 9/2), ou seja, −1 < k < 9/2.",
+    "Compare qual faixa é mais estreita: ela manda no limite."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q2-08"],
+   "decore": [
+    "Vértice = ponto médio entre foco e diretriz. **p** = distância do vértice ao foco.",
+    "Parábola de eixo horizontal: **(y − k)² = 4p(x − h)**, com **p com sinal**: p positivo abre para a direita, p negativo abre para a esquerda (mesma convenção da Lista 10, Q10 e Q11). A parábola **abre para o lado do foco**, e p = (x do foco) − (x do vértice). Escreva só 4p: o sinal já está dentro do p."
+   ],
+   "dicas": [
+    "O foco está de um lado da diretriz: a parábola abre para esse lado, afastando-se da diretriz.",
+    "Meça p a partir do vértice até o foco, não do foco até a diretriz (que dá 2p, em valor absoluto). O sinal de p vem do lado do foco.",
+    "Exemplo com outros números: foco (0, 1) e diretriz x = −4 dão vértice (−2, 1), p = 2 (foco à direita do vértice): (y − 1)² = 8(x + 2). Com o foco à esquerda do vértice, p seria negativo.",
+    "Para isolar o x: (y − k)² = 4p(x − h) vira x − h = (y − k)²/(4p), com o sinal de p já incluso."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q2-09"],
+   "decore": [
+    "Distância do centro ao vértice real = **a**. Distância focal = **2c**. **b² = c² − a²**.",
+    "Eixo real vertical: **(y − k)²/a² − (x − h)²/b² = 1**. Para a geral, multiplique pelo mmc, desenvolva e passe tudo para a esquerda."
+   ],
+   "dicas": [
+    "Vértice com o mesmo x do centro: eixo real vertical, termo positivo em y.",
+    "Multiplique TODOS os termos pelo mmc, incluindo o 1. Se o x² ficar negativo, você pode multiplicar a equação toda por −1 para a forma final.",
+    "Exemplo com outros números: centro (1, 2), vértice (1, 4) e distância focal 8 dão a = 2, c = 4, b² = 12 e x² − 3y² − 2x + 12y + 1 = 0.",
+    "Conferência: o vértice dado deve satisfazer a equação final."
+   ]
+  }
+ ]
+}

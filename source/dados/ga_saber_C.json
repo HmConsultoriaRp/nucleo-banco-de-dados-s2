@@ -1,0 +1,444 @@
+{
+ "disciplina": "ga",
+ "saber": [
+  {
+   "ids": ["ga-s5-l6q1"],
+   "decore": [
+    "Reta paralela a outra usa a **mesma direção** [[v]]; só o ponto muda.",
+    "Forma simétrica **(x − x₀)/a = (y − y₀)/b = (z − z₀)/c**: a direção é **(a, b, c)**, lida nos números de baixo.",
+    "Paramétricas: **x = x₀ + at, y = y₀ + bt, z = z₀ + ct**, com (x₀, y₀, z₀) o ponto da reta nova."
+   ],
+   "dicas": [
+    "Letra com menos na frente, como (4 − z)/5, é igual a (z − 4)/(−5): a direção fica com −5 nesse lugar.",
+    "A direção vem dos números de baixo, nunca dos números do ponto. O ponto da reta nova é o do enunciado, não o da reta dada.",
+    "Conferência: t = 0 tem de devolver o ponto do enunciado, e os números que multiplicam t têm de ser a direção, com os sinais."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l6q2"],
+   "decore": [
+    "Ponto de interseção de duas retas: iguale as coordenadas, **com parâmetros de nomes diferentes** (aqui k e λ), e ache os dois.",
+    "Reta paralela a r tem a **direção de r**: os números que multiplicam o parâmetro de r.",
+    "Reta nova = **ponto de interseção + t · direção de r**."
+   ],
+   "dicas": [
+    "Comece pela coordenada mais fácil. Se numa das retas uma coordenada não tem parâmetro (por exemplo y = 5), igualar essa coordenada já entrega o parâmetro da outra.",
+    "Depois de achar um parâmetro, confira o ponto nas três coordenadas das duas retas. Se uma falhar, as retas não se cruzam.",
+    "Não misture: o ponto sai de l e de m; a direção sai de r."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l6q3", "ga-s5-l6q4"],
+   "decore": [
+    "Plano **ax + by + cz + d = 0** tem vetor normal (o prego) **[[n]] = (a, b, c)**.",
+    "Plano paralelo a outro usa o **mesmo [[n]]**; só o d muda.",
+    "Plano perpendicular a uma reta usa a **direção da reta como [[n]]**.",
+    "Para achar d: ponha o ponto do plano na equação. **d = −(a·x₀ + b·y₀ + c·z₀)**."
+   ],
+   "dicas": [
+    "Guarde o sinal de cada coeficiente: −x entra como −1 no normal.",
+    "O d do plano dado não serve para o plano novo. Calcule o d de novo com o ponto do enunciado.",
+    "Várias alternativas têm o mesmo normal e só diferem no d: a decisão está na conta do d, com o sinal certo.",
+    "Conferência: ponha o ponto do enunciado na equação final. Tem de dar 0."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l6q5a", "ga-s5-l6q6a", "ga-s5-l6q6e"],
+   "decore": [
+    "Duas retas com direções [[u]] e [[v]]. Se **[[u]] = λ[[v]]** (múltiplas): paralelas distintas, ou coincidentes se um ponto de uma estiver na outra.",
+    "Direções **não** múltiplas: concorrentes se forem coplanares (**[[AB]]·([[u]] × [[v]]) = 0**, com A em r e B em s); reversas se esse produto for **≠ 0**.",
+    "Concorrentes com **[[u]]·[[v]] = 0**: perpendiculares."
+   ],
+   "dicas": [
+    "Primeiro compare as direções, coordenada por coordenada: o fator tem de ser o mesmo nas três.",
+    "Direções múltiplas: o desempate é testar um ponto de uma reta na outra. Se encaixa, coincidentes; se não, paralelas distintas.",
+    "Direções não múltiplas: monte o sistema com parâmetros diferentes, ache os dois com duas equações e teste na terceira. Se a terceira falhar, são reversas.",
+    "Simétrica com letra com menos, como (1 − z)/6, vira (z − 1)/(−6): o sinal entra na direção."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l6q5b"],
+   "decore": [
+    "Plano que contém duas retas de direções múltiplas: use uma direção [[v]] e o vetor **[[PQ]] = Q − P** entre um ponto de cada reta.",
+    "Normal do plano: **[[n]] = [[v]] × [[PQ]]**.",
+    "Produto vetorial: **(a, b, c) × (d, e, f) = (bf − ce, cd − af, ae − bd)**."
+   ],
+   "dicas": [
+    "As duas direções são múltiplas, então a direção de uma vezes a da outra, no produto vetorial, dá o vetor nulo, que não serve de normal. Por isso entra o [[PQ]].",
+    "[[PQ]] é final menos começo: Q − P, com Q em s e P em r.",
+    "Conferência: [[n]] tem de ter produto escalar 0 com [[v]] e com [[PQ]], e os dois pontos P e Q têm de zerar a equação.",
+    "O mesmo plano pode aparecer com todos os sinais trocados. Compare normal e d juntos."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l6q6b", "ga-s5-l6q6f"],
+   "decore": [
+    "Reta de direção [[v]] e plano de normal [[n]]. **[[v]]·[[n]] ≠ 0**: concorrentes (a reta fura o plano).",
+    "**[[v]]·[[n]] = 0**: a reta é paralela ao plano ou está contida nele. Teste um ponto da reta na equação do plano: zerou, está contida; não zerou, paralelos sem ponto comum.",
+    "**[[v]] múltiplo de [[n]]**: concorrentes e perpendiculares.",
+    "Plano dado por duas setas [[a]] e [[b]]: **[[n]] = [[a]] × [[b]]**."
+   ],
+   "dicas": [
+    "Produto escalar zero não basta para dizer paralelo: falta o teste do ponto.",
+    "Para o ponto de furo, escreva x, y e z da reta em função de λ, ponha na equação do plano e resolva λ.",
+    "Plano em forma vetorial: ache [[n]] pelo produto vetorial das duas setas e o d pelo ponto do plano.",
+    "Compare [[v]] e [[n]] antes de qualquer conta: se um é múltiplo do outro, a posição já está decidida."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l6q6c", "ga-s5-l6q6d"],
+   "decore": [
+    "Planos π₁ e π₂ com normais [[n₁]] e [[n₂]]. **[[n₁]] = λ[[n₂]]** (múltiplos): paralelos distintos ou coincidentes.",
+    "Normais múltiplas e **d₁ = λd₂** (mesmo λ): coincidentes. Outro valor: paralelos distintos.",
+    "Normais **não** múltiplas: **transversais** (se cortam numa reta). Se **[[n₁]]·[[n₂]] = 0**, o corte é a 90°."
+   ],
+   "dicas": [
+    "Ao multiplicar um plano por um número para igualar as normais, multiplique o termo solto pelo mesmo número. Se o número for negativo, o termo solto também troca de sinal: 2x − y + 3 = 0 vezes −1 dá −2x + y − 3 = 0.",
+    "Teste o múltiplo coordenada por coordenada. Letra ausente tem coeficiente 0, e equação sem termo solto tem d = 0.",
+    "Planos que se cortam são transversais. A palavra reversos vale só para retas."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l6q7"],
+   "decore": [
+    "Reta por A com direção [[v]]: **X = A + t[[v]]**.",
+    "Paralelas têm a mesma direção; use a da reta dada, com os sinais.",
+    "Ponto P na reta: ache t pela coordenada que já é número, depois calcule as outras."
+   ],
+   "dicas": [
+    "A direção são os números que multiplicam t, com o sinal de cada um.",
+    "Monte a reta r com o ponto A, e não com o ponto da reta dada.",
+    "Conferência: P − A tem de ser múltiplo da direção da reta dada, com o mesmo fator t nas três coordenadas."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l6q8"],
+   "decore": [
+    "Reta paralela a plano: **[[AB]]·[[n]] = 0**. A mesma conta vale para reta contida: o que separa as duas é A estar ou não no plano.",
+    "Plano em forma X = P + h[[u]] + t[[w]]: **[[n]] = [[u]] × [[w]]**.",
+    "**[[AB]] = B − A**."
+   ],
+   "dicas": [
+    "As setas do plano são os números que multiplicam h e t, com o sinal de cada um.",
+    "B − A é final menos começo. Com k na primeira coordenada de B, a primeira coordenada fica k − 1, e não 1 − k.",
+    "Se [[n]] tiver fator comum, pode dividir: a direção do prego é a mesma.",
+    "Conferência: ponha o k achado em [[AB]] e faça [[AB]]·[[n]]. Tem de dar 0."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l6q9"],
+   "decore": [
+    "α contém r: o normal de α é ortogonal à direção [[v]] de r. α perpendicular a π: o normal de α é ortogonal ao normal [[n]] de π.",
+    "Então **[[n]]α = [[v]] × [[n]]π**.",
+    "O d sai de um ponto de r colocado na equação."
+   ],
+   "dicas": [
+    "Quando todas as partes vêm com menos, como (−x + 1)/2, o ponto da reta é onde cada numerador zera, e a direção troca de sinal.",
+    "A direção pode ser multiplicada por −1 sem mudar a reta. Só muda o sinal do normal e do d.",
+    "O mesmo plano pode vir com todos os sinais trocados. Compare normal e d juntos.",
+    "Conferência: [[n]]α·[[v]] = 0, [[n]]α·[[n]]π = 0 e o ponto de r zera a equação."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l6q10a"],
+   "decore": [
+    "Plano que contém duas retas concorrentes: **[[n]] = [[v₁]] × [[v₂]]**, produto vetorial das duas direções.",
+    "Reta dada por duas igualdades, como x = 2y e z = 7: chame y de s. Fica x = 2s, y = s, z = 7, de direção (2, 1, 0).",
+    "O d sai de um ponto de qualquer das retas."
+   ],
+   "dicas": [
+    "Coordenada que não muda (como o z fixo) tem 0 na direção.",
+    "Ponto da reta: escolha um valor simples para o contador, como s = 0.",
+    "Conferência: um ponto de cada reta tem de zerar a equação final, e [[n]] tem de ter produto escalar 0 com as duas direções."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l6q10b"],
+   "decore": [
+    "Parte de [[v]] ortogonal ao plano (na direção do normal): **[[v₂]] = ([[v]]·[[n]]) / ([[n]]·[[n]]) · [[n]]**.",
+    "Parte paralela ao plano: **[[v₁]] = [[v]] − [[v₂]]**. Vale **[[v]] = [[v₁]] + [[v₂]]**.",
+    "O normal [[n]] é o do plano achado no item a."
+   ],
+   "dicas": [
+    "Não troque os nomes: [[v₁]] é o paralelo ao plano e [[v₂]] é o ortogonal. Uma das alternativas traz os dois trocados.",
+    "[[v₂]] é um múltiplo do normal. [[v₁]] é o que sobra.",
+    "Conferência: [[v₁]]·[[n]] = 0 e [[v₁]] + [[v₂]] volta a [[v]]."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q3-04"],
+   "decore": [
+    "Reta com reta, direções múltiplas: com ponto comum, coincidentes; sem ponto comum, paralelas distintas. Não múltiplas: coplanares, concorrentes; não coplanares, reversas.",
+    "Reta com plano: **[[v]]·[[n]] ≠ 0**, concorrentes. **[[v]]·[[n]] = 0** com ponto dentro do plano, contida; com ponto fora, paralelos.",
+    "Plano com plano: normais múltiplas com **d₁ = λd₂**, coincidentes; com λ diferente no d, paralelos distintos; normais não múltiplas, transversais."
+   ],
+   "dicas": [
+    "Antes de escolher, agrupe as frases pelo par de objetos: reta com reta, reta com plano, plano com plano.",
+    "As palavras mudam com o par: retas são paralelas distintas; planos são paralelos distintos.",
+    "Duas frases de reta com plano têm produto escalar 0. Só uma delas diz também que P1 está no plano; a outra não fala do ponto. Escolha a palavra pelo que cada frase exige."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q3-05", "ga-s5-av2-t1-q3-07"],
+   "decore": [
+    "Ortogonais: direções com **[[u]]·[[v]] = 0**, se cruzando ou não.",
+    "Perpendiculares: ortogonais **e concorrentes** (têm ponto comum).",
+    "Concorrentes: coplanares com direções não múltiplas, ou seja, **[[AB]]·([[u]] × [[v]]) = 0**."
+   ],
+   "dicas": [
+    "Achar o ponto comum não basta para decidir perpendicular: depois faça o produto escalar das direções.",
+    "Ache o ponto comum com parâmetros de nomes diferentes: duas equações dão os parâmetros e a terceira confere.",
+    "Na frase verdadeiro ou falso, conte quantas condições cada palavra exige. Para derrubar a frase, um exemplo basta."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q3-06"],
+   "decore": [
+    "Reta contida no plano pede **dois testes**: um ponto da reta zera a equação do plano, e **[[v]]·[[n]] = 0**.",
+    "Igualdade de frações: chame o valor comum de t e isole x, y e z."
+   ],
+   "dicas": [
+    "Cuidado com o sinal: −y + 4 = t dá y = 4 − t, e a coordenada y da direção fica −1.",
+    "Se um dos dois testes falhar, a reta não está contida.",
+    "Leia a direção da reta com os sinais certos antes de fazer o produto escalar: uma alternativa usa a direção errada."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q3-08", "ga-s5-av2-t1-q3-09"],
+   "decore": [
+    "Planos ortogonais: **[[n₁]]·[[n₂]] = 0**. O termo independente não entra.",
+    "Plano perpendicular a dois planos: normal **[[n₁]] × [[n₂]]**.",
+    "Produto vetorial: **(a, b, c) × (d, e, f) = (bf − ce, cd − af, ae − bd)**."
+   ],
+   "dicas": [
+    "Leia as normais só nos coeficientes de x, y e z, com os sinais.",
+    "Sem ponto no enunciado, o termo d do plano pedido é livre: procure a alternativa cujo normal é o produto vetorial ou um múltiplo dele.",
+    "Conferência: o normal achado tem produto escalar 0 com [[n₁]] e com [[n₂]]."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q3-10"],
+   "decore": [
+    "Reversas: sem ponto comum e não paralelas, com **[[AB]]·([[u]] × [[v]]) ≠ 0**.",
+    "Retas coplanares (cabem num mesmo plano): **[[AB]]·([[u]] × [[v]]) = 0**."
+   ],
+   "dicas": [
+    "Concorrentes e paralelas cabem num plano. Pergunte em qual caso entram as reversas e o que o produto misto diz.",
+    "Volte à definição de reversas antes de olhar as alternativas."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l7q1a", "ga-s5-l7q1e", "ga-s5-av2-t1-q4-07"],
+   "decore": [
+    "Ângulo entre retas: **cos θ = |[[u]]·[[v]]| / (‖[[u]]‖·‖[[v]]‖)**, com θ entre 0° e 90°.",
+    "Só as direções entram. Os pontos de partida não entram.",
+    "Direções múltiplas: cos θ = 1 e θ = 0°."
+   ],
+   "dicas": [
+    "O módulo tira o sinal do produto escalar. Alternativa maior que 90° não serve para ângulo entre retas.",
+    "Em simétrica com a letra na frente com menos, como (1 − x)/2, a direção troca de sinal.",
+    "Exemplo com outros números: (1, 0, 0) e (1, 1, 0) dão cos θ = 1/√2 e θ = 45°.",
+    "Para voltar ao ângulo na planilha: =GRAUS(ACOS(valor))."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l7q1b", "ga-s5-l7q1f", "ga-s5-l7q8"],
+   "decore": [
+    "Ângulo entre reta e plano: **sen θ = |[[v]]·[[n]]| / (‖[[v]]‖·‖[[n]]‖)**, com θ entre 0° e 90°. É **seno**, não cosseno.",
+    "[[v]] múltiplo de [[n]]: θ = 90°, reta perpendicular ao plano. **[[v]]·[[n]] = 0**: θ = 0°.",
+    "Plano em forma vetorial: **[[n]] = [[a]] × [[b]]**, produto vetorial das duas setas."
+   ],
+   "dicas": [
+    "Com cosseno em vez de seno, sai o complemento (90° − θ): é armadilha de alternativa.",
+    "θ = 0° não diz se a reta está contida ou fora. Teste um ponto da reta na equação do plano.",
+    "Compare [[v]] e [[n]] antes da conta: múltiplos pedem 90°; produto escalar zero pede 0°."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l7q1c", "ga-s5-l7q1d", "ga-s5-l7q2"],
+   "decore": [
+    "Ângulo entre planos: **cos θ = |[[n₁]]·[[n₂]]| / (‖[[n₁]]‖·‖[[n₂]]‖)**, com θ entre 0° e 90°.",
+    "Plano perpendicular a um vetor [[w]] tem **[[n]] = [[w]]**. O ponto do plano não entra no ângulo.",
+    "Normais múltiplas: θ = 0°, planos paralelos ou coincidentes."
+   ],
+   "dicas": [
+    "Sem o módulo sai ângulo obtuso, e as alternativas oferecem um.",
+    "Leia o sinal de cada coeficiente: o −z de um plano e o −y de outro entram no normal.",
+    "Produto de raízes: √a·√b = √(a·b), por exemplo √2·√7 = √14. Norma: ‖(2, −1, 2)‖ = √(4 + 1 + 4) = 3.",
+    "Para voltar ao ângulo na planilha: =GRAUS(ACOS(valor))."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l7q3", "ga-s5-av2-t1-q4-04"],
+   "decore": [
+    "Seta de comprimento 1: as coordenadas são os cossenos dos ângulos com os eixos, **(cos α, cos β, cos γ)** para x, y e z.",
+    "Os quadrados somam 1: **cos²α + cos²β + cos²γ = 1**.",
+    "Valores: **cos 30° = √3/2, cos 45° = √2/2, cos 60° = 1/2**."
+   ],
+   "dicas": [
+    "Exemplo com outros ângulos: 30° e 60° com x e y dão 3/4 + 1/4 = 1, e sobra 0 para o z.",
+    "Ao tirar a raiz de cos² aparece ±. Combine os sinais possíveis das coordenadas.",
+    "Ângulo entre reta e eixo usa módulo, então um cosseno negativo dá o mesmo ângulo com o eixo. É outra reta, com o mesmo ângulo.",
+    "Uma reta e a seta oposta são a mesma reta. Conte retas, não setas."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l7q4"],
+   "decore": [
+    "Ângulo entre reta e plano: **sen θ = |[[v]]·[[n]]| / (‖[[v]]‖·‖[[n]]‖)**.",
+    "Normais dos planos coordenados: plano xy, **(0, 0, 1)**; plano xz, **(0, 1, 0)**; plano yz, **(1, 0, 0)**.",
+    "**[[AB]] = B − A**."
+   ],
+   "dicas": [
+    "Seta da reta: final menos começo, B − A.",
+    "Usar cosseno em vez de seno dá o complemento (90° − θ). Uma das alternativas é esse complemento.",
+    "Norma de uma seta: some os quadrados e tire a raiz, por exemplo ‖(2, 3, 6)‖ = √49 = 7. O normal (0, 0, 1) tem norma 1."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l7q5"],
+   "decore": [
+    "Projeção ortogonal no plano xy: **zere o z** dos pontos, (x, y, z) vira (x, y, 0).",
+    "O ângulo entre uma reta e a sua projeção no plano é o ângulo da reta com o plano.",
+    "Aqui são duas retas: **cos θ = |[[u]]·[[v]]| / (‖[[u]]‖·‖[[v]]‖)**."
+   ],
+   "dicas": [
+    "Projete A e B (zere o z de cada um) e monte a seta da sombra com os dois pontos projetados. Dá o mesmo que zerar o z da seta [[AB]]. Não zere o z de um ponto só.",
+    "Cosseno entre as duas setas, e não seno: a conta é entre retas.",
+    "Conferência: o ângulo tem de ser o mesmo da reta com o plano xy, calculado com seno."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l7q6"],
+   "decore": [
+    "Reta dada por dois planos: a direção é **[[v]] = [[n₁]] × [[n₂]]**, porque a reta faz 90° com as duas normais.",
+    "Eixo das cotas é o **eixo z**, direção **(0, 0, 1)**. Abscissa é x e ordenada é y.",
+    "Ângulo entre reta e eixo: **cos θ = |[[v]]·[[e]]| / (‖[[v]]‖·‖[[e]]‖)**."
+   ],
+   "dicas": [
+    "Normais lidas nos coeficientes, com os sinais: não esqueça o −y do primeiro plano e o −2y do segundo.",
+    "Conferência da direção: [[v]]·[[n₁]] = 0 e [[v]]·[[n₂]] = 0.",
+    "É ângulo entre duas retas, então use cosseno com módulo."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l7q7"],
+   "decore": [
+    "Ângulo entre retas: **cos θ = |[[u]]·[[v]]| / (‖[[u]]‖·‖[[v]]‖)**. Valor notável: **cos 30° = √3/2**.",
+    "Reta dada como y = ax + b, z = cx + d: a direção é **(1, a, c)**, porque x anda 1.",
+    "Para tirar módulo e raiz, **eleve os dois lados ao quadrado**."
+   ],
+   "dicas": [
+    "Na simétrica, 2 − x com menos na frente troca o sinal da primeira coordenada da direção.",
+    "Ao elevar ao quadrado, sobra uma equação do segundo grau em n. Depois de resolver, teste cada raiz na fórmula original.",
+    "O n aparece também dentro da norma, por isso a equação, depois de elevada ao quadrado, é do segundo grau e pode dar dois valores de n."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q4-05", "ga-s5-av2-t1-q4-06"],
+   "decore": [
+    "Ângulo entre planos: **cos θ = |[[n₁]]·[[n₂]]| / (‖[[n₁]]‖·‖[[n₂]]‖)**, com θ entre 0 e π/2.",
+    "Normais paralelas: **cos = 1**, θ = 0°. Normais perpendiculares: **cos = 0**, θ = 90°."
+   ],
+   "dicas": [
+    "Veja em que faixa fica o cosseno com o módulo no numerador, e quais ângulos têm esse cosseno.",
+    "Para normais paralelas, troque [[n₂]] por k[[n₁]] na fórmula e veja o que sobra.",
+    "Não confunda: cosseno 0 é o caso dos planos perpendiculares."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q4-08"],
+   "decore": [
+    "Vetor da diagonal: **final − começo**. Por exemplo, [[EC]] = C − E.",
+    "Ângulo entre as retas: **cos θ = |[[u]]·[[v]]| / (‖[[u]]‖·‖[[v]]‖)**, com módulo.",
+    "Multiplicar as duas setas pelo mesmo número k, k ≠ 0, multiplica o numerador e o denominador por k², e o cosseno fica no mesmo valor."
+   ],
+   "dicas": [
+    "Monte E, C, B e H com as coordenadas do enunciado e só depois subtraia.",
+    "Para as afirmações sobre o lado dobrado, multiplique as coordenadas por 2 e refaça o cosseno.",
+    "Ângulo não é comprimento. Pergunte se o número do ângulo cresce junto com a medida do lado."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q5-04"],
+   "decore": [
+    "Distância entre retas reversas: **d = |[[AB]]·([[u]] × [[v]])| / ‖[[u]] × [[v]]‖**, com A em r e B em s.",
+    "Numerador: volume da caixa. Denominador: área da base.",
+    "Se **[[u]] × [[v]] = [[0]]**, as retas são paralelas e a fórmula não vale: use ponto a reta."
+   ],
+   "dicas": [
+    "Primeiro confira se as direções são múltiplas. Se não forem, siga.",
+    "[[AB]] é B − A: final menos começo, com B em s e A em r.",
+    "Exemplo com outros números: r por A = (0, 0, 0) com [[u]] = (1, 0, 0) e s por B = (0, 2, 3) com [[v]] = (0, 0, 1). Aí [[u]] × [[v]] = (0, −1, 0), o produto misto é −2 e a distância é 2.",
+    "Deixe a raiz no denominador até o fim e só então use a calculadora."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q5-05"],
+   "decore": [
+    "Normais paralelos: **[[n₂]] = k[[n₁]]**. Dividindo π₂ por k, os dois planos ficam com os mesmos a, b, c.",
+    "Se os termos d ficam iguais, é o mesmo plano. Se ficam diferentes, são paralelos distintos.",
+    "Distância entre planos paralelos escritos como ax + by + cz + d₁ = 0 e ax + by + cz + d₂ = 0 (mesmos a, b, c; constante à direita passa para a esquerda trocando o sinal): **|d₁ − d₂| / ‖[[n]]‖**."
+   ],
+   "dicas": [
+    "Normais paralelos deixam dois casos: o mesmo plano ou dois planos separados. Veja qual deles o enunciado exclui.",
+    "Para usar a fórmula, primeiro deixe os dois planos com os mesmos a, b, c.",
+    "Exemplo: x + y + z − 1 = 0 e x + y + z − 4 = 0 estão a |−1 − (−4)|/√3 = √3."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q5-06", "ga-s5-av2-t1-q5-07"],
+   "decore": [
+    "Distância de ponto a plano, com π escrito como ax + by + cz + d = 0 (constante à direita passa trocando o sinal): **d(P, π) = |ax₀ + by₀ + cz₀ + d| / √(a² + b² + c²)**.",
+    "Ponto de uma reta, com parâmetro t, tem a forma P(t). Na fórmula, a expressão em t fica dentro do módulo.",
+    "**|A| = c** dá dois casos: A = c ou A = −c."
+   ],
+   "dicas": [
+    "Letra com menos, como 5 − x = t, dá x = 5 − t.",
+    "Equação com módulo dá duas respostas, uma de cada lado do plano. Se achou um ponto só, falta o outro sinal.",
+    "Some tudo dentro do módulo, inclusive o termo independente com o sinal que ele tem, e só então tire o módulo.",
+    "Se as alternativas têm o mesmo denominador, o erro está no numerador e nos sinais.",
+    "Exemplo com outros números: a origem ao plano x + 2y + 2z − 6 = 0 dá |−6|/3 = 2."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q5-08"],
+   "decore": [
+    "Ponto P equidistante de A e B: **|PA|² = |PB|²**. Compare os quadrados, sem raiz.",
+    "Ponto da reta com parâmetro: P(t) = ponto + t · direção.",
+    "|PA|² é a soma dos quadrados das coordenadas de **P − A**."
+   ],
+   "dicas": [
+    "Escreva P − A e P − B com cuidado de sinal: coordenada de P menos coordenada de A.",
+    "O termo com t² aparece dos dois lados e se cancela. Sobra equação do primeiro grau, com uma só resposta.",
+    "Conferência: calcule |PA|² e |PB|² com o t achado. Os dois têm de ser iguais."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q5-09"],
+   "decore": [
+    "Três planos que se cortam numa reta: **π₃ = α·π₁ + β·π₂**, na linha inteira, inclusive o termo final.",
+    "Direção da reta de π₁ e π₂: **[[n₁]] × [[n₂]]**. O normal de π₃ tem de ser perpendicular a ela.",
+    "Para o termo final de π₃: um ponto da reta de π₁ e π₂ tem de zerar π₃."
+   ],
+   "dicas": [
+    "A direção da reta dá a condição para m. O termo final n sai do ponto da reta.",
+    "Acertar só m não basta: sem o n certo, π₃ fica paralelo à reta, sem passar por ela.",
+    "Para um ponto da reta de π₁ e π₂, escolha uma letra igual a 0 e resolva as outras duas. Se o sistema ficar impossível, essa letra é constante na reta: zere outra letra.",
+    "Conferência: α·π₁ + β·π₂ tem de reproduzir os quatro números de π₃."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q5-10"],
+   "decore": [
+    "Ponto P = (x, y, z) equidistante de A e B: **|PA|² = |PB|²**.",
+    "Ponto médio de AB: **(A + B)/2**."
+   ],
+   "dicas": [
+    "Escreva |PA|² = |PB|² com P = (x, y, z). Os quadrados x², y² e z² se cancelam e sobra uma equação do primeiro grau.",
+    "Equação do primeiro grau em x, y e z: pergunte que figura do espaço ela descreve.",
+    "Exemplo: A = (0, 0, 0) e B = (2, 0, 0) dão x = 1, e todos os pontos com x = 1 equidistam de A e B."
+   ]
+  }
+ ]
+}

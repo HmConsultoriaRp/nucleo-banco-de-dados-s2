@@ -1,0 +1,713 @@
+{
+  "disciplina": "ga",
+  "saber": [
+    {
+      "ids": ["ga-s6-l13q1a"],
+      "decore": [
+        "Elipsoide: **x²/a² + y²/b² + z²/c² = 1**, com a, b, c os semieixos. Com = 1, zero sinais de menos é elipsoide.",
+        "Esfera é o caso particular do elipsoide com a = b = c: **x² + y² + z² = r²**, onde o número da direita é r², não r."
+      ],
+      "dicas": [
+        "Para ter 1 do lado direito, divida tudo pelo número da direita. Exemplo com outros números: x² + y² + z² = 9 dá raio √9 = 3, e não 9.",
+        "Os três denominadores iguais significam semieixos iguais, ou seja, esfera. Como a esfera é caso do elipsoide, as duas formas de escrever valem.",
+        "Quando faltar um quadrado (z², por exemplo), a superfície muda de família: não é mais esfera nem elipsoide."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l13q1b", "ga-s6-l13q1c"],
+      "decore": [
+        "Forma reduzida: constante para a direita e divida tudo por ela, para sobrar **1**. O coeficiente vai para o denominador: **Ax² = D vira x²/(D/A)**. Exemplo: 25x² = 100 dá x²/4.",
+        "Com = 1: **1 sinal de menos = hiperboloide de uma folha; 2 sinais de menos = hiperboloide de duas folhas**.",
+        "O eixo é a letra cujo sinal é diferente dos outros dois."
+      ],
+      "dicas": [
+        "A constante que está no lado esquerdo troca de sinal ao passar para a direita. Se o resultado ficar negativo, divida por número negativo: todos os sinais trocam.",
+        "Conte os sinais de menos só DEPOIS de deixar o lado direito igual a +1.",
+        "Simplifique cada fração antes de ler o denominador (por exemplo, 25/100 vira 1/4). Para conferir, multiplique a resposta pelo número que dividiu: tem de voltar à equação original."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l13q1d"],
+      "decore": [
+        "Paraboloide elíptico: uma letra no grau 1 (o eixo) e duas ao quadrado com o mesmo sinal: **x = y²/a² + z²/b²**.",
+        "Coeficiente multiplicando o quadrado vai para o denominador invertido: **k·z² = z²/(1/k)**. Exemplo: 5z² = z²/(1/5)."
+      ],
+      "dicas": [
+        "Isole a letra do grau 1 com sinal positivo: se ela aparece negativa de um lado, ao passar para o outro fica positiva.",
+        "Um quadrado sem número na frente tem denominador 1 (y² = y²/1).",
+        "Para conferir, substitua um ponto simples na equação original e na reduzida: os dois valores têm de coincidir."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l13q1e", "ga-s6-l13q1f", "ga-s6-l13q1g"],
+      "decore": [
+        "Paraboloide: a letra no grau 1 é o eixo. Dois quadrados de mesmo sinal: **elíptico**. Sinais opostos: **hiperbólico** (a sela).",
+        "Elíptico: **z = x²/a² + y²/b²** abre para o lado positivo do eixo; com os dois quadrados negativos, abre para o lado negativo."
+      ],
+      "dicas": [
+        "O eixo é a letra isolada, e não a letra do primeiro quadrado que aparece.",
+        "Se a equação vier com tudo de um lado, passe a letra do grau 1 para o outro lado, de modo que ela fique positiva, e confira o sinal de cada quadrado.",
+        "A equação já pode estar na forma reduzida: quando a letra do grau 1 já está isolada, não há mais nada a fazer, só nomear."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l13q2a", "ga-s6-l13q2b", "ga-s6-l13q2c"],
+      "decore": [
+        "Corte por plano: substitua o valor da letra fixada na equação e leia o que sobra.",
+        "Plano que fixa uma letra AO QUADRADO: sobra uma parábola (a letra de grau 1 isolada, mais um número somado).",
+        "Plano que fixa a letra de GRAU 1 em k: sobra soma de dois quadrados igual a k. **k > 0: elipse; k = 0: um ponto; k < 0: nenhuma solução (vazio)**."
+      ],
+      "dicas": [
+        "Eleve ao quadrado o número inteiro e só depois divida: com outros números, 3²/18 = 9/18 = 1/2.",
+        "O quadrado de número negativo é positivo: (−3)² = 9.",
+        "Quando o enunciado diz caso exista, a resposta vazio é possível: olhe o sinal do que sobra do lado esquerdo e do lado direito."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l13q3a", "ga-s6-l13q3b", "ga-s6-l13q3c"],
+      "decore": [
+        "Paraboloide hiperbólico (sela): **y = x²/a² − z²/b²**.",
+        "Plano que fixa a letra de grau 1 em k ≠ 0: **hipérbole**. Em k = 0: duas retas que se cruzam. Plano que fixa uma letra ao quadrado: **parábola**.",
+        "Hipérbole: o denominador do termo POSITIVO dá o a², e a letra dele dá o eixo real."
+      ],
+      "dicas": [
+        "Quando o lado direito sair −1, multiplique os dois lados por −1 e escreva o termo positivo primeiro.",
+        "O sinal de menos que vem na frente do termo ao quadrado fica: −(−3)² = −9, e não +9.",
+        "O sinal do termo que sobra na parábola diz para que lado ela abre: positivo, para o lado positivo da letra isolada (aqui, y); negativo, para o lado negativo."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l13q4"],
+      "decore": [
+        "Plano pelo vértice do paraboloide elíptico (letra de grau 1 igual a 0): sobra soma de quadrados divididos por números positivos igual a 0.",
+        "Uma parcela de quadrado dividido por positivo nunca é negativa. **Soma de parcelas maiores ou iguais a 0 só vale 0 quando cada parcela vale 0.**"
+      ],
+      "dicas": [
+        "Troque a letra por 0 e olhe os sinais das parcelas que sobram.",
+        "Se os dois quadrados tivessem sinais opostos (hiperbólico), o resultado seria outro: confira o sinal antes de concluir."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l13q5"],
+      "decore": [
+        "Elipses centradas no eixo Ox: **x = y²/a² + z²/b²**. Chame u = 1/a² e v = 1/b²: **x = u·y² + v·z²**.",
+        "Cada ponto (x, y, z) dá uma equação de primeiro grau em u e v. Dois pontos, duas incógnitas: sistema 2 por 2.",
+        "No fim, **a² = 1/u** e **b² = 1/v**."
+      ],
+      "dicas": [
+        "Leia o ponto na ordem (x, y, z): o primeiro número vai no lado esquerdo, e os outros dois entram elevados ao quadrado.",
+        "Exemplo com outros números: (5, 2, 3) e (8, 4, 0) dão 4u + 9v = 5 e 16u = 8, logo u = 1/2 e v = 1/3.",
+        "Para conferir, substitua os dois pontos na equação final: os dois têm de fechar."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l13q6"],
+      "decore": [
+        "Completar quadrado: **x² + bx = (x + b/2)² − b²/4**.",
+        "Esfera na forma geral, com tudo do lado esquerdo: **x² + y² + z² + Dx + Ey + Fz + G = 0** tem centro **(−D/2, −E/2, −F/2)** e **r² = (D² + E² + F²)/4 − G**.",
+        "Se r² > 0 é esfera; se r² = 0 é um ponto; se r² < 0 não há nenhum ponto."
+      ],
+      "dicas": [
+        "Calcule r² antes de falar em raio: o sinal dele decide o que a equação representa.",
+        "A constante G está do lado esquerdo e entra subtraindo em r².",
+        "Exemplo com outros números: x² + y² + z² − 2x − 4y − 4z + 5 = 0 tem centro (1, 2, 2) e r² = 36/4 − 5 = 4, raio 2."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l13q7"],
+      "decore": [
+        "Distância de (x, y, z) ao plano x = c: **|x − c|**.",
+        "Distância ao ponto (p, q, r): **√((x − p)² + (y − q)² + (z − r)²)**.",
+        "Iguale as duas e eleve ao quadrado: o termo x² aparece dos dois lados e se cancela."
+      ],
+      "dicas": [
+        "Desenvolva com cuidado: (x − c)² = x² − 2cx + c², e (x + c)² = x² + 2cx + c². Os termos do meio têm sinais opostos.",
+        "Exemplo com outros números: plano x = 1 e ponto (−1, 0, 0) dão y² + z² = −4x.",
+        "Depois de isolar x, o sinal do coeficiente mostra para que lado o paraboloide abre. Confira com um ponto: ele tem de estar à mesma distância do plano e do ponto."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l13q8"],
+      "decore": [
+        "Soma constante das distâncias a dois focos: elipsoide. **Soma = 2a**.",
+        "**c = metade da distância entre os focos**, e **b² = a² − c²**.",
+        "Com os focos no eixo x: **x²/a² + y²/b² + z²/b² = 1** (o a² maior fica na letra do eixo dos focos)."
+      ],
+      "dicas": [
+        "A soma dada é 2a, e não a: divida por 2.",
+        "Exemplo com outros números: soma 10 e focos (±3, 0, 0) dão a = 5, c = 3, b² = 16, e x²/25 + y²/16 + z²/16 = 1.",
+        "Para conferir, o vértice (a, 0, 0) tem de ter soma de distâncias igual a 2a."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l13q9"],
+      "decore": [
+        "Distância de (x, y, z) ao plano z = c: **|z − c|**. Distância a um ponto: raiz da soma dos quadrados das diferenças.",
+        "Iguale, eleve ao quadrado e corte o que se repete dos dois lados (o z² e o número).",
+        "O paraboloide abre para o lado do ponto, onde está o foco."
+      ],
+      "dicas": [
+        "Exemplo com outros números: plano z = −3 e ponto (0, 0, 3) dão (z + 3)² − (z − 3)² = 12z, logo x² + y² = 12z.",
+        "Confira os sinais: o ponto fica de um lado do plano, e é desse lado que a superfície abre.",
+        "Depois de cortar, isole z dividindo pelo coeficiente: ele vai para o denominador."
+      ]
+    },
+    {
+      "ids": ["ga-s6-av3-t1-q5-04"],
+      "decore": [
+        "Paraboloide elíptico: uma letra no grau 1, sozinha, igual à soma de dois quadrados de mesmo sinal, por exemplo **z = x²/a² + y²/b²**. A letra sozinha é o eixo da tigela.",
+        "Termos positivos: a tigela abre para o lado positivo da letra sozinha, e a ponta fica na origem."
+      ],
+      "dicas": [
+        "Não confunda a letra sozinha com a primeira letra da equação.",
+        "Cores das figuras: eixo x vermelho, y verde, z azul. Procure a boca da tigela virada para o lado positivo do eixo da letra sozinha.",
+        "Dois sinais iguais: tigela. Sinais opostos: sela."
+      ]
+    },
+    {
+      "ids": ["ga-s6-av3-t1-q5-05"],
+      "decore": [
+        "Com os zeros riscados, **Ax² + By² + Iz = 0** vira **z = −(A/I)x² − (B/I)y²**.",
+        "Dois quadrados de mesmo sinal e uma letra de primeira potência: paraboloide elíptico. Sinais opostos: hiperbólico.",
+        "Elipsoide exige os três quadrados e a equação igual a 1."
+      ],
+      "dicas": [
+        "Risque os coeficientes que valem 0 antes de qualquer coisa e escreva a equação que sobra.",
+        "O sinal de I só decide para onde a tigela abre. Quem decide elíptico ou hiperbólico é a comparação dos sinais de A e B.",
+        "Exemplo com outros números: A = 2, B = 8 e I = −16 dão z = x²/8 + y²/2."
+      ]
+    },
+    {
+      "ids": ["ga-s6-av3-t1-q5-06"],
+      "decore": [
+        "Sem termos lineares, **Ax² + By² + Cz² + J = 0** vira **x²/(−J/A) + y²/(−J/B) + z²/(−J/C) = 1**.",
+        "Com = 1, conte os sinais de menos: 0 elipsoide, 1 uma folha, 2 duas folhas."
+      ],
+      "dicas": [
+        "O J não vira sinal de menos: ele só passa para o outro lado, trocando de sinal, e a divisão ajusta os demais sinais.",
+        "Conte como menos os coeficientes que têm sinal diferente do que ficou do lado direito.",
+        "Exemplo com outros números: A = 1, B = 4, C = −9 e J = −36 dão x²/36 + y²/9 − z²/4 = 1, que tem um menos."
+      ]
+    },
+    {
+      "ids": ["ga-s6-av3-t1-q5-07"],
+      "decore": [
+        "Paraboloide elíptico cortado por plano que fixa uma letra ao quadrado: **parábola**.",
+        "O termo fixado vira um número. Passe-o para o lado da letra de grau 1 trocando o sinal: fica **x − (valor do termo) = ...**, com o vértice deslocado (se o valor for negativo, aparece x + ...)."
+      ],
+      "dicas": [
+        "Eleve o número ao quadrado e depois divida: com outros números, 3²/9 = 1.",
+        "Exemplo com outros números: x = −y²/9 − z²/4 com z = 4 dá x = −y²/9 − 4, ou x + 4 = −y²/9.",
+        "Fixou y, sobra o termo em z. Confira qual das letras ficou na equação da alternativa."
+      ]
+    },
+    {
+      "ids": ["ga-s6-av3-t1-q5-08"],
+      "decore": [
+        "Elipse **x²/a² + z²/b² = 1**, com a² o MAIOR denominador: **c² = a² − b²**.",
+        "Os focos ficam no eixo da letra do maior denominador, a distância c do centro."
+      ],
+      "dicas": [
+        "A coordenada que o plano fixa entra no ponto do foco (é o número do plano, e não um denominador).",
+        "No foco, a coordenada da letra do MENOR denominador é igual à do centro da elipse: vale 0 quando a elipse está centrada no eixo.",
+        "Exemplo com outros números: x²/4 + z²/13 = 1 no plano y = 2 dá c² = 9, c = 3, focos (0, 2, ±3), no eixo z."
+      ]
+    },
+    {
+      "ids": ["ga-s6-av3-t1-q5-09"],
+      "decore": [
+        "Letra sem quadrado e sozinha: paraboloide. Sinais iguais: **elíptico**; opostos: **hiperbólico**.",
+        "Com = 1: **0 menos = elipsoide; 1 menos = uma folha; 2 menos = duas folhas**."
+      ],
+      "dicas": [
+        "Linha por linha: primeiro procure a letra sem quadrado; só depois conte os sinais de menos.",
+        "A ordem das linhas e a ordem dos nomes têm de bater: um erro de posição derruba a questão inteira.",
+        "Conte os menos antes dos quadrados, na equação do jeito que ela está escrita."
+      ]
+    },
+    {
+      "ids": ["ga-s6-av3-t1-q5-10"],
+      "decore": [
+        "Soma constante das distâncias: elipsoide. **2a = soma**, **c = metade da distância entre os focos**, **b² = a² − c²**.",
+        "Focos no eixo z: **x²/b² + y²/b² + z²/a² = 1**. Para limpar as frações, multiplique tudo por a²b²: **a²x² + a²y² + b²z² = a²b²**."
+      ],
+      "dicas": [
+        "O a² (maior) fica na letra do eixo dos focos.",
+        "Exemplo com outros números: a = 5 e c = 3 dão b² = 16, e 25x² + 25y² + 16z² = 400.",
+        "Compare a afirmação com a sua conta, número a número: os coeficientes de x², y², z² e o termo constante a²b². Em verdadeiro ou falso, basta um número diferente para a afirmação ser falsa."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q1a"],
+      "decore": [
+        "Equação sem uma das letras (aqui, z) é **cilindro**: a curva do plano se repete ao longo do eixo da letra que falta.",
+        "**x² + y² = r²** no espaço é cilindro circular, caso particular do cilindro elíptico **x²/a² + y²/b² = 1**."
+      ],
+      "dicas": [
+        "Esfera precisa dos três quadrados. Sem a terceira letra, não é esfera.",
+        "Circunferência é a curva do plano. A palavra superfície pede o cilindro.",
+        "Sinal de mais entre dois quadrados é elipse (ou circunferência) na base: cilindro elíptico."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q1b", "ga-s6-l14q1g"],
+      "decore": [
+        "Cilindro parabólico: uma letra no grau 1, outra ao quadrado e a terceira ausente (o eixo do cilindro).",
+        "Isolar a letra do grau 1: **y² = k·x vira x = y²/k**."
+      ],
+      "dicas": [
+        "O número que multiplica a letra do grau 1 vai para o denominador do quadrado: y² = 6x dá x = y²/6, e não x = 6y².",
+        "Atenção ao sinal ao isolar: passar um termo para o outro lado troca o sinal dele.",
+        "Qual letra falta decide o eixo do cilindro. Parábola do plano e cilindro são nomes diferentes."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q1c"],
+      "decore": [
+        "Cilindro elíptico: **x²/a² + y²/b² = 1** (falta a terceira letra).",
+        "Para chegar ao 1: **Ax² + By² = D vira x²/(D/A) + y²/(D/B) = 1**. Exemplo: 9x² + 16y² = 144 dá x²/16 + y²/9 = 1."
+      ],
+      "dicas": [
+        "O coeficiente MAIOR gera o denominador MENOR: não troque os dois denominadores de lugar.",
+        "Divida a equação inteira, os dois termos, pelo número da direita.",
+        "Para conferir, multiplique a resposta pelo número que dividiu: volta à equação original."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q1d"],
+      "decore": [
+        "Cone elíptico, sem constante solta: **y² = x²/a² + z²/c²**. O eixo é a letra de sinal diferente das outras duas.",
+        "Coeficiente vira denominador invertido: **k·x² = x²/(1/k)**. Exemplo: (25/4)x² = x²/(4/25)."
+      ],
+      "dicas": [
+        "Passe o termo de sinal diferente para o outro lado e divida pelo seu coeficiente, todos os termos.",
+        "Divida cada coeficiente pelo do termo isolado. Se a divisão não der número inteiro, deixe como fração: não arredonde.",
+        "Exemplo com outros números: 25x² − 4y² + 16z² = 0 dá y² = x²/(4/25) + z²/(1/4)."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q1e"],
+      "decore": [
+        "Paraboloide elíptico: uma letra no grau 1 e duas ao quadrado, com o mesmo sinal: **y = x²/a² + z²/c²**.",
+        "No cone as três letras estão ao quadrado (inclusive a sozinha); no paraboloide a letra sozinha está no grau 1."
+      ],
+      "dicas": [
+        "Isole a letra do grau 1 com sinal positivo e confira o sinal dos dois quadrados depois de passar.",
+        "O eixo é a letra do grau 1.",
+        "Se os coeficientes dos dois quadrados são iguais, ele também é circular, mas o nome da família continua sendo elíptico."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q1f"],
+      "decore": [
+        "Cilindro hiperbólico: dois quadrados com sinais opostos, = 1, e falta a terceira letra, por exemplo **x²/a² − y²/b² = 1**; o a² fica sempre sob o termo positivo.",
+        "Hipérbole: o termo POSITIVO diz ao longo de qual eixo os ramos abrem; os vértices ficam sobre esse eixo, a distância **a** do centro (a² = denominador do termo positivo)."
+      ],
+      "dicas": [
+        "Divida os dois termos por 36 e simplifique cada um: o denominador de x² vem do coeficiente de x².",
+        "Não troque os denominadores de lugar: confira cada um com a conta coeficiente por denominador.",
+        "O sinal de menos fica com o termo que já era negativo na equação."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q2"],
+      "decore": [
+        "Cortes de uma superfície: substitua a letra fixada por k e compare com o resultado dado.",
+        "Em um cone, o corte que dá **elipse** é o que fixa a letra do eixo (a letra sozinha ao quadrado); os cortes pelas outras duas letras dão **hipérboles**. Sem número solto, o lado direito de todo corte é um múltiplo de **k²**."
+      ],
+      "dicas": [
+        "O lado direito k² mostra que o k veio de uma letra elevada ao quadrado: ache qual.",
+        "Teste os três cortes antes de escolher: um corte só pode servir para duas candidatas.",
+        "Para comparar com a equação do corte, multiplique os dois lados pelo denominador até sumir a fração. Exemplo com outros números: x² = y²/4 + z²/9 com y = k dá x² = k²/4 + z²/9, e então 4x² − 4z²/9 = k²."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q3a", "ga-s6-l14q3b", "ga-s6-l14q3c"],
+      "decore": [
+        "Cilindro elíptico (falta z): cortes pelos planos x = k ou y = k deixam UMA letra ao quadrado, que pode ter 0, 1 ou 2 soluções reais.",
+        "Duas soluções: **duas retas paralelas ao eixo da letra que falta**, de equação X = ponto + λ·(direção do eixo). Nenhuma solução: vazio.",
+        "Plano da letra AUSENTE (z = k): sobra a própria curva da base."
+      ],
+      "dicas": [
+        "Sempre isole o quadrado que sobrou e olhe o sinal do lado direito.",
+        "A raiz tem dois sinais: x² = 4 dá x = 2 e x = −2.",
+        "A direção das retas é a da letra que falta: (0, 0, 1) para z."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q4a", "ga-s6-l14q4b", "ga-s6-l14q4c"],
+      "decore": [
+        "Cilindro hiperbólico **x²/a² − y²/b² = 1** (falta z). Plano x = k: **y²/b² = k²/a² − 1**.",
+        "Plano y = k: **x²/a² = 1 + k²/b²**, que sempre é positivo.",
+        "Plano da letra ausente: a própria hipérbole da base."
+      ],
+      "dicas": [
+        "O plano x = k só toca o cilindro quando k é grande o bastante: teste o sinal de k²/a² − 1.",
+        "Raiz tem dois sinais, e z fica livre: as duas retas saem na direção (0, 0, 1).",
+        "A hipérbole é só a curva da base: o cilindro é a superfície."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q5a", "ga-s6-l14q5b", "ga-s6-l14q5c"],
+      "decore": [
+        "Cilindro parabólico **z²/4 = y** (falta x). Plano da letra ausente (x = k): a própria parábola.",
+        "Plano que fixa a letra de grau 1 (y = k): resolva z², que pode dar duas, uma ou nenhuma solução. Cada solução vira uma reta na direção (1, 0, 0).",
+        "Plano que fixa a letra ao quadrado (z = k): a letra de grau 1 fica com um valor só, e a interseção é UMA reta na direção (1, 0, 0)."
+      ],
+      "dicas": [
+        "Troque a letra pelo número do plano e veja o que sobra.",
+        "A letra ausente é livre: ela dá a direção das retas.",
+        "Duas retas paralelas aparecem quando o quadrado dá raiz com dois sinais."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q6a", "ga-s6-l14q6c"],
+      "decore": [
+        "Cone **x²/a² + y²/b² = z²**. Plano que passa pelo vértice (x = 0 ou y = 0): sobra um quadrado igual a outro, que dá **duas retas concorrentes na origem**.",
+        "Se uma das retas é x = m·z (no plano y = 0), a direção é **(m, 0, 1)**: **X = (0, 0, 0) + λ·(±m, 0, 1)**. No plano x = 0 a direção é (0, ±m, 1)."
+      ],
+      "dicas": [
+        "Multiplique pelo denominador antes de tirar a raiz: x²/9 = z² vira x² = 9z².",
+        "Raiz dos dois lados com os dois sinais: x = ±3z. Exemplo com outros números: direção (±3, 0, 1).",
+        "Ponto de passagem das retas: a origem, o vértice do cone."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q6b", "ga-s6-l14q6d"],
+      "decore": [
+        "Cone cortado por plano que NÃO passa pelo vértice e fixa uma das letras de dentro da soma: **hipérbole**.",
+        "Forma com 1: passe o termo que sobrou para o lado dos outros, e divida tudo pelo número do lado direito.",
+        "Hipérbole: o termo positivo vem primeiro, e a letra dele dá o eixo real."
+      ],
+      "dicas": [
+        "Eleve o número do plano ao quadrado e depois divida pelo denominador: com outros números, 6²/9 = 36/9 = 4, e não 6/9.",
+        "Ao dividir por um número N, o denominador de cada termo fica multiplicado por N.",
+        "Exemplo com outros números: x²/9 + y²/4 = z² com x = 6 dá z² − y²/4 = 4, e então z²/4 − y²/16 = 1."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q6e"],
+      "decore": [
+        "Plano z = 0 é o plano do vértice do cone **x²/a² + y²/b² = z²**: sobra uma soma de quadrados igual a 0.",
+        "**Soma de parcelas maiores ou iguais a 0 só vale 0 quando cada parcela vale 0.**"
+      ],
+      "dicas": [
+        "Troque z por 0: o lado direito vira 0.",
+        "Se houvesse um sinal de menos entre os termos, apareceriam retas. Confira o sinal.",
+        "Cada parcela zerada dá uma coordenada: o resultado é um ponto."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q6f"],
+      "decore": [
+        "Cone cortado por plano paralelo à base (letra do eixo fixada em k ≠ 0): **elipse**.",
+        "Dividir tudo por k² multiplica os denominadores por k²."
+      ],
+      "dicas": [
+        "Calcule k² primeiro. Exemplo com outros números: x²/9 + y²/4 = z² com z = 3 dá x²/9 + y²/4 = 9, e então x²/81 + y²/36 = 1.",
+        "Confira o lado direito antes de dividir: o número é z², e não z.",
+        "A elipse cresce com |k|: quanto mais longe do vértice, maiores os semieixos."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q7"],
+      "decore": [
+        "Interseção de duas superfícies: resolva o sistema. Se as duas equações têm a mesma letra isolada, **iguale os outros lados**.",
+        "Letra ausente nas duas equações: ela fica livre, e cada solução vira uma reta na direção dessa letra."
+      ],
+      "dicas": [
+        "Some as frações com denominador comum: 1/3 + 1/6 = 2/6 + 1/6 = 1/2.",
+        "Depois de achar z, volte a uma das equações para achar y.",
+        "Uma solução só vira UMA reta, e duas soluções, duas retas paralelas."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q8"],
+      "decore": [
+        "Substituição: isole uma letra em uma equação e coloque na outra. Resulta um polinômio em uma só letra.",
+        "Fatore: **z⁴ − k·z = z(z³ − k)**. Raiz real de z³ = k: **a raiz cúbica de k**."
+      ],
+      "dicas": [
+        "Não divida por z: z = 0 também é solução. Coloque z em evidência.",
+        "Exemplo com outros números: z⁴/8 = z dá z(z³ − 8) = 0, com z = 0 ou z = 2.",
+        "Cada valor de z dá um valor de y, e a letra livre vira uma reta por ponto."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q9a"],
+      "decore": [
+        "Completar quadrado com coeficiente: **ax² + bx = a(x + b/(2a))² − b²/(4a)**.",
+        "O centro é o valor que zera cada parêntese: **(x − h)** tem centro h. O que você soma dentro do parêntese, desconta fora **multiplicado pelo coeficiente em evidência** (3(x² + 2x + 1) pede − 3), e passa para a direita."
+      ],
+      "dicas": [
+        "Antes de completar, ponha o coeficiente em evidência: 4x² − 8x = 4(x² − 2x).",
+        "Some no lado direito tudo o que acrescentou.",
+        "Com = 1 e todos os quadrados positivos: elipsoide."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q9b"],
+      "decore": [
+        "Quádrica deslocada: complete o quadrado em cada letra. Cada parêntese **(x + m)** dá o centro −m.",
+        "Com = 1: 1 menos é uma folha, 2 menos são duas folhas."
+      ],
+      "dicas": [
+        "Sinal de menos na frente: −(y² + 6y) = −(y + 3)² + 9. O que sai do parêntese troca de sinal.",
+        "Some as constantes dos três grupos antes de passar para a direita.",
+        "Conte os sinais de menos só depois de deixar o lado direito igual a 1."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q9c", "ga-s6-l14q9d"],
+      "decore": [
+        "Com coeficientes: **ax² + bx = a(x + b/(2a))² − b²/(4a)**.",
+        "Coeficiente negativo: −4x² − 8x = −4(x² + 2x) = −4(x + 1)² + 4."
+      ],
+      "dicas": [
+        "Ponha o coeficiente em evidência, com o sinal dele. Exemplo: 2z² + 2z = 2(z + 1/2)² − 1/2.",
+        "O centro pode ser fração: pegue b/(2a) com a conta, sem arredondar.",
+        "Some à direita o que você acrescentou e retirou. Depois divida para o lado direito ser 1 e conte os menos."
+      ]
+    },
+    {
+      "ids": ["ga-s6-l14q9e"],
+      "decore": [
+        "Constante solta (−21) na esquerda: passe para a direita, trocando o sinal, ANTES de completar quadrados.",
+        "Letra sem termo linear não tem deslocamento: o centro dela é 0."
+      ],
+      "dicas": [
+        "No fim, divida tudo pelo número da direita: cada coeficiente vira denominador: 3(x − 1)² dividido por 12 dá (x − 1)²/4.",
+        "Duas letras com sinal negativo e uma positiva, com = 1: duas folhas.",
+        "No hiperboloide de duas folhas, o eixo fica na letra do termo positivo (no de uma folha, na do termo negativo)."
+      ]
+    },
+    {
+      "ids": ["ga-s6-av3-t1-q6-04"],
+      "decore": [
+        "Coeficiente no quadrado vira denominador invertido: **a(x − h)² = (x − h)²/(1/a)**. Exemplo: 3(x − 1)² = (x − 1)²/(1/3).",
+        "Completar quadrado: **ax² + bx = a(x + b/(2a))² − b²/(4a)**."
+      ],
+      "dicas": [
+        "O que você soma dentro do parêntese, desconta fora multiplicado pelo coeficiente em evidência (3(x² + 2x + 1) pede − 3), e depois passa para a direita trocando o sinal.",
+        "Conte os sinais de menos só no fim, com o lado direito igual a 1.",
+        "A forma com denominador fracionário (x − 1)²/(1/2) e a forma 2(x − 1)² são a mesma coisa."
+      ]
+    },
+    {
+      "ids": ["ga-s6-av3-t1-q6-05"],
+      "decore": [
+        "Hipérbole é CURVA do plano. **x²/a² − y²/b² = 1** em três letras, com z ausente, é **cilindro hiperbólico**.",
+        "Se o enunciado chama a equação de quádrica ou superfície e falta uma letra, o nome certo é o do cilindro."
+      ],
+      "dicas": [
+        "Veja qual letra não aparece: ela é livre.",
+        "A hipérbole é a curva que aparece quando se corta o cilindro por z = k.",
+        "Nomes de cilindro: elíptico, hiperbólico, parabólico. Confira qual combina com os sinais."
+      ]
+    },
+    {
+      "ids": ["ga-s6-av3-t1-q6-06"],
+      "decore": [
+        "Cilindro hiperbólico **x²/a² − y²/b² = 1**. Plano x = k: **y²/b² = k²/a² − 1**.",
+        "Um quadrado nunca é negativo: o corte só existe para os valores de k que deixam **k²/a² − 1 ≥ 0**. Descubra se algum k falha."
+      ],
+      "dicas": [
+        "Quando a frase diz sempre, um único contraexemplo derruba a afirmação.",
+        "Quadrado não pode ser negativo: olhe o sinal do lado direito.",
+        "Teste valores de k pequenos, perto de 0."
+      ]
+    },
+    {
+      "ids": ["ga-s6-av3-t1-q6-07"],
+      "decore": [
+        "Cone **x² = y²/p + z²/q**. Plano que fixa uma letra de dentro da soma, fora da origem: **hipérbole**.",
+        "Leve a soma para o outro lado e divida pelo número que sobrou à direita, k²/q: **x²/(k²/q) − y²/(p·k²/q) = 1**."
+      ],
+      "dicas": [
+        "Eleve o número do plano ao quadrado e depois divida: com outros números, 10²/25 = 100/25 = 4.",
+        "Exemplo com outros números: x² = y²/9 + z²/25 com z = 10 dá x² = y²/9 + 4, e então x²/4 − y²/36 = 1.",
+        "O sinal de menos entre x² e y² com = 1 é hipérbole. Veja se a alternativa tem o denominador certo."
+      ]
+    },
+    {
+      "ids": ["ga-s6-av3-t1-q6-08"],
+      "decore": [
+        "Comece pela ESTRUTURA. Letra inteira ausente (sem quadrado e sem termo linear): cilindro. Termo linear no lugar de um quadrado: paraboloide. J = 0 e três quadrados, com um sinal diferente dos outros dois: cone.",
+        "Com J ≠ 0 e três quadrados, passe J para a direita e conte os menos: 0 elipsoide, 1 uma folha, 2 duas folhas."
+      ],
+      "dicas": [
+        "Escreva cada linha só com os coeficientes que valem algo.",
+        "Conte como menos os coeficientes que têm sinal diferente do que ficou do lado direito.",
+        "Confira a ordem das linhas: os nomes se repetem nas alternativas, e um erro de posição derruba a questão."
+      ]
+    },
+    {
+      "ids": ["ga-s6-av3-t1-q6-09"],
+      "decore": [
+        "Cilindro hiperbólico **y²/a² − z²/b² = 1**: só há pontos com **|y| ≥ a**, onde a² é o denominador de y².",
+        "Plano y = k: **z²/b² = k²/a² − 1**."
+      ],
+      "dicas": [
+        "Calcule k² primeiro e depois divida: 3² = 9.",
+        "Isole o quadrado: se o lado direito sair negativo, não há z real.",
+        "O vão do cilindro é o intervalo (−a, a) em y."
+      ]
+    },
+    {
+      "ids": ["ga-s6-av3-t1-q6-10"],
+      "decore": [
+        "Cone: **letra sozinha ao quadrado = soma das outras duas**, sem número solto. **O eixo do cone é a letra sozinha.**",
+        "Cada corte perpendicular ao eixo é uma elipse que cresce com |k|."
+      ],
+      "dicas": [
+        "Procure a letra sozinha do lado esquerdo e ao quadrado.",
+        "Sem constante solta é cone. Com 1 do lado direito seria hiperboloide.",
+        "Cores: x vermelho, y verde, z azul. O cone duplo tem as pontas se tocando na origem."
+      ]
+    },
+    {
+      "ids": ["ga-s6-p01"],
+      "decore": [
+        "Parábola **x² = 4py**: vértice na origem, foco **(0, p)**, diretriz **y = −p**.",
+        "Quando o quadrado é de x, o eixo da parábola é o eixo y."
+      ],
+      "dicas": [
+        "Compare o número que multiplica y com 4p: 4p = esse número.",
+        "Exemplo com outros números: x² = 8y dá 4p = 8, p = 2, foco (0, 2) e diretriz y = −2.",
+        "Foco e diretriz ficam a mesma distância p do vértice, em lados opostos."
+      ]
+    },
+    {
+      "ids": ["ga-s6-p02"],
+      "decore": [
+        "Elipse **x²/a² + y²/b² = 1**, com a² o MAIOR denominador: **c² = a² − b²**.",
+        "Focos no eixo do maior denominador: (±c, 0). **Excentricidade: e = c/a**, sempre entre 0 e 1."
+      ],
+      "dicas": [
+        "Tire as raízes antes de dividir: e = c/a, com a = √(a²).",
+        "Na elipse c² = a² − b²: não some os dois (soma é da hipérbole).",
+        "Exemplo com outros números: x²/100 + y²/36 = 1 dá c² = 64, c = 8 e e = 8/10 = 4/5."
+      ]
+    },
+    {
+      "ids": ["ga-s6-p03"],
+      "decore": [
+        "Hipérbole **x²/a² − y²/b² = 1**, com a² o denominador do termo POSITIVO: **c² = a² + b²**.",
+        "Focos (±c, 0). **Assíntotas: y = ±(b/a)x**."
+      ],
+      "dicas": [
+        "Tire as raízes antes de montar as assíntotas: b/a, e não b²/a².",
+        "Na hipérbole o c é o maior dos três números (c² = a² + b²). Na elipse o maior é o a (a² = b² + c²), e c pode ser maior ou menor que b.",
+        "Exemplo com outros números: x²/25 − y²/144 = 1 dá c² = 169, c = 13 e assíntotas y = ±(12/5)x."
+      ]
+    },
+    {
+      "ids": ["ga-s6-p04"],
+      "decore": [
+        "Completar quadrado com coeficiente: **a(x² + (b/a)x) = a(x + b/(2a))² − b²/(4a)**.",
+        "Elipse **(x − h)²/A + (y − k)²/B = 1** tem centro **(h, k)**: o centro tem sinal contrário ao que aparece no parêntese."
+      ],
+      "dicas": [
+        "O que você soma dentro, multiplicado pelo coeficiente em evidência, desconta fora: 16(x² + 2x) = 16(x + 1)² − 16.",
+        "Passe as constantes para a direita trocando o sinal e divida para o lado direito ser 1.",
+        "Os dois quadrados com o mesmo sinal e denominadores diferentes: elipse. Se fossem iguais, circunferência."
+      ]
+    },
+    {
+      "ids": ["ga-s6-p05"],
+      "decore": [
+        "Eixo maior = **2a**. Excentricidade **e = c/a**. **b² = a² − c²**.",
+        "Focos no eixo x: o a² fica embaixo do x²: **x²/a² + y²/b² = 1**."
+      ],
+      "dicas": [
+        "O eixo maior mede 2a, e não a: divida por 2.",
+        "Exemplo com outros números: eixo maior 10 e e = 4/5 dão a = 5, c = 4, b² = 9, e x²/25 + y²/9 = 1.",
+        "Confira: com a, b, c, tem de valer c² = a² − b²."
+      ]
+    },
+    {
+      "ids": ["ga-s6-p06"],
+      "decore": [
+        "Parábola **(y − k)² = 4p(x − h)**: vértice **(h, k)**, foco **(h + p, k)**, diretriz **x = h − p**.",
+        "Quando o quadrado é de y, a parábola abre na horizontal: para a direita se p > 0."
+      ],
+      "dicas": [
+        "Complete o quadrado somando o mesmo número dos dois lados.",
+        "Ponha o número em evidência no lado direito para ver (x − h). Exemplo: (y − 1)² = 12(x − 2) tem p = 3, vértice (2, 1), foco (5, 1) e diretriz x = −1.",
+        "O 4p é o número em evidência. Não confunda com p."
+      ]
+    },
+    {
+      "ids": ["ga-s6-p07"],
+      "decore": [
+        "Hipérbole **(x − h)²/a² − (y − k)²/b² = 1**: centro **(h, k)**, **c² = a² + b²**, focos **(h ± c, k)**.",
+        "Se o termo positivo é o de y, os focos ficam na vertical: (h, k ± c)."
+      ],
+      "dicas": [
+        "Ponha o coeficiente em evidência com o sinal dele: −3(y² + 6y) = −3(y + 3)² + 27. O sinal de fora muda a constante.",
+        "Exemplo com outros números: 9x² − 16y² − 18x − 64y − 199 = 0 dá (x − 1)²/16 − (y + 2)²/9 = 1, c = 5 e focos (6, −2) e (−4, −2).",
+        "Passe a constante para a direita trocando o sinal e some o que você acrescentou ao completar."
+      ]
+    },
+    {
+      "ids": ["ga-s6-p08"],
+      "decore": [
+        "Circunferência na forma geral, com tudo do lado esquerdo: **x² + y² + Dx + Ey + F = 0** tem centro **(−D/2, −E/2)** e **r² = D²/4 + E²/4 − F**.",
+        "A constante que está do lado esquerdo troca de sinal ao passar para a direita."
+      ],
+      "dicas": [
+        "O lado direito da forma reduzida é r²: use r² = raio ao quadrado, e não o raio.",
+        "Exemplo com outros números: x² + y² − 4x + 2y + F = 0 com raio 3 dá 5 − F = 9, e então F = −4.",
+        "Para conferir, volte: substitua o k achado e confirme que o raio sai igual ao do enunciado."
+      ]
+    },
+    {
+      "ids": ["ga-s6-p09"],
+      "decore": [
+        "Com o lado direito igual a 1 e os três quadrados: **0 menos = elipsoide; 1 menos = uma folha; 2 menos = duas folhas**.",
+        "Eixo de hiperboloide de uma folha: a letra do termo negativo."
+      ],
+      "dicas": [
+        "Veja primeiro o lado direito: 1 ou 0 (cone).",
+        "Veja se as três letras estão ao quadrado: senão é paraboloide ou cilindro.",
+        "Conte os menos antes dos quadrados, na equação como está."
+      ]
+    },
+    {
+      "ids": ["ga-s6-p10"],
+      "decore": [
+        "Cone elíptico **x²/a² + y²/b² = z²**: em z = 0 só o vértice; em x = 0 duas retas que se cruzam; em z = k, elipse.",
+        "No plano z = k os denominadores ficam **a²k²** e **b²k²**. Exemplo: x²/9 + y²/16 = z² em z = 2 dá x²/36 + y²/64 = 1."
+      ],
+      "dicas": [
+        "Teste cada candidato nos três cortes do enunciado: o corte z = 0 derruba quase todos.",
+        "Retas y = ±m·z vêm de y² = m²z², o que dá b = m. Exemplo com outros números: y = ±5z dá b = 5.",
+        "No corte z = 2, o denominador de x² é a²·4: compare com o número dado."
+      ]
+    },
+    {
+      "ids": ["ga-s6-p11"],
+      "decore": [
+        "Equação sem uma letra é **cilindro**: as geratrizes (retas que formam a superfície) são paralelas ao eixo da letra que falta.",
+        "Elipse do plano e cilindro elíptico são coisas diferentes: no espaço a superfície é o cilindro."
+      ],
+      "dicas": [
+        "Divida pelo número da direita para chegar ao 1 e leia os semieixos.",
+        "Exemplo com outros números: x²/16 + y²/4 = 1 no espaço é cilindro elíptico com geratrizes paralelas ao eixo z.",
+        "Semieixos diferentes: elíptico, e não circular."
+      ]
+    },
+    {
+      "ids": ["ga-s6-p12"],
+      "decore": [
+        "Paraboloide hiperbólico deslocado: **z − z₀ = (x − h)² − (y − k)²**, com ponto de sela **(h, k, z₀)**.",
+        "Completar quadrado: **x² + bx = (x + b/2)² − b²/4**."
+      ],
+      "dicas": [
+        "Sinal de menos na frente do y²: −(y² − 6y) = −(y − 3)² + 9. A constante muda de sinal.",
+        "Exemplo com outros números: z = x² − y² − 4x + 6y dá z − 5 = (x − 2)² − (y − 3)², sela em (2, 3, 5).",
+        "Confira a sela substituindo x e y do centro na equação original: o z tem de bater."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,681 @@
+{
+ "disciplina": "ga",
+ "saber": [
+  {
+   "ids": ["ga-s3-l3q1a", "ga-s3-l3q1b", "ga-s3-l3q1c"],
+   "decore": [
+    "Produto misto: **[[u]]·([[v]] × [[w]]) = det**, com [[u]], [[v]] e [[w]] nas linhas, nessa ordem. O resultado é um NÚMERO.",
+    "Produto vetorial: **[[v]] × [[w]] = (y₁z₂ − z₁y₂, z₁x₂ − x₁z₂, x₁y₂ − y₁x₂)**, com [[v]] = (x₁, y₁, z₁) e [[w]] = (x₂, y₂, z₂)."
+   ],
+   "dicas": [
+    "Faça em duas etapas: primeiro o vetor do produto vetorial (o que está entre parênteses), depois o escalar com o vetor de fora.",
+    "A 2ª coordenada do vetorial é a que mais erra o sinal: é z₁x₂ − x₁z₂, e não x₁z₂ − z₁x₂.",
+    "Frações entram na conta sem arredondar. Negativo vezes negativo dá positivo, inclusive com fração.",
+    "Prova rápida: o vetor do produto vetorial tem escalar 0 com cada um dos dois vetores que você cruzou. Se não deu 0, refaça."
+   ]
+  },
+  {
+   "ids": ["ga-s3-l3q2"],
+   "decore": [
+    "Volume do paralelepípedo de arestas [[u]], [[v]] e [[w]]: **|[[u]]·([[v]] × [[w]])|**.",
+    "Volume do tetraedro: **(1/6)·|[[u]]·([[v]] × [[w]])|**. As três arestas saem do MESMO vértice: [[AB]] = B − A, [[AC]] = C − A, [[AD]] = D − A.",
+    "Teste com outros números: A = (0, 0, 0), B = (2, 0, 0), C = (0, 3, 0) e D = (0, 0, 6) dão produto misto 36 e volume 36/6 = 6."
+   ],
+   "dicas": [
+    "Ponto final menos ponto inicial, sempre a partir do mesmo vértice.",
+    "Sem o 1/6 você tem o volume do paralelepípedo, que é 6 vezes o do tetraedro.",
+    "Volume não é negativo: se o produto misto der negativo, tire o módulo.",
+    "Abra o determinante pela 1ª linha e confira o sinal do termo do meio (é o menos). Pela 2ª linha os sinais são − + −."
+   ]
+  },
+  {
+   "ids": ["ga-s3-l3q3"],
+   "decore": [
+    "Quatro pontos A, B, C e D são coplanares quando **[[AB]]·([[AC]] × [[AD]]) = 0**, isto é, **det = 0** com os três vetores nas linhas.",
+    "Determinante 3×3 pela 1ª linha: **a(ei − fh) − b(di − fg) + c(dh − eg)**."
+   ],
+   "dicas": [
+    "Saia do ponto que NÃO tem a incógnita: assim o m aparece numa só linha do determinante e a conta fica curta.",
+    "O determinante vira uma equação do 1º grau em m: iguale a 0 e isole m.",
+    "Trocar o sinal de um vetor inteiro só troca o sinal do determinante e não muda a raiz. Já errar o sinal de uma coordenada muda a raiz.",
+    "Prova: ponha o m achado de volta no determinante e confira que dá 0."
+   ]
+  },
+  {
+   "ids": ["ga-s3-l3q4"],
+   "decore": [
+    "Vetor ortogonal a [[a]] e [[b]]: tem a direção de **[[a]] × [[b]]**. Os dois sentidos servem: ±([[a]] × [[b]]).",
+    "Para dar norma k a um vetor [[w]]: **(k/‖[[w]]‖)·[[w]]**.",
+    "Ângulo menor que 90° com [[c]]: **[[v]]·[[c]] > 0**. Maior que 90°: [[v]]·[[c]] < 0.",
+    "Ponto final do representante com ponto inicial P: **Q = P + [[v]]**."
+   ],
+   "dicas": [
+    "Calcule ‖[[a]] × [[b]]‖ e compare com a norma pedida antes de esticar ou encolher o vetor.",
+    "O sinal ± deixa dois candidatos. A condição do ângulo, pelo sinal do escalar, escolhe um.",
+    "Prova: o vetor achado tem escalar 0 com [[a]] e com [[b]], tem a norma pedida e escalar positivo com [[c]].",
+    "Ponto mais vetor dá ponto: some coordenada a coordenada ao ponto inicial."
+   ]
+  },
+  {
+   "ids": ["ga-s3-l3q5a", "ga-s3-l3q5b"],
+   "decore": [
+    "[[AX]] = k[[XB]] com pontos: **X − A = k(B − X)**, logo **X = (A + kB)/(1 + k)**. Exemplo com outro k: [[AX]] = 3[[XB]] dá X = (1/4)A + (3/4)B.",
+    "Quando os pesos somam 1, vale escrever **[[CX]] = X − C = peso₁(A − C) + peso₂(B − C)**, isto é, **[[CX]] = peso₁[[CA]] + peso₂[[CB]]**."
+   ],
+   "dicas": [
+    "Cuidado com qual ponto leva qual peso. No exemplo k = 3, o peso grande (3/4) fica com B, o ponto de que X está mais perto.",
+    "Compare, peso por peso, a fórmula que você achou com a do enunciado.",
+    "Prova numérica do método: A = (0, 0), B = (4, 0) e k = 3 dão X = (3, 0), e então [[AX]] = (3, 0) = 3·(1, 0) = 3[[XB]].",
+    "Para dar como falsa, um contraexemplo numérico basta. Para dar como verdadeira, é preciso demonstrar com letras: um exemplo que funciona não prova."
+   ]
+  },
+  {
+   "ids": ["ga-s3-l3q5c"],
+   "decore": [
+    "Ponto médio: **M = (A + B)/2**. O vetor entre dois pontos é **[[MN]] = N − M**.",
+    "Paralelogramo: basta um par de lados opostos **iguais e paralelos**, isto é, com o mesmo vetor."
+   ],
+   "dicas": [
+    "Chame de M, N, P e Q os pontos médios de AB, BC, CD e DA e escreva [[MN]] e [[QP]] só com os vértices A, B, C e D.",
+    "Compare o resultado com uma diagonal do quadrilátero original. Dois lados opostos com o mesmo vetor fecham o paralelogramo.",
+    "Prove com letras, para um quadrilátero qualquer. Um desenho ou um exemplo só não serve de demonstração."
+   ]
+  },
+  {
+   "ids": ["ga-s3-l3q5d"],
+   "decore": [
+    "Vetores perpendiculares têm escalar zero: **[[a]]·[[b]] = 0**. O vetor nulo é ortogonal a qualquer vetor.",
+    "**[[u]]·[[u]] = ‖[[u]]‖²**. O escalar comuta ([[u]]·[[v]] = [[v]]·[[u]]) e distribui sobre a soma, como na álgebra comum."
+   ],
+   "dicas": [
+    "Distribua ([[u]] + [[v]])·([[u]] − [[v]]) em quatro termos e veja quais se cancelam.",
+    "Os termos cruzados são [[u]]·[[v]] e [[v]]·[[u]]. Confira os sinais de cada um.",
+    "O que sobra só tem normas: compare com a hipótese ‖[[u]]‖ = ‖[[v]]‖."
+   ]
+  },
+  {
+   "ids": ["ga-s3-l3q5e"],
+   "decore": [
+    "Ângulo entre vetores: **cos α = [[V]]·[[i]]/(‖[[V]]‖·‖[[i]]‖)**, com [[i]] = (1, 0, 0), [[j]] = (0, 1, 0) e [[k]] = (0, 0, 1).",
+    "Se [[V]] = (a, b, c): [[V]]·[[i]] = a, [[V]]·[[j]] = b, [[V]]·[[k]] = c e **‖[[V]]‖² = a² + b² + c²**."
+   ],
+   "dicas": [
+    "Escreva os três cossenos como coordenada dividida por ‖[[V]]‖ e some os quadrados.",
+    "Para [[V]] = (1, 2, 2), os cossenos são 1/3, 2/3 e 2/3. Um exemplo só ilustra, não prova: a demonstração usa (a, b, c).",
+    "O cosseno já divide pela norma de [[V]]: o tamanho do vetor não pode mudar o resultado."
+   ]
+  },
+  {
+   "ids": ["ga-s3-l3q5f"],
+   "decore": [
+    "Ponto médio: **M = (A + D)/2** e **N = (B + C)/2**. Depois, [[MN]] = N − M.",
+    "Vetores paralelos de mesmo sentido: **[[DC]] = t[[AB]] com t > 0**. Só nesse caso o comprimento da soma é a soma dos comprimentos."
+   ],
+   "dicas": [
+    "No trapézio ABCD com bases AB e DC, as duas bases andam no mesmo sentido (A para B, D para C). Já [[CD]] tem o sentido contrário.",
+    "Agrupe em N − M os pares de pontos que formam as duas bases.",
+    "Média aritmética: bases 4 e 10 dão base média 7."
+   ]
+  },
+  {
+   "ids": ["ga-s3-l3q5g"],
+   "decore": [
+    "Dois caminhos de E até F: **[[EF]] = [[EA]] + [[AD]] + [[DF]]** e **[[EF]] = [[EB]] + [[BC]] + [[CF]]**.",
+    "E é ponto médio de AB: **[[EA]] + [[EB]] = [[0]]**. F é ponto médio de CD: **[[FC]] + [[FD]] = [[0]]**."
+   ],
+   "dicas": [
+    "Some as duas igualdades e veja o que se anula. Depois divida por 2.",
+    "Cuidado com a ordem das letras: [[DF]] + [[CF]] = −([[FD]] + [[FC]]).",
+    "Prove com vetores, não com desenho: o quadrilátero é qualquer."
+   ]
+  },
+  {
+   "ids": ["ga-s3-l3q5h"],
+   "decore": [
+    "**E = (A + B)/2** e **F = (C + D)/2**, então **[[EF]] = F − E = (C + D − A − B)/2**.",
+    "As diagonais são **[[AC]] = C − A** e **[[BD]] = D − B**. Os lados são [[AD]] = D − A e [[BC]] = C − B."
+   ],
+   "dicas": [
+    "O mesmo F − E pode ser agrupado de formas diferentes: o vetor não muda, só o agrupamento dos quatro pontos.",
+    "Para ver as diagonais, junte C com A e D com B.",
+    "Cuidado com o sinal: D − B vai de B para D e é [[BD]]. [[DB]] seria o oposto."
+   ]
+  },
+  {
+   "ids": ["ga-s3-l3q5i"],
+   "decore": [
+    "**‖[[u]] + [[v]]‖² = ‖[[u]]‖² + 2[[u]]·[[v]] + ‖[[v]]‖²**.",
+    "**‖[[u]] − [[v]]‖² = ‖[[u]]‖² − 2[[u]]·[[v]] + ‖[[v]]‖²**.",
+    "Pitágoras, ‖[[u]] + [[v]]‖² = ‖[[u]]‖² + ‖[[v]]‖², só vale quando [[u]]·[[v]] = 0."
+   ],
+   "dicas": [
+    "Some as duas expansões e veja o que se cancela.",
+    "Um exemplo numérico só derruba uma afirmação falsa. Para confirmar uma verdadeira, é preciso a demonstração com letras.",
+    "Nada na afirmação diz que [[u]] e [[v]] são perpendiculares: não use Pitágoras sem esse dado."
+   ]
+  },
+  {
+   "ids": ["ga-s3-l3q5j"],
+   "decore": [
+    "Para cada vértice X: **[[AX]] = [[AO]] + [[OX]]**.",
+    "No hexágono regular, os vetores do centro O aos seis vértices somam **[[0]]**: vêm em pares opostos ([[OA]] e [[OD]], [[OB]] e [[OE]], [[OC]] e [[OF]]).",
+    "[[AD]] passa pelo centro: **[[AD]] = 2[[AO]]**."
+   ],
+   "dicas": [
+    "Conte quantos vetores há na soma: cinco ([[AB]], [[AC]], [[AD]], [[AE]], [[AF]]). [[AA]] não entra.",
+    "Os cinco [[OX]] que sobram, sem [[OA]], somam quanto? Use que os seis juntos dão [[0]].",
+    "Dois vetores só se anulam se forem opostos. [[AB]] e [[AF]] saem do mesmo ponto e não são opostos."
+   ]
+  },
+  {
+   "ids": ["ga-s1-av1-t1-q3-04"],
+   "decore": [
+    "Volume do paralelepípedo: **|det|**, com [[u]], [[v]] e [[w]] nas linhas.",
+    "Equação com módulo: **|A| = k** (com k > 0) vale quando **A = k ou A = −k**."
+   ],
+   "dicas": [
+    "Calcule o determinante uma vez, com o m dentro. Ele vira uma expressão do 1º grau em m.",
+    "Abra os dois casos, det = 1 e det = −1, e resolva cada um. Não pare na primeira solução.",
+    "Cuidado com o sinal do m: na linha de [[u]] ele aparece como −m.",
+    "Prova: ponha cada m achado no determinante e confira |det| = 1."
+   ]
+  },
+  {
+   "ids": ["ga-s1-av1-t1-q3-05"],
+   "decore": [
+    "**Ponto (·) dá NÚMERO; xis (×) dá VETOR.** [[u]]·[[v]] é número; [[u]] × [[v]] é vetor.",
+    "O produto misto [[u]]·([[v]] × [[w]]) tem o ponto como operação de fora (a última a ser feita): é número. Seu módulo é o **volume**. **‖[[u]] × [[v]]‖** também é número: a **área** do paralelogramo.",
+    "**[[u]]·[[u]] = ‖[[u]]‖²**. **[[u]] × [[u]] = [[0]]** (vetor nulo). Se [[u]] e [[v]] são ortogonais, [[u]]·[[v]] = 0 (o número zero).",
+    "Vetor perpendicular a dois vetores: produto vetorial. Teste de 90°: produto escalar."
+   ],
+   "dicas": [
+    "Diferencie o número 0 do vetor nulo [[0]].",
+    "Olhe a operação de FORA, a última a ser feita (fora dos parênteses): ponto dá número, xis dá vetor. Norma ‖ ‖ e módulo | | sempre dão número.",
+    "Volume e área: o módulo do produto misto é volume, a norma do produto vetorial é área. Não troque."
+   ]
+  },
+  {
+   "ids": ["ga-s1-av1-t1-q3-06"],
+   "decore": [
+    "Vetor é ponto final menos ponto inicial: **[[AB]] = B − A**.",
+    "Soma em cadeia: **[[A₁A₂]] + [[A₂A₃]] = [[A₁A₃]]**. Cada ponto do meio entra uma vez com + e uma vez com −."
+   ],
+   "dicas": [
+    "Escreva cada vetor como diferença de pontos e cancele em cadeia. Veja o que sobra no começo e no fim.",
+    "Pergunte se a conta usa polígono regular, lados iguais ou sentido horário. Se não usa, essas condições são enfeite.",
+    "Deslocamento e distância percorrida são coisas diferentes: o vetor soma só o deslocamento."
+   ]
+  },
+  {
+   "ids": ["ga-s1-av1-t1-q3-07"],
+   "decore": [
+    "**‖k[[v]]‖ = |k|·‖[[v]]‖**.",
+    "Norma nunca é negativa: ‖[[u]]‖ ≥ 0, então |‖[[u]]‖| = ‖[[u]]‖.",
+    "Mesma norma não é o mesmo vetor: a norma é só o comprimento."
+   ],
+   "dicas": [
+    "Aplique a regra do múltiplo duas vezes: com k = ‖[[u]]‖ no primeiro vetor e k = ‖[[v]]‖ no segundo.",
+    "Leia bem: o enunciado fala em mesma NORMA (comprimento), não em mesmo vetor.",
+    "Os dois números que sobram são produtos de duas normas: veja se a ordem dos fatores importa."
+   ]
+  },
+  {
+   "ids": ["ga-s1-av1-t1-q3-08"],
+   "decore": [
+    "**[[u]]·[[v]] = ‖[[u]]‖‖[[v]]‖·cos θ** e **‖[[u]] × [[v]]‖ = ‖[[u]]‖‖[[v]]‖·sen θ**.",
+    "**sen²θ + cos²θ = 1**, ou seja, sen²θ = 1 − cos²θ.",
+    "‖[[u]] × [[v]]‖² e ([[u]]·[[v]])² são números (norma e escalar ao quadrado), não vetores."
+   ],
+   "dicas": [
+    "Eleve a fórmula da norma do vetorial ao quadrado e troque sen²θ por 1 − cos²θ. Depois reconheça cada pedaço.",
+    "Antes de tudo compare os tipos: norma é número, escalar é número. Os dois lados são números.",
+    "Cuidado com o sinal entre os dois termos: ele sai direto de 1 − cos²θ."
+   ]
+  },
+  {
+   "ids": ["ga-s3-c01"],
+   "decore": [
+    "Sarrus: copie as colunas 1 e 2 à direita da grade. **det = (soma das 3 diagonais que descem) − (soma das 3 diagonais que sobem)**.",
+    "Com linhas (a, b, c), (d, e, f) e (g, h, i): **aei + bfg + cdh − ceg − afh − bdi**.",
+    "Produto misto: **[[u]]·([[v]] × [[w]]) = det**, com [[u]], [[v]] e [[w]] nas linhas, nessa ordem."
+   ],
+   "dicas": [
+    "Linhas, não colunas: [[u]] na 1ª linha, [[v]] na 2ª, [[w]] na 3ª.",
+    "A soma das diagonais que sobem é subtraída no fim. Se essa soma for negativa, subtrair um negativo soma.",
+    "Prova: abra pela 1ª linha, a(ei − fh) − b(di − fg) + c(dh − eg). Tem de dar o mesmo número."
+   ]
+  },
+  {
+   "ids": ["ga-s3-c02"],
+   "decore": [
+    "**Rotação cíclica** não muda o valor: [[u]]·([[v]] × [[w]]) = [[v]]·([[w]] × [[u]]) = [[w]]·([[u]] × [[v]]).",
+    "**Trocar dois vetores de lugar** troca o sinal. Exemplo com outras letras: [[a]]·([[c]] × [[b]]) = −[[a]]·([[b]] × [[c]]).",
+    "Ponto e xis podem mudar de lugar: **([[u]] × [[v]])·[[w]] = [[u]]·([[v]] × [[w]])**.",
+    "Vetor repetido zera o produto misto: **[[v]]·([[v]] × [[w]]) = 0**."
+   ],
+   "dicas": [
+    "Em cada alternativa, escreva a ordem dos três vetores e conte quantas trocas de dois levam à ordem ([[u]], [[v]], [[w]]). Número par mantém o sinal, ímpar troca.",
+    "Um sinal de menos na frente de um vetor também troca o sinal do resultado.",
+    "A alternativa com vetor repetido não vale ±7: ela dá outro número."
+   ]
+  },
+  {
+   "ids": ["ga-s3-c03"],
+   "decore": [
+    "Três vetores são coplanares quando **det = 0**, com os vetores nas linhas.",
+    "Determinante 3×3 pela 1ª linha: **a(ei − fh) − b(di − fg) + c(dh − eg)**."
+   ],
+   "dicas": [
+    "Se a incógnita está na 1ª linha, ela aparece em um só termo do desenvolvimento. Confira em qual.",
+    "O sinal de menos do termo do meio é o erro número 1.",
+    "Vira equação do 1º grau: iguale a 0, isole k e confira substituindo o k de volta."
+   ]
+  },
+  {
+   "ids": ["ga-s3-c04"],
+   "decore": [
+    "Volume do paralelepípedo de arestas [[u]], [[v]] e [[w]]: **|[[u]]·([[v]] × [[w]])|**.",
+    "O produto misto pode ser negativo (orientação). O volume nunca é: leva módulo."
+   ],
+   "dicas": [
+    "Primeiro [[v]] × [[w]] (um vetor). Depois o escalar com [[u]].",
+    "Não divida por 6: isso é só para o tetraedro.",
+    "Prova: o vetor [[v]] × [[w]] tem escalar 0 com [[v]] e com [[w]]."
+   ]
+  },
+  {
+   "ids": ["ga-s3-c05"],
+   "decore": [
+    "Volume do tetraedro: **(1/6)·|[[AB]]·([[AC]] × [[AD]])|**, com [[AB]] = B − A, [[AC]] = C − A e [[AD]] = D − A.",
+    "Teste com outros números: A = (0, 0, 0), B = (1, 0, 0), C = (0, 1, 0) e D = (0, 0, 1) dão volume 1/6."
+   ],
+   "dicas": [
+    "Os três vetores saem do mesmo vértice. Ponto final menos ponto inicial.",
+    "Abra o determinante por uma linha ou coluna com zeros: menos conta, menos erro.",
+    "O produto misto é do paralelepípedo. O tetraedro é a sexta parte, então divida o módulo por 6."
+   ]
+  },
+  {
+   "ids": ["ga-s3-c06"],
+   "decore": [
+    "Volume = área da base × altura. **Volume = |[[u]]·([[v]] × [[w]])|** e **área da base = ‖[[v]] × [[w]]‖**.",
+    "Altura: **h = |[[u]]·([[v]] × [[w]])| / ‖[[v]] × [[w]]‖**.",
+    "Teste com outros números: [[v]] = (1, 0, 0), [[w]] = (0, 2, 0) e [[u]] = (5, 5, 3) dão volume 6, base 2 e altura 3."
+   ],
+   "dicas": [
+    "A base é a formada pelas arestas citadas no enunciado ([[v]] e [[w]]). O outro vetor dá a altura.",
+    "Calcule [[v]] × [[w]] uma vez: a norma dá a área da base e o escalar com [[u]] dá o volume.",
+    "Norma: ‖(a, b, c)‖ = √(a² + b² + c²). Se a soma for quadrado perfeito, a raiz sai exata."
+   ]
+  },
+  {
+   "ids": ["ga-s3-c07"],
+   "decore": [
+    "**[[u]] × [[v]] é perpendicular a [[u]] e a [[v]]**.",
+    "Vetores perpendiculares têm escalar zero: **[[a]]·[[b]] = 0**."
+   ],
+   "dicas": [
+    "Antes da conta, pense na geometria: para que lado aponta [[u]] × [[v]] em relação a [[u]]? E quanto vale o escalar entre esses dois?",
+    "Se fizer a conta, é a de sempre: [[u]] × [[v]] primeiro, depois o escalar com [[u]].",
+    "A conta é a prova da geometria. Se não bateu com o que você previu, procure erro de sinal na 2ª coordenada."
+   ]
+  },
+  {
+   "ids": ["ga-s3-c08"],
+   "decore": [
+    "**|[[u]]·([[v]] × [[w]])| = (área da base) × (altura)**, com área da base = ‖[[v]] × [[w]]‖.",
+    "Se [[v]] e [[w]] estão no plano xy, [[v]] × [[w]] é perpendicular a esse plano: fica na direção de **[[k]] = (0, 0, 1)**.",
+    "A altura de [[u]] em relação ao plano xy é a terceira coordenada de [[u]], em módulo. Teste: área 3 e [[u]] = (7, −2, 5) dão volume 3·5 = 15."
+   ],
+   "dicas": [
+    "Você não precisa de [[v]] e [[w]] separados: basta a área e saber em que plano eles estão.",
+    "A distância de um ponto ao plano xy é |z|. A 1ª e a 2ª coordenadas de [[u]] não entram.",
+    "O módulo resolve a dúvida de sinal: a altura e o volume são positivos."
+   ]
+  },
+  {
+   "ids": ["ga-s4-l4q1a", "ga-s4-l4q1b", "ga-s4-l4q1c"],
+   "decore": [
+    "Vetorial: **X = A + t[[v]]**, com A o ponto e [[v]] o vetor diretor.",
+    "Paramétricas: **x = x₀ + at, y = y₀ + bt, z = z₀ + ct**, com A = (x₀, y₀, z₀) e [[v]] = (a, b, c).",
+    "Simétricas: **(x − x₀)/a = (y − y₀)/b = (z − z₀)/c**, só quando a, b e c são todos diferentes de 0."
+   ],
+   "dicas": [
+    "Ponto com coordenada negativa: x₀ = −1 vira x − (−1) = x + 1.",
+    "Coordenada 0 no vetor: aquela coordenada fica constante e NÃO há simétricas. Convenção do professor: a forma mista não conta como simétrica.",
+    "Coordenada negativa no vetor, como −2: (z − z₀)/(−2) e (z₀ − z)/2 são a mesma coisa.",
+    "Não troque o ponto de lugar com o vetor: o ponto entra nos numeradores, o vetor nos denominadores."
+   ]
+  },
+  {
+   "ids": ["ga-s4-l4q2"],
+   "decore": [
+    "Reta por A e B: ponto A e vetor **[[AB]] = B − A**. **X = A + t[[AB]]**.",
+    "P pertence à reta quando existe UM t que dá as três coordenadas de P."
+   ],
+   "dicas": [
+    "Use a coordenada que o enunciado dá de P para achar t. Depois ache as outras coordenadas com esse mesmo t.",
+    "Ordem B − A: não misture com A − B no meio da conta.",
+    "Prova: o t achado tem de servir às duas incógnitas pedidas, e P tem de cair na reta."
+   ]
+  },
+  {
+   "ids": ["ga-s4-l4q3"],
+   "decore": [
+    "Ponto médio: **M = (A + B)/2**, coordenada por coordenada.",
+    "Reta por M e C: ponto C (ou M) e vetor **[[MC]] = C − M**. Qualquer múltiplo não nulo desse vetor também serve.",
+    "Paramétricas: **x = x₀ + at, y = y₀ + bt, z = z₀ + ct**."
+   ],
+   "dicas": [
+    "Várias escritas servem para a mesma reta (outro ponto de partida, outro múltiplo da seta). Compare conferindo pontos, não a aparência.",
+    "Coordenada do vetor igual a 0: aquela coordenada fica constante.",
+    "Prova: ponha M e C nas equações e ache um valor de parâmetro para cada."
+   ]
+  },
+  {
+   "ids": ["ga-s4-l4q4"],
+   "decore": [
+    "Lados paralelos: um vetor é **múltiplo** do outro, como [[PQ]] = k[[RS]].",
+    "Lados do trapézio ABCD, em ordem: AB, BC, CD, DA, com [[AB]] = B − A, [[BC]] = C − B, [[CD]] = D − C e [[DA]] = A − D.",
+    "Reta pelos pontos médios M e N: **X = M + λ(N − M)**."
+   ],
+   "dicas": [
+    "Primeiro descubra quais lados são paralelos: compare as setas dos lados opostos.",
+    "Os pontos médios pedidos são dos lados NÃO paralelos, os outros dois.",
+    "A seta da reta é N − M, a diferença entre os dois pontos médios. O ponto de partida pode ser M ou N.",
+    "Prova: coloque M e N na equação escolhida."
+   ]
+  },
+  {
+   "ids": ["ga-s4-l4q5"],
+   "decore": [
+    "Forma simétrica: **(x − x₀)/a = (y − y₀)/b = (z − z₀)/c**. O ponto é (x₀, y₀, z₀) e o vetor é (a, b, c).",
+    "Numerador invertido: **(x₀ − x)/a = (x − x₀)/(−a)**. O sinal do vetor muda.",
+    "Exemplo com outros números: (3 − x)/4 = (y + 5)/2 = z/6 dá ponto (3, −5, 0) e vetor (−4, 2, 6)."
+   ],
+   "dicas": [
+    "Ponto: o valor que zera cada numerador. y + 5 = 0 dá y = −5. Uma letra sozinha (z/6) dá 0.",
+    "Direção: leia o denominador e troque o sinal se o numerador vier invertido, como em (3 − x).",
+    "Ponto e vetor não são únicos, mas o sinal de cada coordenada decide qual alternativa serve."
+   ]
+  },
+  {
+   "ids": ["ga-s4-l4q6"],
+   "decore": [
+    "Cada reta tem seu parâmetro: use **t** numa e **λ** (outra letra) na outra.",
+    "Interseção: iguale x com x, y com y e z com z. Ache os dois parâmetros e use a **terceira equação como prova**.",
+    "Ponto: ponha o parâmetro achado na reta correspondente."
+   ],
+   "dicas": [
+    "Se a terceira equação não fechar, as retas não se cortam (são reversas ou paralelas).",
+    "Misturar o mesmo parâmetro nas duas retas dá resposta errada.",
+    "Prova: o mesmo ponto tem de sair das duas retas."
+   ]
+  },
+  {
+   "ids": ["ga-s4-l4q7"],
+   "decore": [
+    "Os vértices são as interseções, um por par de retas: r e s, r e t, s e t. Cada par usa parâmetros de letras diferentes.",
+    "Área do triângulo PQR: **‖[[PQ]] × [[PR]]‖/2**.",
+    "Raiz: tire os quadrados perfeitos. √72 = √(36·2) = 6√2."
+   ],
+   "dicas": [
+    "Aqui t é também o nome de uma reta, e a reta r já usa t como parâmetro. Renomeie os parâmetros para não misturar: por exemplo, a em r, λ em s e μ na reta t.",
+    "Cada vértice precisa fechar as três equações. Se não fechar, procure erro.",
+    "Os dois vetores saem do MESMO vértice: [[PQ]] e [[PR]].",
+    "Triângulo: divida por 2 no final. Sem a divisão é a área do paralelogramo."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l5q1a", "ga-s5-l5q1b", "ga-s5-l5q1c"],
+   "decore": [
+    "Plano: **ax + by + cz + d = 0**, com **(a, b, c) = [[n]]**, o vetor normal.",
+    "Valor de d: ponha o ponto A = (x₀, y₀, z₀): **d = −(a·x₀ + b·y₀ + c·z₀)**.",
+    "Forma geral: tudo no lado esquerdo e igual a 0. A constante que está do outro lado troca de sinal ao passar."
+   ],
+   "dicas": [
+    "Os coeficientes vêm do normal, nunca do ponto.",
+    "Coeficiente 0 no normal: aquela letra não aparece na equação.",
+    "Número negativo no normal: respeite o sinal ao multiplicar pela coordenada do ponto.",
+    "Prova: ponha A na equação. Tem de zerar."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l5q2"],
+   "decore": [
+    "Duas setas do mesmo ponto: **[[AB]] = B − A** e **[[AC]] = C − A**.",
+    "Vetorial: **X = A + t[[AB]] + s[[AC]]**. Paramétricas: uma equação por coordenada.",
+    "Normal: **[[n]] = [[AB]] × [[AC]]**. Geral: **ax + by + cz + d = 0**, com (a, b, c) = [[n]] e d pelo ponto."
+   ],
+   "dicas": [
+    "As alternativas misturam paramétricas e vetorial certas com gerais erradas, e vice-versa: confira cada parte.",
+    "Confira as setas da vetorial: B − A e C − A, nessa ordem.",
+    "Prova da geral: A, B e C zeram a equação, e [[n]] tem escalar 0 com [[AB]] e com [[AC]]."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l5q3"],
+   "decore": [
+    "Reta de dois planos: resolva o sistema, ou use **direção = [[n₁]] × [[n₂]]** mais um ponto comum.",
+    "Duas equações e três incógnitas: **uma incógnita fica livre** e vira o parâmetro.",
+    "As paramétricas de uma reta não são únicas."
+   ],
+   "dicas": [
+    "Some e subtraia as equações para eliminar uma letra.",
+    "Cuidado com o sinal ao isolar a letra que sobrou.",
+    "Prova: um ponto da resposta, com qualquer valor do parâmetro, tem de satisfazer as DUAS equações originais (cada lado esquerdo dá o número do lado direito). Na forma geral, com a constante passada para a esquerda com o sinal trocado, aí sim cada uma zera."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l5q4"],
+   "decore": [
+    "Plano que contém duas retas: normal **[[n]] = [[v₁]] × [[v₂]]** e ponto de uma delas.",
+    "Reta simétrica (x − x₀)/a = (y − y₀)/b = (z − z₀)/c: ponto (x₀, y₀, z₀) e direção (a, b, c) lida nos denominadores.",
+    "O d vem de colocar o ponto. ax + by + cz = k e ax + by + cz − k = 0 são a mesma equação."
+   ],
+   "dicas": [
+    "Cuidado com o sinal ao ler o ponto do denominador: (x + 12) quer dizer x₀ = −12.",
+    "Dividir o normal por um número comum simplifica a conta sem mudar o plano.",
+    "Prova: o ponto da OUTRA reta também tem de satisfazer a equação, e o normal tem escalar 0 com as duas direções."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l5q5"],
+   "decore": [
+    "Ponto médio: **M = (A + B)/2**.",
+    "Plano por três pontos: normal **[[M₁M₂]] × [[M₁M₃]]** e ponto M₁. Geral: **ax + by + cz + d = 0**.",
+    "Um normal pode ser multiplicado por um número não nulo: dobrar tira as frações."
+   ],
+   "dicas": [
+    "Antes da conta, pense: os pontos médios ficam sobre os lados do triângulo. Que plano contém os lados?",
+    "Prova: o plano achado tem de conter os três pontos médios e, pelo raciocínio acima, também A, B e C.",
+    "Frações nas coordenadas: some e divida por 2 com cuidado e confira cada ponto médio."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l5q6"],
+   "decore": [
+    "Ponto no plano: ao colocar as coordenadas na equação, o resultado tem de ser **0**.",
+    "Dois pontos dão duas equações nas duas incógnitas: sistema 2×2, por substituição ou por soma."
+   ],
+   "dicas": [
+    "Cada ponto vira uma equação em m e n. O coeficiente do z já é conhecido.",
+    "Ao juntar os números, a constante passa para o outro lado com o sinal trocado.",
+    "Prova: ponha m e n achados na equação e confira que A e B zeram."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l5q7"],
+   "decore": [
+    "Geral para paramétricas: **isole uma letra com coeficiente diferente de 0** e deixe as outras duas livres, como parâmetros.",
+    "Exemplo com outros números: 2x + y − z − 4 = 0 dá z = 2x + y − 4. Com x = t e y = s: (t, s, 2t + s − 4).",
+    "Qualquer par (t, s) dá um ponto que zera a equação geral."
+   ],
+   "dicas": [
+    "Ao isolar, os outros termos trocam de sinal ao passar para o outro lado.",
+    "Existem várias respostas certas, mas as alternativas só trazem uma. Teste cada uma.",
+    "Prova: teste três pontos, (t, s) = (0, 0), (1, 0) e (0, 1), na equação geral: os três têm de zerar. Um ponto só não basta: uma alternativa errada pode passar no teste de um ponto."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l5q8"],
+   "decore": [
+    "Paramétricas **x = x₀ + a₁t + a₂s, y = y₀ + b₁t + b₂s, z = z₀ + c₁t + c₂s**: ponto (x₀, y₀, z₀) com t = s = 0 e setas (a₁, b₁, c₁) e (a₂, b₂, c₂).",
+    "Normal: **[[n]] = [[u]] × [[w]]**, com [[u]] = (a₁, b₁, c₁), a seta do t, e [[w]] = (a₂, b₂, c₂), a seta do s. O d vem de colocar o ponto na equação."
+   ],
+   "dicas": [
+    "Uma seta é o que acompanha t nas três linhas e a outra é o que acompanha s. Copie com o sinal.",
+    "Trocar a ordem, [[w]] × [[u]], inverte o sinal do normal e, por consequência, o sinal da equação inteira.",
+    "Prova: o normal tem escalar 0 com as duas setas e o ponto zera a equação."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l5q9"],
+   "decore": [
+    "O ponto A está no plano das paramétricas quando existem **t e s** que dão as três coordenadas de A.",
+    "Resolva duas equações e **teste a terceira**. Ou converta para a geral e coloque A."
+   ],
+   "dicas": [
+    "São 2 incógnitas e 3 equações: a terceira é a prova.",
+    "t e s não precisam ser iguais: cada parâmetro tem o seu valor.",
+    "O ponto pode ser diferente do ponto de partida e mesmo assim estar no plano."
+   ]
+  },
+  {
+   "ids": ["ga-s4-av2-t1-q1-04"],
+   "decore": [
+    "Ponto médio: **M = (A + C)/2**.",
+    "Reta por M e B: seta **[[MB]] = B − M**. Paramétricas: **x = x₀ + at, y = y₀ + bt, z = z₀ + ct**."
+   ],
+   "dicas": [
+    "A reta passa por M e por B: dá para partir de qualquer um dos dois.",
+    "As alternativas têm partidas e setas diferentes. Confira trocando valores de t.",
+    "Prova: um valor de t dá B e outro dá M."
+   ]
+  },
+  {
+   "ids": ["ga-s4-av2-t1-q1-05"],
+   "decore": [
+    "Se [[v]] é vetor diretor de r, **k[[v]] também é, para todo k ≠ 0**.",
+    "Direção é a linha; sentido é o lado. Número negativo vira o sentido, não a direção."
+   ],
+   "dicas": [
+    "Teste cada número: ele é zero? Se não for, o múltiplo serve.",
+    "Racional ou irracional não importa. O que importa é ser diferente de 0.",
+    "O vetor nulo não é vetor diretor: 0·[[v]] fica de fora."
+   ]
+  },
+  {
+   "ids": ["ga-s4-av2-t1-q1-06"],
+   "decore": [
+    "Cada reta tem seu parâmetro: use **λ** numa e **t** na outra.",
+    "Interseção: iguale x com x, y com y e z com z. Ache λ e t com duas equações e use a **terceira como prova**.",
+    "Ponto: ponha λ na primeira reta (ou t na segunda)."
+   ],
+   "dicas": [
+    "Se a terceira equação não fechar, as retas não se cortam.",
+    "Os dois caminhos têm de dar o mesmo ponto: confira nas duas retas.",
+    "Misturar o mesmo parâmetro nas duas retas dá resposta errada."
+   ]
+  },
+  {
+   "ids": ["ga-s4-av2-t1-q1-07"],
+   "decore": [
+    "A equação vetorial, assim como as paramétricas, existe para qualquer reta com um ponto e um vetor não nulo.",
+    "Simétricas: **(x − x₀)/a = (y − y₀)/b = (z − z₀)/c** dividem por a, b e c. Exigem os três diferentes de 0."
+   ],
+   "dicas": [
+    "[[v]] não nulo só garante que as três coordenadas não são zero ao mesmo tempo.",
+    "Convenção do professor: com uma coordenada 0 a reta não tem simétricas. A forma mista, com z = k, não conta como simétrica.",
+    "Para derrubar uma afirmação geral, um contraexemplo basta: pense num [[v]] com uma coordenada 0."
+   ]
+  },
+  {
+   "ids": ["ga-s4-av2-t1-q1-08"],
+   "decore": [
+    "Paramétricas vêm de **X = A + t[[v]]**. A pode ser qualquer ponto da reta e [[v]] qualquer múltiplo não nulo de um vetor diretor.",
+    "Mesma reta com sistemas diferentes: os pontos são os mesmos, mas os valores de t não são."
+   ],
+   "dicas": [
+    "Conte as escolhas possíveis para A e para [[v]].",
+    "Para comparar duas paramétricas, confira pontos, não valores de t.",
+    "Trocar o ponto por um ponto fora da reta muda a reta."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q2-04"],
+   "decore": [
+    "Normal: **[[n]] = [[u]] × [[v]]**, com [[u]] e [[v]] os vetores diretores do plano.",
+    "Geral: **ax + by + cz + d = 0**, com (a, b, c) = [[n]] e d pelo ponto."
+   ],
+   "dicas": [
+    "Se todas as alternativas passam por P, o teste do ponto não separa nada. Quem separa é o normal.",
+    "Teste do normal: **[[n]]·[[u]] = 0** e **[[n]]·[[v]] = 0**. Só uma alternativa passa.",
+    "A 2ª coordenada do vetorial é z₁x₂ − x₁z₂: erro de sinal ali muda o normal inteiro."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q2-05"],
+   "decore": [
+    "P pertence à reta de dois planos quando **P zera as duas equações**.",
+    "Planos que se cortam ('transversais') têm normais que não são múltiplos."
+   ],
+   "dicas": [
+    "Dois testes, um por plano. Os dois têm de dar 0.",
+    "Zerar só uma equação põe P num plano, não na reta.",
+    "Planos com o mesmo termo independente não são, por isso, paralelos: compare os normais.",
+    "Coordenada negativa: substitua com parênteses para não errar o sinal."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q2-06"],
+   "decore": [
+    "Vetor deitado num plano faz 90° com o normal desse plano: **[[d]]·[[n]] = 0**.",
+    "Vetor perpendicular a dois vetores: o produto vetorial deles, **[[n₁]] × [[n₂]]**.",
+    "Planos que se cortam: normais não múltiplos."
+   ],
+   "dicas": [
+    "Calcule [[n₁]] × [[n₂]] e confira o escalar 0 com cada normal.",
+    "A soma [[n₁]] + [[n₂]] não faz 90° com os dois normais.",
+    "O produto vetorial dos normais não exige planos perpendiculares nem que passem pela origem: exige só normais não múltiplos."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q2-07"],
+   "decore": [
+    "Plano por três pontos: normal **[[P₁P₂]] × [[P₁P₃]]**, que precisa ser **diferente de [[0]]**.",
+    "Produto vetorial nulo: os vetores são paralelos e os pontos estão **alinhados**."
+   ],
+   "dicas": [
+    "A palavra \"quaisquer\" inclui pontos alinhados?",
+    "Pense em três pontos numa mesma reta: quantos planos passam por eles?",
+    "Numa afirmação geral, um único caso que falha já a derruba."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q2-08"],
+   "decore": [
+    "Plano com uma reta e um ponto: duas setas deitadas no plano, a direção **[[v]]** da reta e **[[AP]] = P − A**, com A ponto da reta.",
+    "Normal: **[[n]] = [[v]] × [[AP]]**. Geral: **ax + by + cz + d = 0**, com d pelo ponto."
+   ],
+   "dicas": [
+    "[[v]] e [[AP]] não podem ser paralelos. Se fossem, P estaria na reta.",
+    "As alternativas diferem em sinais e números (inclusive no coeficiente de x). Cuidado com o sinal do d.",
+    "Prova: [[n]]·[[v]] = 0 e P zera a equação. A também zera."
+   ]
+  },
+  {
+   "ids": ["ga-s5-av2-t1-q2-09"],
+   "decore": [
+    "Paramétricas do plano: **X = A + t[[u]] + s[[w]]**, com A qualquer ponto do plano e [[u]] e [[w]] duas setas deitadas no plano e não paralelas.",
+    "Trocar o ponto ou as setas escreve o mesmo plano de outro jeito."
+   ],
+   "dicas": [
+    "Quantas escolhas existem para o ponto de partida e para as duas setas?",
+    "As duas setas precisam estar deitadas no plano e não podem ser paralelas.",
+    "Um ponto de partida fora do plano muda o plano.",
+    "A equação geral é única a menos de múltiplo. As paramétricas não são."
+   ]
+  }
+ ]
+}

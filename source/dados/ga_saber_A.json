@@ -1,0 +1,358 @@
+{
+ "disciplina": "ga",
+ "saber": [
+  {
+   "ids": ["ga-s1-l1q1a", "ga-s1-l1q1b", "ga-s1-l1q1c", "ga-s1-l1q1d"],
+   "decore": [
+    "Soma: **(a, b, c) + (d, e, f) = (a + d, b + e, c + f)**. Escalar vezes vetor: **k·(a, b, c) = (ka, kb, kc)**.",
+    "Subtração é soma do oposto: **[[u]] − [[v]] = [[u]] + (−[[v]])**. O menos na frente de um parêntese troca o sinal de tudo que está dentro: **−([[u]] − [[v]]) = −[[u]] + [[v]]**."
+   ],
+   "dicas": [
+    "Faça uma coordenada por vez: primeiro todos os x, depois os y, depois os z.",
+    "Calcule o parêntese e os múltiplos (como 3[[w]]) à parte, e só depois some ou subtraia.",
+    "O erro clássico é o sinal: subtrair número negativo soma. Ex.: 5 − (−3) = 8.",
+    "Prova rápida: some as coordenadas de cada vetor. A mesma expressão aplicada a essas somas tem de dar a soma das coordenadas da resposta. Se não der, há erro; se der, ainda confira coordenada por coordenada."
+   ]
+  },
+  {
+   "ids": ["ga-s1-l1q2", "ga-s1-l1q8a", "ga-s1-av1-t1-q09"],
+   "decore": [
+    "Equação com vetores se resolve como equação com números: o que muda de lado troca de sinal. **[[a]] + [[x]] = [[b]] ⇒ [[x]] = [[b]] − [[a]]**.",
+    "Menos na frente de parêntese: **−([[x]] − [[c]]) = −[[x]] + [[c]]**."
+   ],
+   "dicas": [
+    "Abra os parênteses primeiro, com o sinal certo, e deixe a incógnita sozinha de um lado.",
+    "Junte termos do mesmo vetor só depois de passá-los para o mesmo lado (quem muda de lado troca de sinal). Ex.: [[x]] − 4[[a]] = [[a]] ⇒ [[x]] = [[a]] + 4[[a]] = 5[[a]]. Vetores diferentes não se juntam.",
+    "Conferência: troque o vetor achado na equação original. Os dois lados têm de dar o mesmo vetor, coordenada por coordenada."
+   ]
+  },
+  {
+   "ids": ["ga-s1-l1q3"],
+   "decore": [
+    "Vetor entre dois pontos: **[[AB]] = B − A** (chegada menos partida).",
+    "Prolongar de A para B até um ponto P, com o segmento AP medindo k vezes o segmento AB: **P = A + k·[[AB]]**."
+   ],
+   "dicas": [
+    "O comprimento que triplica é o do segmento inteiro AP, contado a partir de A, não a partir de B.",
+    "Erro comum: somar 3[[AB]] ao ponto B. Isso faz o segmento ficar 4 vezes maior.",
+    "Conferência: [[AP]] = P − A tem de ser 3 vezes [[AB]], e B tem de ficar entre A e P."
+   ]
+  },
+  {
+   "ids": ["ga-s1-l1q4"],
+   "decore": [
+    "No paralelogramo ABCD, lados opostos são iguais e paralelos: **[[AD]] = [[BC]]** e **[[AB]] = [[DC]]**.",
+    "Quarto vértice: **D = A + [[BC]] = A + C − B**."
+   ],
+   "dicas": [
+    "A ordem das letras percorre o contorno: o vértice oposto a B é D, e o oposto a A é C.",
+    "Cuidado com a ordem: [[BC]] = C − B (chegada menos partida), não B − C.",
+    "Conferência: as diagonais se cortam no meio. O ponto médio de AC tem de ser igual ao de BD: **(A + C)/2 = (B + D)/2**."
+   ]
+  },
+  {
+   "ids": ["ga-s1-l1q5a", "ga-s1-l1q5b", "ga-s1-av1-t1-q08"],
+   "decore": [
+    "Com [[u]] = [[AB]], [[v]] = [[AD]] e [[w]] = [[AE]], arestas paralelas e de mesmo sentido são o mesmo vetor: **[[DC]] = [[EF]] = [[HG]] = [[u]]**, **[[BC]] = [[FG]] = [[v]]**, **[[BF]] = [[CG]] = [[DH]] = [[w]]** (E sobre A, F sobre B, G sobre C, H sobre D).",
+    "Andar contra a seta troca o sinal: **[[BA]] = −[[u]]**, **[[DA]] = −[[v]]**, **[[EA]] = −[[w]]**."
+   ],
+   "dicas": [
+    "Escolha um caminho só pelas arestas, do ponto de partida ao de chegada, e escreva [[u]], [[v]] ou [[w]] em cada passo, com o sinal certo.",
+    "Diagonal de face precisa de dois passos; diagonal do sólido, de três.",
+    "Conferência: faça um segundo caminho diferente. Se der outro resultado, há um sinal errado."
+   ]
+  },
+  {
+   "ids": ["ga-s1-l1q6a", "ga-s1-l1q6b", "ga-s1-l1q6c"],
+   "decore": [
+    "Regra do polígono: **[[AB]] + [[BC]] + [[CD]] = [[AD]]**. Em fila de setas, a soma vai da partida da primeira à chegada da última.",
+    "Fila que volta ao ponto de partida: soma igual ao vetor nulo, **[[0]]**."
+   ],
+   "dicas": [
+    "Confira se cada seta começa onde a anterior termina. Se a ordem estiver trocada, reordene as setas antes de somar.",
+    "Basta anotar a letra de partida da primeira seta e a letra de chegada da última.",
+    "Seta virada troca o sinal: [[CF]] = −[[FC]]. Uma seta só entra na fila se o **sentido** dela seguir a fila; se estiver ao contrário, troque-a pelo oposto, com sinal de menos."
+   ]
+  },
+  {
+   "ids": ["ga-s1-l1q6d", "ga-s1-l1q6e"],
+   "decore": [
+    "Hexágono regular de centro O: cada lado tem o tamanho do raio. Vetor paralelo só é igual se tiver o **mesmo sentido e o mesmo tamanho**: [[AD]] tem o sentido de [[BC]], mas [[AD]] = 2[[BC]]. Ex.:**[[AB]] = [[OC]]** e **[[BC]] = [[OD]]**; já [[AB]] = −[[OF]].",
+    "Pontos opostos pelo centro se anulam: **[[OA]] + [[OD]] = [[0]]**, e **[[AO]] = [[OD]]**."
+   ],
+   "dicas": [
+    "Quando as setas não formam fila, junte primeiro duas que formam e compare o resultado com a outra. Se nenhum par formar fila, troque uma seta por outra igual que comece onde outra termina.",
+    "Troque a seta virada pelo oposto: [[BO]] = −[[OB]] e [[BA]] = −[[AB]].",
+    "Se o resultado de uma conta der um vetor que você conhece, deslize-o pela figura sem girar: ele continua o mesmo."
+   ]
+  },
+  {
+   "ids": ["ga-s1-l1q7"],
+   "decore": [
+    "Vetores iguais têm coordenadas iguais: **(a, b, c) = (d, e, f) ⇔ a = d, b = e, c = f**.",
+    "Antes de igualar, faça as operações do lado esquerdo: cada coordenada de **[[u]] − 2[[v]]** vira uma expressão em x, y, z."
+   ],
+   "dicas": [
+    "O 2 multiplica a coordenada inteira de [[v]], inclusive as do tipo −x e y + 2. Use parênteses: −2·(y + 2).",
+    "Cada coordenada dá uma equação com UMA incógnita. Resolva uma de cada vez.",
+    "Conferência: troque x, y, z pelos valores achados e calcule os dois lados. Têm de dar o mesmo vetor."
+   ]
+  },
+  {
+   "ids": ["ga-s1-l1q8b"],
+   "decore": [
+    "Combinação linear: **[[b]] = a₁[[u]] + a₂[[v]] + a₃[[w]]**, com a₁, a₂, a₃ números.",
+    "Igualando coordenada a coordenada, sai um sistema 3 × 3: **a₁u₁ + a₂v₁ + a₃w₁ = b₁**, e o mesmo para a 2ª e a 3ª coordenadas."
+   ],
+   "dicas": [
+    "Comece pela equação com menos incógnitas (a coordenada em que [[w]] vale 0 não tem a₃). Isole uma letra e substitua nas outras duas.",
+    "Não estranhe se saírem frações: trabalhe com elas até o fim, sem arredondar.",
+    "Conferência: troque os três números na combinação e compare as três coordenadas com o vetor pedido."
+   ]
+  },
+  {
+   "ids": ["ga-s1-l1q9a", "ga-s1-l1q9b", "ga-s1-l1q9c", "ga-s1-l1q9d", "ga-s1-l1q9e", "ga-s1-av1-t1-q04", "ga-s1-av1-t1-q10"],
+   "decore": [
+    "Norma: **‖[[u]]‖ = √(x² + y² + z²)** (no plano, só x e y). Vetor unitário: norma igual a 1.",
+    "Quadrado de fração com raiz: **(a/√k)² = a²/k**, porque (√k)² = k.",
+    "Relação fundamental: **sen²θ + cos²θ = 1**, para qualquer θ."
+   ],
+   "dicas": [
+    "Eleve cada coordenada ao quadrado, some tudo e só no fim tire a raiz.",
+    "Quadrado de coordenada negativa é positivo: (−2)² = 4 e (−1/√3)² = 1/3.",
+    "Se todas as coordenadas têm o mesmo fator, a norma é |fator| vezes a norma do que sobra.",
+    "Só é unitário quem tem norma exatamente 1. Qualquer outro valor (por exemplo, 7 ou √10) não serve."
+   ]
+  },
+  {
+   "ids": ["ga-s1-l1q10a", "ga-s1-l1q10b", "ga-s1-l1q10c"],
+   "decore": [
+    "Distância entre pontos: **d(P, Q) = ‖Q − P‖** (subtraia coordenada a coordenada, eleve ao quadrado, some e tire a raiz).",
+    "A ordem não muda a distância: **d(P, Q) = d(Q, P)**."
+   ],
+   "dicas": [
+    "Cuidado com o sinal ao subtrair negativo: 1 − (−2) = 3, e não −1.",
+    "Se os dois pontos têm a mesma coordenada (ex.: o mesmo y), aquela diferença é 0 e sai da conta; o resto continua.",
+    "Se a soma dos quadrados não é quadrado perfeito, deixe como √n. A distância nunca é negativa."
+   ]
+  },
+  {
+   "ids": ["ga-s1-av1-t1-q05"],
+   "decore": [
+    "Norma de múltiplo: **‖α[[u]]‖ = |α|·‖[[u]]‖**, para qualquer α real.",
+    "Versor de [[u]] ≠ [[0]] (unitário, mesma direção e **mesmo sentido** de [[u]]): **[[u]]/‖[[u]]‖**.",
+    "Vetores paralelos: um é múltiplo do outro, **[[v]] = k[[u]]**."
+   ],
+   "dicas": [
+    "Frase com \"para todo\" cai com UM contraexemplo; frase com \"existe\" se confirma com UM exemplo. Teste os casos-limite que o enunciado permite.",
+    "Para saber se um vetor é unitário, calcule a norma dele. A norma de [[u]]/c é ‖[[u]]‖/|c|.",
+    "Paralelismo de [[AB]] e [[CD]]: calcule B − A e D − C e veja se as três coordenadas têm a mesma razão."
+   ]
+  },
+  {
+   "ids": ["ga-s1-av1-t1-q06"],
+   "decore": [
+    "Com **[[u]] = α[[v]]**: a direção é sempre a mesma; mesmo sentido se **α > 0**; sentido contrário se **α < 0**.",
+    "Comprimento: **‖α[[v]]‖ = |α|·‖[[v]]‖** (módulo de α, nunca α puro)."
+   ],
+   "dicas": [
+    "Separe em três regras: direção, sentido e comprimento. Cada afirmação usa uma delas.",
+    "Desconfie de ‖[[u]]‖ = α‖[[v]]‖ sem módulo: com α negativo ela falha, pois norma não é negativa.",
+    "A pegadinha é trocar a condição (α > 0 por α < 0) ou tirar as barras do módulo."
+   ]
+  },
+  {
+   "ids": ["ga-s1-av1-t1-q07"],
+   "decore": [
+    "**[[QP]] = −[[PQ]]**, logo **−[[QP]] = [[PQ]]**. E **[[PQ]] + [[QP]] = [[0]]**.",
+    "**‖−[[u]]‖ = ‖[[u]]‖** e **‖[[PQ]]‖ = ‖[[QP]]‖**: norma não tem sentido."
+   ],
+   "dicas": [
+    "Primeiro classifique o tipo: seta é vetor; barras de norma dão número. Vetor se compara como igual ou oposto; número, como valor igual ou valor oposto.",
+    "Menos fora das barras (−‖[[u]]‖) dá número oposto; dentro das barras, nada muda.",
+    "A soma é comutativa: **[[a]] + [[b]] = [[b]] + [[a]]**."
+   ]
+  },
+  {
+   "ids": ["ga-s2-l2q1a", "ga-s2-l2q1b", "ga-s2-l2q1c", "ga-s2-l2q1d", "ga-s2-l2q1e", "ga-s2-l2q1f", "ga-s2-l2q1g", "ga-s2-l2q1h", "ga-s2-l2q1i", "ga-s2-l2q1j", "ga-s2-l2q2"],
+   "decore": [
+    "Produto escalar: **(a, b, c)·(d, e, f) = ad + be + cf**. O resultado é um NÚMERO, não um vetor.",
+    "**[[u]] · [[v]] = 0 ⇔ [[u]] ⊥ [[v]]** (ortogonais, ângulo de 90°).",
+    "Vetor com ele mesmo: **[[u]] · [[u]] = ‖[[u]]‖²**."
+   ],
+   "dicas": [
+    "Faça os três produtos separados, cada um com seu sinal, e some no fim.",
+    "Com fração, escreva como fração: 4·(−1/2) = −2 e (−1/2)² = 1/4.",
+    "[[u]] · [[u]] nunca dá negativo. Se deu, algum quadrado está errado.",
+    "Para achar o par ortogonal, teste os pares: o certo dá zero exato, não \"perto de zero\"."
+   ]
+  },
+  {
+   "ids": ["ga-s2-l2q1k", "ga-s2-l2q1l", "ga-s2-l2q1m", "ga-s2-l2q1n"],
+   "decore": [
+    "**[[u]] × [[v]] = (y₁z₂ − z₁y₂, z₁x₂ − x₁z₂, x₁y₂ − y₁x₂)** (determinante com [[i]], [[j]], [[k]] na 1ª linha, [[u]] na 2ª e [[v]] na 3ª).",
+    "Troca de ordem: **[[v]] × [[u]] = −([[u]] × [[v]])**.",
+    "O resultado é perpendicular aos dois: **([[u]] × [[v]]) · [[u]] = 0** e **([[u]] × [[v]]) · [[v]] = 0**."
+   ],
+   "dicas": [
+    "O menos da posição do meio é o que mais derruba: a 2ª coordenada é z₁x₂ − x₁z₂.",
+    "A ordem importa: [[w]] × [[v]] é o OPOSTO de [[v]] × [[w]].",
+    "Conferência: multiplique (escalar) o resultado por cada vetor original. Tem de dar 0 nos dois.",
+    "Com frações, calcule cada produto como fração e só depois subtraia."
+   ]
+  },
+  {
+   "ids": ["ga-s2-l2q3"],
+   "decore": [
+    "Com [[r]] = (x, y, z), cada produto escalar vira uma equação: **[[r]]·[[u]] = a ⇒ u₁x + u₂y + u₃z = a**.",
+    "Três produtos escalares dão um sistema 3 × 3 em x, y, z."
+   ],
+   "dicas": [
+    "Comece pela equação com menos incógnitas (a de [[v]] não tem y). Isole uma letra e substitua nas outras.",
+    "Cuidado com o sinal das coordenadas dos vetores: uma coordenada −1 vira −x, −y ou −z na equação.",
+    "Conferência: troque x, y, z nas TRÊS equações originais. As três têm de fechar."
+   ]
+  },
+  {
+   "ids": ["ga-s2-l2q4"],
+   "decore": [
+    "**‖[[u]] + [[v]] + [[w]]‖² = ‖[[u]]‖² + ‖[[v]]‖² + ‖[[w]]‖² + 2[[u]]·[[v]] + 2[[u]]·[[w]] + 2[[v]]·[[w]]**.",
+    "Ortogonais: **[[u]]·[[v]] = 0**, para vetores diferentes."
+   ],
+   "dicas": [
+    "Na demonstração, troque ‖x‖² por x·x e distribua como multiplicação de parênteses.",
+    "A hipótese zera só os produtos entre vetores DIFERENTES. [[u]]·[[u]], [[v]]·[[v]] e [[w]]·[[w]] ficam.",
+    "Os termos cruzados são produtos escalares (números), não vetoriais.",
+    "Teste com números: (1, 0, 0), (0, 2, 0) e (0, 0, 3) somam (1, 2, 3), com norma ao quadrado 14 = 1 + 4 + 9."
+   ]
+  },
+  {
+   "ids": ["ga-s2-l2q5a", "ga-s2-l2q5b"],
+   "decore": [
+    "Triângulo retângulo em A: **[[AB]] · [[AC]] = 0** (os dois vetores SAEM de A).",
+    "Área do triângulo: **‖[[AB]] × [[AC]]‖/2**. Com ângulo reto em A, também vale **‖[[AB]]‖·‖[[AC]]‖/2** (cateto vezes cateto, dividido por 2)."
+   ],
+   "dicas": [
+    "O ângulo reto está em A: use [[AB]] = B − A e [[AC]] = C − A, nunca [[BC]].",
+    "A equação em m é do 2º grau e pode ter duas raízes. Cada raiz dá um triângulo diferente, com área própria.",
+    "Para cada m, substitua nas coordenadas ANTES de calcular as normas.",
+    "Não esqueça de dividir por 2: sem isso é a área do paralelogramo."
+   ]
+  },
+  {
+   "ids": ["ga-s2-l2q6"],
+   "decore": [
+    "Ponto no eixo OZ: **(0, 0, c)**. No eixo OX: (a, 0, 0). No eixo OY: (0, b, 0).",
+    "Área do triângulo: **‖[[AB]] × [[AC]]‖/2**. Logo **‖[[AB]] × [[AC]]‖ = 2 · área**."
+   ],
+   "dicas": [
+    "[[AB]] é fixo; [[AC]] leva o c. O produto vetorial fica com c dentro.",
+    "Eleve os dois lados ao quadrado para tirar a raiz: sai uma equação do 2º grau em c, e podem existir dois pontos.",
+    "Cuidado com o dobro: a norma do vetorial é 2 vezes a área dada, não a própria área.",
+    "Conferência: com cada c achado, refaça a área e compare com o valor do enunciado."
+   ]
+  },
+  {
+   "ids": ["ga-s2-l2q7"],
+   "decore": [
+    "Paralelo a [[w]]: **[[x]] = t·[[w]]**, com t número.",
+    "Calcule **[[x]] × [[u]]** pela fórmula do determinante, com t dentro, e iguale coordenada a coordenada a [[v]].",
+    "Um produto vetorial é perpendicular a cada fator: **([[x]] × [[u]]) · [[u]] = 0**."
+   ],
+   "dicas": [
+    "Só há uma incógnita, o t. Uma coordenada basta para achá-lo; use as outras para conferir.",
+    "Ordem: [[x]] × [[u]], não [[u]] × [[x]]. Trocar a ordem inverte o sinal.",
+    "Teste de sanidade: [[v]] tem de ser perpendicular a [[u]], ou seja, [[v]] · [[u]] = 0."
+   ]
+  },
+  {
+   "ids": ["ga-s2-l2q8"],
+   "decore": [
+    "Ângulo no vértice A: **cos Â = [[AB]]·[[AC]] / (‖[[AB]]‖·‖[[AC]]‖)**, com os dois vetores saindo de A.",
+    "Soma dos ângulos internos de um triângulo: **180°**."
+   ],
+   "dicas": [
+    "Em cada vértice use os dois vetores que SAEM dele: em B, [[BA]] e [[BC]]; em C, [[CA]] e [[CB]].",
+    "Faça primeiro o produto escalar. Se der 0, aquele ângulo é reto e dispensa o arccos.",
+    "Conferência: os três ângulos somam 180°. Com um ângulo reto, os outros dois somam 90°."
+   ]
+  },
+  {
+   "ids": ["ga-s2-l2q9a", "ga-s2-l2q9b", "ga-s2-l2q9c", "ga-s2-l2q10", "ga-s1-av1-t1-q2-08"],
+   "decore": [
+    "Projeção de [[v]] sobre [[u]]: **projᵤ[[v]] = (([[u]]·[[v]])/‖[[u]]‖²)·[[u]]**. O vetor que aparece no fim é o que recebe a sombra.",
+    "Decomposição: **[[v₁]] = projᵤ[[v]]** (paralelo a [[u]]) e **[[v₂]] = [[v]] − [[v₁]]** (ortogonal a [[u]])."
+   ],
+   "dicas": [
+    "O denominador é ‖[[u]]‖², do vetor SOBRE o qual se projeta, sem tirar a raiz. Se os vetores são segmentos, ache cada um por ponto menos ponto antes: [[AB]] = B − A.",
+    "A projeção é um vetor (múltiplo de [[u]]). O fator ([[u]]·[[v]])/‖[[u]]‖² é só um número.",
+    "Antes da conta, veja se [[v]] é múltiplo de [[u]] ou ortogonal a [[u]]: nesses casos a projeção sai sem conta.",
+    "Conferência: [[v₂]] · [[u]] tem de dar 0, e [[v₁]] + [[v₂]] tem de dar [[v]]."
+   ]
+  },
+  {
+   "ids": ["ga-s2-l2q11"],
+   "decore": [
+    "Os pontos médios dos lados formam um triângulo com lados de **metade** do tamanho. Lado dobra, área quadruplica: **Área(ABC) = 4 · Área(MNP)**.",
+    "Área de MNP: **‖[[MN]] × [[MP]]‖/2**."
+   ],
+   "dicas": [
+    "Calcule a área do triângulo dos pontos médios e depois multiplique por 4, não por 2.",
+    "Não precisa achar A, B e C.",
+    "Os dois vetores saem do MESMO ponto: [[MN]] = N − M e [[MP]] = P − M."
+   ]
+  },
+  {
+   "ids": ["ga-s2-l2q12a", "ga-s2-l2q12b", "ga-s2-l2q12c", "ga-s2-l2q12d", "ga-s1-av1-t1-q2-04"],
+   "decore": [
+    "**[[u]] · [[v]] = ‖[[u]]‖‖[[v]]‖·cos θ** e **‖[[u]] × [[v]]‖ = ‖[[u]]‖‖[[v]]‖·sen θ**.",
+    "**‖[[u]] + [[v]]‖² = ‖[[u]]‖² + 2[[u]]·[[v]] + ‖[[v]]‖²**.",
+    "**[[u]] × [[u]] = [[0]]** e **[[u]] × ([[v]] − [[w]]) = [[u]] × [[v]] − [[u]] × [[w]]**."
+   ],
+   "dicas": [
+    "Ângulo maior que 90°: cosseno negativo, seno positivo. **cos(180° − θ) = −cos θ** e **sen(180° − θ) = sen θ**.",
+    "Valores a saber: cos 60° = 1/2, sen 30° = 1/2, sen 60° = √3/2.",
+    "Na norma da soma, calcule o QUADRADO primeiro e tire a raiz no fim. Somar as normas só vale para paralelos de mesmo sentido.",
+    "Na norma da soma, use o [[u]] · [[v]] já achado no item a), em vez de refazer a conta."
+   ]
+  },
+  {
+   "ids": ["ga-s1-av1-t1-q2-05"],
+   "decore": [
+    "**[[u]] · [[v]] = ‖[[u]]‖‖[[v]]‖·cos θ**, logo **cos θ = ([[u]]·[[v]])/(‖[[u]]‖‖[[v]]‖)**.",
+    "**‖[[u]] × [[v]]‖ = ‖[[u]]‖‖[[v]]‖·sen θ** (área do paralelogramo; a do triângulo é a metade).",
+    "**projᵤ[[v]] = (([[u]]·[[v]])/‖[[u]]‖²)·[[u]]** (projeção de [[v]] sobre [[u]]). O vetor que vai ao quadrado no denominador é o mesmo que aparece no fim: é ele que recebe a sombra."
+   ],
+   "dicas": [
+    "Projeção é VETOR e termina no vetor que recebe a sombra. Cosseno e produto escalar são números.",
+    "A divisão pelas duas normas é o que identifica o cosseno.",
+    "Seno nas normas leva à área; cosseno nas normas leva ao produto escalar."
+   ]
+  },
+  {
+   "ids": ["ga-s1-av1-t1-q2-06"],
+   "decore": [
+    "Escalar: **[[r]]·[[u]] = x·u₁ + y·u₂ + z·u₃** (número).",
+    "Vetorial, com [[r]] = (x, y, z): **[[r]] × [[w]] = (y·w₃ − z·w₂, z·w₁ − x·w₃, x·w₂ − y·w₁)** (vetor)."
+   ],
+   "dicas": [
+    "O vetorial dá uma equação por coordenada. Quando [[w]] tem um zero, duas delas ficam com uma incógnita só (a mesma letra): uma acha o valor, a outra confere.",
+    "A 2ª coordenada do vetorial é a que mais erra o sinal: z·w₁ − x·w₃.",
+    "Use os escalares para achar as outras letras e confira nas outras duas coordenadas do vetorial."
+   ]
+  },
+  {
+   "ids": ["ga-s1-av1-t1-q2-07"],
+   "decore": [
+    "Entre vetores: **cos θ = ([[u]]·[[v]])/(‖[[u]]‖‖[[v]]‖)**, com θ em [0, π].",
+    "Norma: **‖[[u]]‖ = √(x² + y² + z²)**."
+   ],
+   "dicas": [
+    "Calcule o produto escalar e as duas normas à parte; só no fim divida.",
+    "O cosseno fica entre −1 e 1; o sinal vem do produto escalar (negativo: ângulo obtuso).",
+    "Se a pergunta é o cosseno, não tire o arccos.",
+    "Atenção ao sinal de cada coordenada ao multiplicar."
+   ]
+  }
+ ]
+}

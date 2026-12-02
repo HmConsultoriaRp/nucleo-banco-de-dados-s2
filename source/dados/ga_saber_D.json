@@ -1,0 +1,424 @@
+{
+ "disciplina": "ga",
+ "saber": [
+  {
+   "ids": ["ga-s5-l8q1a"],
+   "decore": [
+    "Distância entre retas reversas (não paralelas e sem ponto comum): **d = |[[w]] · ([[u]] × [[v]])| / ‖[[u]] × [[v]]‖**.",
+    "[[u]] e [[v]] são as direções das retas. [[w]] liga um ponto de uma reta a um ponto da outra.",
+    "Produto vetorial: **[[u]] × [[v]] = (y₁z₂ − z₁y₂, z₁x₂ − x₁z₂, x₁y₂ − y₁x₂)**."
+   ],
+   "dicas": [
+    "O numerador leva módulo: distância nunca é negativa.",
+    "Confira o vetorial: [[u]] × [[v]] tem de dar 0 no produto escalar com [[u]] e com [[v]].",
+    "Se o numerador der 0, as retas são coplanares (estão numa mesma folha). Se as direções forem múltiplas, a fórmula é outra, a de retas paralelas.",
+    "Racionalize no fim se a alternativa pedir. Exemplo com outros números: 3/√5 = 3√5/5."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q1b"],
+   "decore": [
+    "Reta de direção [[v]] e plano de normal [[n]]: **[[v]] · [[n]] ≠ 0** quer dizer que a reta fura o plano (concorrentes). **[[v]] · [[n]] = 0** quer dizer reta paralela ao plano ou contida nele.",
+    "Distância de P₀ = (x₀, y₀, z₀) ao plano ax + by + cz + d = 0: **|ax₀ + by₀ + cz₀ + d| / √(a² + b² + c²)**."
+   ],
+   "dicas": [
+    "Calcule [[v]] · [[n]] antes de qualquer fórmula: o resultado decide o caminho. A fórmula de ponto a plano só serve à reta paralela ao plano.",
+    "O normal do plano ax + by + cz + d = 0 é (a, b, c). O termo d não entra no normal."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q1c"],
+   "decore": [
+    "Planos paralelos têm normais múltiplos. Com os dois na mesma escala, ax + by + cz + d₁ = 0 e ax + by + cz + d₂ = 0: **d = |d₁ − d₂| / √(a² + b² + c²)**."
+   ],
+   "dicas": [
+    "Alinhe a escala multiplicando a equação INTEIRA pelo fator. Multiplicar por −1 troca o sinal do termo solto também.",
+    "Só depois subtraia os termos soltos e tire o módulo. Exemplo com outros números: 2x − y + 2z + 5 = 0 e 2x − y + 2z − 4 = 0 dão |5 − (−4)|/3 = 3.",
+    "Sem alinhar a escala, a diferença d₁ − d₂ sai errada."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q1d"],
+   "decore": [
+    "Teste de normais múltiplos: **(a₂, b₂, c₂) = k·(a₁, b₁, c₁)**, com o MESMO k nas três coordenadas.",
+    "A fórmula **|d₁ − d₂| / ‖[[n]]‖** só vale para planos paralelos. Antes de usá-la, confira se os normais são múltiplos."
+   ],
+   "dicas": [
+    "Compare os normais antes de dividir ou subtrair qualquer coisa.",
+    "Uma razão diferente numa só coordenada já derruba o múltiplo.",
+    "Pergunte: os dois planos têm algum ponto em comum? Planos que se cortam têm. Para conferir, some ou subtraia as equações para eliminar uma letra."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q1e"],
+   "decore": [
+    "Reta simétrica **(x − x₀)/a = (y − y₀)/b = (z − z₀)/c**: ponto (x₀, y₀, z₀), direção (a, b, c).",
+    "Variável invertida: **(5 − x)/3 = (x − 5)/(−3)**. O número de baixo troca de sinal, e o ponto é onde 5 − x = 0.",
+    "Direções múltiplas e um ponto de uma reta que também está na outra: é a mesma reta (coincidentes)."
+   ],
+   "dicas": [
+    "Ponto: zere cada parte de cima. Direção: copie o número de baixo, trocando o sinal onde a variável vem com menos.",
+    "Direções múltiplas não bastam: falta o desempate com o ponto. Substitua um ponto de uma reta na outra.",
+    "Classifique a posição (coincidentes, paralelas distintas, concorrentes, reversas) antes de escolher a fórmula de distância."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q1f"],
+   "decore": [
+    "Plano paramétrico X = P + α[[a]] + β[[b]]: normal **[[n]] = [[a]] × [[b]]**. Equação: **[[n]] · (X − P) = 0**.",
+    "Reta de direção [[v]] com **[[v]] · [[n]] = 0** é paralela ao plano ou está nele. Desempate: ponto da reta na equação do plano; se der 0, a reta está contida.",
+    "Reta paralela ao plano: **distância = |ax₀ + by₀ + cz₀ + d| / ‖[[n]]‖**, com (x₀, y₀, z₀) um ponto qualquer da reta e d o termo solto do plano."
+   ],
+   "dicas": [
+    "Confira o normal: [[n]] · [[a]] = 0 e [[n]] · [[b]] = 0.",
+    "A equação do plano usa o ponto do PLANO. A substituição usa o ponto da RETA. Não troque os dois.",
+    "O número que sai da substituição é o numerador; ‖[[n]]‖ é o denominador."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q1g"],
+   "decore": [
+    "Retas paralelas (direções múltiplas, pontos distintos): **d = ‖[[w]] × [[v]]‖ / ‖[[v]]‖**. [[v]] é a direção e [[w]] liga um ponto de cada reta (área do paralelogramo dividida pela base).",
+    "Leitura de reta simétrica: em (3 − x)/2, o ponto tem x = 3 e a direção tem −2 nessa coordenada."
+   ],
+   "dicas": [
+    "Use o MESMO [[v]] na norma e no vetorial. Simplificado ou não, tanto faz, desde que seja o mesmo nos dois.",
+    "Conferência: [[w]] × [[v]] tem de ser perpendicular a [[v]], e não pode dar o vetor nulo (senão as retas coincidem).",
+    "O fim é √A / √B. Junte as raízes: √(A/B)."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q1h"],
+   "decore": [
+    "Distância de um ponto P a uma reta (ponto Q, direção [[v]]): **d = ‖[[w]] × [[v]]‖ / ‖[[v]]‖**, com **[[w]] = P − Q**.",
+    "Em (z + 2)/6, escreva z − (−2): o ponto tem z₀ = −2, sinal trocado em relação ao que está escrito."
+   ],
+   "dicas": [
+    "Pode simplificar a direção (por exemplo, (2, 4, 6) vira (1, 2, 3)): a distância não muda, se você usar a mesma nos dois lugares.",
+    "A ordem P − Q ou Q − P só troca o sinal do vetorial. A norma é a mesma.",
+    "A conta termina em √A / √B = √(A/B). Cuidado: √A / B (raiz só no numerador) é outro número. Exemplo: √20/√5 = 2, mas √20/5 não é 2."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q1i"],
+   "decore": [
+    "Distância de P₀ = (x₀, y₀, z₀) ao plano ax + by + cz + d = 0: **|ax₀ + by₀ + cz₀ + d| / √(a² + b² + c²)**.",
+    "A fórmula vale com tudo do lado esquerdo (= 0). Se a constante estiver à direita, passe-a para a esquerda trocando o sinal."
+   ],
+   "dicas": [
+    "Coeficiente negativo entra com o sinal na substituição. Exemplo com outros números: P = (1, 1, 1) e 2x − y + 2z − 7 = 0 dão 2 − 1 + 2 − 7 = −4, e o módulo fica 4.",
+    "Módulo só no fim da substituição: tire o sinal e divida pela norma de (a, b, c).",
+    "Racionalize se a alternativa vier assim: 1/√k = √k/k."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q2"],
+   "decore": [
+    "Retas paralelas: **d = ‖[[w]] × [[v]]‖ / ‖[[v]]‖**, com [[w]] ligando um ponto de uma reta a um ponto da outra.",
+    "Reta r por A paralela a s: r tem o ponto A e a direção de s.",
+    "Leitura de (−x − 1)/2 e (1 − z)/2: o número de baixo troca de sinal, porque a variável vem com menos."
+   ],
+   "dicas": [
+    "De s só interessa a direção. O ponto de s não entra na conta.",
+    "[[w]] liga A ao ponto da equação de t.",
+    "Compare a direção de t com a de r: a mesma razão nas três coordenadas confirma que são paralelas.",
+    "Termine juntando as raízes: √A / √B = √(A/B)."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q3a"],
+   "decore": [
+    "Direções [[u]] e [[v]]: se **[[u]] = k[[v]]**, as retas são paralelas ou coincidentes. Se não, são concorrentes ou reversas.",
+    "Direções não múltiplas: **[[w]] · ([[u]] × [[v]]) = 0** quer dizer coplanares, logo concorrentes. **≠ 0** quer dizer reversas.",
+    "Em X = P + t[[u]], só o que multiplica o parâmetro é direção. Os termos soltos formam o ponto."
+   ],
+   "dicas": [
+    "Em x = 0 − 2k, y = 1 + 2k, z = −1 − 2k, a direção é (−2, 2, −2), e o ponto é (0, 1, −1).",
+    "Direções múltiplas: desempate pelo ponto. Um ponto de r pertence a s? Sim: coincidentes. Não: paralelas distintas.",
+    "Para testar o ponto, ache o parâmetro com uma coordenada e verifique nas outras duas."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q3b"],
+   "decore": [
+    "Retas paralelas: **d = ‖[[w]] × [[v]]‖ / ‖[[v]]‖**, com [[w]] ligando um ponto de uma reta a um ponto da outra e [[v]] a direção."
+   ],
+   "dicas": [
+    "Um ponto de cada reta: o termo solto de cada equação (parâmetro igual a 0).",
+    "A ordem de [[w]] (P − Q ou Q − P) só troca o sinal do vetorial. A norma é a mesma.",
+    "Use o mesmo [[v]] na base e no vetorial.",
+    "Junte as raízes no fim: √A / √B = √(A/B)."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q4"],
+   "decore": [
+    "Ponto genérico da reta: **X = P + t[[v]]**, ou seja, (x₀ + at, y₀ + bt, z₀ + ct).",
+    "Distância ao quadrado: com A = (x₁, y₁, z₁): **‖X − A‖² = (x − x₁)² + (y − y₁)² + (z − z₁)²**. Igualar ao quadrado da distância evita a raiz."
+   ],
+   "dicas": [
+    "Monte X − A (ponto genérico MENOS A), eleve cada coordenada ao quadrado e some. Sai uma equação do 2º grau em t.",
+    "Iguale ao QUADRADO da distância dada, não à distância.",
+    "Equação do 2º grau pode dar 0, 1 ou 2 valores de t: ache todos. Substitua cada t em X, não em A.",
+    "Conferência: a distância ao quadrado de cada ponto achado até A tem de dar o número pedido."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q5"],
+   "decore": [
+    "Plano ortogonal ao vetor (a, b, c): **ax + by + cz + d = 0**, com d a descobrir.",
+    "Distância de P₀ ao plano: **|ax₀ + by₀ + cz₀ + d| / √(a² + b² + c²)**."
+   ],
+   "dicas": [
+    "Iguale a distância ao valor pedido δ: |expressão| / ‖[[n]]‖ = δ, logo |expressão| = δ·‖[[n]]‖.",
+    "Módulo igual a um número positivo abre em dois casos, + e −. Em geral saem dois planos, um de cada lado do ponto.",
+    "Cada d achado volta para a equação com o seu sinal.",
+    "Conferência: a distância do ponto dado a cada plano encontrado tem de dar o valor pedido."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q6"],
+   "decore": [
+    "Reta perpendicular ao plano: a direção da reta serve de normal. Com os pontos A e B: **[[n]] = [[AB]] = B − A**.",
+    "Plano pela origem: **ax + by + cz = 0** (termo solto 0).",
+    "Distância de P₀ ao plano: **|ax₀ + by₀ + cz₀ + d| / √(a² + b² + c²)**."
+   ],
+   "dicas": [
+    "B − A: extremo menos origem. Trocar o sinal do vetor inteiro dá o mesmo plano, e a distância usa módulo.",
+    "O plano passa pela origem, então não há termo solto.",
+    "Racionalize no fim se a alternativa vier assim: k/√m = k√m/m. Depois simplifique a fração k/m, se der."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q7"],
+   "decore": [
+    "Equidistante de A e B: **‖X − A‖² = ‖X − B‖²** (os quadrados evitam a raiz).",
+    "Ponto genérico da reta: **X = P + t[[v]]**."
+   ],
+   "dicas": [
+    "Os termos em t² dos dois lados sempre cancelam (o coeficiente é ‖[[v]]‖² nos dois). Sobra uma equação de grau no máximo 1 em t. Se o termo em t também sumir (direção da reta ortogonal a [[AB]]), ou todos os pontos da reta servem ou nenhum serve. Se não sumir, sai um único t.",
+    "Substitua t em X (o ponto da reta), não em A nem em B.",
+    "Conferência: calcule as duas distâncias ao quadrado no ponto achado. Têm de ser iguais."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q8"],
+   "decore": [
+    "Lugar geométrico (o conjunto de todos os pontos que cumprem uma condição). Equidistantes de A e B: **‖X − A‖² = ‖X − B‖²**, com X = (x, y, z).",
+    "Equação de grau 1 em x, y, z, **ax + by + cz + d = 0** com a, b, c não todos nulos, é um plano de normal (a, b, c). Reta em R³ precisa de duas equações ou da forma paramétrica.",
+    "O ponto médio **M = (A + B)/2** está à mesma distância de A e de B. Então M pertence ao lugar geométrico e tem de satisfazer a equação que você achar."
+   ],
+   "dicas": [
+    "Expanda os dois lados por completo e veja o que acontece com x², y² e z². Depois classifique a equação pelo segundo item do Decore.",
+    "Cuidado com o sinal ao expandir: (x + 1)² = x² + 2x + 1, mas (x − 2)² = x² − 4x + 4.",
+    "Conferência 1: o ponto médio M satisfaz a equação achada (dá 0). Conferência 2: escolha outro ponto X que satisfaça a sua equação e calcule ‖X − A‖² e ‖X − B‖². Os dois têm de dar o mesmo número."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q9a"],
+   "decore": [
+    "Reta: **X = P + t[[v]]**, ou seja, um ponto mais uma direção.",
+    "Para derrubar uma frase com \"único\" basta UM contraexemplo (dois casos diferentes que servem). Para provar, é preciso uma prova geral."
+   ],
+   "dicas": [
+    "Conte as peças: o enunciado deu o ponto e a direção, ou só o ponto?",
+    "Duas retas por P são diferentes se as direções não forem múltiplas."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q9b"],
+   "decore": [
+    "Um plano fica fixado por um ponto mais duas direções não paralelas, ou por um ponto mais um normal: **ax + by + cz + d = 0**.",
+    "Vetor diretor do plano é um vetor deitado nele (paralelo a ele): **[[u]] · [[n]] = 0**."
+   ],
+   "dicas": [
+    "Conte as peças: um vetor [[u]] entrega uma direção. Isso basta para fixar o plano (veja o primeiro item do Decore)?",
+    "Teste com [[u]] = (1, 0, 0): quais normais [[n]] cumprem [[u]] · [[n]] = 0? Um só ou vários?"
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q9c"],
+   "decore": [
+    "Soma de vetores: **[[PR]] = [[PQ]] + [[QR]]**.",
+    "Produto escalar distribui: **[[a]] · ([[b]] + [[c]]) = [[a]] · [[b]] + [[a]] · [[c]]**. E **[[a]] · [[b]] = 0** quer dizer ortogonais.",
+    "Vetor perpendicular a um plano é ortogonal a TODA direção deitada nesse plano."
+   ],
+   "dicas": [
+    "Chame de [[v]] a direção de r. A frase afirma que [[PR]] · [[v]] = 0: é isso que você precisa provar ou derrubar.",
+    "Examine cada parcela. Quanto vale [[PQ]] · [[v]], sabendo que [[PQ]] é perpendicular a π e que r está em π (terceiro item do Decore)? E quanto vale [[QR]] · [[v]], sabendo como R foi escolhido?",
+    "[[PR]] passa por R, que está em r. Ortogonal com ponto em comum é perpendicular, pela convenção do professor."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q9d"],
+   "decore": [
+    "Interseção de três planos é a solução de um sistema de 3 equações: pode ser um ponto, uma reta, um plano ou vazia.",
+    "Com os normais [[n₁]], [[n₂]], [[n₃]]: **det = [[n₁]] · ([[n₂]] × [[n₃]]) ≠ 0** quer dizer que os três têm um único ponto em comum."
+   ],
+   "dicas": [
+    "A lista não define \"planos concorrentes\". Leia como planos que se cortam (hipótese, pendente de validação com o professor).",
+    "Para derrubar \"sempre\", um contraexemplo basta. Teste planos de equação simples, de uma letra só, e veja o que sobra.",
+    "Duas paredes vizinhas e o chão de uma sala ajudam a imaginar a figura."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q9e"],
+   "decore": [
+    "Plano: **ax + by + cz + d = 0**. O normal [[n]] = (a, b, c) entrega a, b e c, mas não o d.",
+    "Para achar d, use um ponto do plano: **d = −(ax₀ + by₀ + cz₀)**.",
+    "Normais múltiplos: planos paralelos (ou coincidentes)."
+   ],
+   "dicas": [
+    "Pergunte quais números a equação pede e quais deles o vetor entrega.",
+    "O vetor [[n]] fixa d sozinho? Veja o segundo item do Decore: o que mais entra na conta de d?",
+    "Teste com [[n]] = (1, 0, 0): escreva dois planos com esse normal e valores de d diferentes. São o mesmo plano? Procure um ponto que esteja num deles e veja se está no outro."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q9f"],
+   "decore": [
+    "Direções múltiplas (**[[u]] = k[[v]]**): paralelas ou coincidentes. Direções não múltiplas: concorrentes ou reversas.",
+    "Direções não múltiplas: **[[w]] · ([[u]] × [[v]]) = 0** quer dizer concorrentes. **≠ 0** quer dizer reversas."
+   ],
+   "dicas": [
+    "A lista não escreve \"para nenhum λ\". Hipótese de leitura: [[u]] não é múltiplo de [[v]] (pendente de validação com o professor).",
+    "Direção diferente resolve só uma parte da pergunta. Duas retas só se cruzam se existir um ponto comum.",
+    "Para decidir, monte duas retas de direções não múltiplas e procure o ponto comum nas três coordenadas. Ele sempre existe?"
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q9g"],
+   "decore": [
+    "Distância de ponto a reta: **d = ‖[[AB]] × [[AG]]‖ / ‖[[AG]]‖**, com a reta passando por A e G.",
+    "No cubo de aresta a: diagonal da face **a√2**, diagonal do cubo **a√3**."
+   ],
+   "dicas": [
+    "A lista não traz figura. Hipótese: AG é a diagonal do cubo, de A (origem) até o vértice oposto G = (a, a, a). Pendente de validação com a figura.",
+    "Ponha o cubo nos eixos, com A na origem e B = (a, 0, 0). Faça a conta com a letra a, sem trocá-la por número.",
+    "Conferência: o triângulo ABG é retângulo em B. A altura de B até AG é cateto × cateto ÷ hipotenusa.",
+    "Racionalize no fim: k/√m = k√m/m."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q9h"],
+   "decore": [
+    "Duas direções são ortogonais quando **[[v]] · [[w]] = 0**. Perpendiculares = ortogonais E concorrentes.",
+    "Em R³, a equação [[v]] · [[w]] = 0 tem três incógnitas e uma só equação: sobram duas livres."
+   ],
+   "dicas": [
+    "Numa folha (R²) a perpendicular por um ponto da reta é única. A frase é sobre R³: refaça a contagem do segundo item do Decore antes de concluir.",
+    "Teste com o eixo z de reta e a origem de ponto: ache direções [[w]] com [[w]] · (0, 0, 1) = 0. Tente mais de uma."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q9i"],
+   "decore": [
+    "Três pontos A, B, C: [[AB]] = B − A e [[AC]] = C − A. Não colineares: **[[AB]] × [[AC]] ≠ [[0]]**.",
+    "Plano pelos três pontos: **[[n]] = [[AB]] × [[AC]]** e **[[n]] · (X − A) = 0**."
+   ],
+   "dicas": [
+    "Um ponto mais um normal fixam um plano só. Veja se três pontos não colineares entregam as duas peças.",
+    "Se os pontos fossem colineares, o vetorial daria o vetor nulo e sobrariam infinitos planos. Por isso a frase diz \"não colineares\".",
+    "Conferência: A, B e C substituídos na equação dão 0."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q9j"],
+   "decore": [
+    "Distância entre retas paralelas: **d = ‖[[w]] × [[v]]‖ / ‖[[v]]‖**.",
+    "Reta paralela ao eixo z: **x = a, y = b** (z livre). Cada par (a, b) dá uma reta diferente."
+   ],
+   "dicas": [
+    "Simplifique: escolha r como o eixo z. A distância de (a, b, c) ao eixo z é **√(a² + b²)**.",
+    "Veja quantas soluções tem a² + b² = 9: uma, duas ou infinitas?",
+    "Depois de contar, descreva a figura que essas retas formam juntas: em R³, o que é **x² + y² = 9** com z livre?"
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q10a"],
+   "decore": [
+    "Determinante dos normais: **det = [[n₁]] · ([[n₂]] × [[n₃]])**.",
+    "**det ≠ 0** quer dizer que os três planos têm um único ponto em comum.",
+    "**det = 0** não decide sozinho: é preciso olhar os pares (paralelos, coincidentes, retas)."
+   ],
+   "dicas": [
+    "Compare os normais dois a dois (um é múltiplo do outro?) antes de calcular o determinante.",
+    "Confira o vetorial: [[n₂]] × [[n₃]] tem de ser perpendicular a [[n₂]] e a [[n₃]].",
+    "Com det ≠ 0, resolva o sistema e substitua o ponto nos três planos para conferir."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q10b"],
+   "decore": [
+    "Normais múltiplos (**[[n₂]] = k[[n₁]]**, o mesmo k nas três coordenadas): planos paralelos ou coincidentes.",
+    "Na mesma escala (mesmo normal): termos soltos diferentes são paralelos distintos; iguais são coincidentes.",
+    "O terceiro plano, de normal não múltiplo, corta os outros."
+   ],
+   "dicas": [
+    "Armadilha: x e y proporcionais não bastam. O múltiplo precisa valer também em z.",
+    "Multiplicar a equação por −1 troca o sinal do termo solto também.",
+    "Para saber se os cortes são paralelos, compare [[n₁]] × [[n₂]] e [[n₂]] × [[n₃]]: um é múltiplo do outro?"
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q10c", "ga-s5-l8q10d", "ga-s5-l8q10e"],
+   "decore": [
+    "Todos os normais múltiplos de um mesmo vetor: ponha as três equações na MESMA escala (mesmo normal) e compare os termos soltos.",
+    "Três termos soltos iguais: os três planos coincidem. Dois iguais e um diferente: dois coincidem e o terceiro é paralelo. Três diferentes: paralelos dois a dois."
+   ],
+   "dicas": [
+    "Dividir a equação por um número é dividir TODOS os termos. Com divisor negativo, o termo solto também troca de sinal.",
+    "Escreva todas na forma x + y − 4z + d = 0 e faça a lista dos d.",
+    "Conferência: depois de dividir, os coeficientes de x, y e z têm de ser idênticos nas três."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q10f"],
+   "decore": [
+    "**det = [[n₁]] · ([[n₂]] × [[n₃]]) ≠ 0** quer dizer que os três planos têm um único ponto em comum.",
+    "Nenhum par de normais múltiplos: nenhum par de planos é paralelo ou coincidente."
+   ],
+   "dicas": [
+    "Há um par de equações que parece proporcional. Confira TODAS as coordenadas antes de decidir.",
+    "Para achar o ponto, ponha duas equações na mesma escala e subtraia para eliminar uma letra. Depois substitua nos três planos."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q10g", "ga-s5-l8q10h"],
+   "decore": [
+    "Normais múltiplos e mesma escala: termos soltos diferentes são paralelos distintos; iguais são coincidentes.",
+    "O terceiro plano, de normal não múltiplo, corta: se os outros dois são paralelos distintos, corta em duas retas paralelas. Se coincidem, corta ao longo de uma reta."
+   ],
+   "dicas": [
+    "Divida cada equação até ter o mesmo normal e compare o termo solto. Divisor negativo troca o sinal do termo solto.",
+    "Para saber se os cortes são paralelos, compare [[n₁]] × [[n₃]] e [[n₂]] × [[n₃]]: um é múltiplo do outro?",
+    "Conferência: o terceiro normal não pode ser múltiplo dos outros. Confira nas três coordenadas."
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q10i", "ga-s5-l8q10j"],
+   "decore": [
+    "Nenhum par de normais múltiplos e **det = 0**: não há ponto único. Resta reta comum ou três retas paralelas.",
+    "Teste: ache a reta de dois planos e veja se o terceiro a contém. Contém: três planos distintos com uma reta comum. Não contém: três retas paralelas, dois a dois.",
+    "Se, em cada equação, o coeficiente de x é igual ao de y, troque **s = x + y** e resolva um sistema em s e z."
+   ],
+   "dicas": [
+    "Só com det = 0 você ainda não sabe a posição. O teste do terceiro plano decide.",
+    "Outro jeito: tente escrever π₃ = a·π₁ + b·π₂ com a linha inteira, termo solto incluído.",
+    "Conferência: um ponto do corte de π₁ e π₂, substituído em π₃, dá 0?"
+   ]
+  },
+  {
+   "ids": ["ga-s5-l8q11"],
+   "decore": [
+    "Retas dois a dois paralelas: a direção de π₁ ∩ π₂ é **[[n₁]] × [[n₂]]**, e [[n₃]] precisa ser ortogonal a ela. Isso é **det = 0**.",
+    "Se **[[n₃]] = a[[n₁]] + b[[n₂]]**, o termo solto da combinação é **a·d₁ + b·d₂**. Se o termo solto de π₃ (o n do enunciado) for igual a esse valor, os três planos dividem uma reta. Se for diferente, as retas são paralelas e distintas."
+   ],
+   "dicas": [
+    "São duas condições: m sai de det = 0; n sai do segundo item do Decore (o que separa \"uma reta comum\" de \"retas paralelas distintas\"?).",
+    "Ache a e b comparando as coordenadas de [[n₃]] com a[[n₁]] + b[[n₂]].",
+    "Cuidado: na combinação dos termos soltos, d₁ e d₂ entram com o sinal que têm na forma geral (tudo do lado esquerdo)."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "disciplina": "ga",
+ "saber": [
+  {
+   "ids": ["ga-s6-l11q1"],
+   "decore": [
+    "Esfera de centro (a, b, c) e raio r: **(x − a)² + (y − b)² + (z − c)² = r²**.",
+    "Se o ponto P está na esfera, o raio é a distância do centro até P: **r² = (x_P − a)² + (y_P − b)² + (z_P − c)²**."
+   ],
+   "dicas": [
+    "A equação pede r², não r. Não tire a raiz.",
+    "Centro (a, b, c) entra com sinal trocado nos parênteses: centro com coordenada positiva vira (x − a).",
+    "Prova rápida: troque x, y, z pelas coordenadas de P na sua equação. Os dois lados têm de dar o mesmo número.",
+    "Exemplo com outros números: centro na origem e P = (1, 2, 2) dá r² = 1 + 4 + 4 = 9."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l11q2"],
+   "decore": [
+    "Reduzida: **(x − a)² + (y − b)² + (z − c)² = r²**.",
+    "Geral (tudo do lado esquerdo): **x² + y² + z² − 2ax − 2by − 2cz + (a² + b² + c² − r²) = 0**."
+   ],
+   "dicas": [
+    "O raio dado é r, e a equação usa r². Eleve o raio ao quadrado antes de montar.",
+    "Na geral, os coeficientes de x, y e z são o dobro do centro com sinal trocado. A constante é a² + b² + c² − r².",
+    "A constante é onde as alternativas mais diferem: some os quadrados das três coordenadas do centro e subtraia r².",
+    "Exemplo com outros números: centro (2, −1, 0) e r = 3 dá x² + y² + z² − 4x + 2y − 4 = 0, porque 4 + 1 + 0 − 9 = −4."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l11q3"],
+   "decore": [
+    "Centro pela forma geral x² + y² + z² + Dx + Ey + Fz + G = 0: **(−D/2, −E/2, −F/2)**.",
+    "Concêntricas têm o mesmo centro. O novo r² é a distância² do centro até o ponto dado: **r² = ‖P − centro‖²**."
+   ],
+   "dicas": [
+    "O centro sai de metade de cada coeficiente, com o sinal trocado. Exemplo com outros números: x² + y² + z² − 4x + 6y = 0 tem centro (2, −3, 0).",
+    "Use frações com cuidado: some as diferenças ao quadrado com denominador comum.",
+    "O lado direito da equação reduzida é r², não r. O gabarito impresso chama o número de raio, mas ele é o r².",
+    "Prova rápida: P tem de satisfazer a equação reduzida que você montou."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l11q4"],
+   "decore": [
+    "Complete os quadrados para ter centro e r². Para um ponto P, compare **‖P − centro‖²** com **r²**.",
+    "Menor que r²: dentro. Igual: sobre a esfera. Maior: fora."
+   ],
+   "dicas": [
+    "Atalho: com a equação do tipo x² + y² + z² + ... = 0 (tudo à esquerda), troque x, y, z pelo ponto. Zero é sobre, negativo é dentro e positivo é fora.",
+    "Exemplo com outros números: em x² + y² + z² = 4, o ponto (1, 1, 1) dá 3 − 4 = −1, então está dentro.",
+    "Classifique cada ponto na ordem pedida e só depois procure a alternativa. Erro comum é trocar dentro com fora."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l11q5"],
+   "decore": [
+    "Centro X equidistante de M e N: **‖X − M‖² = ‖X − N‖²**. Os termos a², b², c² cancelam e sobra uma equação linear: **2(N − M) · X = ‖N‖² − ‖M‖²**.",
+    "O centro também obedece à equação do plano dado. Depois, **r² = ‖centro − M‖²**."
+   ],
+   "dicas": [
+    "Faça duas igualdades de distâncias (M com N, M com P) e use o plano: três equações lineares para três incógnitas.",
+    "Não use a raiz da distância: trabalhe com distâncias ao quadrado.",
+    "Exemplo com outros números: M = (0, 0, 0) e N = (2, 0, 0) dão 4x = 4, isto é, x = 1.",
+    "Prova rápida: o centro achado tem de estar no plano e à mesma distância dos três pontos."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l11q6"],
+   "decore": [
+    "Reta por um ponto P com direção [[v]]: **X = P + t[[v]], t ∈ R**.",
+    "A normal do plano ax + by + cz + d = 0 é **[[n]] = (a, b, c)**. A reta perpendicular ao plano tem essa direção.",
+    "Uma reta que contém um diâmetro passa pelo centro da esfera."
+   ],
+   "dicas": [
+    "O ponto base é o centro da esfera (metade dos coeficientes, sinal trocado). Não use o ponto do plano.",
+    "A direção lê-se direto nos coeficientes de x, y e z do plano, com os sinais deles.",
+    "Atenção à troca de sinal em um só coeficiente: ela muda a direção."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l11q7"],
+   "decore": [
+    "Na forma geral x² + y² + z² + Dx + Ey + Fz + G = 0 (tudo do lado esquerdo): centro **(a, b, c) = (−D/2, −E/2, −F/2)** e **r² = a² + b² + c² − G**.",
+    "Distância de um ponto P fora da esfera até ela: **‖P − centro‖ − r**. Para P dentro: **r − ‖P − centro‖**."
+   ],
+   "dicas": [
+    "Primeiro decida se o ponto está fora ou dentro, comparando ‖P − centro‖ com r.",
+    "Não confunda com a distância até o centro: ela é maior que a distância à esfera por r.",
+    "Exemplo com outros números: centro na origem, r = 2 e P = (0, 0, 5) dão distância 5 − 2 = 3."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l11q8"],
+   "decore": [
+    "Extremidades de um diâmetro com direção [[n]]: **centro ± r · [[n]]/‖[[n]]‖**.",
+    "A normal de um plano ax + by + cz + d = 0 é (a, b, c). Diâmetro perpendicular ao plano tem essa direção."
+   ],
+   "dicas": [
+    "Divida [[n]] pela norma antes de multiplicar por r. Sem isso o passo sai com comprimento errado.",
+    "O passo é somado e subtraído do centro, dando as duas pontas.",
+    "Exemplo com outros números: centro na origem, r = 3 e [[n]] = (1, 2, 2) (norma 3) dão pontas (1, 2, 2) e (−1, −2, −2).",
+    "Prova rápida: o centro tem de ser o ponto médio das duas extremidades, e cada uma tem de estar na esfera."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l11q9a", "ga-s6-l11q9b", "ga-s6-l11q9c"],
+   "decore": [
+    "Complete os quadrados: x² + Dx = (x + D/2)² − D²/4. Passe esses números para a direita e some.",
+    "Com **(x − a)² + (y − b)² + (z − c)² = r²**: r² > 0 é esfera, **r² = 0 é um ponto** (o centro), **r² < 0 é conjunto vazio**."
+   ],
+   "dicas": [
+    "O lado direito final é r². Ele inclui o λ e os números que você passou da esquerda.",
+    "Os sinais dos números que saem dos quadrados são sempre mais quando passam para a direita.",
+    "Soma de quadrados nunca é negativa: por isso r² < 0 não tem solução real.",
+    "Exemplo com outros números: x² + y² + z² − 2x = m vira (x − 1)² + y² + z² = m + 1."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l11q10a", "ga-s6-l11q10b"],
+   "decore": [
+    "Plano tangente em T: a normal é o raio, **[[n]] = T − centro**.",
+    "Plano por T com normal [[n]]: **[[n]] · (X − T) = 0**."
+   ],
+   "dicas": [
+    "Use [[n]] = T − centro (ponta menos começo). centro − T também serve: troca o sinal de todos os coeficientes e da constante, e o plano é o mesmo (multiplique por −1 para comparar com as alternativas). O erro de verdade é trocar o sinal de um só coeficiente.",
+    "Antes de tudo, confira se T está mesmo na esfera. Senão não há plano tangente ali.",
+    "Exemplo com outros números: esfera x² + y² + z² = 9, T = (1, 2, 2) dá o plano x + 2y + 2z − 9 = 0.",
+    "Prova rápida: T tem de satisfazer o plano que você obteve."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l11q11"],
+   "decore": [
+    "Distância do ponto (x₀, y₀, z₀) ao plano ax + by + cz + d = 0: **|ax₀ + by₀ + cz₀ + d|/√(a² + b² + c²)**.",
+    "Esfera tangente a um plano: o raio é essa distância. A equação usa r²."
+   ],
+   "dicas": [
+    "O numerador leva módulo; a raiz do denominador é a norma da normal.",
+    "Leia a pergunta: a equação pede r², então eleve o raio ao quadrado no final.",
+    "Exemplo com outros números: centro na origem e plano 2x + y + 2z − 6 = 0 dão distância 6/3 = 2."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l11q12"],
+   "decore": [
+    "Plano ax + by + cz + d = 0, normal [[n]] = (a, b, c). Centro da circunferência: pé da perpendicular do centro C da esfera ao plano. Com **f(C) = a·x_C + b·y_C + c·z_C + d**: **P = C − (f(C)/‖[[n]]‖²)·[[n]]**.",
+    "Distância de C ao plano: **d = |f(C)|/‖[[n]]‖**. Raio da circunferência: **ρ² = r² − d²**."
+   ],
+   "dicas": [
+    "Aqui ‖[[n]]‖² é a soma dos quadrados dos coeficientes, sem raiz.",
+    "Cuidado com o sinal em **P = C − (f(C)/‖[[n]]‖²)·[[n]]**: se f(C) for negativo, o passo é somado ao centro.",
+    "Exemplo com outros números: C na origem, r = 5, plano x + 2y + 2z − 9 = 0 dão P = (1, 2, 2), d = 3 e ρ = 4.",
+    "Prova rápida: P tem de estar no plano, e ρ não pode passar do raio da esfera (só é igual se o plano passar pelo centro)."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l11q13"],
+   "decore": [
+    "Centro (a, b, c) no plano: use a equação do plano. Equidistante de A e B: **2(B − A) · X = ‖B‖² − ‖A‖²**.",
+    "Raio dado: **‖centro − A‖² = r²**."
+   ],
+   "dicas": [
+    "As duas equações lineares deixam uma reta de candidatos. A distância ao quadrado a A fecha a conta.",
+    "Essa última equação é do 2º grau: podem sair duas esferas. Teste cada uma.",
+    "O lado direito é r² = (√17)², sem raiz."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q3-04"],
+   "decore": [
+    "Plano tangente em T: **[[n]] = T − centro**. Plano: **[[n]] · (X − T) = 0**, ou ax + by + cz + k = 0 com k achado em T."
+   ],
+   "dicas": [
+    "Normal = T − centro (ponta menos começo). centro − T também serve: é o múltiplo −1 e dá o mesmo plano.",
+    "Um múltiplo da normal serve (por exemplo, dividir por 2), mas então a constante muda junto.",
+    "Prova rápida: T satisfaz o plano e, pela esfera, T está a distância r do centro."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q3-05"],
+   "decore": [
+    "Geral (tudo do lado esquerdo): **x² + y² + z² − 2ax − 2by − 2cz + (a² + b² + c² − r²) = 0**."
+   ],
+   "dicas": [
+    "A constante é a soma dos quadrados do centro menos r².",
+    "Os coeficientes de x, y, z têm sinal oposto ao do centro. Dobre cada um.",
+    "Exemplo com outros números: centro (1, 1, 1) e r = 1 dão x² + y² + z² − 2x − 2y − 2z + 2 = 0."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q3-06"],
+   "decore": [
+    "Reta pelos pontos A e B: **X = A + t(B − A)**, com direção B − A. Substitua x, y, z na equação da esfera: sai equação do 2º grau em t.",
+    "Duas raízes: 2 pontos. Uma raiz: tangente. Nenhuma: não corta."
+   ],
+   "dicas": [
+    "Direção = B − A (ponta menos começo).",
+    "Cada raiz dá um ponto: volte à reta para achar x, y, z.",
+    "Prova rápida: cada ponto tem de estar na reta e na esfera. O enunciado diz circunferência, mas a equação é de esfera."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q3-07"],
+   "decore": [
+    "Esfera de raio R cortada por plano a distância d do centro: o raio da circunferência é ρ. **R² = d² + ρ²**, ou seja, **ρ² = R² − d²**."
+   ],
+   "dicas": [
+    "O raio da esfera é a hipotenusa. A distância e ρ são os catetos.",
+    "Faça a conta e compare com o número do enunciado.",
+    "Exemplo com outros números: R = 5 e d = 3 dão ρ² = 25 − 9 = 16, ρ = 4."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q3-08"],
+   "decore": [
+    "Complete os quadrados para obter centro e r². Para cada ponto P, compare **‖P − centro‖²** com **r²**.",
+    "Menor: interior. Igual: na superfície. Maior: exterior. O raio é a raiz de r²."
+   ],
+   "dicas": [
+    "Cada afirmação é independente: classifique uma por uma.",
+    "O raio é a raiz do lado direito reduzido, não o próprio número.",
+    "Exemplo com outros números: em x² + y² + z² = 4, o ponto (1, 1, 1) está dentro (3 é menor que 4).",
+    "Compare as respostas só no fim, na ordem do enunciado."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q1a"],
+   "decore": [
+    "Forma reduzida do elipsoide: **x²/a² + y²/b² + z²/c² = 1**, com denominadores positivos.",
+    "A esfera é caso particular do elipsoide: a = b = c."
+   ],
+   "dicas": [
+    "Divida a equação toda pelo número do lado direito para obter 1.",
+    "O raio é a raiz do lado direito original. Não use o próprio número como raio.",
+    "Exemplo com outros números: x² + y² + z² = 25 tem raio 5."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q1b", "ga-s6-l12q1c"],
+   "decore": [
+    "Passe a constante para o lado direito e divida tudo por ela. Coeficiente k em kx²/N vira denominador N/k: **kx²/N = x²/(N/k)**.",
+    "Elipsoide: três termos positivos, lado direito 1. Os semieixos são as raízes dos denominadores."
+   ],
+   "dicas": [
+    "O coeficiente não vira denominador direto. É a divisão N/k.",
+    "Exemplo com outros números: 3x² + 6y² + z² = 12 vira x²/4 + y²/2 + z²/12 = 1.",
+    "Simplifique cada fração e depois confira os semieixos."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q1d", "ga-s6-l12q1e"],
+   "decore": [
+    "Com lado direito 1: **um sinal de menos é hiperboloide de uma folha**.",
+    "O eixo é a letra do sinal diferente (a do menos). A cintura aparece zerando essa letra."
+   ],
+   "dicas": [
+    "Passe a constante para a direita, divida por ela e só então conte os menos.",
+    "Se o denominador for 1, ele pode ficar escrito ou omitido.",
+    "Exemplo com outros números: 9x² − 4y² + 9z² = 36 vira x²/4 − y²/9 + z²/4 = 1, tubo ao longo do eixo y."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q1f", "ga-s6-l12q1g"],
+   "decore": [
+    "Com lado direito 1: **dois sinais de menos é hiperboloide de duas folhas**.",
+    "O eixo é a letra do sinal diferente (a do mais). Se o lado direito sair negativo, divida por esse número negativo: todos os sinais trocam."
+   ],
+   "dicas": [
+    "Passe a constante para a direita (ela troca de sinal). Depois divida tudo pelo número que ficou lá, com o sinal dele, para o lado direito virar +1.",
+    "Depois da divisão, conte os menos. Isso decide o tipo.",
+    "Exemplo com outros números: x² + y² − 4z² + 9 = 0 vira −x²/9 − y²/9 + z²/(9/4) = 1, duas folhas de eixo z."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q2a"],
+   "decore": [
+    "Elipsoide x²/a² + y²/b² + z²/c² = 1: semieixos **a = √(denominador de x²)**, e igual para y e z.",
+    "Pontas nos eixos: (±a, 0, 0), (0, ±b, 0), (0, 0, ±c)."
+   ],
+   "dicas": [
+    "Tire a raiz de cada denominador. Não use o denominador como semieixo.",
+    "Um z² sem denominador é z²/1.",
+    "Exemplo com outros números: x²/16 + y²/25 + z²/4 = 1 tem pontas em (±4, 0, 0), (0, ±5, 0) e (0, 0, ±2)."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q2b"],
+   "decore": [
+    "Hiperboloide de uma folha (um menos, lado direito 1): o eixo é a letra do menos.",
+    "Cintura: zere a letra do eixo e use o que sobrar."
+   ],
+   "dicas": [
+    "Veja em que letra está o sinal de menos. Essa letra é o eixo.",
+    "A cintura é uma elipse (ou circunferência, se os denominadores forem iguais).",
+    "Exemplo com outros números: x²/9 + y²/4 − z² = 1 tem eixo z e cintura x²/9 + y²/4 = 1."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q2c"],
+   "decore": [
+    "Hiperboloide de duas folhas (dois menos, lado direito 1): o eixo é a letra do mais.",
+    "Vértices: zere as outras letras e resolva o termo positivo. Cortes perpendiculares ao eixo (aqui, x = k) só existem para |k| maior ou igual à coordenada do vértice. Cortes paralelos ao eixo existem para todo k."
+   ],
+   "dicas": [
+    "O vértice vem do termo positivo, com raiz do denominador.",
+    "Duas peças separadas, sem superfície entre elas.",
+    "Exemplo com outros números: −x²/4 − y² + z²/9 = 1 tem vértices (0, 0, ±3)."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q3"],
+   "decore": [
+    "Elipsoide: **x²/a² + y²/b² + z²/c² = 1**.",
+    "O corte z = 0 fornece a² e b². O ponto dado, substituído, fornece c²."
+   ],
+   "dicas": [
+    "Substitua o ponto, junte o que não tem c² de um lado e isole c² com cuidado.",
+    "O denominador de z é c², não c.",
+    "Exemplo com outros números: corte x²/9 + y²/4 = 1 e ponto (0, 1, 3) dão 1/4 + 9/c² = 1, c² = 12."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q4"],
+   "decore": [
+    "Substitua o plano e divida para obter a elipse **X²/b² + Y²/a² = 1** (ou o contrário).",
+    "Elipse: **a² é o maior denominador** (semieixo maior), **a² = b² + c²**. Vértices nos 4 extremos; focos no eixo maior, a distância c do centro."
+   ],
+   "dicas": [
+    "Não esqueça a coordenada fixa do plano nos vértices e focos.",
+    "Os focos ficam no eixo da letra do maior denominador.",
+    "Exemplo com outros números: x²/2 + y²/6 − z²/4 = 1 com z = 2 dá x²/4 + y²/12 = 1, a² = 12, c² = 8."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q5"],
+   "decore": [
+    "Elipsoide: pontos nos eixos dão os semieixos direto: (a, 0, 0), (0, b, 0), (0, 0, c).",
+    "Equação: **x²/a² + y²/b² + z²/c² = 1**."
+   ],
+   "dicas": [
+    "O dobro vale para o semieixo c, não para c². Dobrar c multiplica o denominador por 4.",
+    "O sinal do ponto não importa: use o valor absoluto.",
+    "Exemplo com outros números: c = 5 dobrado dá 10, e o denominador vai de 25 para 100."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q6"],
+   "decore": [
+    "Eixo x: **−x²/a² + y²/b² + z²/c² = 1**. Corte x = k: **y²/b² + z²/c² = 1 + k²/a²**.",
+    "Divida pelo fator F = 1 + k²/a²: os denominadores viram b²F e c²F."
+   ],
+   "dicas": [
+    "A cintura (x = 0) dá b² e c² direto.",
+    "Compare os denominadores do 2º corte com b²F e c²F para achar F, e depois a².",
+    "Exemplo com outros números: a² = 9, b² = 4, c² = 1 e k = 3 dão F = 2 e denominadores 8 e 2."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q7"],
+   "decore": [
+    "Corte em plano y = k é elipse com dois termos positivos: o sinal de menos está em y. Forma: **x²/a² − y²/b² + z²/c² = 1**.",
+    "Em y = k: divida por 1 + k²/b² para comparar denominadores."
+   ],
+   "dicas": [
+    "Use um corte de cada vez e depois confira com o ponto dado.",
+    "Prova rápida: substitua o ponto na equação final. Tem de dar 1.",
+    "Exemplo com outros números: b² = 3 e k = 3 dão fator 1 + 9/3 = 4."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q8"],
+   "decore": [
+    "Com A = 1/a², B = 1/b², C = 1/c², cada ponto (x₀, y₀, z₀) dá uma equação linear: **−x₀²·A + y₀²·B + z₀²·C = 1**.",
+    "No fim, os denominadores são **a² = 1/A**, **b² = 1/B**, **c² = 1/C**."
+   ],
+   "dicas": [
+    "Eleve cada coordenada ao quadrado antes de montar o sistema: (√6)² = 6.",
+    "Não esqueça de inverter: a² = 1/A, não A.",
+    "Exemplo com outros números: se A = 1/4, então a² = 4."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q9"],
+   "decore": [
+    "Substitua o plano x = k na equação. Se o termo de x vira 1, ele cancela o 1 do lado direito e sobra um lado com 0.",
+    "Se y²/b² − z²/c² = 0, então **z = ±(c/b)·y**. Reta: **X = (k, 0, 0) + λ(0, 1, ±c/b)**."
+   ],
+   "dicas": [
+    "Duas retas: uma com o sinal + e outra com o sinal −.",
+    "Direção (0, 1, m): primeira coordenada 0, porque x fica fixo.",
+    "Exemplo com outros números: x²/4 + y²/9 − z² = 1 com x = 2 dá z = ±y/3, direção (0, 3, ±1)."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q10"],
+   "decore": [
+    "Duas folhas, eixo x: **x²/a² − y²/b² − z²/c² = 1**. Cortes x = k existem para |k| maior ou igual a a.",
+    "Corte circular: b² = c². Corte y = k: divida por 1 + k²/b²."
+   ],
+   "dicas": [
+    "A condição |k| maior ou igual a 3 dá a² = 9.",
+    "Compare o denominador do termo em x² no corte com a²·fator.",
+    "Exemplo com outros números: x²/4 − y²/9 − z²/9 = 1 com y = 3 dá x²/8 − z²/18 = 1."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q11"],
+   "decore": [
+    "Substitua o valor do plano na equação e simplifique. Compare |k| com o vértice a: |k| maior dá elipse; menor, vazio; igual, atenção ao que sobra."
+   ],
+   "dicas": [
+    "Calcule x²/a² com o valor do plano.",
+    "Quando sobra uma soma de quadrados igual a zero, pense no que cada quadrado precisa valer.",
+    "Não confunda duas folhas com um cone."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q12"],
+   "decore": [
+    "Substitua o plano e leve os números para a direita. Se ficar negativo dos dois lados, multiplique por −1.",
+    "Elipse: **a² é o maior denominador**, **a² = b² + c²**. Focos no eixo maior, vértices nos 4 extremos."
+   ],
+   "dicas": [
+    "O termo z²/4 vira um número: calcule 6²/4.",
+    "Não esqueça a coordenada z do plano nas respostas.",
+    "Exemplo com outros números: −x² − y²/3 + z²/9 = 1 em z = 6 dá x²/3 + y²/9 = 1, a² = 9, c² = 6."
+   ]
+  },
+  {
+   "ids": ["ga-s6-l12q13"],
+   "decore": [
+    "Elipsoide com semieixos a, b, c: esfera **inscrita** tem raio igual ao menor semieixo; **circunscrita**, ao maior.",
+    "Equação de esfera na origem: **x² + y² + z² = r²**."
+   ],
+   "dicas": [
+    "Leia os semieixos tirando a raiz dos denominadores.",
+    "Inscrita é a menor das duas. Não troque.",
+    "Exemplo com outros números: x²/4 + y²/9 + z²/25 = 1 tem inscrita x² + y² + z² = 4 e circunscrita x² + y² + z² = 25."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q4-04"],
+   "decore": [
+    "Uma folha: peça única e ligada, com cintura. Duas folhas: duas peças separadas, com vão entre elas."
+   ],
+   "dicas": [
+    "O que decide é estar ligada ou separada, não o tamanho nem a cor.",
+    "Cone é outra superfície: aqui as peças azuis não se encostam.",
+    "Conte as peças de cada cor antes de responder."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q4-05"],
+   "decore": [
+    "Lado direito 1: **um sinal de menos é hiperboloide de uma folha**. O eixo do tubo é a letra do menos."
+   ],
+   "dicas": [
+    "Uma folha é uma peça única com cintura. Duas folhas são duas peças separadas.",
+    "Exemplo com outros números: x²/4 + y²/9 − z² = 1 é tubo ao longo do eixo z."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q4-06"],
+   "decore": [
+    "Elipsoide pede os três denominadores positivos. Um negativo é uma folha; dois negativos, duas folhas; três negativos, vazio."
+   ],
+   "dicas": [
+    "Resolva cada desigualdade. Ao dividir por número negativo, o sentido inverte.",
+    "As condições valem juntas: fique com a interseção.",
+    "Exemplo com outros números: −5k + 10 > 0 dá k < 2. E 2k − 4 > 0 e 10 − k > 0 dão 2 < k < 10."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q4-07"],
+   "decore": [
+    "Interseção de duas superfícies: o ponto obedece às duas equações. Subtraia uma da outra para cancelar o termo comum.",
+    "Soma de quadrados nula: cada termo é zero."
+   ],
+   "dicas": [
+    "Depois de achar x e y, volte a uma das equações para achar z.",
+    "z² positivo dá dois valores (um positivo e um negativo). Se for zero, um só.",
+    "Prova rápida: teste os pontos nas duas equações originais."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q4-08"],
+   "decore": [
+    "Com lado direito 1: **0 menos é elipsoide; 1 menos é uma folha; 2 menos são duas folhas**."
+   ],
+   "dicas": [
+    "Conte os menos linha por linha, na ordem do enunciado.",
+    "A posição do menos não muda o tipo (só o eixo).",
+    "Confira que cada uma das sete linhas entrou em exatamente um grupo, sem sobrar nem repetir."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q4-09"],
+   "decore": [
+    "Elipsoide: os semieixos são as raízes dos denominadores. Esfera circunscrita: raio igual ao **maior** semieixo. Inscrita: **menor**.",
+    "Equação na origem: **x² + y² + z² = r²**."
+   ],
+   "dicas": [
+    "Na circunscrita, o r² é o maior denominador (na inscrita, o menor). Não precisa tirar a raiz e elevar de novo.",
+    "Exemplo com outros números: x²/4 + y²/36 + z²/9 = 1 tem circunscrita x² + y² + z² = 36."
+   ]
+  },
+  {
+   "ids": ["ga-s6-av3-t1-q4-10"],
+   "decore": [
+    "Plano x = k: troque x por k, leve o número para a direita e divida para voltar a 1."
+   ],
+   "dicas": [
+    "O termo do x vira número: calcule k²/denominador com o sinal dele.",
+    "O sinal do número ao passar para a direita decide o lado direito.",
+    "Exemplo com outros números: −x²/4 + y² + z²/9 = 1 em x = 4 dá y²/5 + z²/45 = 1."
+   ]
+  }
+ ]
+}
