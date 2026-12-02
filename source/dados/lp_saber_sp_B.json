@@ -1,0 +1,74 @@
+{
+  "disciplina": "lp",
+  "saber": [
+    {
+      "ids": [
+        "lp-s6-sp-q05",
+        "lp-s6-sp-q05a",
+        "lp-s6-sp-q05b"
+      ],
+      "decore": [
+        "Molde do condicional: `se <condição> entao` / comandos / `senao` (opcional) / `fimse`. O **`entao` fecha a linha do `se`** e o **`fimse` fecha a estrutura**, numa palavra só.",
+        "O `senao` é **opcional**, e parênteses em volta da condição são **permitidos**.",
+        "Número real leva **ponto**: 37.5. Texto vai entre **aspas duplas**."
+      ],
+      "dicas": [
+        "Compare o trecho com o molde, peça por peça: `se`, condição, `entao`, comando, `fimse`. A peça que falta é o erro.",
+        "Pergunta sobre erro nem sempre esconde um erro: se todas as peças estão no lugar, a resposta pode ser \"não há erros\".",
+        "Conte aberturas e fechamentos: cada `se` pede um `fimse`."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s6-sp-q06",
+        "lp-s6-sp-q06a",
+        "lp-s6-sp-q06b"
+      ],
+      "decore": [
+        "`escolha x` / `caso v1, v2` / `outrocaso` (opcional) / `fimescolha`: o **`escolha` só compara**. Não atribui, não pede dado e não repete.",
+        "A vírgula no `caso \"SAB\", \"DOM\"` quer dizer **ou**: basta um dos valores combinar.",
+        "Valor que não combina: com `outrocaso`, roda o bloco dele; **sem `outrocaso`, nada acontece**."
+      ],
+      "dicas": [
+        "Procure no trecho o `<-` (atribuição), o `leia` (pedir dado) e os laços. Se não aparecem, a alternativa que os promete está errada.",
+        "Olhe o lado esquerdo de cada `<-` para saber qual variável realmente recebe valor.",
+        "Teste de mesa com um valor da lista e outro fora dela, e veja o que sai em cada caso."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s6-sp-q07",
+        "lp-s6-sp-q07a",
+        "lp-s6-sp-q07b"
+      ],
+      "decore": [
+        "`enquanto cond faca` testa **antes** de cada volta. `<` e `>` **não** incluem o limite; `<=` e `>=` incluem.",
+        "A **ordem** das linhas manda: com o `escreval` antes da atualização da variável, sai o valor atual; com a atualização antes, sai o valor já alterado.",
+        "Contagem **regressiva** (valor que desce): o teste usa `>=` (ou `>`), e não `<=`.",
+        "Condição falsa na primeira vez: o laço **roda zero vezes** e nada é escrito."
+      ],
+      "dicas": [
+        "Faça uma tabela com as colunas variável, condição e saída e preencha uma linha por volta, até a condição falhar.",
+        "Elimine primeiro as alternativas em que o laço nem entra e as que atualizam a variável antes de escrever.",
+        "Veja o último valor da sequência pedida: se ele precisa aparecer, o limite tem de incluí-lo (`<=` ou `>=`)."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s6-sp-q08",
+        "lp-s6-sp-q08a",
+        "lp-s6-sp-q08b"
+      ],
+      "decore": [
+        "`repita` ... `ate <condição>`: roda **pelo menos uma vez** e **para quando a condição fica verdadeira**.",
+        "`repita ... ate (x >= 0)` repete a leitura enquanto `x` for **negativo**: é a **validação de entrada**.",
+        "O `enquanto` testa antes e pode rodar zero vezes; o `repita` testa depois."
+      ],
+      "dicas": [
+        "Troque o `ate` por um `enquanto` com a condição contrária para ver quando o laço continua.",
+        "Procure no trecho o que cada alternativa promete: soma (acumulador), `escreva`, leitura única. Se não aparece, a alternativa cai.",
+        "Faça um teste de mesa com um valor inválido primeiro e um válido depois, contando as leituras."
+      ]
+    }
+  ]
+}

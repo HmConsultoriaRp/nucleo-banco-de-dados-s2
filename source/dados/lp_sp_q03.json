@@ -1,0 +1,252 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-sp-q03",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Ler dados e montar a frase",
+      "origem": "Simulado do professor · Q03",
+      "enunciado": "Assinale a alternativa que apresenta o trecho de código em Visualg que lê o nome de um produto (`prod`) e seu preço (`val`) e exibe na mesma linha o texto `Produto: [prod] - R$ [val]`:",
+      "alternativas": [
+        {
+          "t": "`leia(prod, val)`\n`escreva(\"Produto: \", prod, \" - R$ \", val)`",
+          "certa": true
+        },
+        {
+          "t": "`leia(prod, val)`\n`escreva(\"Produto: prod - R$ val\")`",
+          "certa": false,
+          "erro": "Tudo entre aspas sai como texto: o programa escreveria as letras prod e val, e não o nome e o preço digitados."
+        },
+        {
+          "t": "`leia(\"prod\", \"val\")`\n`escreva(\"Produto: \", prod, \" - R$ \", val)`",
+          "certa": false,
+          "erro": "O `leia` recebe nomes de variáveis, e não texto entre aspas. Com `\"prod\"` e `\"val\"`, o comando não lê para as variáveis."
+        },
+        {
+          "t": "`escreva(\"Produto: \", prod)`\n`escreva(\" - R$ \", val)`",
+          "certa": false,
+          "erro": "Os dois `escreva` até mantêm tudo na mesma linha, mas falta o `leia`: `prod` e `val` nunca recebem o que o usuário digitou."
+        },
+        {
+          "t": "`leia(prod, val)`\n`escreva(\"Produto: \", val, \" - R$ \", prod)`",
+          "certa": false,
+          "erro": "Os valores estão trocados: sairia `Produto: ` seguido do preço e ` - R$ ` seguido do nome."
+        }
+      ],
+      "dica": "Pense em duas fases: primeiro ler as variáveis, depois montar a frase com texto entre aspas e variáveis sem aspas.",
+      "resposta": "`leia(prod, val)` e `escreva(\"Produto: \", prod, \" - R$ \", val)`",
+      "jeitos": {
+        "visual": "Pense em duas estações. Na primeira, o `leia` abre as gavetas `prod` e `val` e guarda o que o usuário digitou. Na segunda, o `escreva` monta a frase peça por peça: o texto entre aspas sai como está, e o nome da gaveta, sem aspas, sai com o conteúdo dela. As peças vêm separadas por vírgula.",
+        "receita": [
+          "Primeiro leia os dois dados: `leia(prod, val)`. Sem isso, as variáveis ficam sem o valor digitado.",
+          "Monte o texto na ordem pedida: o texto fixo `Produto: `, depois `prod`, depois ` - R$ `, depois `val`.",
+          "Texto fixo vai entre aspas, variável vai sem aspas, e tudo é separado por vírgula: `escreva(\"Produto: \", prod, \" - R$ \", val)`.",
+          "Um só `escreva` já deixa tudo na mesma linha.",
+          "Compare com as alternativas: só a primeira lê as variáveis, mantém a ordem e escreve os valores."
+        ],
+        "cotidiano": "É preencher uma etiqueta de gôndola. O texto fixo, como Produto e R$, já vem impresso, e as lacunas recebem o que está na ficha do item. Se você escrever a palavra prod entre aspas, a etiqueta sai com a palavra prod, e não com o nome do produto. A aspa diz ao computador para imprimir aquilo, letra por letra.",
+        "trabalho": "É a mesma ideia de montar texto numa planilha: `=\"Produto: \"&A2&\" - R$ \"&B2` junta texto fixo com o conteúdo das células. Se você pusesse \"A2\" entre aspas, sairia a letra A e o dígito 2, e não o valor. Em qualquer ferramenta, texto fixo vai entre aspas e o dado vem pelo nome.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei a que escreve tudo entre aspas: `escreva(\"Produto: prod - R$ val\")`. Não sai a mesma frase?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O que o Visualg escreve quando `prod` está entre aspas?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A palavra prod, letra por letra."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o nome do produto digitado?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não aparece. Precisa de `prod` fora das aspas, separado por vírgula."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o `leia` vem antes ou depois?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Antes. Senão não há valor para mostrar."
+          }
+        ],
+        "erro": "Tratar as aspas como enfeite. Quem marca a alternativa com tudo entre aspas imprime as palavras prod e val no lugar dos valores. As outras quedas: pôr os nomes entre aspas no `leia`, esquecer de ler, ou trocar a ordem de `prod` e `val` na frase.",
+        "confira": "Rode cada alternativa no papel com os valores Caneta e 12.5. A certa escreve `Produto: Caneta - R$ 12.5`. A que tem tudo entre aspas escreve a palavra prod. A que troca a ordem escreve o preço no lugar do nome, e a que não lê não mostra o que foi digitado.",
+        "atalho": "Olhe o `leia` primeiro: se ele tem aspas, cai. Depois procure alguma alternativa sem `leia` e elimine. Das que sobram, veja o `escreva`: variável entre aspas cai, ordem trocada cai. Só uma passa nos três filtros."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q03a",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "escreva ou escreval na mesma linha",
+      "origem": "Simulado do professor · Semelhante · Q03a",
+      "enunciado": "Assinale a alternativa que apresenta o trecho de código em Visualg que lê o nome de um cliente (`cli`) e seu saldo (`sal`) e exibe na mesma linha o texto `Cliente: [cli] - Saldo: [sal]`:",
+      "alternativas": [
+        {
+          "t": "`leia(cli, sal)`\n`escreval(\"Cliente: \", cli)`\n`escreval(\" - Saldo: \", sal)`",
+          "certa": false,
+          "erro": "O `escreval` escreve e pula a linha: o texto sairia em duas linhas. Para manter tudo na mesma linha é preciso `escreva`."
+        },
+        {
+          "t": "`leia(cli, sal)`\n`escreva(\"Cliente: \", sal, \" - Saldo: \", cli)`",
+          "certa": false,
+          "erro": "Os valores estão trocados: sairia `Cliente: ` seguido do saldo e ` - Saldo: ` seguido do nome."
+        },
+        {
+          "t": "`leia(cli, sal)`\n`escreva(\"Cliente: \" cli \" - Saldo: \" sal)`",
+          "certa": false,
+          "erro": "Faltam as vírgulas entre os itens do `escreva`. Sem elas, a linha tem erro de sintaxe."
+        },
+        {
+          "t": "`leia(cli)`\n`escreva(\"Cliente: \", cli, \" - Saldo: \", sal)`",
+          "certa": false,
+          "erro": "O `leia` pega só `cli`. A variável `sal` nunca recebe o valor digitado, e o saldo mostrado não seria o do usuário."
+        },
+        {
+          "t": "`leia(cli, sal)`\n`escreva(\"Cliente: \", cli, \" - Saldo: \", sal)`",
+          "certa": true
+        }
+      ],
+      "dica": "Três filtros: o `leia` lê as duas variáveis, o `escreva` separa os itens por vírgula na ordem da frase e o comando não pula a linha.",
+      "resposta": "`leia(cli, sal)` e `escreva(\"Cliente: \", cli, \" - Saldo: \", sal)`",
+      "jeitos": {
+        "visual": "Imagine uma linha de montagem em duas estações. Na primeira, `leia(cli, sal)` guarda nas gavetas `cli` e `sal` o que a pessoa digitou. Na segunda, um único `escreva` monta a frase: texto fixo entre aspas, gaveta sem aspas, tudo separado por vírgula. Como o `escreva` não pula linha, a frase inteira fica numa linha só.",
+        "receita": [
+          "Ler primeiro: `leia(cli, sal)` guarda os dois dados, na ordem em que o usuário digita.",
+          "Montar a frase na ordem pedida: o texto `Cliente: `, a variável `cli`, o texto ` - Saldo: ` e a variável `sal`.",
+          "Texto fixo entre aspas, variável sem aspas, itens separados por vírgula.",
+          "Usar `escreva`, que mantém o cursor na mesma linha. O `escreval` pularia a linha no fim de cada comando.",
+          "A última alternativa reúne as quatro condições."
+        ],
+        "cotidiano": "É preencher um recibo com carimbo: Cliente e Saldo já vêm impressos, e as lacunas recebem o que está na ficha. Se os dados entram nos campos trocados, o recibo mostra o saldo onde devia estar o nome. E se cada metade vai num recibo separado, a frase sai partida em duas linhas.",
+        "trabalho": "No Excel, equivale a `=\"Cliente: \"&A2&\" - Saldo: \"&B2`: texto fixo entre aspas e células pelo nome, ligados por `&`. No Visualg, o `escreva` usa a vírgula como ligação. Quem esquece de ler os dados antes obtém um relatório de campos vazios, como uma fórmula que aponta para células em branco.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Escolhi a alternativa com dois `escreval`. Os dois textos aparecem, não?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Em que linha aparece o saldo?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Na segunda, porque o `escreval` pula a linha."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o enunciado pede o quê?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Tudo na mesma linha."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual comando mantém a linha?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O `escreva`. Então é a última."
+          }
+        ],
+        "erro": "Esquecer a diferença entre `escreva` e `escreval`. O segundo pula a linha no fim, e a frase sai partida. As outras quedas: trocar a ordem de `cli` e `sal` na frase, esquecer as vírgulas entre os itens e deixar de ler uma das duas variáveis.",
+        "confira": "Faça o teste de mesa com Ana e 150. A última alternativa escreve `Cliente: Ana - Saldo: 150` numa linha. As outras: a de `escreval` escreve em duas linhas; a de itens trocados escreve o saldo no lugar do nome; a que lê só `cli` não recebe o saldo; a sem vírgulas não roda.",
+        "atalho": "Elimine pelo `leia`: lendo só uma variável, a alternativa cai. Depois olhe o `escreva`: sem vírgulas cai, e itens trocados caem. Entre as que restam, a de `escreval` quebra a linha. Sobra uma."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q03b",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Ordem, vírgulas e variáveis na frase",
+      "origem": "Simulado do professor · Semelhante · Q03b",
+      "enunciado": "Assinale a alternativa que apresenta o trecho de código em Visualg que lê a cidade de entrega (`cid`) e o valor do frete (`fre`) e exibe na mesma linha o texto `Entrega para [cid]: R$ [fre]`:",
+      "alternativas": [
+        {
+          "t": "`escreva(\"Entrega para \", cid, \": R$ \", fre)`\n`leia(cid, fre)`",
+          "certa": false,
+          "erro": "A ordem está invertida: a frase é escrita antes de os dados serem lidos, então não mostra o que o usuário digitou."
+        },
+        {
+          "t": "`leia(cid, fre)`\n`escreva(\"Entrega para \", cid, \": R$ \", fre)`",
+          "certa": true
+        },
+        {
+          "t": "`leia(cid, fre)`\n`escreva(\"Entrega para \", cid, \": R$ \", cid)`",
+          "certa": false,
+          "erro": "O último item repete `cid`: a cidade apareceria no lugar do valor do frete. Falta `fre`."
+        },
+        {
+          "t": "`leia(cid, fre)`\n`escreva(\"Entrega para \", cid, \": R$ \" fre)`",
+          "certa": false,
+          "erro": "Falta a vírgula antes de `fre`. Os itens do `escreva` são separados por vírgula, e sem ela a linha tem erro de sintaxe."
+        },
+        {
+          "t": "`leia(cid, fre)`\n`escreva(\"Entrega para \", \": R$ \", cid, fre)`",
+          "certa": false,
+          "erro": "A ordem dos itens está trocada: o texto `: R$ ` vem antes da cidade, e `cid` e `fre` ficam juntos no fim. A frase sairia fora de ordem."
+        }
+      ],
+      "dica": "Confira cada alternativa em quatro pontos: ler antes de escrever, vírgula entre os itens, `cid` e `fre` uma vez cada e na ordem.",
+      "resposta": "`leia(cid, fre)` e `escreva(\"Entrega para \", cid, \": R$ \", fre)`",
+      "jeitos": {
+        "visual": "Pense na ordem das duas estações: primeiro as gavetas `cid` e `fre` são enchidas pelo `leia`, e só depois o `escreva` olha o conteúdo delas para montar a frase. Se a ordem fosse invertida, o `escreva` olharia gavetas vazias. O texto entre aspas sai como está; o nome da gaveta, sem aspas, sai com o conteúdo.",
+        "receita": [
+          "Ler antes de escrever: `leia(cid, fre)` vem primeiro.",
+          "Montar a frase em ordem: `Entrega para `, `cid`, `: R$ ` e `fre`.",
+          "Texto fixo entre aspas, variáveis sem aspas e vírgula entre todos os itens.",
+          "Conferir se cada alternativa leu antes de escrever, separou por vírgula e usou `cid` e `fre` uma vez cada, na ordem.",
+          "A segunda alternativa cumpre tudo."
+        ],
+        "cotidiano": "É pedir o endereço ao cliente antes de preencher a etiqueta de entrega. Etiqueta impressa antes da conversa sai em branco ou com o dado da entrega anterior. A ordem do trabalho é perguntar, anotar e só depois escrever. No programa, o `leia` é a pergunta e o `escreva` é a etiqueta.",
+        "trabalho": "É a regra da carga de dados: primeiro o dado entra na tabela, depois o relatório usa esse dado. Um relatório que roda antes da carga mostra o que havia antes, ou nada. No Excel, é a célula de resultado apontando para uma entrada ainda vazia: a fórmula está certa e o resultado sai errado.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Pensei na alternativa com o `escreva` antes do `leia`. A frase fica igual."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual valor `cid` tem quando o `escreva` roda?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Ainda nenhum digitado."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o que a frase mostra?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não o que o usuário digitou."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E na ordem certa?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O `leia` guarda primeiro e o `escreva` mostra depois. Marco a B."
+          }
+        ],
+        "erro": "As cinco alternativas parecem quase iguais, e a diferença está no detalhe: ordem dos comandos, vírgula faltando, variável repetida, itens trocados. Quem lê por cima marca a primeira que parece certa. A saída é conferir cada alternativa contra a lista: ler antes, vírgulas, `cid` e `fre` na ordem.",
+        "confira": "Teste com Recife e 35.5. A alternativa B escreve `Entrega para Recife: R$ 35.5`. Repita nas outras: uma escreve antes de ler, outra repete a cidade no lugar do frete, outra troca a ordem dos itens e outra tem erro de sintaxe.",
+        "atalho": "Duas conferências rápidas derrubam duas alternativas: o `leia` vem antes do `escreva`? há vírgula entre todos os itens? Depois confira só se `cid` e `fre` aparecem uma vez, na ordem em que o texto pede."
+      }
+    }
+  ]
+}

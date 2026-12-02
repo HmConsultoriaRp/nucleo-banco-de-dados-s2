@@ -1,0 +1,264 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-sp-q07",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Laço com limite e passo",
+      "origem": "Simulado do professor · Q07",
+      "enunciado": "Considere que a variável `n` foi previamente inicializada com o valor 2. Qual dos trechos abaixo exibe na tela a sequência 2, 4, 6, 8 (um número por linha)?",
+      "alternativas": [
+        {
+          "t": "`enquanto (n < 8) faca`\n`   escreval(n)`\n`   n <- n + 2`\n`fimenquanto`",
+          "certa": false,
+          "erro": "Com `n < 8` o laço não entra quando n vale 8: a saída é 2, 4, 6 e o 8 fica de fora."
+        },
+        {
+          "t": "`enquanto (n <= 8) faca`\n`   escreval(n)`\n`   n <- n + 2`\n`fimenquanto`",
+          "certa": true
+        },
+        {
+          "t": "`enquanto (n <= 8) faca`\n`   n <- n + 2`\n`   escreval(n)`\n`fimenquanto`",
+          "certa": false,
+          "erro": "Aqui o `n <- n + 2` vem antes do `escreval`. Com n valendo 2, ele vira 4 e escreve 4. Sai 4, 6, 8, 10 e o 2 nunca aparece."
+        },
+        {
+          "t": "`enquanto (n >= 8) faca`\n`   escreval(n)`\n`   n <- n + 2`\n`fimenquanto`",
+          "certa": false,
+          "erro": "Com n valendo 2, a condição `n >= 8` é falsa logo de início. O laço não roda nenhuma vez e nada é escrito."
+        },
+        {
+          "t": "`enquanto (n <= 8) faca`\n`   escreval(n)`\n`   n <- n + 1`\n`fimenquanto`",
+          "certa": false,
+          "erro": "Somando 1, n vai de 2 a 8 de um em um: sai 2, 3, 4, 5, 6, 7, 8. Faltou somar 2."
+        }
+      ],
+      "dica": "Faça o teste de mesa: anote o valor de n e o que sai em cada volta, e veja onde o laço para.",
+      "resposta": "`enquanto (n <= 8) faca` com `escreval(n)` antes de `n <- n + 2`",
+      "jeitos": {
+        "visual": "Imagine uma escada de degraus de 2 em 2, que começa no 2 e tem o último degrau no 8. A cada volta o laço faz duas coisas, nesta ordem: mostra o degrau em que você está e sobe 2. O laço só para quando o degrau passa de 8, ou seja, quando n vira 10. Com `<=`, o 8 ainda entra: você escreve 8 e só depois sobe ao 10.",
+        "receita": [
+          "n começa em 2. A condição `n <= 8` é verdadeira (2 é menor que 8), então o laço entra.",
+          "Volta 1: `escreval(n)` escreve 2. Depois n vira 4.",
+          "Volta 2: escreve 4 e n vira 6. Volta 3: escreve 6 e n vira 8.",
+          "Volta 4: 8 <= 8 ainda é verdadeiro. Escreve 8 e n vira 10.",
+          "Agora 10 <= 8 é falso e o laço termina. Saída: 2, 4, 6, 8."
+        ],
+        "cotidiano": "É um funcionário carimbando fichas numeradas de 2 em 2. Ele carimba a ficha que está na mesa e só depois pega a próxima, duas à frente. Se pegar a próxima antes de carimbar, a ficha 2 fica sem carimbo. E se a regra diz \"pare antes da ficha 8\", a ficha 8 também fica sem. Para ela receber o carimbo, o limite precisa aceitar o 8.",
+        "trabalho": "É uma coluna de planilha que sobe de 2 em 2: começa na célula com 2 e cada linha seguinte soma 2 à anterior, até o limite 8. Em SQL, a pergunta \"o limite entra?\" é a mesma do BETWEEN 2 AND 8, que inclui as pontas, como o `<=`. Um filtro com `<` deixaria o 8 de fora.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei a primeira, com `n < 8`. Pareceu o jeito seguro de parar no 8."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A sequência pedida é 2, 4, 6, 8. O 8 entra ou fica de fora?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Entra. Mas com `n < 8`, quando n vale 8 o laço não roda."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o que sai?"
+          },
+          {
+            "quem": "Você",
+            "fala": "2, 4, 6. Falta o 8."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a alternativa com a soma antes do `escreval`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Soma primeiro e escreve depois: sai 4, 6, 8, 10."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então qual fica?"
+          }
+        ],
+        "erro": "O tropeço é no limite e na ordem das linhas. Com `<`, o 8 não entra e a saída para em 6. Com `n <- n + 2` antes do `escreval`, o 2 nunca aparece e surge um 10. Somar 1 em vez de 2 escreve todos os números. E o sinal `>=` nem deixa o laço começar. Quem erra costuma ler só a condição e não acompanha o valor de n volta a volta.",
+        "confira": "Monte uma tabela com as colunas n, condição e saída, uma linha por volta, até a condição falhar. Na alternativa certa, as saídas são 2, 4, 6 e 8, e a última linha, com n em 10, mostra condição falsa. Se sua tabela começa com 4, a soma está antes do `escreval`. Se para em 6, o limite está com `<`.",
+        "atalho": "Elimine por partes. `n >= 8` com n em 2 nem entra no laço: cai. A que soma 1 escreve todos os números: cai. A que soma antes do `escreval` começa em 4: cai. Entre `n < 8` e `n <= 8`, o pedido termina em 8, então o limite precisa incluir o 8."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q07a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Laço de 5 em 5",
+      "origem": "Simulado do professor · Semelhante · Q07a",
+      "enunciado": "Considere que a variável `caixas` foi previamente inicializada com o valor 5. Qual dos trechos abaixo exibe na tela a sequência 5, 10, 15, 20 (um número por linha)?",
+      "alternativas": [
+        {
+          "t": "`enquanto (caixas <= 20) faca`\n`   escreval(caixas)`\n`   caixas <- caixas + 5`\n`fimenquanto`",
+          "certa": true
+        },
+        {
+          "t": "`enquanto (caixas < 20) faca`\n`   escreval(caixas)`\n`   caixas <- caixas + 5`\n`fimenquanto`",
+          "certa": false,
+          "erro": "Com `caixas < 20` o laço não entra quando caixas vale 20: a saída é 5, 10, 15 e o 20 fica de fora."
+        },
+        {
+          "t": "`enquanto (caixas <= 20) faca`\n`   caixas <- caixas + 5`\n`   escreval(caixas)`\n`fimenquanto`",
+          "certa": false,
+          "erro": "O `caixas <- caixas + 5` vem antes do `escreval`: com caixas em 5, ele vira 10 e escreve 10. Sai 10, 15, 20, 25 e o 5 nunca aparece."
+        },
+        {
+          "t": "`enquanto (caixas >= 20) faca`\n`   escreval(caixas)`\n`   caixas <- caixas + 5`\n`fimenquanto`",
+          "certa": false,
+          "erro": "Com caixas valendo 5, a condição `caixas >= 20` é falsa logo de início. O laço não roda nenhuma vez e nada é escrito."
+        },
+        {
+          "t": "`enquanto (caixas <= 20) faca`\n`   escreval(caixas)`\n`   caixas <- caixas + 10`\n`fimenquanto`",
+          "certa": false,
+          "erro": "Somando 10 a cada volta: escreve 5, depois caixas vira 15 e escreve 15, depois vira 25 e o laço para. Sai 5 e 15, sem o 10 e o 20."
+        }
+      ],
+      "dica": "Preencha uma tabela com caixas, condição e saída, uma linha por volta, e veja em qual valor o laço para.",
+      "resposta": "`enquanto (caixas <= 20) faca` com `escreval(caixas)` antes de `caixas <- caixas + 5`",
+      "jeitos": {
+        "visual": "Imagine uma régua de 5 em 5 e um marcador que começa no 5. Em cada volta, o marcador faz duas coisas, nesta ordem: anota o número em que está e anda 5 casas. O último número a anotar é o 20, então o portão só fecha quando o marcador chega ao 25. Com `<=`, o marcador parado no 20 ainda passa pelo portão; com `<`, ele bate e fica de fora.",
+        "receita": [
+          "`caixas` começa em 5. A condição `caixas <= 20` é verdadeira, então o laço entra.",
+          "Volta 1: `escreval(caixas)` escreve 5. Depois caixas vira 10.",
+          "Volta 2: escreve 10 e caixas vira 15. Volta 3: escreve 15 e caixas vira 20.",
+          "Volta 4: 20 <= 20 ainda é verdadeiro. Escreve 20 e caixas vira 25.",
+          "Agora 25 <= 20 é falso e o laço termina. Saída: 5, 10, 15, 20."
+        ],
+        "cotidiano": "É um carimbo numa fila de fichas numeradas de 5 em 5. O funcionário carimba a ficha que está na mesa e só depois pega a próxima, 5 números à frente. Se ele pegar a próxima antes de carimbar, a ficha 5 nunca recebe o carimbo. E se a regra disser \"pare antes do 20\", a ficha 20 também fica sem. Para ela entrar, o limite precisa aceitar o 20.",
+        "trabalho": "É a coluna de uma planilha que sobe de 5 em 5: começa em 5 e cada linha seguinte soma 5 à anterior, até o limite 20. Em SQL, a pergunta \"o 20 entra?\" é a diferença entre BETWEEN 5 AND 20, que inclui as pontas, e um filtro com `<`, que deixa o 20 de fora. O `<=` do laço inclui o limite, como o BETWEEN.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Escolhi o laço com `caixas < 20`. Parece mais seguro parar antes do 20."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A sequência pedida termina em quê?"
+          },
+          {
+            "quem": "Você",
+            "fala": "No 20. Ele precisa aparecer."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Com caixas valendo 20 e a condição `caixas < 20`, o laço entra?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. Sai 5, 10, 15 e para."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o laço que soma antes do `escreval`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Começa escrevendo 10. O 5 some e aparece um 25."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o que a alternativa certa precisa ter?"
+          }
+        ],
+        "erro": "O tropeço é no limite e na ordem das linhas. Com `<`, o 20 não entra e a saída para em 15. Com a soma antes do `escreval`, o 5 nunca aparece e surge um 25. Somar 10 pula o 10 e o 20. E o sinal `>=` nem deixa o laço começar. Quem erra costuma ler só a condição e não acompanha o valor de `caixas` volta a volta.",
+        "confira": "Faça uma tabela com as colunas caixas, condição e saída, uma linha por volta. Na alternativa certa, as saídas são 5, 10, 15 e 20, e a última linha, com caixas em 25, mostra condição falsa. Se sua tabela começa com 10, a soma está antes do `escreval`. Se para em 15, o limite está com `<`. Se pula de 5 para 15, o passo é 10.",
+        "atalho": "Elimine por partes. `caixas >= 20` com caixas em 5 não entra no laço: cai. Quem soma 10 escreve só 5 e 15: cai. A que soma antes do `escreval` começa em 10: cai. Entre `< 20` e `<= 20`, a sequência pedida termina em 20, então o limite precisa incluir o 20."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q07b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Laço em contagem regressiva",
+      "origem": "Simulado do professor · Semelhante · Q07b",
+      "enunciado": "Considere que a variável `vagas` foi previamente inicializada com o valor 10. Qual dos trechos abaixo exibe na tela a sequência 10, 8, 6, 4 (um número por linha)?",
+      "alternativas": [
+        {
+          "t": "`enquanto (vagas > 4) faca`\n`   escreval(vagas)`\n`   vagas <- vagas - 2`\n`fimenquanto`",
+          "certa": false,
+          "erro": "Com `vagas > 4` o laço não entra quando vagas vale 4: a saída é 10, 8, 6 e o 4 fica de fora."
+        },
+        {
+          "t": "`enquanto (vagas >= 4) faca`\n`   vagas <- vagas - 2`\n`   escreval(vagas)`\n`fimenquanto`",
+          "certa": false,
+          "erro": "O `vagas <- vagas - 2` vem antes do `escreval`: com vagas em 10, ele vira 8 e escreve 8. Sai 8, 6, 4, 2 e o 10 nunca aparece."
+        },
+        {
+          "t": "`enquanto (vagas <= 4) faca`\n`   escreval(vagas)`\n`   vagas <- vagas - 2`\n`fimenquanto`",
+          "certa": false,
+          "erro": "Com vagas valendo 10, a condição `vagas <= 4` é falsa logo de início. O laço não roda nenhuma vez e nada é escrito."
+        },
+        {
+          "t": "`enquanto (vagas >= 4) faca`\n`   escreval(vagas)`\n`   vagas <- vagas - 2`\n`fimenquanto`",
+          "certa": true
+        },
+        {
+          "t": "`enquanto (vagas >= 4) faca`\n`   escreval(vagas)`\n`   vagas <- vagas - 1`\n`fimenquanto`",
+          "certa": false,
+          "erro": "Descendo 1 a cada volta, vagas vai de 10 a 4 de um em um: sai 10, 9, 8, 7, 6, 5, 4. Faltou descer 2."
+        }
+      ],
+      "dica": "Como o valor começa alto e desce, teste primeiro se o laço chega a entrar com vagas valendo 10.",
+      "resposta": "`enquanto (vagas >= 4) faca` com `escreval(vagas)` antes de `vagas <- vagas - 2`",
+      "jeitos": {
+        "visual": "Imagine uma contagem regressiva de 2 em 2, de 10 até 4. Como o valor desce, o teste do laço pergunta se ele ainda não passou do 4, e não se chegou ao topo: por isso o sinal é `>=`, e não `<=`. Em cada volta, o contador anota o número e desce 2. Quando o 4 é anotado, ele desce para 2, que já está abaixo do limite, e o laço fecha.",
+        "receita": [
+          "`vagas` começa em 10. A condição `vagas >= 4` é verdadeira, então o laço entra.",
+          "Volta 1: escreve 10 e vagas vira 8. Volta 2: escreve 8 e vagas vira 6.",
+          "Volta 3: escreve 6 e vagas vira 4.",
+          "Volta 4: 4 >= 4 ainda é verdadeiro. Escreve 4 e vagas vira 2.",
+          "Agora 2 >= 4 é falso e o laço termina. Saída: 10, 8, 6, 4."
+        ],
+        "cotidiano": "É o painel de um elevador que desce de 2 em 2 andares, do 10 até o 4. Primeiro o painel mostra o andar em que o elevador está, depois ele desce. Se descer antes de mostrar, o 10 nunca aparece no painel. A regra de parada é \"continue enquanto o andar for 4 ou mais\"; com \"mais que 4\", o andar 4 ficaria de fora.",
+        "trabalho": "É uma contagem regressiva de parcelas, como o saldo de um financiamento que cai 2 parcelas por vez. No Excel, cada linha subtrai 2 da anterior, e a coluna vai de 10 a 4. Em SQL, o filtro que mantém o 4 é `>= 4`; `> 4` o deixaria de fora. O que muda em relação a uma subida é o sentido do sinal: valor descendo pede `>=` no limite.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei `vagas <= 4`, porque 4 é o limite da sequência."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Com vagas valendo 10, essa condição é verdadeira?"
+          },
+          {
+            "quem": "Você",
+            "fala": "10 <= 4? Não. O laço nem entra."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o que o teste precisa dizer, se o valor começa em 10 e desce?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Que ainda não passou do 4: `vagas >= 4`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E se a condição for `vagas > 4`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O 4 fica fora: sai 10, 8, 6."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a subtração antes do `escreval`?"
+          }
+        ],
+        "erro": "Copiar o sinal de uma contagem que sobe. Quando o valor desce, `<=` fecha o laço antes de ele começar. Os outros tropeços são os de sempre: `>` deixa o 4 de fora, a subtração antes do `escreval` esconde o 10 e faz surgir um 2, e descer 1 em vez de 2 escreve todos os números. Quem erra acompanha só o limite e esquece de testar o primeiro valor.",
+        "confira": "Monte a tabela com vagas, condição e saída. Na alternativa certa, as saídas são 10, 8, 6 e 4, e a última linha, com vagas em 2, tem condição falsa. Teste também a primeira linha de cada alternativa: se o 10 já falha na condição, o laço não roda. Se a primeira saída é 8, a subtração está antes do `escreval`.",
+        "atalho": "Comece pela primeira volta: com vagas valendo 10, `vagas <= 4` é falso e o laço nem roda, então essa cai. Descer 1 escreve sete números: cai. Descer antes do `escreval` começa em 8: cai. Entre `> 4` e `>= 4`, a sequência termina em 4, então o limite precisa incluí-lo."
+      }
+    }
+  ]
+}

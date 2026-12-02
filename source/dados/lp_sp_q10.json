@@ -1,0 +1,243 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-sp-q10",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Declaração de vetor",
+      "origem": "Simulado do professor · Q10",
+      "enunciado": "Identifique em qual linha do trecho abaixo ocorre um erro de sintaxe na declaração de vetor no Visualg:",
+      "trecho": "var\n   idades: vetor [1:10] de inteiro\n   i: inteiro",
+      "alternativas": [
+        {
+          "t": "Linha 1",
+          "certa": false,
+          "erro": "A linha 1 só tem a palavra `var`, que abre o bloco de declarações e está escrita do jeito certo."
+        },
+        {
+          "t": "Linha 2",
+          "certa": true
+        },
+        {
+          "t": "Linha 3",
+          "certa": false,
+          "erro": "`i: inteiro` segue o formato `nome: tipo` e `inteiro` é um tipo válido. Não há problema nessa linha."
+        },
+        {
+          "t": "O erro ocorre pela falta da linha `inicio`",
+          "certa": false,
+          "erro": "O trecho é só um pedaço do programa, e o `inicio` vem depois do bloco de declarações. Sua falta não é o erro que a pergunta pede."
+        },
+        {
+          "t": "Não há erros no trecho",
+          "certa": false,
+          "erro": "Há erro: o intervalo do vetor usa `..` (dois pontos seguidos) entre o início e o fim, e não `:`."
+        }
+      ],
+      "dica": "Compare a declaração do vetor com o modelo `nome: vetor [início..fim] de tipo`, símbolo a símbolo.",
+      "resposta": "Linha 2: o intervalo deveria ser `[1..10]`, e não `[1:10]`",
+      "jeitos": {
+        "visual": "Pense no vetor como uma fileira de gavetas numeradas. Os colchetes dizem de qual gaveta até qual. A ponte entre o primeiro e o último número é feita com dois pontos seguidos, como em 1..10, lido como \"de 1 até 10\". Na linha 2, a ponte aparece como dois pontos um sobre o outro (`:`), e a fileira não fecha.",
+        "receita": [
+          "Leia a linha 1: `var` abre as declarações. Está correta.",
+          "Leia a linha 2: o formato é `nome: vetor [início..fim] de tipo`.",
+          "Em `[1:10]`, o separador do intervalo é `:`, e o certo é `..`. Aqui está o erro.",
+          "Leia a linha 3: `i: inteiro` é uma declaração comum e válida.",
+          "A resposta é a linha 2."
+        ],
+        "cotidiano": "É como escrever uma faixa de páginas num sumário. Se o padrão é \"páginas 1 a 10\", ninguém entende \"páginas 1:10\" como a mesma coisa. O Visualg é ainda mais rígido que o leitor: só reconhece o símbolo combinado, os dois pontos seguidos. Qualquer outro sinal, para ele, não significa intervalo.",
+        "trabalho": "É como o intervalo no Excel, que usa `A1:A10`, com dois pontos. No Visualg, o intervalo do vetor usa `..`. Quem vive de planilha tende a escrever com um ponto só por reflexo. Em SQL, o equivalente seria o `BETWEEN 1 AND 10`. Cada linguagem tem o seu símbolo, e a máquina não adivinha.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Não vejo erro. Marquei que não há erros no trecho."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Leia o que está entre colchetes. O que separa o 1 do 10?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Dois pontos, um sobre o outro."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E no Visualg, como se escreve o intervalo de um vetor?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Com dois pontos seguidos: `[1..10]`. Ah, a linha 2 está com o símbolo do Excel."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso. Falta de `inicio` não conta, porque o trecho é só um pedaço."
+          }
+        ],
+        "erro": "Dar o erro por inexistente porque a linha \"parece\" certa. O símbolo do intervalo é um detalhe pequeno, e o olho lê `1:10` sem estranhar. Outro tropeço é apontar a falta do `inicio`: ele vem depois das declarações e não aparece no trecho porque o trecho é só um pedaço.",
+        "confira": "Escreva o vetor como deveria ser, `idades: vetor [1..10] de inteiro`, e compare com a linha do enunciado, símbolo a símbolo. A única diferença está dentro dos colchetes. As linhas 1 e 3 passam no mesmo teste sem nenhuma diferença.",
+        "atalho": "Vá direto à linha que tem a palavra `vetor`, porque as outras duas são `var` e uma declaração comum. Dentro dos colchetes, procure `..`. Se encontrar outro símbolo, é o erro. Isso derruba, ao mesmo tempo, as linhas 1 e 3 e a ideia de que não há erro."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q10a",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Intervalo do vetor invertido",
+      "origem": "Simulado do professor · Semelhante · Q10a",
+      "enunciado": "Identifique em qual linha do trecho abaixo ocorre um erro de sintaxe na declaração de vetor no Visualg:",
+      "trecho": "var\n   precos: vetor [10..1] de real\n   qtd: inteiro\n   total: real",
+      "alternativas": [
+        {
+          "t": "Linha 2",
+          "certa": true
+        },
+        {
+          "t": "Linha 3",
+          "certa": false,
+          "erro": "`qtd: inteiro` segue o formato `nome: tipo` e `inteiro` é um tipo válido. Essa linha está correta."
+        },
+        {
+          "t": "Linha 4",
+          "certa": false,
+          "erro": "`total: real` também está no formato `nome: tipo`, e `real` é um tipo válido. Não há problema nessa linha."
+        },
+        {
+          "t": "O erro ocorre pela falta da linha `inicio`",
+          "certa": false,
+          "erro": "O trecho é só um pedaço do programa. O `inicio` vem depois do bloco de declarações e não é o erro que a pergunta pede."
+        },
+        {
+          "t": "Não há erros no trecho",
+          "certa": false,
+          "erro": "Há erro na linha 2: o limite final de um vetor precisa ser maior que o inicial, e `[10..1]` começa em 10 e termina em 1."
+        }
+      ],
+      "dica": "Leia os dois números entre colchetes e pergunte: esse intervalo vai de onde até onde?",
+      "resposta": "Linha 2: o intervalo deveria ser `[1..10]`, com o menor número primeiro",
+      "jeitos": {
+        "visual": "Veja uma régua de gavetas que deve crescer da esquerda para a direita: da número 1 até a 10. Em `[10..1]`, a régua começa no 10 e termina no 1, como se a contagem andasse para trás. O vetor precisa de um começo menor e um fim maior, e aqui a ordem está invertida.",
+        "receita": [
+          "Linha 1: `var` abre as declarações. Está correta.",
+          "Linha 2: o formato é `[início..fim]`, com o fim maior que o início.",
+          "Em `[10..1]`, o início é 10 e o fim é 1. O fim é menor. Erro encontrado.",
+          "Linhas 3 e 4: `qtd: inteiro` e `total: real` são declarações simples e válidas.",
+          "A resposta é a linha 2."
+        ],
+        "cotidiano": "É como pedir o trecho de uma estrada do quilômetro 10 ao quilômetro 1. O mapa não aceita: a faixa tem de ir do menor para o maior. Em contagem regressiva você fala \"de 10 até 1\", mas para guardar os índices numa fileira de gavetas, o Visualg exige que o primeiro número seja o menor.",
+        "trabalho": "É como o intervalo de datas de um filtro: data inicial maior que a final devolve zero registros ou dá erro. Num relatório, `de 31/12 até 01/01` não é um período válido. O mesmo cuidado vale para os índices de um vetor: início menor, fim maior, nesta ordem.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Aqui o separador `..` está certo. Será que não há erro?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O separador está certo. E os números?"
+          },
+          {
+            "quem": "Você",
+            "fala": "10 e 1. Ele começa no 10."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O limite final pode ser menor que o inicial?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. O final tem de ser maior. Então o erro está no intervalo, na linha 2."
+          }
+        ],
+        "erro": "Olhar só o separador `..`, que está certo, e dar o trecho por correto. O erro está na ordem dos números: o primeiro é maior que o último. Quem lê \"de 10 até 1\" como uma contagem regressiva natural não estranha, mas para o vetor o fim precisa ser maior.",
+        "confira": "Reescreva a linha trocando os números: `precos: vetor [1..10] de real`. Agora o início é menor que o fim e a declaração fica válida. Repita o teste com `qtd` e `total`: já estão no formato certo e não precisam de troca.",
+        "atalho": "Procure a linha com `vetor` e compare os dois números do colchete. O primeiro é maior que o segundo? Então é o erro. As linhas de `qtd` e `total` são declarações simples, e a falta de `inicio` não vale em trecho."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q10b",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Tipo do elemento do vetor",
+      "origem": "Simulado do professor · Semelhante · Q10b",
+      "enunciado": "Identifique em qual linha do trecho abaixo ocorre um erro de sintaxe na declaração de vetor no Visualg:",
+      "trecho": "var\n   i: inteiro\n   meses: vetor [1..6] de texto",
+      "alternativas": [
+        {
+          "t": "Linha 1",
+          "certa": false,
+          "erro": "A linha 1 só tem a palavra `var`, que abre o bloco de declarações e está escrita do jeito certo."
+        },
+        {
+          "t": "Linha 2",
+          "certa": false,
+          "erro": "`i: inteiro` segue o formato `nome: tipo` e `inteiro` é um tipo válido. Não há problema nessa linha."
+        },
+        {
+          "t": "Linha 3",
+          "certa": true
+        },
+        {
+          "t": "O erro ocorre pela falta da linha `inicio`",
+          "certa": false,
+          "erro": "O trecho é só um pedaço do programa. O `inicio` vem depois das declarações e não é o erro que a pergunta pede."
+        },
+        {
+          "t": "Não há erros no trecho",
+          "certa": false,
+          "erro": "Há erro na linha 3: `texto` não é um tipo do Visualg. Os tipos são `inteiro`, `real`, `caractere` e `logico`."
+        }
+      ],
+      "dica": "Confira cada parte da declaração do vetor: o intervalo e o tipo. Todas as palavras fazem parte do Visualg?",
+      "resposta": "Linha 3: o tipo `texto` não existe, o correto seria `caractere`",
+      "jeitos": {
+        "visual": "Veja seis gavetas numeradas de 1 a 6, cada uma com uma etiqueta do que guarda. O Visualg só tem quatro etiquetas de fábrica: `inteiro`, `real`, `caractere` e `logico`. Na linha 3, a etiqueta colada nas gavetas diz `texto`, que não está no catálogo, então o programa não sabe o que cabe nelas.",
+        "receita": [
+          "Linha 1: `var` abre as declarações. Está correta.",
+          "Linha 2: `i: inteiro` tem nome, dois pontos e um tipo válido.",
+          "Linha 3: o intervalo `[1..6]` está certo, com `..` e o fim maior.",
+          "Depois do `de`, a palavra é `texto`. Os tipos do Visualg são `inteiro`, `real`, `caractere` e `logico`. `texto` não está na lista.",
+          "A resposta é a linha 3."
+        ],
+        "cotidiano": "É como preencher um formulário em que o campo \"tipo\" só aceita uma lista fechada, e você escreve uma opção que não consta nela. A frase pode até fazer sentido para uma pessoa, mas o sistema só aceita o que está no cardápio. Para guardar nomes de meses, o item do cardápio é `caractere`.",
+        "trabalho": "É como o tipo de coluna num banco de dados: o `CREATE TABLE` só aceita os tipos que o banco conhece, como VARCHAR, INT ou DECIMAL. Escrever TEXTO onde o banco não tem esse tipo gera erro. O Visualg funciona igual: a lista de tipos é pequena e fechada.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O intervalo `[1..6]` está certo. Marquei que não há erro."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O intervalo está certo mesmo. E o que vem depois do `de`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`texto`. Parece natural para guardar nomes de meses."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Quais são os tipos do Visualg?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`inteiro`, `real`, `caractere` e `logico`. Não tem `texto`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então qual linha tem o erro?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A linha 3."
+          }
+        ],
+        "erro": "Conferir só o intervalo, que está certo, e esquecer de olhar o tipo no fim da linha. `texto` soa como o nome natural para dados de letras, e o olho passa direto. O tipo do Visualg para isso é `caractere`. Outro tropeço é achar que a falta do `inicio` é o erro.",
+        "confira": "Lembre os tipos de cabeça: `inteiro`, `real`, `caractere`, `logico`. Compare com a palavra depois do `de` na linha 3. Se não for uma dessas quatro, é erro. Faça o mesmo com a linha 2, em que `inteiro` está na lista.",
+        "atalho": "Em declaração de vetor, olhe duas coisas: o intervalo entre colchetes e o tipo no fim. Aqui o intervalo está certo, então o erro tem de estar no tipo. Isso derruba as linhas 1 e 2 e também a ideia de que não há erro."
+      }
+    }
+  ]
+}

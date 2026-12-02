@@ -13,7 +13,7 @@ PROIBIDAS = ["vamos lá", "vamos la", "ótima pergunta", "excelente", "mergulh",
              "basicamente", "simplesmente"]
 SEM_ACENTO = ["nao", "voce", "voces", "questao", "questoes", "explicacao", "resolucao",
               "solucao", "tambem", "numero", "numeros", "possivel", "unico", "unica",
-              "analise", "calculo", "sera", "informacao", "formula", "angulo", "triangulo",
+              "calculo", "sera", "informacao", "formula", "angulo", "triangulo",
               "distancia", "equacao", "operacao", "proximo", "proxima", "ja", "so",
               "e possivel", "logica", "funcao", "vetorial e"]
 # palavras que tambem sao comandos do VisuAlg: fora de crase, so aviso
@@ -57,6 +57,9 @@ def checa_texto(onde, s, matematica=True):
                 avisos.append(f"{onde}: possível falta de acento '{w}'")
         elif w in palavras:
             erros.append(f"{onde}: palavra sem acento '{w}'")
+    # 02/12/2026: "analise" sem acento também é o verbo ("Analise o trecho", texto do professor): só aviso
+    if "analise" in palavras:
+        avisos.append(f"{onde}: 'analise' sem acento (certo se for o verbo; substantivo é 'análise')")
     for w in SEM_ACENTO_AVISO:
         if w in palavras:
             avisos.append(f"{onde}: '{w}' fora de crase (comando do VisuAlg vai entre crases; no texto, com acento)")
@@ -152,9 +155,25 @@ def checa_questao(arq, q, disc):
             re.fullmatch(r"Semelhante à Avaliação · Semana \d+(?: e \d+)? · T\d+-Q\d+ · Q\d+", org) or
             # 02/12/2026: simulado da prova de Lógica = questão nova sobre o assunto de cada lista do professor
             re.fullmatch(r"Prova de Lógica · Lista [1-5] · Q0[1-9]", org) or
+            # 02/12/2026: simulado 2026.2 do professor de Lógica (11 questões) e as semelhantes a cada uma
+            re.fullmatch(r"Simulado do professor · Q(?:0[1-9]|1[01])", org) or
+            re.fullmatch(r"Simulado do professor · Semelhante · Q(?:0[1-9]|1[01])[ab]", org) or
             org in ("Construída · conferida", "Prévia · ementa")):
         erros.append(f"{onde}: origem fora do padrão: '{org}'")
-    tem_codigo = bool(q.get("codigo"))
+    if org.startswith("Simulado do professor"):
+        m = re.fullmatch(r"lp-s6-sp-q(0[1-9]|1[01])([ab]?)", str(qid))
+        n_org = re.search(r"Q(\d\d)([ab]?)$", org)
+        if not m or not n_org or (m.group(1), m.group(2)) != (n_org.group(1), n_org.group(2)):
+            erros.append(f"{onde}: id do simulado do professor deve ser lp-s6-sp-qNN (original) ou lp-s6-sp-qNNa/b, igual à origem")
+    # 02/12/2026: "trecho" = código só mostrado (numerado), sem rodar; serve para trecho incompleto ou com erro de sintaxe
+    if "trecho" in q:
+        if not isinstance(q["trecho"], str) or not q["trecho"].strip():
+            erros.append(f"{onde}: trecho vazio")
+        elif q["trecho"] != q["trecho"].strip("\n"):
+            erros.append(f"{onde}: trecho com linha vazia no começo ou no fim")
+        if q.get("codigo"):
+            erros.append(f"{onde}: use trecho OU codigo, não os dois")
+    tem_codigo = bool(q.get("codigo")) or bool(q.get("trecho"))
     checa_texto(onde + ".enunciado", q.get("enunciado", ""), matematica=not tem_codigo)
     alts = q.get("alternativas", [])
     if not isinstance(alts, list) or len(alts) != 5:
@@ -212,7 +231,7 @@ def checa_questao(arq, q, disc):
         if disc == "lp":
             avisos.append(f"{onde}: figura em questão de Lógica")
         checa_figura(onde, q["figura"])
-    if tem_codigo:
+    if q.get("codigo"):
         if not isinstance(q.get("saida"), str):
             erros.append(f"{onde}: código sem 'saida'")
         if not isinstance(q.get("entradas", []), list):

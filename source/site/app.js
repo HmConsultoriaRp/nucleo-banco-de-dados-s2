@@ -67,14 +67,20 @@
     var s = q.id.split('-').pop();
     return s.toUpperCase();
   }
-  function tipoOrigem(q) { return /^Avaliação/.test(q.origem) ? 'avaliacao' : (/^Lista/.test(q.origem) ? 'lista' : (/Construída/.test(q.origem) ? 'constr' : (/^(Semelhante|Prova de Lógica)/.test(q.origem) ? 'prova' : 'previa'))); }
+  function tipoOrigem(q) { return /^Avaliação/.test(q.origem) ? 'avaliacao' : (/^Lista/.test(q.origem) ? 'lista' : (/Construída/.test(q.origem) ? 'constr' : (/^(Semelhante|Prova de Lógica|Simulado do professor)/.test(q.origem) ? 'prova' : 'previa'))); }
   // simulado da prova (01/12/2026): "Semelhante à Avaliação · Semana B · T1-Qk · Qnn" = questão nova, irmã da
   // questão nn do questionário k da semana B do Moodle (só as 3 primeiras de cada questionário, as básicas)
   function infoProva(q) {
     var m = /^Semelhante à Avaliação · Semana (.+?) · T\d+-Q(\d+) · Q0?(\d+)$/.exec(q.origem || '');
     return m ? { bloco: m[1], av: +m[2], n: +m[3] } : null;
   }
-  function grupoProva(q) { return q.origem.split(' · Q')[0].replace('Semelhante à Avaliação', 'Simulado da prova').replace('Prova de Lógica', 'Simulado da prova'); }
+  function grupoProva(q) { return q.origem.split(' · Q')[0].replace('Semelhante à Avaliação', 'Simulado da prova').replace('Prova de Lógica', 'Simulado da prova').replace('Simulado do professor · Semelhante', 'Semelhantes ao simulado do professor'); }
+  // simulado 2026.2 do professor de Lógica (02/12/2026): "Simulado do professor · Qnn" = a questão dele;
+  // "Simulado do professor · Semelhante · Qnna" (e "b") = questão nova do mesmo tipo, para refazer o simulado
+  function infoSimProf(q) {
+    var m = /^Simulado do professor · (?:Semelhante · )?Q(\d\d)([ab]?)$/.exec(q.origem || '');
+    return m ? { n: +m[1], v: m[2] } : null;
+  }
   // simulado da prova de Lógica (02/12/2026): "Prova de Lógica · Lista N · Qnn" = questão nova sobre o assunto
   // da lista N do professor; Q01–Q03 nível 1, Q04–Q06 nível 2, Q07–Q09 nível 3
   function infoProvaLp(q) {
@@ -885,6 +891,7 @@
       '<span class="q-tema">' + esc(q.tema) + '</span><span class="q-nivel" title="nível ' + q.nivel + ' de 3">' + [1, 2, 3].map(function (n) { return '<i class="' + (n <= q.nivel ? 'f' : '') + '"></i>'; }).join('') + ' ' + ['', 'básico', 'médio', 'avançado'][q.nivel] + ' · ' + q.minutos + ' min</span>' +
       '<span class="q-nav"><button data-nav="-1" aria-label="Questão anterior">←</button><span>' + (pos + 1) + ' de ' + qs.length + '</span><button data-nav="1" aria-label="Próxima questão">→</button></span></div>';
     h += '<p class="q-enunciado">' + md(q.enunciado) + '</p>';
+    if (q.trecho) h += htmlCodigo(q.trecho);   // trecho só para ler (pode ter erro de sintaxe de propósito)
     if (q.codigo) {
       h += htmlCodigo(q.codigo);
       if (q.entradas && q.entradas.length) h += '<p class="entradas-chip">Valores digitados quando o programa pede (leia), na ordem: ' + q.entradas.map(function (x) { return '<code>' + esc(x) + '</code>'; }).join(' ') + '</p>';
@@ -1636,11 +1643,42 @@
     });
     st.simCiclo.provalp = ciclo;
   }
+  // Simulado do professor (02/12/2026): as 11 questões na ordem dele. A 1ª vez, as originais; as seguintes,
+  // as semelhantes "a" e depois "b" de cada número. Uma questão feita num simulado concluído fica em
+  // st.simCiclo.simprof; quando as 3 versões de um número já foram feitas, aquele número recomeça.
+  function variantesProf(n) {
+    return D.disc.lp.questoes.filter(function (q) { var x = infoSimProf(q); return x && x.n === n; })
+      .sort(function (a, b) { return infoSimProf(a).v < infoSimProf(b).v ? -1 : 1; });
+  }
+  function montaSimProf() {
+    var ciclo = (st.simCiclo && st.simCiclo.simprof) || [];
+    var lista = [];
+    for (var n = 1; n <= 11; n++) {
+      var vs = variantesProf(n);
+      if (!vs.length) continue;
+      var livres = vs.filter(function (q) { return ciclo.indexOf(q.id) < 0; });
+      lista.push((livres.length ? livres : vs)[0]);
+    }
+    return lista;
+  }
+  function guardaCicloProf(lista) {
+    st.simCiclo = st.simCiclo || {};
+    var ciclo = (st.simCiclo.simprof || []).slice();
+    lista.forEach(function (q) { if (ciclo.indexOf(q.id) < 0) ciclo.push(q.id); });
+    for (var n = 1; n <= 11; n++) {
+      var vs = variantesProf(n);
+      if (vs.length && vs.every(function (q) { return ciclo.indexOf(q.id) >= 0; })) {
+        ciclo = ciclo.filter(function (id) { return !vs.some(function (q) { return q.id === id; }); });
+      }
+    }
+    st.simCiclo.simprof = ciclo;
+  }
   function montaSim(tipo, soMaterial) {
     var lista = [];
     var anteriores = st.simUltimas && st.simUltimas[tipo] ? st.simUltimas[tipo] : [];
     if (tipo === 'prova') return montaProva(anteriores);
     if (tipo === 'provalp') return montaProvaLp(anteriores);
+    if (tipo === 'simprof') return montaSimProf();
     var discs = tipo === 'misto' ? ['ga', 'lp'] : [tipo];
     discs.forEach(function (d) {
       for (var w = 1; w <= 6; w++) {
@@ -1661,7 +1699,7 @@
   }
   function renderSimCard() {
     var html = '';
-    [['prova', 'Prova · Geometria (básico)'], ['provalp', 'Prova · Lógica'], ['ga', 'Geometria · completo'], ['lp', 'Lógica'], ['misto', 'Misto']].forEach(function (x) {
+    [['prova', 'Prova · Geometria (básico)'], ['provalp', 'Prova · Lógica'], ['simprof', 'Simulado do professor · Lógica'], ['ga', 'Geometria · completo'], ['lp', 'Lógica'], ['misto', 'Misto']].forEach(function (x) {
       var r = st.sim[x[0]];
       html += '<div class="sim-row"><span><b>' + x[1] + '</b></span>' + (r ? '<strong>' + fmtNota(r.nota) + '</strong><small>' + r.acertos + ' de ' + r.total + '<br>' + esc(r.data) + '</small>' : '<small>ainda não feito</small>') + '</div>';
     });
@@ -1674,8 +1712,10 @@
     $('#quiz-bar').style.width = ((sim.i + 1) / sim.lista.length * 100) + '%';
     var gq = grupoDe(q.disc, q.semana);   // Geometria: a semana do Moodle, como nas abas
     var lpq = infoProvaLp(q);              // Lógica, simulado da prova: a lista do professor
-    $('#quiz-topic').textContent = NOME[q.disc] + (lpq ? ' · Lista ' + lpq.lista + ' do professor' : ' · Semana ' + (gq ? gq.rot + ' do Moodle' : q.semana)) + ' · ' + q.tema;
+    var spq = infoSimProf(q);              // Lógica, simulado do professor: o número da questão dele
+    $('#quiz-topic').textContent = NOME[q.disc] + (spq ? ' · Simulado do professor · Q' + n2(spq.n) + (spq.v ? ' (semelhante)' : '') : (lpq ? ' · Lista ' + lpq.lista + ' do professor' : ' · Semana ' + (gq ? gq.rot + ' do Moodle' : q.semana))) + ' · ' + q.tema;
     var h = '<p class="q-enunciado">' + md(q.enunciado) + '</p>';
+    if (q.trecho) h += htmlCodigo(q.trecho);
     if (q.codigo) { h += htmlCodigo(q.codigo); if (q.entradas && q.entradas.length) h += '<p class="entradas-chip">Entradas: ' + q.entradas.map(function (x) { return '<code>' + esc(x) + '</code>'; }).join(' ') + '</p>'; }
     if (q.figura && q.figura.onde === 'enunciado') h += htmlFigura(q.figura);
     if (q.tabela && q.tabela.onde === 'enunciado') h += htmlTabela(q.tabela);
@@ -1721,6 +1761,7 @@
     st.simUltimas = st.simUltimas || {};
     st.simUltimas[sim.tipo] = sim.lista.map(function (q) { return q.id; });
     if (sim.tipo === 'provalp') guardaCicloLp(sim.lista);
+    if (sim.tipo === 'simprof') guardaCicloProf(sim.lista);
     salva(); renderSimCard();
   }
   function comecaSim() {
@@ -1729,7 +1770,7 @@
     var aviso = $('#sim-msg');
     if (!sim.lista.length) {
       aviso.hidden = false;
-      aviso.textContent = sim.tipo === 'prova' || sim.tipo === 'provalp' ? 'O simulado da prova ainda não tem questões.' : 'Lógica ainda não tem material do professor: todas as semanas são prévia. Desmarque "Só semanas com material" para incluir as prévias.';
+      aviso.textContent = sim.tipo === 'prova' || sim.tipo === 'provalp' || sim.tipo === 'simprof' ? 'O simulado da prova ainda não tem questões.' : 'Lógica ainda não tem material do professor: todas as semanas são prévia. Desmarque "Só semanas com material" para incluir as prévias.';
       $('#sim-setup').hidden = false; $('#quiz-area').hidden = true; $('#quiz-result').hidden = true;
       return;
     }
@@ -1772,7 +1813,7 @@
     });
     document.body.classList.toggle('dark', st.tema === 'escuro');
     // "Só semanas com material" não vale para a prova (só tem questões novas, todas de material do professor)
-    function chkMaterial() { $('#sim-so-material').closest('label').style.display = sim.tipo === 'prova' || sim.tipo === 'provalp' ? 'none' : ''; }
+    function chkMaterial() { $('#sim-so-material').closest('label').style.display = sim.tipo === 'prova' || sim.tipo === 'provalp' || sim.tipo === 'simprof' ? 'none' : ''; }
     $('#start-sim').addEventListener('click', function () {
       $('#sim-dialog').showModal(); $('#sim-setup').hidden = false; $('#quiz-area').hidden = true; $('#quiz-result').hidden = true;
       chkMaterial();

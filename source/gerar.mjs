@@ -20,6 +20,7 @@ function ordemOrigem(q) {
   const origem = q.origem || '';
   if (origem.startsWith('Avaliação')) return 0;
   if (origem.startsWith('Semelhante')) return 0.5;   // simulado da prova (01/12/2026): logo depois das avaliações
+  if (origem.startsWith('Simulado do professor')) return 0.4;   // simulado 2026.2 do professor de Lógica (02/12/2026)
   if (origem.startsWith('Prova de Lógica')) return 0.5;   // simulado da prova de Lógica (02/12/2026)
   if (origem.startsWith('Lista')) return 1;
   if (origem.startsWith('Constru')) return 2;

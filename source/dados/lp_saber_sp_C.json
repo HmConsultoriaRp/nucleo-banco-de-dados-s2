@@ -1,0 +1,44 @@
+{
+  "disciplina": "lp",
+  "saber": [
+    {
+      "ids": ["lp-s6-sp-q09", "lp-s6-sp-q09a", "lp-s6-sp-q09b"],
+      "decore": [
+        "`para k de 1 ate 4 faca` roda **uma volta para cada valor de `k`**, e o valor final (o `ate`) **também entra**.",
+        "`passo 2` faz o `k` pular de dois em dois; sem `passo`, ele anda de um em um.",
+        "Acumulador: começa **antes** do laço (`acc <- 1` para multiplicar, `total <- 0` para somar) e é refeito a cada volta."
+      ],
+      "dicas": [
+        "Monte uma tabela de mesa com uma linha por volta: valor de `k` e valor novo do acumulador.",
+        "Antes de calcular, olhe o operador da linha de dentro do laço: `+` soma, `*` multiplica.",
+        "Exemplo com outros números: com `n <- 0` e `para k de 1 ate 3 faca n <- n + k`, o `n` termina em 6."
+      ]
+    },
+    {
+      "ids": ["lp-s6-sp-q10", "lp-s6-sp-q10a", "lp-s6-sp-q10b"],
+      "decore": [
+        "Vetor: `nome: vetor [1..10] de tipo`, com o intervalo separado por **`..` (dois pontos seguidos)**.",
+        "No intervalo, os valores são inteiros e o **final é maior que o inicial**: `[10..1]` e `[1:10]` estão errados.",
+        "Os tipos são só `inteiro`, `real`, `caractere` e `logico`: **`texto` não é tipo**."
+      ],
+      "dicas": [
+        "Na declaração de vetor, confira duas coisas: o intervalo entre colchetes e o tipo depois do `de`.",
+        "Trecho é só um pedaço: a falta de `inicio` não é o erro que a pergunta procura.",
+        "Exemplo com outros números: `notas: vetor [1..5] de real` está certo; `notas: vetor [5..1] de real` não está."
+      ]
+    },
+    {
+      "ids": ["lp-s6-sp-q11", "lp-s6-sp-q11a", "lp-s6-sp-q11b"],
+      "decore": [
+        "Registro: `tipo` sozinho na linha, depois `Nome = registro`, os campos `campo: tipo` e **`fimregistro`** para fechar.",
+        "**`fimtipo` não existe** no Visualg: o fecho de `registro` é `fimregistro`.",
+        "Todo campo tem o formato `nome: tipo`, com dois pontos e um tipo válido."
+      ],
+      "dicas": [
+        "Compare o trecho com o modelo linha a linha: `tipo`, `Nome = registro`, campos, `fimregistro`.",
+        "Procure o par de abertura e fecho: `registro` abre, `fimregistro` fecha.",
+        "Exemplo com outros números: `tCliente = registro` com os campos `codigo: inteiro` e `nome: caractere`, fechado por `fimregistro`, está certo."
+      ]
+    }
+  ]
+}

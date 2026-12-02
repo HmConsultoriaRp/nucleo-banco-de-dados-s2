@@ -1,0 +1,251 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-sp-q01",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 1,
+      "tema": "Tipo inválido na declaração",
+      "origem": "Simulado do professor · Q01",
+      "enunciado": "Observe as linhas numeradas do bloco de declaração de variáveis abaixo. Em qual linha existe um erro de sintaxe considerando os tipos primitivos do Visualg?",
+      "trecho": "var\n   media: real\n   aluno: string\n   faltas: inteiro",
+      "alternativas": [
+        {
+          "t": "Linha 1",
+          "certa": false,
+          "erro": "A linha 1 é só a palavra `var`, que abre o bloco de declaração. Ela não tem tipo para errar."
+        },
+        {
+          "t": "Linha 2",
+          "certa": false,
+          "erro": "`real` é tipo do Visualg, para número com casas decimais. A declaração `media: real` está correta."
+        },
+        {
+          "t": "Linha 3",
+          "certa": true
+        },
+        {
+          "t": "Linha 4",
+          "certa": false,
+          "erro": "`inteiro` é tipo válido, para número sem casas decimais. A declaração `faltas: inteiro` está correta."
+        },
+        {
+          "t": "Não há erros no trecho",
+          "certa": false,
+          "erro": "Há erro, sim: na linha 3, `string` não é tipo do Visualg. O tipo para texto é `caractere`."
+        }
+      ],
+      "dica": "Compare o que vem depois dos dois pontos, em cada linha, com os quatro tipos do Visualg.",
+      "resposta": "Linha 3: `string` não existe no Visualg; o tipo de texto é `caractere`.",
+      "jeitos": {
+        "visual": "Imagine quatro gavetas com etiqueta. As etiquetas aceitas pelo Visualg são só quatro: `inteiro`, `real`, `caractere` e `logico`. Passe o dedo linha por linha e compare o que vem depois dos dois pontos com essas quatro. A linha 2 tem `real`, a linha 4 tem `inteiro`. Na linha 3 está `string`, uma etiqueta que o Visualg não conhece.",
+        "receita": [
+          "A linha 1 é `var`: só abre o bloco de variáveis, sem tipo para conferir.",
+          "Linha 2: `media: real`. O `real` está entre os tipos do Visualg. Correta.",
+          "Linha 3: `aluno: string`. O `string` não está na lista: os tipos são `inteiro`, `real`, `caractere` e `logico`.",
+          "Linha 4: `faltas: inteiro`. Correta.",
+          "O erro está na linha 3. A correção seria `aluno: caractere`."
+        ],
+        "cotidiano": "É como preencher um formulário em que o campo de tipo só aceita quatro opções impressas: número inteiro, número com casas, texto ou sim/não. Quem escreve `string` marca uma opção que não existe na folha. O atendente até entende o que você quis dizer, mas o sistema só aceita as opções impressas.",
+        "trabalho": "Em banco de dados, cada coluna tem um tipo, e cada sistema aceita seus próprios nomes: `VARCHAR` num lugar, `TEXT` em outro. O nome `string` aparece em várias linguagens, e a gente leva o hábito para o Visualg. Aqui o tipo de texto é `caractere`. Ao mudar de ferramenta, confira o nome do tipo antes de culpar o dado.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Achei que `string` estava certo. Várias linguagens usam esse nome."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E no Visualg, qual é o tipo para guardar o nome do aluno?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`caractere`. Então a linha 3 está errada."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E as outras duas linhas com tipo?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`real` e `inteiro`. Os dois existem."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o erro está só na linha 3."
+          }
+        ],
+        "erro": "Aceitar `string` como correto porque o nome é comum em outras linguagens. A turma lê a linha, acha que faz sentido e não compara com a lista de tipos do Visualg. Outra queda é marcar a linha 1 achando que `var` precisa de algo mais: ela só abre o bloco.",
+        "confira": "Troque `string` por `caractere` e leia o bloco de novo: as três declarações usam tipos da lista. Agora o teste inverso: se qualquer linha usar um nome fora dos quatro tipos, o erro aparece ali. A pergunta é sempre a mesma: o tipo está entre os quatro?",
+        "atalho": "Ignore a primeira linha e o nome das variáveis. Leia só o que vem depois dos dois pontos nas três linhas de baixo e compare com `inteiro`, `real`, `caractere` e `logico`. A que sobrar fora da lista é o erro. Se todas estiverem na lista, a resposta é que não há erros."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q01a",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 1,
+      "tema": "Tipo abreviado não existe",
+      "origem": "Simulado do professor · Semelhante · Q01a",
+      "enunciado": "Observe as linhas numeradas do bloco de declaração de variáveis abaixo. Em qual linha existe um erro de sintaxe considerando os tipos do Visualg?",
+      "trecho": "var\n   preco: real\n   qtd: int\n   cliente: caractere\n   pago: logico",
+      "alternativas": [
+        {
+          "t": "Linha 2",
+          "certa": false,
+          "erro": "`preco: real` está correta: `real` guarda número com casas decimais, como um preço."
+        },
+        {
+          "t": "Linha 3",
+          "certa": true
+        },
+        {
+          "t": "Linha 4",
+          "certa": false,
+          "erro": "`caractere` é o tipo de texto do Visualg. A declaração `cliente: caractere` está correta."
+        },
+        {
+          "t": "Linha 5",
+          "certa": false,
+          "erro": "`logico` é tipo válido, para verdadeiro ou falso. A declaração `pago: logico` está correta."
+        },
+        {
+          "t": "Não há erros no trecho",
+          "certa": false,
+          "erro": "Há erro, sim: na linha 3, `int` não é tipo do Visualg. O nome é `inteiro`, por extenso."
+        }
+      ],
+      "dica": "Leia só o que vem depois dos dois pontos e compare com os quatro tipos.",
+      "resposta": "Linha 3: `int` não existe no Visualg; o tipo é `inteiro`.",
+      "jeitos": {
+        "visual": "Imagine uma fila de cinco linhas e um fiscal com a lista de tipos permitidos: `inteiro`, `real`, `caractere` e `logico`. Ele passa a mão por cada linha. A linha 2 tem `real`: passa. A linha 3 tem `int`, e `int` não está na lista dele: barrado. As linhas 4 e 5 passam. A linha 1, `var`, só abre a fila.",
+        "receita": [
+          "Linha 1: `var` só abre o bloco de declaração. Nada a conferir.",
+          "Linha 2: `preco: real`. O `real` é tipo do Visualg. Correta.",
+          "Linha 3: `qtd: int`. A lista de tipos é `inteiro`, `real`, `caractere` e `logico`. O `int` não está nela.",
+          "Linhas 4 e 5: `caractere` e `logico` estão na lista. Corretas.",
+          "O erro está na linha 3. A correção é `qtd: inteiro`."
+        ],
+        "cotidiano": "É como preencher o campo de estado civil num formulário que só aceita as opções impressas. Escrever \"solt\" em vez de \"solteiro\" é abreviar de um jeito que a pessoa entende, mas o sistema recusa. No Visualg acontece o mesmo com `int`: a abreviação é conhecida, mas o tipo daqui se escreve por extenso, `inteiro`.",
+        "trabalho": "Quem vem de outras linguagens traz abreviações como `int`, `float` e `char`. No Visualg, nenhuma delas vale. Em banco de dados há o mesmo problema: um sistema aceita um nome de tipo e outro pede outro. Ao trocar de ferramenta, abra a lista de tipos dela antes de escrever a primeira coluna.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei a linha 2, porque `real` me pareceu estranho."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Para que serve o `real`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Guardar número com casas decimais, como o preço. Então é válido."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual linha usa um nome que não está nos quatro tipos?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A linha 3, com `int`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Como se escreve o tipo para número sem casas?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`inteiro`, por extenso."
+          }
+        ],
+        "erro": "Passar batido por `int` porque ele parece certo: todo programador o reconhece. A prova pede o Visualg, e não a linguagem que você já conhece. O segundo tropeço é desconfiar de `real` ou de `logico` só porque o nome é menos comum, quando os dois fazem parte dos quatro tipos.",
+        "confira": "Troque `int` por `inteiro` e releia o bloco: as quatro declarações passam a usar um dos quatro tipos. Agora o teste inverso: deixe `int` na linha 3 e a lista deixa de bater. O teste de mesa aqui é uma pergunta por linha: o tipo está entre os quatro?",
+        "atalho": "Pule a linha 1 e os nomes das variáveis. Olhe só o que vem depois dos dois pontos, de cima para baixo. Tipo curto demais ou emprestado de outra linguagem, como `int`, é o primeiro suspeito. Se achou um, a alternativa de que não há erros cai na hora."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q01b",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Declaração correta: sem erro",
+      "origem": "Simulado do professor · Semelhante · Q01b",
+      "enunciado": "Observe as linhas numeradas do bloco de declaração de variáveis abaixo. Em qual linha existe um erro de sintaxe considerando as regras de declaração do Visualg?",
+      "trecho": "var\n   codigo, estoque: inteiro\n   nome_produto: caractere\n   preco_unit: real\n   ativo: logico",
+      "alternativas": [
+        {
+          "t": "Linha 2",
+          "certa": false,
+          "erro": "Declarar dois nomes na mesma linha, separados por vírgula, é permitido: `codigo, estoque: inteiro` cria as duas variáveis do tipo `inteiro`."
+        },
+        {
+          "t": "Linha 3",
+          "certa": false,
+          "erro": "O nome `nome_produto` é válido: começa com letra, e o sublinhado `_` é permitido depois dela."
+        },
+        {
+          "t": "Linha 4",
+          "certa": false,
+          "erro": "O nome `preco_unit` começa com letra e usa sublinhado, e o tipo `real` é válido. Nada errado aqui."
+        },
+        {
+          "t": "Linha 5",
+          "certa": false,
+          "erro": "`ativo: logico` usa um tipo válido do Visualg, para verdadeiro ou falso."
+        },
+        {
+          "t": "Não há erros no trecho",
+          "certa": true
+        }
+      ],
+      "dica": "Antes de procurar erro, confira cada linha contra as regras: tipo válido, nome começando com letra, vírgula entre nomes.",
+      "resposta": "Não há erros: todos os nomes e tipos seguem as regras do Visualg.",
+      "jeitos": {
+        "visual": "Imagine o fiscal da lista de tipos passando por cada linha, agora com três perguntas: o tipo está entre os quatro? o nome começa com letra? os nomes da mesma linha estão separados por vírgula? Linha 2: passa. Linha 3: `nome_produto` começa com letra e usa `_`, passa. Linhas 4 e 5: passam também. O fiscal termina sem barrar ninguém.",
+        "receita": [
+          "Linha 2: `codigo, estoque: inteiro`. Dois nomes separados por vírgula e um tipo válido. Correta.",
+          "Linha 3: `nome_produto: caractere`. O nome começa com letra e o `_` é permitido. Correta.",
+          "Linha 4: `preco_unit: real`. Mesma regra de nome, tipo `real`. Correta.",
+          "Linha 5: `ativo: logico`. Tipo válido. Correta.",
+          "Nenhuma linha quebra regra: a resposta é que não há erros no trecho."
+        ],
+        "cotidiano": "É a revisão de uma lista de compras que parece estranha, mas está certa: dois itens na mesma linha e um item de nome comprido. Quem revisa por hábito quer achar defeito e acaba riscando o que está certo. A tarefa é conferir contra as regras, e não contra a impressão de que tem alguma coisa errada.",
+        "trabalho": "Na auditoria de um cadastro, achar zero inconsistência também é resultado. Se você confere cada coluna contra a regra e nada quebra, o relatório certo diz que não há erro, e não um item inventado para mostrar serviço. No Visualg vale o mesmo: a conferência é por regra, e a resposta certa pode ser que não há erros.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Quatro alternativas apontam uma linha. Será que há um erro escondido no sublinhado?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual é a regra para o nome de variável?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Começar com letra; depois, letras, números ou `_`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "`nome_produto` cumpre?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Cumpre. E a vírgula da linha 2 também é permitida."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o que sobra?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Nada. A resposta é que não há erros."
+          }
+        ],
+        "erro": "Marcar uma linha por desconfiança. As armadilhas aqui são a vírgula entre dois nomes e o sublinhado no nome: parecem estranhas e são válidas. Quem procura erro a qualquer custo acaba reprovando código certo. Se as regras de declaração passam em todas as linhas, não há erro.",
+        "confira": "Passe por cada linha com as regras: tipo entre os quatro, nome começando com letra, resto do nome só com letras, números ou `_`, e nomes da mesma linha separados por vírgula. Se nenhuma linha reprova, a última alternativa é a certa. Um nome com mais de 30 caracteres seria outro caso, e aqui nenhum chega perto.",
+        "atalho": "Leia os tipos primeiro: `inteiro`, `caractere`, `real` e `logico`, todos válidos. Depois olhe os nomes: todos começam com letra. Se os dois filtros passam, vá direto para a alternativa de que não há erros; as linhas apontadas nas outras só têm vírgula e sublinhado, que são permitidos."
+      }
+    }
+  ]
+}

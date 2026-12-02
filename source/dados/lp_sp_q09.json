@@ -1,0 +1,257 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-sp-q09",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Acumulador num laço para",
+      "origem": "Simulado do professor · Q09",
+      "enunciado": "Considere o trecho de código abaixo. Ao final da execução desse laço de repetição, qual valor estará armazenado na variável `acc`?",
+      "trecho": "acc <- 1\npara k de 1 ate 4 faca\n   acc <- acc * k\nfimpara",
+      "alternativas": [
+        {
+          "t": "4",
+          "certa": false,
+          "erro": "4 é o valor de `k` na última volta, não o do acumulador. O `acc` guarda o resultado das multiplicações, e a cada volta ele é refeito com `acc * k`."
+        },
+        {
+          "t": "6",
+          "certa": false,
+          "erro": "6 é o resultado depois de 3 voltas: 1 × 1 × 2 × 3. O `para` vai de 1 até 4, então há mais uma volta, com `k` valendo 4."
+        },
+        {
+          "t": "10",
+          "certa": false,
+          "erro": "10 é a soma 1 + 2 + 3 + 4. A linha de dentro do laço multiplica (`acc * k`), e não soma."
+        },
+        {
+          "t": "16",
+          "certa": false,
+          "erro": "16 é 4 × 4, mas o `k` muda a cada volta (1, 2, 3, 4); ele não fica parado em 4."
+        },
+        {
+          "t": "24",
+          "certa": true
+        }
+      ],
+      "dica": "Comece com `acc` valendo 1 e refaça cada volta numa linha de tabela: valor de `k`, valor novo de `acc`.",
+      "resposta": "24 (1 × 1 × 2 × 3 × 4)",
+      "jeitos": {
+        "visual": "Imagine uma caixa chamada `acc` com o número 1 dentro. O `k` é um contador que passa pelas posições 1, 2, 3 e 4. Em cada passagem, você tira o número da caixa, multiplica pelo `k` e guarda o resultado de volta no lugar. A caixa vai de 1 para 1, depois 2, depois 6 e termina em 24.",
+        "receita": [
+          "Antes do laço: `acc <- 1`. O `acc` vale 1.",
+          "Volta com `k` = 1: `acc` vira 1 × 1 = 1.",
+          "Volta com `k` = 2: `acc` vira 1 × 2 = 2.",
+          "Volta com `k` = 3: `acc` vira 2 × 3 = 6.",
+          "Volta com `k` = 4: `acc` vira 6 × 4 = 24. Acabou o `para`, e o `acc` guarda 24."
+        ],
+        "cotidiano": "É como uma etiqueta de total que você apaga e reescreve a cada rodada de uma contagem. A etiqueta começa com 1. Na primeira rodada vale 1, na segunda 2, na terceira 6, na quarta 24. O que importa é o número que está na etiqueta quando o último lote termina, e não os números intermediários.",
+        "trabalho": "É o saldo corrente do extrato, só que multiplicando em vez de somar. Em planilha, seria uma coluna em que cada célula usa a de cima: a primeira vale 1 e as outras são a de cima vezes o número da linha. Para correção de preços em cadeia (um índice sobre o outro), a conta tem esse mesmo formato.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei 10. O `acc` vai somando os valores de `k`, não?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Leia a linha de dentro do laço. Qual operador aparece?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O asterisco. É vezes."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o que acontece com o `acc` na primeira volta?"
+          },
+          {
+            "quem": "Você",
+            "fala": "1 × 1 = 1. Na segunda, 1 × 2 = 2. Na terceira, 2 × 3 = 6."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E na quarta?"
+          },
+          {
+            "quem": "Você",
+            "fala": "6 × 4 = 24. O 10 era a soma, eu li o operador errado."
+          }
+        ],
+        "erro": "Dois caminhos levam ao erro. O primeiro é trocar o `*` por soma e marcar 10. O segundo é parar uma volta antes e marcar 6, porque o `para` vai até 4 e o 4 também entra. Perceba a queda pela prova: se o laço tem 4 voltas, a tabela de mesa precisa de 4 linhas.",
+        "confira": "Faça a tabela de mesa com três colunas: volta, `k` e `acc`. Linha 1: `k` = 1, `acc` = 1. Linha 2: `k` = 2, `acc` = 2. Linha 3: `k` = 3, `acc` = 6. Linha 4: `k` = 4, `acc` = 24. Como o produto de 1 até 4 é 4 × 3 × 2 × 1, o valor também sai de cabeça.",
+        "atalho": "Veja primeiro o operador de dentro do laço. Se é `*`, o resultado cresce rápido e a soma 10 cai fora. Depois conte as voltas: de 1 até 4 são quatro, então o 6 (três voltas) também cai. Sobram 4, 16 e 24: o 4 é só o último valor de `k`, e como `k` muda a cada volta, 4 × 4 não serve; fica o 24."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q09a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Soma com passo no laço para",
+      "origem": "Simulado do professor · Semelhante · Q09a",
+      "enunciado": "Considere o programa abaixo, que soma os números pares de uma faixa de numeração de notas. Ao final da execução do laço, qual valor estará armazenado na variável `total`?",
+      "codigo": "algoritmo \"soma_com_passo\"\nvar\n   k, total: inteiro\ninicio\n   total <- 0\n   para k de 2 ate 10 passo 2 faca\n      total <- total + k\n   fimpara\n   escreval(total)\nfimalgoritmo",
+      "entradas": [],
+      "saida": "30",
+      "alternativas": [
+        {
+          "t": "20",
+          "certa": false,
+          "erro": "20 é 2 + 4 + 6 + 8. Falta a última volta: o `ate 10` inclui o 10, então o `k` também vale 10 antes do laço terminar."
+        },
+        {
+          "t": "30",
+          "certa": true
+        },
+        {
+          "t": "54",
+          "certa": false,
+          "erro": "54 é a soma de todos os inteiros de 2 a 10. Com `passo 2`, o `k` pula de dois em dois (2, 4, 6, 8, 10) e os ímpares não entram."
+        },
+        {
+          "t": "10",
+          "certa": false,
+          "erro": "10 é o último valor de `k`, não o do acumulador. O `total` recebe a soma de todos os valores que o `k` assumiu."
+        },
+        {
+          "t": "5",
+          "certa": false,
+          "erro": "5 é quantas voltas o laço faz (2, 4, 6, 8 e 10), e não a soma. A linha de dentro faz `total + k`, e não `total + 1`."
+        }
+      ],
+      "dica": "Escreva os valores que o `k` assume (o `passo` diz de quanto em quanto) e some um a um no `total`.",
+      "resposta": "30 (2 + 4 + 6 + 8 + 10)",
+      "jeitos": {
+        "visual": "Veja uma escada com degraus numerados de 2 até 10, mas você só pisa nos de número par, de dois em dois: 2, 4, 6, 8, 10. Em cada degrau, joga o número dele num cofre chamado `total`, que começou vazio. Ao chegar no 10, o cofre guarda 2 + 4 + 6 + 8 + 10 = 30.",
+        "receita": [
+          "`total <- 0`: o cofre começa vazio.",
+          "Com `passo 2`, o `k` assume 2, 4, 6, 8 e 10 (cinco valores).",
+          "Volta 1 e 2: o `total` vai de 0 para 2 e depois para 6.",
+          "Volta 3 e 4: o `total` vai para 12 e depois para 20.",
+          "Volta 5, com `k` = 10: o `total` vai para 30. O `escreval` mostra 30."
+        ],
+        "cotidiano": "É como numerar as casas de uma rua só de um lado: 2, 4, 6, 8, 10. Um carteiro passa por cada casa de número par e soma o número dela numa anotação. Ele não toca as de número ímpar, porque o passo é de duas em duas. A anotação final tem 30, e não os 54 que daria passando por todas.",
+        "trabalho": "É um filtro de linhas alternadas: somar só as linhas 2, 4, 6, 8 e 10 de uma coluna, como se fosse um SOMASE com condição sobre o número da linha. A conta mostra a diferença entre percorrer a lista inteira e percorrer só os itens que interessam. Num laço, o `passo` faz esse recorte.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Fiz a soma de 2 até 10 e deu 54."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Esse laço tem alguma palavra depois do `10`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Tem `passo 2`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O que o `passo 2` faz com o `k`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Ele pula de dois em dois. O 3, o 5, o 7 e o 9 não entram."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então some só os que entram."
+          },
+          {
+            "quem": "Você",
+            "fala": "2 + 4 + 6 + 8 + 10 = 30."
+          }
+        ],
+        "erro": "Ignorar o `passo` e somar todos os inteiros de 2 a 10, o que dá 54. O outro tropeço é parar antes do limite e marcar 20, esquecendo que o `ate 10` inclui o 10. Para perceber, liste os valores do `k` e confira se o último é o 10.",
+        "confira": "Liste os valores do `k`: 2, 4, 6, 8, 10. Conte: são cinco voltas. Some em pares: 2 + 8 = 10 e 4 + 6 = 10, mais o 10 que sobra, dá 30. Se a sua lista tem os ímpares ou não termina em 10, o laço foi lido de outro jeito.",
+        "atalho": "Olhe o `passo` primeiro: com `passo 2` a soma 54 (todos os números) cai fora. O 10 e o 5 não são soma de nada, são o último `k` e a contagem de voltas. Sobra decidir entre 20 e 30, e o `ate 10` inclui o 10, então o 20 está curto."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q09b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Dobro a cada rodada",
+      "origem": "Simulado do professor · Semelhante · Q09b",
+      "enunciado": "Considere o trecho de código abaixo, que conta quantas cópias de um arquivo existem depois de cinco rodadas de envio, em que cada cópia gera outra. Ao final da execução do laço, qual valor estará armazenado na variável `copias`?",
+      "trecho": "copias <- 1\npara n de 1 ate 5 faca\n   copias <- copias * 2\nfimpara",
+      "alternativas": [
+        {
+          "t": "10",
+          "certa": false,
+          "erro": "10 é 2 × 5, o fator vezes o número de voltas. Em cada volta o `copias` é multiplicado por 2, e o resultado anterior entra na conta seguinte."
+        },
+        {
+          "t": "16",
+          "certa": false,
+          "erro": "16 é 2 × 2 × 2 × 2, o resultado de quatro voltas. O `para` vai de 1 até 5, então a quinta volta também multiplica por 2."
+        },
+        {
+          "t": "25",
+          "certa": false,
+          "erro": "25 é 5 × 5, com base e expoente trocados. A base é o 2 (o fator da linha de dentro) e o expoente é o número de voltas, 5."
+        },
+        {
+          "t": "32",
+          "certa": true
+        },
+        {
+          "t": "64",
+          "certa": false,
+          "erro": "64 é 2 × 2 × 2 × 2 × 2 × 2, seis voltas. De 1 até 5 são cinco voltas, uma a menos."
+        }
+      ],
+      "dica": "Conte as voltas do `para` e, a cada uma, multiplique `copias` por 2.",
+      "resposta": "32 (2 × 2 × 2 × 2 × 2 = 2⁵)",
+      "jeitos": {
+        "visual": "Pense numa fileira de cópias que começa com uma só. A cada rodada, cada cópia gera outra, e a fileira dobra de tamanho. Cinco rodadas: 1 vira 2, depois 4, depois 8, depois 16, depois 32. O `n` só conta as rodadas; quem cresce é o `copias`, e o 2 na linha de dentro é o salto.",
+        "receita": [
+          "Antes do laço: `copias <- 1`.",
+          "O `n` vai de 1 até 5: cinco voltas.",
+          "Voltas 1 e 2: `copias` vira 1 × 2 = 2 e depois 2 × 2 = 4.",
+          "Voltas 3 e 4: `copias` vira 4 × 2 = 8 e depois 8 × 2 = 16.",
+          "Volta 5: `copias` vira 16 × 2 = 32. O `copias` guarda 32."
+        ],
+        "cotidiano": "É como uma notícia que cada pessoa repassa para mais uma por rodada. No começo só uma pessoa sabe. Na rodada 1 são duas, depois quatro, oito, dezesseis e trinta e duas. A tentação é multiplicar 2 por 5 rodadas e chegar em 10, mas quem recebeu a notícia também repassa na rodada seguinte.",
+        "trabalho": "É um crescimento em cadeia, como um índice aplicado sobre o resultado do período anterior: o fator multiplica o saldo que existe, e não o valor inicial. Em planilha, a fórmula 1 × 2^5 dá 32, igual à potência. Uma soma fixa a cada período daria só 1 + 5 × 2 = 11.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Fiz 2 vezes 5 e marquei 10."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O 5 está dentro da conta do laço?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não, ele só diz até onde o `n` vai."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o que o laço faz em cada volta?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Multiplica o `copias` por 2. O valor novo entra na volta seguinte."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então refaça as cinco voltas."
+          },
+          {
+            "quem": "Você",
+            "fala": "2, 4, 8, 16, 32. Dá 32."
+          }
+        ],
+        "erro": "Confundir potência com produto simples (2 × 5 = 10) ou errar a contagem de voltas (quatro dão 16, seis dão 64). Também aparece a troca de base e expoente, que dá 25. Sinal de alerta: um acumulador que multiplica a si mesmo cresce muito mais rápido do que uma conta de vezes.",
+        "confira": "Teste de outro jeito: 2⁴ = 16 e 16 × 2 = 32. Quatro voltas dão 16, e uma volta a mais dobra. Se o seu resultado não é uma potência de 2 (2, 4, 8, 16, 32, 64), a conta saiu do trilho.",
+        "atalho": "Todos os resultados possíveis desse laço são potências de 2: 2, 4, 8, 16, 32, 64. Isso derruba 10 e 25 sem conta. Sobram 16, 32 e 64, que são 4, 5 e 6 voltas. Conte as voltas do `para` (1 a 5 são cinco) e fica o 32."
+      }
+    }
+  ]
+}

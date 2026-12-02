@@ -1,0 +1,263 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-sp-q06",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "O que faz o escolha",
+      "origem": "Simulado do professor · Q06",
+      "enunciado": "Considere o trecho de código abaixo. O que esse trecho de código faz?",
+      "trecho": "escolha turno\n   caso \"M\"\n      escreva(\"Matutino\")\nfimescolha",
+      "alternativas": [
+        {
+          "t": "Atribui a letra \"M\" à variável `turno` e imprime \"Matutino\".",
+          "certa": false,
+          "erro": "Atribuir pede o `<-`, que não aparece no trecho. O `escolha` só compara o valor de `turno` com os casos; ele não altera a variável."
+        },
+        {
+          "t": "Verifica se o conteúdo da variável `turno` é igual a \"M\" e, caso seja, exibe \"Matutino\".",
+          "certa": true
+        },
+        {
+          "t": "Solicita que o usuário digite \"Matutino\" caso `turno` esteja vazio.",
+          "certa": false,
+          "erro": "Pedir dado ao usuário é função do `leia`, que não está no trecho. O `escolha` não solicita nada."
+        },
+        {
+          "t": "Repete a exibição da palavra \"Matutino\" enquanto `turno` for diferente de \"M\".",
+          "certa": false,
+          "erro": "Repetir pede `enquanto`, `para` ou `repita`. O `escolha` roda no máximo um caso, uma vez, e não é laço. Além disso, a mensagem sai quando `turno` é igual a \"M\", não quando é diferente."
+        },
+        {
+          "t": "Converte o conteúdo de `turno` para letras maiúsculas.",
+          "certa": false,
+          "erro": "Converter para maiúscula pede a função `maiusc`. O `escolha` não altera o conteúdo de `turno`."
+        }
+      ],
+      "dica": "Procure no trecho se existe `<-`, `leia` ou algum laço. O `escolha` só compara.",
+      "resposta": "Compara `turno` com \"M\" e, se for igual, exibe \"Matutino\".",
+      "jeitos": {
+        "visual": "Imagine um desvio de trilhos com um único trilho marcado. O `escolha turno` olha o conteúdo da variável e o `caso \"M\"` é o trilho com a letra M. Se o trem traz M, segue até o `escreva` e exibe Matutino. Se traz outra letra, não há trilho para ele e o trem passa direto. O `escolha` só olha e compara: nunca troca a carga do trem.",
+        "receita": [
+          "`escolha turno` abre a comparação: o valor que estiver em `turno` será confrontado com os casos.",
+          "`caso \"M\"` é o único caso. O valor de comparação é a letra M, entre aspas duplas.",
+          "Se `turno` for igual a \"M\", roda a linha seguinte: `escreva(\"Matutino\")`.",
+          "Se `turno` tiver outro valor, nenhum caso combina e, sem `outrocaso`, nada é escrito.",
+          "`fimescolha` fecha a estrutura. Resposta: verifica se `turno` é \"M\" e, se for, exibe Matutino."
+        ],
+        "cotidiano": "É a recepcionista que olha o crachá: se a cor é azul, manda para a sala azul. O crachá não muda de cor e ela não pede que a pessoa mude. Só olha e encaminha. O `escolha turno` faz o mesmo: lê o valor de `turno`, compara com o caso \"M\" e executa o que estiver embaixo. Se nenhum caso combina, ela não faz nada.",
+        "trabalho": "É um SE do Excel que compara uma célula com um valor fixo: =SE(A2=\"M\";\"Matutino\";\"\"). Em SQL, é o CASE com um valor: CASE turno WHEN 'M' THEN 'Matutino' END. No Power BI, é a função SWITCH. Nos três, o resultado nasce da leitura do que já está na coluna, sem alterá-la.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "O `caso \"M\"` põe a letra M dentro de `turno`, não?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Em que linha existe uma seta de atribuição, o `<-`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Em nenhuma."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o que o `escolha` faz com `turno`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Só lê o valor e compara com \"M\"."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E se `turno` valer \"T\"?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Nenhum caso combina. Sem `outrocaso`, nada acontece."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o trecho faz o quê, em uma frase?"
+          }
+        ],
+        "erro": "Ler `caso \"M\"` como se fosse uma atribuição, porque o M aparece ali sozinho. Não há `<-` no trecho, então nada recebe valor. Outras quedas: achar que o `escolha` repete (ele roda uma vez, não é laço) e achar que ele pede dado ao usuário (isso é o `leia`, que não aparece). O `escolha` só compara.",
+        "confira": "Faça um teste de mesa com dois valores. Se `turno` for \"M\": o caso combina e sai Matutino. Se for \"T\": nenhum caso combina e nada sai. Depois procure no trecho as palavras que as alternativas inventam: `leia`, `<-`, `enquanto`, `maiusc`. Nenhuma aparece, e isso derruba quatro das cinco alternativas.",
+        "atalho": "Procure no trecho os comandos que cada alternativa promete. Atribuir pede `<-`; pedir dado pede `leia`; repetir pede `enquanto`, `para` ou `repita`; converter para maiúscula pede `maiusc`. Nenhum desses aparece. Só sobra a alternativa que fala em verificar e exibir."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q06a",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "escolha com outrocaso",
+      "origem": "Simulado do professor · Semelhante · Q06a",
+      "enunciado": "Considere o trecho de código abaixo, de um programa de loja. O que esse trecho faz?",
+      "trecho": "escolha faixa\n   caso \"A\"\n      desconto <- 10\n   outrocaso\n      desconto <- 0\nfimescolha",
+      "alternativas": [
+        {
+          "t": "Atribui a letra \"A\" à variável `faixa` e, em seguida, define `desconto` como 10.",
+          "certa": false,
+          "erro": "O `escolha` não atribui: compara. O \"A\" é valor de comparação, e `faixa` não recebe letra nenhuma. Só `desconto` recebe valor, nas linhas com `<-`."
+        },
+        {
+          "t": "Repete o cálculo de `desconto` enquanto `faixa` for diferente de \"A\".",
+          "certa": false,
+          "erro": "Nada no trecho repete: o `escolha` roda uma vez. E o valor 10 é atribuído quando `faixa` é igual a \"A\", não quando é diferente."
+        },
+        {
+          "t": "Compara o conteúdo de `faixa` com \"A\": se for igual, `desconto` recebe 10; para qualquer outro conteúdo, `desconto` recebe 0.",
+          "certa": true
+        },
+        {
+          "t": "Pede ao usuário que digite uma letra e guarda 10 em `desconto` se ela for \"A\".",
+          "certa": false,
+          "erro": "O trecho não tem `leia`, então não pede nada ao usuário."
+        },
+        {
+          "t": "Troca o conteúdo de `faixa` por 10 quando ela vale \"A\" e por 0 nos demais casos.",
+          "certa": false,
+          "erro": "As atribuições `<-` mudam `desconto`, e não `faixa`. A variável do `escolha` só é lida e comparada."
+        }
+      ],
+      "dica": "Olhe o lado esquerdo de cada `<-` para saber quem recebe valor.",
+      "resposta": "Compara `faixa` com \"A\" e define `desconto` como 10 (se igual) ou 0 (qualquer outro valor).",
+      "jeitos": {
+        "visual": "Veja um funil com duas saídas: a saída \"A\" e a saída \"qualquer outra\". O valor de `faixa` entra pelo topo. Se for \"A\", cai na saída que grava 10 em `desconto`. Se for outra letra, cai no `outrocaso` e grava 0. Todo valor sai por uma das duas, nunca pelas duas. O que entra, `faixa`, fica intacto: só `desconto` muda.",
+        "receita": [
+          "`escolha faixa` compara o conteúdo de `faixa` com os casos.",
+          "`caso \"A\"`: se `faixa` for igual a \"A\", roda `desconto <- 10`.",
+          "`outrocaso`: roda para qualquer valor que não seja \"A\" e faz `desconto <- 0`.",
+          "Só um dos dois blocos roda por vez. Com \"A\", `desconto` fica 10; com \"B\", \"C\" ou qualquer outra letra, fica 0.",
+          "`faixa` não muda em nenhum dos caminhos. Resposta: compara com \"A\" e define 10 ou 0."
+        ],
+        "cotidiano": "É o balcão de uma loja com cartão de fidelidade: se o cartão é do tipo A, o desconto é 10; qualquer outro cartão, nenhum desconto. O atendente olha o cartão, anota o desconto e devolve o cartão como estava. Ele não troca o tipo do cartão. O `outrocaso` é o \"qualquer outro cartão\" da regra.",
+        "trabalho": "É a regra de desconto por categoria de cliente. No Excel, =SE(A2=\"A\";10;0). Em SQL, CASE faixa WHEN 'A' THEN 10 ELSE 0 END, e o `outrocaso` faz o papel do ELSE. Na prática, a coluna de categoria não muda: nasce uma coluna nova, o desconto. É o que o trecho faz com a variável `desconto`.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei que o trecho troca o conteúdo de `faixa` por 10."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual variável aparece à esquerda do `<-`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`desconto`. Nas duas linhas."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o que acontece com `faixa`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Só é lida na comparação."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E se `faixa` valer \"Z\"?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Cai no `outrocaso` e `desconto` recebe 0."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então qual é a descrição certa?"
+          }
+        ],
+        "erro": "Dois deslizes. O primeiro é achar que o `escolha` altera a variável testada, quando ele só compara e quem muda é a variável à esquerda de cada `<-`, aqui `desconto`. O segundo é esquecer o `outrocaso`: ele cobre todos os valores que não são \"A\", e não só uma letra específica.",
+        "confira": "Rode dois testes de mesa. Com `faixa` igual a \"A\": o caso combina e `desconto` vale 10. Com `faixa` igual a \"K\": nenhum caso combina, roda o `outrocaso` e `desconto` vale 0. Nos dois testes, `faixa` continua com o valor com que entrou. Se uma alternativa descreve outro resultado em qualquer um deles, está errada.",
+        "atalho": "Olhe o lado esquerdo dos `<-`. Quem recebe valor é `desconto`, nunca `faixa`. Isso derruba as alternativas que dizem que `faixa` recebe letra ou número. Depois procure `leia` e laço: não há. Sobra a alternativa que fala em comparar e dar 10 ou 0."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q06b",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "caso com dois valores",
+      "origem": "Simulado do professor · Semelhante · Q06b",
+      "enunciado": "Observe o trecho de código abaixo, em que `dia` guarda a sigla do dia da semana (tipo `caractere`). O que esse trecho faz?",
+      "trecho": "escolha dia\n   caso \"SAB\", \"DOM\"\n      escreva(\"Fim de semana\")\nfimescolha",
+      "alternativas": [
+        {
+          "t": "Atribui os textos \"SAB\" e \"DOM\" à variável `dia` e exibe \"Fim de semana\".",
+          "certa": false,
+          "erro": "Não há `<-` no trecho. Os valores depois de `caso` são valores de comparação, e o `escolha` não atribui."
+        },
+        {
+          "t": "Exibe \"Fim de semana\" somente quando `dia` for igual a \"SAB\" e a \"DOM\" ao mesmo tempo.",
+          "certa": false,
+          "erro": "A vírgula em `caso \"SAB\", \"DOM\"` separa valores alternativos: vale \"SAB\" ou vale \"DOM\". Uma variável guarda um valor por vez e não pode valer os dois ao mesmo tempo."
+        },
+        {
+          "t": "Repete a exibição de \"Fim de semana\" para todos os valores de `dia` entre \"SAB\" e \"DOM\".",
+          "certa": false,
+          "erro": "O `escolha` não é laço: roda uma vez e não repete. A mensagem aparece uma vez, quando `dia` combina com um dos valores."
+        },
+        {
+          "t": "Exibe \"Fim de semana\" para qualquer valor de `dia`, pois não há `outrocaso`.",
+          "certa": false,
+          "erro": "Sem `outrocaso`, um valor que não combina com nenhum caso (como \"SEG\") não escreve nada. A mensagem só sai para \"SAB\" ou \"DOM\"."
+        },
+        {
+          "t": "Verifica se `dia` vale \"SAB\" ou \"DOM\" e, em qualquer um dos dois casos, exibe \"Fim de semana\".",
+          "certa": true
+        }
+      ],
+      "dica": "Leia a vírgula do `caso` como \"ou\" e confira o que acontece com um valor que não está na lista.",
+      "resposta": "Verifica se `dia` vale \"SAB\" ou \"DOM\" e, em ambos os casos, exibe \"Fim de semana\".",
+      "jeitos": {
+        "visual": "Desenhe uma catraca com duas fichas aceitas: a ficha \"SAB\" e a ficha \"DOM\". Quem chega com uma das duas passa e vê \"Fim de semana\". Quem chega com \"SEG\", \"TER\" ou qualquer outra sigla fica de fora e, como não há `outrocaso`, ninguém o orienta: ele apenas segue adiante. A vírgula entre as duas siglas é o \"ou\" das fichas aceitas.",
+        "receita": [
+          "`escolha dia` compara o conteúdo de `dia` com os casos.",
+          "`caso \"SAB\", \"DOM\"` lista dois textos aceitos, separados por vírgula. A leitura é: \"SAB\" ou \"DOM\".",
+          "Se `dia` valer \"SAB\", roda o `escreva`. Se valer \"DOM\", roda o mesmo `escreva`.",
+          "Se `dia` valer \"SEG\", \"TER\" ou outra sigla, nada combina e nada é escrito, pois não há `outrocaso`.",
+          "Resposta: verifica se `dia` é \"SAB\" ou \"DOM\" e exibe \"Fim de semana\"."
+        ],
+        "cotidiano": "É a placa de um estacionamento: \"Aos sábados e domingos, tarifa de fim de semana\". Ninguém lê como \"sábado e domingo ao mesmo tempo\", mas como \"num dos dois dias\". A vírgula do `caso \"SAB\", \"DOM\"` funciona assim, com o sentido de \"ou\". De segunda a sexta, a placa não se aplica, e o programa também não escreve nada.",
+        "trabalho": "Equivale a um SE com OU no Excel: =SE(OU(A2=\"SAB\";A2=\"DOM\");\"Fim de semana\";\"\"). Em SQL, é WHERE dia IN ('SAB', 'DOM'). Em Power BI, a função IN faz o mesmo. A lista de valores separados por vírgula é o IN: a linha entra se bater com qualquer um deles. Num relatório de vendas, é como separar os sábados e domingos dos dias úteis.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei que só exibe se `dia` for \"SAB\" e \"DOM\" ao mesmo tempo."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Uma variável pode guardar \"SAB\" e \"DOM\" ao mesmo tempo?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. Guarda um valor de cada vez."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então como ler a vírgula em `caso \"SAB\", \"DOM\"`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Como \"ou\": vale \"SAB\" ou vale \"DOM\"."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E quando `dia` é \"SEG\"?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Nenhum caso combina e, sem `outrocaso`, nada sai."
+          }
+        ],
+        "erro": "Ler a vírgula como \"e\", porque na fala a gente diz \"sábado e domingo\". Num `caso`, a vírgula separa valores alternativos, e basta um combinar. Uma variável guarda um valor por vez, então \"os dois ao mesmo tempo\" nunca acontece. Outra queda é achar que, sem `outrocaso`, o `escolha` escreve algo para os outros valores: não escreve nada.",
+        "confira": "Teste de mesa com três valores de `dia`. Com \"SAB\": combina, sai a mensagem. Com \"DOM\": combina, sai a mensagem. Com \"SEG\": não combina, não sai nada. A alternativa certa descreve os três resultados; as outras erram em pelo menos um. Na que fala em \"ao mesmo tempo\", o valor \"SAB\" sozinho deveria dar mensagem e, segundo ela, não daria.",
+        "atalho": "Duas perguntas rápidas. Há `<-` ou `leia` no trecho? Não, então caem as alternativas que atribuem. Há laço? Não, então cai a que repete. Restam as que falam em \"ao mesmo tempo\" e em \"qualquer valor\": uma variável não vale dois textos juntos, e sem `outrocaso` os outros valores ficam sem mensagem."
+      }
+    }
+  ]
+}

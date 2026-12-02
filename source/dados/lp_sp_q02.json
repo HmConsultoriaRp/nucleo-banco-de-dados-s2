@@ -1,0 +1,259 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-sp-q02",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 1,
+      "tema": "Declaração com vários nomes",
+      "origem": "Simulado do professor · Q02",
+      "enunciado": "Analise o conjunto de comandos de declaração abaixo. Sobre a existência de erros nesse trecho, assinale a alternativa correta:",
+      "trecho": "var\n   total, desconto: real\n   aprovado: logico",
+      "alternativas": [
+        {
+          "t": "Não há erros; as variáveis foram declaradas corretamente conforme a sintaxe do Visualg.",
+          "certa": true
+        },
+        {
+          "t": "Há um erro, pois não é permitido declarar duas variáveis na mesma linha separadas por vírgula.",
+          "certa": false,
+          "erro": "Declarar vários nomes na mesma linha, separados por vírgula, é permitido: `total, desconto: real` cria as duas variáveis, ambas `real`."
+        },
+        {
+          "t": "Há um erro, pois o tipo booleano no Visualg deve ser escrito como `booleano` e não `logico`.",
+          "certa": false,
+          "erro": "A palavra que declara o tipo lógico é `logico`. `booleano` não é palavra-chave do Visualg."
+        },
+        {
+          "t": "Há um erro, pois cada variável exige a repetição da palavra-chave `var`.",
+          "certa": false,
+          "erro": "A palavra `var` aparece uma vez, no começo do bloco. Depois dela vêm todas as declarações, uma por linha, sem repetir `var`."
+        },
+        {
+          "t": "Há um erro, pois `desconto` não possui um tipo definido explicitamente antes da vírgula.",
+          "certa": false,
+          "erro": "O tipo vem depois dos dois pontos e vale para todos os nomes da lista: `total` e `desconto` são `real`. Não existe tipo antes da vírgula."
+        }
+      ],
+      "dica": "Confira três coisas: vírgula entre nomes, o tipo depois dos dois pontos e a quantidade de `var`.",
+      "resposta": "Não há erros: `total` e `desconto` são `real`, e `aprovado` é `logico`.",
+      "jeitos": {
+        "visual": "Veja a linha 2 como um carrinho com dois itens, `total` e `desconto`, e uma etiqueta única no fim, `real`. A etiqueta vale para os dois. A linha 3 é um carrinho de um item só, etiquetado com `logico`. Nenhum carrinho fica sem etiqueta, e a palavra `var` aparece uma vez, no topo.",
+        "receita": [
+          "Linha 1: `var` aparece uma vez e abre o bloco.",
+          "Linha 2: `total, desconto: real`. Dois nomes separados por vírgula e um tipo depois dos dois pontos, que vale para os dois nomes.",
+          "Linha 3: `aprovado: logico`. O `logico` é o tipo de verdadeiro ou falso.",
+          "Confira as alternativas de erro: vírgula entre nomes é permitida, `booleano` não é tipo, `var` não se repete e o tipo não vem antes da vírgula.",
+          "Nenhuma regra foi quebrada: a resposta é que não há erros."
+        ],
+        "cotidiano": "É a etiqueta de uma caixa: \"parafusos e porcas: metal\". A etiqueta única descreve todos os itens listados antes dela, e ninguém etiqueta parafuso e porca um por um. A declaração `total, desconto: real` funciona igual: o `real` fica no fim e cobre os dois nomes.",
+        "trabalho": "É como criar duas colunas numéricas de uma vez numa definição de tabela. No Excel, equivale a formatar duas colunas como número com um só comando. A ideia é a mesma: o tipo vale para o grupo. A pegadinha de prova é achar que cada nome precisa do seu próprio tipo na mesma linha.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A alternativa B diz que não pode ter duas variáveis na mesma linha. Pode?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Como o Visualg separa os nomes numa declaração?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Por vírgula, e o tipo vem no fim."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então `total, desconto: real` cria quantas variáveis?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Duas, as duas `real`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o `logico`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "É a palavra certa para declarar verdadeiro ou falso. O `booleano` não é palavra do Visualg."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então qual é a resposta?"
+          }
+        ],
+        "erro": "Duvidar do que está certo. A vírgula entre `total` e `desconto` e o tipo `logico` parecem estranhos para quem vem de outra linguagem. Quem já viu `boolean` ou `bool` acha que `logico` é erro. Cada alternativa errada nasce de uma dúvida assim, e a regra do Visualg resolve todas.",
+        "confira": "Leia a declaração em voz alta: total e desconto são reais; aprovado é lógico. Se a frase faz sentido e todos os tipos estão entre `inteiro`, `real`, `caractere` e `logico`, a sintaxe está correta. Depois teste cada alternativa de erro contra a regra: nenhuma se sustenta.",
+        "atalho": "Antes de ler as alternativas, faça sua própria conferência do trecho: tipos válidos, nomes válidos, vírgula entre nomes. Se tudo passa, procure a alternativa que diz que não há erros e ignore as que inventam regra. Desconfie de alternativa que cita uma regra que você nunca viu."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q02a",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 1,
+      "tema": "Tipo texto não existe",
+      "origem": "Simulado do professor · Semelhante · Q02a",
+      "enunciado": "Examine as declarações abaixo. Sobre a existência de erros nesse trecho, assinale a alternativa correta:",
+      "trecho": "var\n   saldo, limite: real\n   titular: texto\n   ativa: logico",
+      "alternativas": [
+        {
+          "t": "Não há erros; todas as variáveis foram declaradas conforme a sintaxe do Visualg.",
+          "certa": false,
+          "erro": "Há erro, sim: `texto` não é tipo do Visualg. Os tipos são `inteiro`, `real`, `caractere` e `logico`."
+        },
+        {
+          "t": "Há um erro, pois `saldo` e `limite` não podem ser declaradas na mesma linha.",
+          "certa": false,
+          "erro": "Vários nomes na mesma linha, separados por vírgula, são permitidos. A linha `saldo, limite: real` declara as duas como `real`."
+        },
+        {
+          "t": "Há um erro, pois `texto` não é um tipo do Visualg; o tipo para guardar texto é `caractere`.",
+          "certa": true
+        },
+        {
+          "t": "Há um erro, pois o tipo lógico deve ser escrito como `booleano` e não como `logico`.",
+          "certa": false,
+          "erro": "A palavra que declara o tipo lógico é `logico`. `booleano` não é palavra-chave do Visualg."
+        },
+        {
+          "t": "Há um erro, pois toda declaração termina com ponto e vírgula.",
+          "certa": false,
+          "erro": "O ponto e vírgula no fim da declaração não é necessário: basta pular a linha. Por isso dizer que toda declaração termina com ele é falso."
+        }
+      ],
+      "dica": "Compare o tipo de cada linha com a lista de quatro tipos e desconfie do que parece natural em português.",
+      "resposta": "Há erro na linha 3: `texto` não é tipo; o certo é `titular: caractere`.",
+      "jeitos": {
+        "visual": "Imagine uma estante com três prateleiras. Na primeira, dois itens, `saldo` e `limite`, com a etiqueta `real`. Na terceira, `ativa` com a etiqueta `logico`. As duas etiquetas existem no Visualg. Na segunda, `titular` leva a etiqueta `texto`, que não está entre as quatro permitidas. A prateleira do meio é a única que o fiscal barra.",
+        "receita": [
+          "Linha 1: `var` abre o bloco.",
+          "Linha 2: `saldo, limite: real`. Vírgula entre nomes é permitida e `real` é tipo válido. Correta.",
+          "Linha 3: `titular: texto`. O `texto` não está entre `inteiro`, `real`, `caractere` e `logico`. O tipo de texto é `caractere`.",
+          "Linha 4: `ativa: logico`. Correta.",
+          "Há um erro, na linha 3, e a correção é `titular: caractere`: alternativa C."
+        ],
+        "cotidiano": "É pedir um café numa padaria que só vende pão, bolo e suco. A palavra faz sentido para qualquer pessoa, mas o cardápio é fechado. O cardápio do Visualg tem quatro tipos. `texto` é natural em português e por isso engana: o item certo do cardápio para texto se chama `caractere`.",
+        "trabalho": "Em banco de dados, o nome do tipo de texto muda de sistema para sistema, e ninguém acerta chutando: é preciso olhar a documentação. No Visualg, a lista é curta, só quatro itens, e vale decorar: `caractere` para texto, `inteiro`, `real` e `logico`.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Achei que `texto` fosse o tipo certo para nome. Faz sentido, não?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Faz sentido em português. Mas ele está entre os tipos do Visualg?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. São `inteiro`, `real`, `caractere` e `logico`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a vírgula da linha 2?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Pode. É o jeito de declarar dois nomes de uma vez."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então onde está o erro?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Na linha 3. Marco a C."
+          }
+        ],
+        "erro": "Cair numa das pegadinhas laterais. Uma é achar que a vírgula entre `saldo` e `limite` é proibida; outra é achar que `logico` deve virar `booleano`. Nenhuma das duas é regra do Visualg. O erro verdadeiro é o nome de tipo `texto`, que passa batido por ser palavra comum.",
+        "confira": "Troque `texto` por `caractere` e releia: todos os tipos passam a estar entre os quatro. Faça também o teste inverso com a primeira alternativa: se não houvesse erro, `texto` teria de ser tipo válido, e a lista de tipos do Visualg não o inclui.",
+        "atalho": "Faça uma passada só nos tipos: `real`, `texto`, `logico`. O segundo não está entre os quatro. Achado o erro, elimine a alternativa que diz que não há erros. As que citam vírgula entre nomes, `booleano` e ponto e vírgula acusam regras que o Visualg não tem: sobra a C."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q02b",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Declaração sem erro, com sublinhado",
+      "origem": "Simulado do professor · Semelhante · Q02b",
+      "enunciado": "Examine o conjunto de declarações abaixo. Sobre a existência de erros nesse trecho, assinale a alternativa correta:",
+      "trecho": "var\n   qtd_itens, lote: inteiro\n   frete_total: real\n   enviado, pago: logico",
+      "alternativas": [
+        {
+          "t": "Há um erro, pois nomes de variáveis não podem conter o sinal `_`.",
+          "certa": false,
+          "erro": "O sublinhado é permitido depois da primeira letra: `qtd_itens` é um nome válido."
+        },
+        {
+          "t": "Há um erro, pois o tipo `real` exige que se informe o número de casas decimais.",
+          "certa": false,
+          "erro": "O `real` é escrito sozinho, como em `frete_total: real`. A declaração não pede casas decimais."
+        },
+        {
+          "t": "Há um erro, pois `enviado` e `pago` não podem ser declaradas juntas na mesma linha.",
+          "certa": false,
+          "erro": "Dois nomes do mesmo tipo podem ir na mesma linha, separados por vírgula, como em `enviado, pago: logico`."
+        },
+        {
+          "t": "Não há erros; todas as variáveis foram declaradas corretamente conforme a sintaxe do Visualg.",
+          "certa": true
+        },
+        {
+          "t": "Há um erro, pois o tipo lógico deve ser escrito como `booleano` e não como `logico`.",
+          "certa": false,
+          "erro": "A palavra que declara o tipo lógico é `logico`. `booleano` não é palavra-chave do Visualg."
+        }
+      ],
+      "dica": "Antes de olhar as alternativas, confira cada linha: tipo válido, nome começando com letra, vírgula entre nomes.",
+      "resposta": "Não há erros: tipos, nomes e vírgulas seguem as regras do Visualg.",
+      "jeitos": {
+        "visual": "Veja cada linha como uma etiqueta numa caixa. Linha 2: dois nomes, `qtd_itens` e `lote`, com a etiqueta `inteiro`. Linha 3: um nome com a etiqueta `real`. Linha 4: dois nomes com a etiqueta `logico`. Todas as etiquetas são das quatro permitidas, e todo nome começa com letra. A conferência fecha sem nenhuma caixa barrada.",
+        "receita": [
+          "Linha 2: `qtd_itens, lote: inteiro`. Dois nomes separados por vírgula; `qtd_itens` começa com letra e o `_` é permitido. Correta.",
+          "Linha 3: `frete_total: real`. O `real` é tipo válido e não pede nada a mais. Correta.",
+          "Linha 4: `enviado, pago: logico`. Dois nomes e um tipo `logico`. Correta.",
+          "Compare com as alternativas de erro: nenhuma das regras que elas citam existe no Visualg.",
+          "Resposta: não há erros, alternativa D."
+        ],
+        "cotidiano": "É a revisão de um formulário preenchido corretamente, com campos de nome comprido e dois campos juntos na mesma linha. O revisor desconfiado procura defeito onde não há. Neste caso o trabalho certo é aprovar: conferiu cada regra e nada quebrou, então é assinar embaixo.",
+        "trabalho": "Numa conciliação, quando os dois lados batem, a conclusão é que não há diferença, e ela tem de ser dita sem rodeio. Aqui é igual: se o trecho segue as regras de tipo e de nome, o resultado da revisão é que não há erro. Procurar problema a qualquer custo gera falso alarme, que no trabalho custa tempo e credibilidade.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Todas as outras alternativas acusam erro. Deve ter algum escondido."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "A alternativa A diz que o `_` no nome é proibido. Qual é a regra do nome?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Começar com letra, depois letras, números ou `_`. Então pode."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o `real`, pede casas decimais?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não, o `real` basta."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E dois `logico` na mesma linha?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Também pode, com vírgula. Então marco D."
+          }
+        ],
+        "erro": "Inventar defeito. O sublinhado no nome, o `real` sem detalhe de casas e os dois nomes `logico` na mesma linha parecem suspeitos, mas são válidos. A turma costuma marcar erro porque a prova parece pedir algum. Nem toda questão de erro tem erro.",
+        "confira": "Faça três perguntas em cada linha: o tipo está entre os quatro? o nome começa com letra e usa só letras, números ou `_`? os nomes da mesma linha estão separados por vírgula? Três linhas, três respostas afirmativas: o trecho está correto.",
+        "atalho": "Faça sua própria conferência antes de ler as alternativas. Se as três linhas passam, a única alternativa que não afirma um erro é a certa. Cuidado com as que parecem técnicas: cada uma cita uma regra que o Visualg não tem."
+      }
+    }
+  ]
+}

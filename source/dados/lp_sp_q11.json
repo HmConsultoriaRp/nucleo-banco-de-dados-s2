@@ -1,0 +1,255 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-sp-q11",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Fechamento do registro",
+      "origem": "Simulado do professor · Q11",
+      "enunciado": "O trecho abaixo define um tipo de registro em Visualg 3.0, mas contém um erro de sintaxe. Assinale a alternativa que corrige o erro encontrado no código:",
+      "trecho": "tipo\n   tLivro = registro\n      paginas: inteiro\nfimtipo",
+      "alternativas": [
+        {
+          "t": "Substituir `tipo` por `var` na linha 1.",
+          "certa": false,
+          "erro": "A definição de um registro começa com `tipo`, sozinho na linha. O `var` serve para declarar variáveis, e a linha 1 está certa como está."
+        },
+        {
+          "t": "Substituir `=` por `:` na linha 2.",
+          "certa": false,
+          "erro": "A definição do tipo usa `=`, como em `tLivro = registro`. Os dois pontos são usados dentro do registro, entre o nome do campo e o tipo dele."
+        },
+        {
+          "t": "Inverter a ordem para `inteiro: paginas` na linha 3.",
+          "certa": false,
+          "erro": "O campo segue o formato `nome: tipo`, e a linha 3 já está nele: `paginas: inteiro`. Invertido, o tipo viraria nome de campo."
+        },
+        {
+          "t": "Substituir `fimtipo` por `fimregistro` na linha 4.",
+          "certa": true
+        },
+        {
+          "t": "Remover a palavra `registro` da linha 2.",
+          "certa": false,
+          "erro": "É a palavra `registro` que diz que `tLivro` agrupa vários campos. Sem ela, a linha 2 deixa de definir um registro."
+        }
+      ],
+      "dica": "Todo bloco do Visualg abre e fecha com palavras que combinam. Compare o fecho do trecho com a abertura da linha 2.",
+      "resposta": "Substituir `fimtipo` por `fimregistro` na linha 4",
+      "jeitos": {
+        "visual": "Pense numa ficha de papel. A linha 2 abre a ficha (`registro`), a linha 3 escreve um campo nela (`paginas`) e a linha 4 deveria fechá-la. O fecho da ficha leva o nome do que foi aberto: `fimregistro`. O `fimtipo` seria a tampa de outra caixa, que o Visualg não tem.",
+        "receita": [
+          "Linha 1: `tipo` sozinho abre a área de definição de tipos. Está certo.",
+          "Linha 2: `tLivro = registro` dá nome ao tipo e abre o registro. Está certo.",
+          "Linha 3: `paginas: inteiro` é um campo no formato `nome: tipo`. Está certo.",
+          "Linha 4: o registro aberto na linha 2 precisa de `fimregistro`. O `fimtipo` não existe no Visualg.",
+          "Troque `fimtipo` por `fimregistro`."
+        ],
+        "cotidiano": "É como abrir uma pasta de arquivo com a etiqueta \"Livro\", guardar uma folha com o número de páginas e fechar a pasta. O fecho tem de combinar com a abertura. Se a pasta foi aberta como `registro`, o gesto de fechar também se chama `fimregistro`, e não `fimtipo`.",
+        "trabalho": "É como abrir e fechar uma tabela com o mesmo par de símbolos: quem abre com `CREATE TABLE livro (` fecha com `)`, e o banco recusa um fecho de outro tipo. No Visualg, o par que importa é `registro` e `fimregistro`. A palavra `tipo` fica de fora, só indica a área onde os tipos são definidos.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Acho que o erro é a linha 1. Deveria ser `var`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O `var` declara variáveis. O que a linha 1 está fazendo?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Está abrindo a área de definição de tipos."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então está certa. O que abre na linha 2?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Um `registro`. E quem o fecha?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Procure na linha 4."
+          },
+          {
+            "quem": "Você",
+            "fala": "O `fimtipo`. Mas deveria ser `fimregistro`, porque foi o registro que abriu."
+          }
+        ],
+        "erro": "Corrigir uma linha que está certa. A linha 1, com `tipo`, e a linha 2, com `=`, são exatamente como nos exemplos do Visualg. O erro está no fim: não existe `fimtipo`, e o fecho de um registro é `fimregistro`. Quem muda `=` ou o campo está mexendo no que já funciona.",
+        "confira": "Confira o trecho contra o modelo: `tipo`, depois `Nome = registro`, depois os campos, depois `fimregistro`. Compare linha a linha. As linhas 1, 2 e 3 batem com o modelo. Só a 4 destoa. Depois da troca, o bloco abre e fecha com o mesmo par.",
+        "atalho": "Em qualquer estrutura do Visualg, olhe o par de abertura e fecho: `se` e `fimse`, `para` e `fimpara`, `registro` e `fimregistro`. Aqui o par está quebrado. Isso aponta para a linha 4 e derruba as alternativas que mexem em `tipo`, no `=` e na ordem do campo."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q11a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Registro sem a palavra registro",
+      "origem": "Simulado do professor · Semelhante · Q11a",
+      "enunciado": "O trecho abaixo define um tipo de registro em Visualg 3.0 para guardar dados de um produto, mas contém um erro de sintaxe. Assinale a alternativa que corrige o erro encontrado no código:",
+      "trecho": "tipo\n   tProduto\n      codigo: inteiro\n      preco: real\n   fimregistro",
+      "alternativas": [
+        {
+          "t": "Substituir `fimregistro` por `fimtipo` na linha 5.",
+          "certa": false,
+          "erro": "O fecho do registro é `fimregistro`, e a linha 5 já está certa. O `fimtipo` não existe no Visualg."
+        },
+        {
+          "t": "Substituir `tipo` por `var` na linha 1.",
+          "certa": false,
+          "erro": "A definição de registro começa com `tipo`, sozinho na linha. O `var` é para declarar variáveis."
+        },
+        {
+          "t": "Inverter a ordem para `inteiro: codigo` na linha 3.",
+          "certa": false,
+          "erro": "O campo segue o formato `nome: tipo`, e a linha 3 já está nele. Invertido, o tipo viraria nome de campo."
+        },
+        {
+          "t": "Remover a linha 4, com o campo `preco`.",
+          "certa": false,
+          "erro": "O campo `preco: real` está bem escrito, e um registro pode ter vários campos. Apagar o campo não resolve o que falta na linha 2."
+        },
+        {
+          "t": "Escrever `tProduto = registro` na linha 2.",
+          "certa": true
+        }
+      ],
+      "dica": "Compare cada linha com o modelo `Nome = registro`, campos, `fimregistro`. Alguma linha destoa?",
+      "resposta": "Escrever `tProduto = registro` na linha 2",
+      "jeitos": {
+        "visual": "Veja a ficha de produto com um título, `tProduto`, e os campos `codigo` e `preco` embaixo. Falta o carimbo no topo dizendo que aquilo é um registro. Sem o `= registro`, o título fica solto: o programa vê um nome e depois campos, e não sabe que formam um conjunto. O fecho `fimregistro` fica sem abertura para fechar.",
+        "receita": [
+          "Linha 1: `tipo` sozinho abre a área de tipos. Está certo.",
+          "Linha 2: só tem `tProduto`. O modelo pede `Nome = registro`, então falta `= registro`.",
+          "Linhas 3 e 4: `codigo: inteiro` e `preco: real` são campos no formato certo.",
+          "Linha 5: `fimregistro` fecha um registro, mas nenhum foi aberto.",
+          "Corrija escrevendo `tProduto = registro` na linha 2."
+        ],
+        "cotidiano": "É como colocar o nome numa pasta e esquecer de dizer o que ela é. Dentro há duas folhas, código e preço, e na capa só está escrito \"Produto\". Quem pega a pasta não sabe se é um arquivo, um cadastro ou outra coisa. A frase `= registro` na capa responde isso.",
+        "trabalho": "É a definição de uma tabela sem o `CREATE TABLE`: aparece só o nome e a lista de colunas. O banco não sabe que se trata de uma tabela e recusa. No Visualg, é o `= registro` que avisa que o nome da linha 2 é um agrupamento de campos, como as colunas de um cadastro de produto.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Acho que o erro é o `fimregistro`. Deveria ser `fimtipo`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O `fimtipo` existe no Visualg?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não. O fecho de registro é `fimregistro`, vi nos exemplos."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o fecho está certo. Mas o que ele fecha?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Um `registro`. Só que a linha 2 não diz que abre um."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Como a linha 2 deveria ser?"
+          },
+          {
+            "quem": "Você",
+            "fala": "`tProduto = registro`."
+          }
+        ],
+        "erro": "Mexer no fecho ou no `tipo`, que estão certos, e deixar a linha 2 como está. O sintoma é quando o `fimregistro` parece sobrando. Quando o fecho não tem abertura, olhe a linha de cima: ali falta o `= registro`, que transforma o nome num registro.",
+        "confira": "Compare linha a linha com o modelo: `tipo`, `Nome = registro`, os campos, `fimregistro`. A linha 1, os campos e o fecho batem. Só a linha 2 está incompleta. Depois da correção, `registro` e `fimregistro` formam o par.",
+        "atalho": "Procure o par abre-e-fecha. Há um `fimregistro` no fim, mas nenhum `registro` na abertura. Isso aponta para a linha 2. As alternativas que mexem em `tipo`, no campo `codigo` ou no fecho tocam em linhas que já estão certas."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q11b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Campo do registro sem tipo",
+      "origem": "Simulado do professor · Semelhante · Q11b",
+      "enunciado": "O trecho abaixo define um tipo de registro em Visualg 3.0 para guardar dados de uma conta bancária, mas contém um erro de sintaxe. Assinale a alternativa que corrige o erro encontrado no código:",
+      "trecho": "tipo\n   tConta = registro\n      numero: inteiro\n      saldo\n   fimregistro",
+      "alternativas": [
+        {
+          "t": "Declarar o tipo do campo `saldo`, escrevendo `saldo: real` na linha 4.",
+          "certa": true
+        },
+        {
+          "t": "Remover a linha 5, com `fimregistro`.",
+          "certa": false,
+          "erro": "O registro aberto na linha 2 precisa de um fecho, e o fecho é `fimregistro`. Tirá-lo deixaria o registro sem fim."
+        },
+        {
+          "t": "Substituir `registro` por `vetor` na linha 2.",
+          "certa": false,
+          "erro": "`vetor` é outra estrutura, com intervalo entre colchetes. A linha 2 já está no formato certo para registro: `tConta = registro`."
+        },
+        {
+          "t": "Substituir `tipo` por `var` na linha 1.",
+          "certa": false,
+          "erro": "A definição de registro começa com `tipo`, sozinho na linha. O `var` é para declarar variáveis."
+        },
+        {
+          "t": "Substituir `fimregistro` por `fimtipo` na linha 5.",
+          "certa": false,
+          "erro": "O fecho do registro é `fimregistro`, e a linha 5 já está certa. O `fimtipo` não existe no Visualg."
+        }
+      ],
+      "dica": "Confira o formato de cada linha de campo do registro.",
+      "resposta": "Escrever `saldo: real` na linha 4, dando um tipo ao campo",
+      "jeitos": {
+        "visual": "Veja a ficha da conta com dois campos. O primeiro tem nome e etiqueta do que guarda: `numero: inteiro`. O segundo, `saldo`, tem o nome mas ficou sem etiqueta. O programa sabe que existe um campo `saldo`, mas não sabe se ele cabe um número inteiro, um valor com centavos ou um texto.",
+        "receita": [
+          "Linha 1: `tipo` sozinho abre a área de tipos. Está certo.",
+          "Linha 2: `tConta = registro` define o nome e abre o registro. Está certo.",
+          "Linha 3: `numero: inteiro` é um campo completo, no formato `nome: tipo`.",
+          "Linha 4: `saldo` está sem dois pontos e sem tipo. É o erro.",
+          "Corrija com `saldo: real`: saldo de conta tem centavos, então o tipo é `real`."
+        ],
+        "cotidiano": "É como preencher um cadastro em que um campo tem rótulo e valor, e o outro só tem o rótulo. Na linha \"Saldo\", ninguém escreveu o que vai ali. O cadastro fica incompleto, e quem lê não sabe se é um valor em reais ou um nome. No registro, o tipo é a resposta dessa pergunta.",
+        "trabalho": "É uma coluna criada sem tipo no `CREATE TABLE`: `numero INT, saldo` sem nada depois. O banco recusa, porque toda coluna precisa de um tipo. No registro do Visualg acontece o mesmo: todo campo é `nome: tipo`. Saldo com centavos pede `real`, como DECIMAL no banco.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Será que o erro é o `fimregistro` da última linha?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Esse fecho combina com a abertura da linha 2?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Combina. `registro` abre e `fimregistro` fecha."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então compare as duas linhas de campo."
+          },
+          {
+            "quem": "Você",
+            "fala": "`numero: inteiro` tem tipo. `saldo` está sem nada."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o que o campo `saldo` guarda?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Um valor com centavos. Então `saldo: real`."
+          }
+        ],
+        "erro": "Procurar o erro nas palavras de abertura e fecho, que estão certas, e deixar passar o campo incompleto. Uma linha com um nome solto parece uma palavra qualquer e o olho não para nela. Em registro, toda linha de campo tem dois pontos e um tipo.",
+        "confira": "Passe o dedo pelas linhas de campo conferindo o formato `nome: tipo`. `numero: inteiro` passa. `saldo` não passa. Depois da correção, as duas linhas têm dois pontos e um tipo válido. Se os dois estão no formato, o trecho está certo.",
+        "atalho": "Em registro, vá direto às linhas de campo e veja se todas têm dois pontos e um tipo. Isso é mais rápido que revisar as palavras de abertura e de fecho. Aqui, uma linha de campo está sem tipo e a alternativa que a completa é a única que mexe nela."
+      }
+    }
+  ]
+}

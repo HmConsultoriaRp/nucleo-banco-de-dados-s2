@@ -1,0 +1,267 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-sp-q08",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Função do repita até",
+      "origem": "Simulado do professor · Q08",
+      "enunciado": "Observe o trecho de código abaixo. Qual é a função dessa estrutura no algoritmo?",
+      "trecho": "repita\n   leia(numero)\nate (numero >= 0)",
+      "alternativas": [
+        {
+          "t": "Ler apenas números negativos e encerrar quando um número negativo for digitado.",
+          "certa": false,
+          "erro": "O laço para quando `numero >= 0` fica verdadeira, ou seja, com valor positivo ou zero, e não com negativo. O sentido está invertido."
+        },
+        {
+          "t": "Somar todos os números positivos digitados pelo usuário até que ele digite zero.",
+          "certa": false,
+          "erro": "Não há soma no trecho: não existe acumulador nem `+`. E o laço encerra com qualquer valor maior ou igual a zero, não só com o zero."
+        },
+        {
+          "t": "Validar a entrada de dados, repetindo a leitura enquanto o usuário digitar valores negativos.",
+          "certa": true
+        },
+        {
+          "t": "Exibir na tela todos os números maiores ou iguais a zero.",
+          "certa": false,
+          "erro": "Não há `escreva` no trecho, então nada é exibido. O trecho apenas lê valores."
+        },
+        {
+          "t": "Executar a leitura exatamente uma vez, ignorando a condição final.",
+          "certa": false,
+          "erro": "A leitura roda pelo menos uma vez, mas se o valor digitado for negativo a condição do `ate` é falsa e o laço lê de novo. A condição final não é ignorada."
+        }
+      ],
+      "dica": "O `ate` diz quando parar. Veja o que faz a condição ser falsa e o laço voltar ao início.",
+      "resposta": "Validar a entrada: a leitura se repete enquanto o valor digitado for negativo.",
+      "jeitos": {
+        "visual": "Imagine um porteiro que pede um número e só deixa passar quem traz um valor maior ou igual a zero. O `repita` manda a pessoa ao balcão pelo menos uma vez. O `ate (numero >= 0)` é a regra de saída: a porta só abre quando a condição é verdadeira. Quem digita negativo volta para a fila e é atendido de novo. O trecho funciona como uma portaria de validação.",
+        "receita": [
+          "`repita` abre o bloco: tudo até o `ate` roda pelo menos uma vez.",
+          "`leia(numero)` pede um valor e guarda em `numero`.",
+          "`ate (numero >= 0)` é testada depois da leitura. O laço para quando a condição for verdadeira.",
+          "Se o valor digitado for negativo, `numero >= 0` é falsa: o laço volta ao `repita` e lê de novo.",
+          "Quando vier zero ou um positivo, a condição fica verdadeira e o laço termina. Função: validar a entrada."
+        ],
+        "cotidiano": "É o formulário que não deixa enviar enquanto o campo está inválido: ele volta ao campo até você preencher algo aceitável. O `repita` é esse voltar ao campo, e o `ate` é a regra de aceitação. Atenção ao sentido: o `ate` diz quando parar, e não quando continuar. Parar acontece com valor maior ou igual a zero; continuar acontece com os negativos.",
+        "trabalho": "É a validação de dados de uma coluna: uma importação que recusa quantidades negativas e pede o dado de novo. No Excel, é a validação de dados da célula, que só aceita número maior ou igual a zero. Num cadastro de estoque, quantidade negativa quase sempre é erro de digitação. O `repita ... ate` faz isso na entrada do programa, antes de qualquer cálculo usar o valor.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Li o `ate (numero >= 0)` como \"continue enquanto for maior ou igual a zero\"."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O `ate` diz quando continuar ou quando parar?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Quando parar. O laço termina quando a condição fica verdadeira."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o que faz o laço continuar?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Condição falsa: `numero` negativo."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o que o programa faz com esses negativos?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Lê de novo, até vir um valor válido."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Que nome se dá a isso?"
+          }
+        ],
+        "erro": "Ler o `ate` como se fosse um `enquanto`. O `enquanto` continua com condição verdadeira; o `ate` para com condição verdadeira. Quem inverte marca a alternativa de ler só negativos. Outras quedas: achar que há soma ou exibição (não há `escreva` nem acumulador) e achar que lê uma vez só (o `repita` volta ao início enquanto a condição for falsa).",
+        "confira": "Teste de mesa com as entradas −3, −1 e 4. Leitura 1: −3, condição falsa, volta. Leitura 2: −1, condição falsa, volta. Leitura 3: 4, condição verdadeira, para. Foram três leituras, e as duas primeiras eram negativas. Isso mostra que o trecho repete enquanto vierem negativos. Procure `escreva` e acumulador: não há.",
+        "atalho": "Troque o `ate` por um `enquanto` com a condição contrária: `enquanto (numero < 0)`. Fica claro que o laço continua com negativo. Depois procure no trecho `escreva`, soma ou uma leitura única: nada disso aparece. A alternativa que fala em validar e repetir com negativos é a que sobra."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q08a",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Repita com faixa de valores",
+      "origem": "Simulado do professor · Semelhante · Q08a",
+      "enunciado": "Observe o trecho de código abaixo, de uma tela de pedidos, em que `qtd` guarda um número inteiro. Qual é a função dessa estrutura no algoritmo?",
+      "trecho": "repita\n   leia(qtd)\nate (qtd > 0) e (qtd <= 100)",
+      "alternativas": [
+        {
+          "t": "Ler a quantidade uma única vez e exibir se ela está entre 1 e 100.",
+          "certa": false,
+          "erro": "O `repita` não lê uma só vez quando a condição é falsa: com quantidade fora da faixa, ele volta e lê de novo. E não há `escreva` para exibir resultado."
+        },
+        {
+          "t": "Continuar lendo quantidades enquanto o usuário digitar valores de 1 a 100 e encerrar no primeiro valor fora dessa faixa.",
+          "certa": false,
+          "erro": "O sentido está invertido. O `ate` encerra o laço quando a condição fica verdadeira, ou seja, com valor de 1 a 100; é o valor fora da faixa que faz ler outra vez."
+        },
+        {
+          "t": "Somar as quantidades digitadas até que o total ultrapasse 100.",
+          "certa": false,
+          "erro": "Não há soma no trecho (nenhum acumulador). O 100 é limite de cada valor lido, e não de um total."
+        },
+        {
+          "t": "Exibir na tela todas as quantidades digitadas que forem maiores que zero.",
+          "certa": false,
+          "erro": "Não há `escreva` no trecho: nada é exibido. Ele só lê a quantidade."
+        },
+        {
+          "t": "Validar a entrada de dados, repetindo a leitura até que o usuário digite uma quantidade entre 1 e 100.",
+          "certa": true
+        }
+      ],
+      "dica": "O `ate` diz quando o laço para. Quais valores de `qtd` deixam as duas partes da condição verdadeiras ao mesmo tempo?",
+      "resposta": "Validar a entrada: a leitura se repete até que `qtd` fique entre 1 e 100.",
+      "jeitos": {
+        "visual": "Imagine uma balança de entrada que só aceita pacotes com 1 a 100 unidades. O `repita` manda o pedido à balança pelo menos uma vez. A condição tem dois portões, ligados por `e`: `qtd > 0` e `qtd <= 100`. O pacote só passa se cruzar os dois. Com 0 ou negativo, trava no primeiro; com 101 ou mais, trava no segundo. Travou, a leitura volta.",
+        "receita": [
+          "`repita` abre o bloco, que roda pelo menos uma vez.",
+          "`leia(qtd)` guarda o valor digitado em `qtd`.",
+          "`ate (qtd > 0) e (qtd <= 100)` testa depois da leitura. O laço para quando a condição inteira fica verdadeira, e o `e` exige as duas partes verdadeiras.",
+          "Com 0: `qtd > 0` é falsa, então a condição é falsa e o laço lê de novo. Com 250: `qtd <= 100` é falsa, e o laço lê de novo.",
+          "Com 40: as duas partes são verdadeiras e o laço termina. Função: validar a entrada, aceitando só 1 a 100."
+        ],
+        "cotidiano": "É o formulário de compra que só aceita de 1 a 100 itens por pedido. Se você digita 0 ou 500, ele devolve ao campo e pergunta de novo. Só quando o número cabe na faixa a tela avança. O `repita` é a pergunta repetida e o `ate` é a regra de liberação. Por isso a regra precisa de duas metades: uma para o mínimo e outra para o máximo.",
+        "trabalho": "É a validação de quantidade de um cadastro de pedidos. Em Excel, a validação de dados da célula aceita um número inteiro entre 1 e 100 e recusa o resto. Em SQL, é uma restrição CHECK (qtd > 0 AND qtd <= 100), que recusa a linha fora da faixa. No VisuAlg, quem barra é o laço: o `e` faz o papel do AND.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei que continua lendo enquanto `qtd` estiver entre 1 e 100."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O `ate` encerra o laço quando a condição é verdadeira ou quando é falsa?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Quando é verdadeira."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a condição `(qtd > 0) e (qtd <= 100)` fica verdadeira com qual valor?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Os de 1 a 100. Aí o laço termina."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o que faz ler de novo?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Valor fora da faixa: 0, negativo ou acima de 100."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Que nome se dá a isso?"
+          }
+        ],
+        "erro": "Trocar o sentido do `ate`. Ele não diz quando continuar, diz quando parar: com a condição verdadeira, o laço acaba. Quem inverte marca a alternativa de continuar lendo com valores de 1 a 100. Outra queda é ler o 100 como limite de um total: ele limita cada valor lido, e não há soma nem `escreva` no trecho.",
+        "confira": "Teste de mesa com as entradas 0, 250 e 40. Leitura 1: 0, `qtd > 0` é falsa, volta. Leitura 2: 250, `qtd <= 100` é falsa, volta. Leitura 3: 40, as duas partes são verdadeiras, para. Foram três leituras, e só a última passou. Nenhuma linha soma ou escreve.",
+        "atalho": "Procure a primeira diferença entre as alternativas: o que o laço faz com valores dentro da faixa. O `ate` para com a condição verdadeira, então dentro da faixa o laço encerra. Isso derruba a que continua lendo dentro da faixa. Depois procure `escreva` e soma no trecho: não há. Sobra a que fala em validar e repetir até entrar na faixa."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q08b",
+      "semana": 6,
+      "nivel": 2,
+      "minutos": 3,
+      "tema": "Repita até o pin certo",
+      "origem": "Simulado do professor · Semelhante · Q08b",
+      "enunciado": "Observe o trecho de código abaixo, de uma tela de acesso. Qual é a função dessa estrutura no algoritmo?",
+      "trecho": "repita\n   leia(pin)\nate (pin = 1234)",
+      "alternativas": [
+        {
+          "t": "Ler o `pin` uma única vez e comparar com 1234 para exibir uma mensagem.",
+          "certa": false,
+          "erro": "O `repita` volta ao início enquanto a condição do `ate` for falsa, então o trecho lê quantas vezes forem necessárias. Também não há mensagem no trecho."
+        },
+        {
+          "t": "Repetir a leitura do `pin` até que o usuário digite 1234, parando somente nesse momento.",
+          "certa": true
+        },
+        {
+          "t": "Repetir a leitura enquanto o usuário digitar 1234 e parar ao digitar qualquer outro valor.",
+          "certa": false,
+          "erro": "O sentido está invertido. O `ate` encerra o laço quando `pin = 1234` fica verdadeira; é um valor diferente de 1234 que faz ler de novo."
+        },
+        {
+          "t": "Exibir na tela o `pin` digitado, até que ele seja igual a 1234.",
+          "certa": false,
+          "erro": "Não há `escreva` no trecho: nada é exibido. O trecho só lê e testa."
+        },
+        {
+          "t": "Pular a leitura se o valor inicial de `pin` já for 1234, pois a condição é testada antes.",
+          "certa": false,
+          "erro": "No `repita` o teste fica no fim, depois da leitura. A leitura roda pelo menos uma vez, qualquer que seja o valor inicial de `pin`. Quem testa antes é o `enquanto`."
+        }
+      ],
+      "dica": "No `repita ... ate`, a leitura vem antes do teste. Veja o que a condição precisa ser para o laço parar.",
+      "resposta": "Repete a leitura do `pin` até que seja digitado 1234.",
+      "jeitos": {
+        "visual": "Imagine uma porta com teclado numérico. O `repita` obriga a pessoa a digitar pelo menos uma vez, e o `ate (pin = 1234)` é a fechadura: a porta só abre quando o código digitado é igual a 1234. Qualquer outro número deixa a porta fechada e o teclado volta a pedir. O teste vem depois da digitação, nunca antes.",
+        "receita": [
+          "`repita` abre o bloco. A primeira passagem acontece sempre, sem teste prévio.",
+          "`leia(pin)` guarda no `pin` o valor digitado.",
+          "`ate (pin = 1234)` compara o valor com 1234. Se for diferente, a condição é falsa e o laço volta ao `repita`.",
+          "Digitou 1111: falsa, lê de novo. Digitou 4321: falsa, lê de novo.",
+          "Digitou 1234: verdadeira, o laço para. Função: repetir a leitura até acertar o código."
+        ],
+        "cotidiano": "É um cofre de hotel: você digita o código e, se errar, o cofre deixa tentar de novo, tantas vezes quantas forem necessárias. Ele nunca abre sem a primeira tentativa. E só para de pedir o código quando acerta. Esse é o desenho do `repita ... ate`: tenta primeiro, confere depois e repete enquanto a conferência falha.",
+        "trabalho": "É a conferência de um código de autorização numa rotina de importação: o processo pede o dado de novo até receber o valor esperado. Num formulário, é o campo que não libera o botão enquanto o dado não confere. O ponto de atenção é a ordem: a leitura vem primeiro e a conferência depois, por isso a leitura acontece ao menos uma vez.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei que a leitura é pulada se `pin` já valer 1234."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Em que ponto do bloco fica o teste do `repita`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "No fim, no `ate`. Depois do `leia`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o `leia` roda quantas vezes, no mínimo?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Uma. Não dá para pular."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o que faz o laço parar?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O `pin` ser igual a 1234."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual laço testaria antes de ler?"
+          }
+        ],
+        "erro": "Confundir `repita` com `enquanto`. O `enquanto` testa antes e pode não rodar nenhuma vez; o `repita` testa depois e roda pelo menos uma. Por isso a alternativa de pular a leitura cai. A segunda queda é inverter o `ate`: ele para com condição verdadeira, então `pin = 1234` encerra o laço, e não o mantém.",
+        "confira": "Teste de mesa com as entradas 1111, 4321 e 1234. Leitura 1: 1111, condição falsa, volta. Leitura 2: 4321, condição falsa, volta. Leitura 3: 1234, condição verdadeira, para. Mesmo que `pin` já valesse 1234 antes do laço, a primeira leitura aconteceria do mesmo jeito. Nenhuma linha escreve nada.",
+        "atalho": "Faça duas perguntas. O trecho tem `escreva`? Não, então cai a alternativa que exibe. O teste vem antes ou depois da leitura? Depois, então cai a que pula a leitura. Sobram as que diferem no sentido da parada: o `ate` para com a condição verdadeira, ou seja, com `pin` igual a 1234."
+      }
+    }
+  ]
+}

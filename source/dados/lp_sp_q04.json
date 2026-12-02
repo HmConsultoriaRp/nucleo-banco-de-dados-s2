@@ -1,0 +1,255 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-sp-q04",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Vírgula entre itens do escreva",
+      "origem": "Simulado do professor · Q04",
+      "enunciado": "Considere o seguinte trecho de código que calcula e exibe a média de duas notas. Qual correção elimina o erro de sintaxe existente no código?",
+      "trecho": "leia(n1)\nleia(n2)\nescreva(\"Media: \" (n1 + n2) / 2)",
+      "alternativas": [
+        {
+          "t": "Substituir `leia` por `escreva` nas linhas 1 e 2.",
+          "certa": false,
+          "erro": "O `leia` recebe dados do teclado, e as linhas 1 e 2 estão certas ao usá-lo. Trocar por `escreva` mostraria `n1` e `n2` em vez de lê-los, e a linha 3 continuaria sem a vírgula."
+        },
+        {
+          "t": "Colocar parênteses em volta de `n1` na linha 1.",
+          "certa": false,
+          "erro": "A linha `leia(n1)` já tem os parênteses do comando. Pôr outros em volta de `n1` não resolve nada, e o erro está na linha 3."
+        },
+        {
+          "t": "Substituir `/` por `div` na linha 3.",
+          "certa": false,
+          "erro": "O `div` é divisão inteira e mudaria o resultado, mas o problema é de escrita: falta a vírgula entre o texto e a conta. Com `div`, o erro continuaria."
+        },
+        {
+          "t": "Inserir uma vírgula entre `\"Media: \"` e `(n1 + n2) / 2` na linha 3.",
+          "certa": true
+        },
+        {
+          "t": "Remover as aspas da palavra `\"Media: \"` na linha 3.",
+          "certa": false,
+          "erro": "Texto fixo precisa de aspas. Sem elas, o Visualg não reconhece `Media:` como texto, e a vírgula continuaria faltando."
+        }
+      ],
+      "dica": "Olhe a linha 3 e compare com as linhas 1 e 2: o que muda na forma de escrever o `escreva`?",
+      "resposta": "Inserir a vírgula: `escreva(\"Media: \", (n1 + n2) / 2)`",
+      "jeitos": {
+        "visual": "Leia a linha 3 como uma lista de itens para escrever. O Visualg espera ver um item, uma vírgula e outro item. Aqui há o texto `\"Media: \"` e logo depois `(n1 + n2) / 2`, sem nada entre os dois, como duas palavras coladas sem espaço. A vírgula é a fronteira entre os itens, e ela não está lá.",
+        "receita": [
+          "Linhas 1 e 2: `leia(n1)` e `leia(n2)`. Cada uma lê um valor. Estão corretas.",
+          "Linha 3: o `escreva` recebe uma lista de itens, separados por vírgula.",
+          "Os itens são `\"Media: \"` (texto) e `(n1 + n2) / 2` (conta). Entre eles não há vírgula.",
+          "Teste as alternativas: trocar `leia` por `escreva`, `/` por `div` ou tirar as aspas não coloca a vírgula que falta.",
+          "A correção é inserir a vírgula entre os dois itens: `escreva(\"Media: \", (n1 + n2) / 2)`."
+        ],
+        "cotidiano": "É escrever uma lista de compras sem separar os itens: leite pão ovos pode ser lido como um item só ou como três. O Visualg não adivinha, ele exige o separador. Na lista do `escreva`, o separador é a vírgula, e sem ela o computador não sabe onde acaba o texto e onde começa a conta.",
+        "trabalho": "No Excel, a mesma ideia aparece nos argumentos de uma função, como em `=SE(A1>5;\"ok\";\"não\")`: sem o ponto e vírgula entre os argumentos, a fórmula não é aceita. Em qualquer ferramenta, o separador de argumentos é obrigatório, e o erro de sintaxe vem do separador que falta, e não da conta em si.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei o `div`, porque achei que a divisão estava errada."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O erro de sintaxe é da conta ou da escrita da linha?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Da escrita. A conta `(n1 + n2) / 2` está certa."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então o que falta entre o texto e a conta?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Uma vírgula."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Coloque e releia a linha."
+          },
+          {
+            "quem": "Você",
+            "fala": "`escreva(\"Media: \", (n1 + n2) / 2)`. Agora está certa."
+          }
+        ],
+        "erro": "Procurar o erro na conta. A média, `(n1 + n2) / 2`, está certa, e o `div` até mudaria o resultado sem consertar nada. O defeito é de escrita: falta a vírgula entre os dois itens do `escreva`. Cuidado com as alternativas que mexem em linhas que já estão corretas, como as de `leia`.",
+        "confira": "Escreva a linha corrigida: `escreva(\"Media: \", (n1 + n2) / 2)`. Com as notas 6 e 8, sai o texto Media: seguido de 7. Agora teste cada alternativa: depois de aplicar qualquer uma das outras, a linha 3 continua sem vírgula entre o texto e a conta.",
+        "atalho": "Olhe primeiro a linha 3, que é a mais longa e a única com chance de erro: as linhas 1 e 2 são `leia` simples e corretas. Procure o separador entre os itens do `escreva`. Achou a falta da vírgula? Só uma alternativa a coloca."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q04a",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Parêntese sem par",
+      "origem": "Simulado do professor · Semelhante · Q04a",
+      "enunciado": "Considere o trecho de código abaixo, que calcula e exibe a área de um triângulo. Qual correção elimina o erro de sintaxe existente no código?",
+      "trecho": "leia(base, altura)\narea <- base * altura / 2\nescreva(\"Area: \", area",
+      "alternativas": [
+        {
+          "t": "Inserir o parêntese de fechamento `)` no fim da linha 3.",
+          "certa": true
+        },
+        {
+          "t": "Substituir `<-` por `=` na linha 2.",
+          "certa": false,
+          "erro": "O símbolo de atribuição do Visualg é `<-`. O `=` serve para comparar valores, então a troca não resolve; o erro real é o parêntese aberto na linha 3."
+        },
+        {
+          "t": "Remover as aspas de `\"Area: \"` na linha 3.",
+          "certa": false,
+          "erro": "Texto fixo precisa de aspas. Sem elas, o Visualg não reconhece o texto, e o parêntese continuaria aberto."
+        },
+        {
+          "t": "Colocar `base` e `altura` entre aspas na linha 1.",
+          "certa": false,
+          "erro": "Dentro do `leia` entram nomes de variáveis, sem aspas. Com aspas, `\"base\"` seria texto, e não a variável `base`."
+        },
+        {
+          "t": "Substituir `escreva` por `leia` na linha 3.",
+          "certa": false,
+          "erro": "O `leia` recebe dados; para mostrar o resultado na tela é o `escreva`. E o parêntese continuaria aberto."
+        }
+      ],
+      "dica": "Releia o trecho como o Visualg: algum comando fica incompleto?",
+      "resposta": "Inserir `)` no fim da linha 3: `escreva(\"Area: \", area)`",
+      "jeitos": {
+        "visual": "Conte os parênteses da linha 3 como portas. O `escreva(` abre uma porta. As aspas abrem e fecham o texto, mas nenhuma porta fecha no fim. Uma porta fica aberta, e o Visualg chega ao fim da linha ainda esperando o `)`. As linhas 1 e 2 têm tudo fechado.",
+        "receita": [
+          "Linha 1: `leia(base, altura)` lê duas variáveis. Parênteses fechados. Correta.",
+          "Linha 2: `area <- base * altura / 2` usa a atribuição `<-` e uma conta. Correta.",
+          "Linha 3: `escreva(\"Area: \", area` abre um parêntese e não fecha.",
+          "As outras alternativas mexem em linhas certas ou em coisas certas da linha 3: nenhuma fecha o parêntese.",
+          "A correção é inserir `)` no fim da linha 3: primeira alternativa."
+        ],
+        "cotidiano": "É abrir um parêntese no meio de uma frase e esquecer de fechar: o leitor fica esperando o resto. O Visualg lê a linha do mesmo jeito. Abriu, precisa fechar. Todo `(` tem de ter o seu `)`, e o lugar de conferir é o fim da linha.",
+        "trabalho": "No Excel, errar o fechamento de um parêntese costuma gerar aviso de fórmula com problema, ou a planilha fecha sozinha e o resultado pode sair diferente do que você quis. Em SQL, uma subconsulta aberta e não fechada derruba a consulta inteira. O hábito de profissional é contar os parênteses ao terminar uma fórmula longa: tantos que abrem, tantos que fecham.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei trocar `<-` por `=`. A atribuição não é com igual?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual símbolo o Visualg usa para atribuir?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O `<-`, e o `=` compara."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então a linha 2 está certa. E a linha 3?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Abre o parêntese e não fecha."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual correção resolve só isso?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Inserir `)` no fim. É a primeira alternativa."
+          }
+        ],
+        "erro": "Mexer no que não está quebrado. A linha 2 está correta com `<-`, e a linha 1 lê variáveis sem aspas. Quem corrige a linha errada cai nas alternativas que trocam símbolo ou põem aspas. O erro verdadeiro é o parêntese de `escreva(` sem o par, e para achá-lo é preciso contar abre e fecha, linha a linha.",
+        "confira": "Aplique a correção e conte: na linha 3 passa a haver um `(` e um `)`. Agora releia o trecho todo como se fosse o Visualg: a linha 1 lê, a linha 2 calcula, a linha 3 escreve a área. Se aplicar qualquer outra alternativa, o parêntese da linha 3 continua aberto.",
+        "atalho": "Em questão de erro de sintaxe, procure primeiro o mais mecânico: parêntese sem par, vírgula faltando, aspas sem par. Conte os parênteses da linha mais comprida. Se abre mais do que fecha, a correção é fechar. As outras alternativas tentam trocar comandos que estão certos."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q04b",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Decimal com ponto",
+      "origem": "Simulado do professor · Semelhante · Q04b",
+      "enunciado": "Considere o seguinte trecho de código, que calcula e exibe o imposto de 15% sobre um valor. Qual correção elimina o erro de sintaxe existente no código?",
+      "trecho": "leia(valor)\nimposto <- valor * 0,15\nescreva(\"Imposto: \", imposto)",
+      "alternativas": [
+        {
+          "t": "Substituir `leia` por `escreva` na linha 1.",
+          "certa": false,
+          "erro": "O `leia` recebe o valor digitado, e a linha 1 está certa. Com `escreva`, o programa só mostraria `valor`, e a vírgula decimal da linha 2 continuaria lá."
+        },
+        {
+          "t": "Colocar `valor` entre aspas na linha 1.",
+          "certa": false,
+          "erro": "No `leia` entram nomes de variáveis, sem aspas. Com aspas, o Visualg não leria a variável `valor`."
+        },
+        {
+          "t": "Trocar `0,15` por `0.15` na linha 2.",
+          "certa": true
+        },
+        {
+          "t": "Remover a vírgula depois de `\"Imposto: \"` na linha 3.",
+          "certa": false,
+          "erro": "A vírgula separa os itens do `escreva` e é necessária. Sem ela, a linha 3 passaria a ter erro."
+        },
+        {
+          "t": "Substituir `*` por `x` na linha 2.",
+          "certa": false,
+          "erro": "O operador de multiplicação do Visualg é `*`. A letra `x` não faz multiplicação."
+        }
+      ],
+      "dica": "Veja a linha que tem número e compare com o que o Visualg espera.",
+      "resposta": "Trocar `0,15` por `0.15`: `imposto <- valor * 0.15`",
+      "jeitos": {
+        "visual": "Veja a linha 2 como uma conta escrita no caderno. O número 0,15 usa a vírgula no lugar do ponto. Para o Visualg, número com casas decimais leva ponto, e a vírgula serve para separar itens. As linhas 1 e 3 estão certas: na linha 3, a vírgula separa os itens do `escreva`.",
+        "receita": [
+          "Linha 1: `leia(valor)` lê uma variável. Correta.",
+          "Linha 3: `escreva(\"Imposto: \", imposto)` tem um texto, uma vírgula e uma variável. Correta.",
+          "Linha 2: `valor * 0,15`. Número com casas decimais no Visualg é escrito com ponto: `0.15`.",
+          "Confira as outras alternativas: o `leia` lê sem aspas, o `*` é a multiplicação e a vírgula do `escreva` é obrigatória.",
+          "A correção é trocar `0,15` por `0.15` na linha 2."
+        ],
+        "cotidiano": "É ler um preço num cardápio americano: 1.50 é um e cinquenta, e não mil e quinhentos. O ponto decimal é a convenção do outro lado, e quem usa a vírgula brasileira escreve algo que o leitor não reconhece. O Visualg segue a convenção do ponto para números reais, mesmo no computador configurado em português.",
+        "trabalho": "É o problema clássico ao importar planilhas: o 0,15 de um arquivo brasileiro pode virar texto, ou se dividir em dois campos num CSV, quando o programa espera 0.15. No Excel, o separador depende da configuração regional; no Visualg, não: é sempre o ponto. Ao passar valores entre sistemas, confira o separador decimal.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "A linha 3 tem vírgula e está certa. Por que a vírgula da linha 2 não?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Qual é o papel da vírgula no `escreva`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Separar um item do outro."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E em `0,15`, ela está separando itens?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não, era para ser a casa decimal."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Para o Visualg, número com casas usa qual símbolo?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O ponto: `0.15`. Marco a C."
+          }
+        ],
+        "erro": "Escrever o decimal do jeito brasileiro. É natural, mas o Visualg pede ponto. A outra queda é mexer em `leia`, `*` ou na vírgula do `escreva`, que estão corretos. Dica de leitura: em erro de sintaxe, varra as linhas que têm número e símbolo antes das linhas só com comando.",
+        "confira": "Troque `0,15` por `0.15` e releia: `imposto <- valor * 0.15` é uma conta válida. Com valor 200, o imposto é 30. Se testar qualquer outra alternativa, a linha 2 continua com `0,15`.",
+        "atalho": "Passe o olho nas linhas procurando algo que destoa das regras do Visualg: um número com vírgula é fácil de ver. As linhas 1 e 3 usam `leia` e `escreva` como se deve. Se a linha 2 destoa, a alternativa que a corrige é a certa."
+      }
+    }
+  ]
+}

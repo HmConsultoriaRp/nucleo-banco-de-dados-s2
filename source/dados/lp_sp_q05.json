@@ -1,0 +1,255 @@
+{
+  "disciplina": "lp",
+  "semanas": [],
+  "questoes": [
+    {
+      "id": "lp-s6-sp-q05",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Erro no se sem entao",
+      "origem": "Simulado do professor · Q05",
+      "enunciado": "Analise o trecho de código condicional abaixo. Sobre a existência de erros nesse conjunto de comandos, assinale a alternativa correta:",
+      "trecho": "se (temperatura > 37.5)\n   escreva(\"Febre\")\nfimse",
+      "alternativas": [
+        {
+          "t": "Não há erros; o comando executa corretamente quando `temperatura` supera 37.5.",
+          "certa": false,
+          "erro": "A linha 1 termina na condição, sem a palavra `entao`. Sem ela o `se` fica incompleto, então o trecho tem erro de sintaxe."
+        },
+        {
+          "t": "Há um erro, pois números decimais no Visualg devem usar vírgula (37,5) em vez de ponto.",
+          "certa": false,
+          "erro": "No código, número real se escreve com ponto, como em 37.5. A vírgula não é o jeito de escrever decimal no programa."
+        },
+        {
+          "t": "Há um erro, pois toda estrutura `se` exige obrigatoriamente uma cláusula `senao`.",
+          "certa": false,
+          "erro": "O `senao` é opcional: um `se` pode ir direto ao `fimse`, como neste trecho."
+        },
+        {
+          "t": "Há um erro, pois o fechamento correto deve ser escrito como `fim_se`.",
+          "certa": false,
+          "erro": "O fechamento é `fimse`, numa palavra, e o trecho já o usa na linha 3. O defeito não está aí."
+        },
+        {
+          "t": "Há um erro de sintaxe, pois falta a palavra-chave `entao` ao final da primeira linha.",
+          "certa": true
+        }
+      ],
+      "dica": "Compare a primeira linha com o molde completo do `se`.",
+      "resposta": "Há um erro de sintaxe: falta `entao` ao final da primeira linha.",
+      "jeitos": {
+        "visual": "Imagine o `se` como uma porta de três peças: a condição, a palavra `entao` que abre o bloco e o `fimse` que o fecha. Na linha 1 aparece `se (temperatura > 37.5)` e, logo abaixo, já vem o `escreva`. A peça do meio, o `entao`, não está lá. Com a dobradiça faltando, o programa não sabe onde o bloco começa.",
+        "receita": [
+          "Leia a linha 1: `se (temperatura > 37.5)`. Tem a condição, mas a linha termina ali.",
+          "O formato do `se` é `se <condição> entao`. Procure o `entao` no fim da linha 1: não está.",
+          "Confira o resto: `escreva(\"Febre\")` está correto e o `fimse` fecha o bloco na linha 3.",
+          "Confira o decimal: 37.5 com ponto é o jeito certo de escrever número real. A alternativa da vírgula erra.",
+          "O `senao` é opcional, então a falta dele não é erro. Resposta: falta `entao` ao final da linha 1."
+        ],
+        "cotidiano": "É a placa de uma regra de condomínio: \"Se a catraca apitar, então abra a bolsa\". Sem o \"então\", a frase fica solta: o porteiro vê uma condição e uma ordem, mas nenhuma ligação entre elas. No programa, o `entao` é essa ligação. Sem ele, o VisuAlg lê as duas partes sem ponte e acusa o erro.",
+        "trabalho": "No Excel, =SE(B2>37,5;\"Febre\";\"\") funciona porque a função SE tem um lugar fixo para cada parte. No VisuAlg os lugares são palavras: `se`, `entao`, `senao`, `fimse`. Em SQL, o CASE exige a mesma ligação: CASE WHEN condição THEN resultado END. Sem o THEN, o comando é recusado. O `entao` faz o papel do THEN.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei que não há erros. A condição está certa e o `escreva` também."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Leia a linha 1 até o fim. Depois do parêntese, o que vem?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Nada. Termina em `)`."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o molde do `se` pede o quê depois da condição?"
+          },
+          {
+            "quem": "Você",
+            "fala": "A palavra `entao`. Faltou."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E o 37.5 com ponto, é problema?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Não, número real leva ponto. E o `fimse` está lá."
+          }
+        ],
+        "erro": "Olhar só o que está escrito e achar que tudo está certo, porque a condição e o `escreva` são válidos. O erro está no que falta. Duas outras quedas: achar que decimal pede vírgula (no VisuAlg é ponto) e achar que todo `se` exige `senao` (ele é opcional). A prova é sempre a mesma: compare com o molde `se condição entao ... fimse`.",
+        "confira": "Monte o molde `se ... entao` / comando / `fimse` e ponha o trecho por cima, linha a linha. Linha 1: falta o `entao`. Linha 2: o comando está lá. Linha 3: o `fimse` está lá. Uma peça faltando já basta para haver erro de sintaxe. Teste também a alternativa da vírgula: 37.5 com ponto é o padrão, então ela não corrige nada.",
+        "atalho": "Olhe o fim da linha 1 antes de ler as explicações das alternativas. Faltou o `entao`, então só uma alternativa fecha com isso. As outras acusam peças que não são erro: ponto no decimal, `senao` obrigatório e um fechamento que já está correto."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q05a",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Erro no se sem fimse",
+      "origem": "Simulado do professor · Semelhante · Q05a",
+      "enunciado": "Observe o programa abaixo, completo, que escolhe a mensagem de uma conta. Sobre a existência de erros nesse conjunto de comandos, assinale a alternativa correta:",
+      "trecho": "algoritmo \"mensagem_conta\"\nvar\n   saldo: real\ninicio\n   leia(saldo)\n   se (saldo < 0) entao\n      escreva(\"Conta no vermelho\")\n   senao\n      escreva(\"Conta positiva\")\nfimalgoritmo",
+      "alternativas": [
+        {
+          "t": "Não há erros; o `senao` já encerra a estrutura condicional, e o `fimse` é dispensável.",
+          "certa": false,
+          "erro": "O `senao` não fecha a estrutura: ele só separa o bloco do verdadeiro do bloco do falso. Quem fecha o `se` é o `fimse`, que não aparece no programa."
+        },
+        {
+          "t": "Há um erro, pois a condição de um `se` que tem `senao` não pode vir entre parênteses.",
+          "certa": false,
+          "erro": "Parênteses em volta da condição são permitidos no VisuAlg. O problema do trecho está no fechamento, e não na condição."
+        },
+        {
+          "t": "Há um erro, pois o comando `escreva` não aceita texto entre aspas duplas.",
+          "certa": false,
+          "erro": "O `escreva` aceita texto entre aspas duplas, e é assim que se escreve mensagem. O erro do trecho é outro."
+        },
+        {
+          "t": "Há um erro de sintaxe, pois falta a palavra-chave `fimse` antes do `fimalgoritmo`.",
+          "certa": true
+        },
+        {
+          "t": "Há um erro, pois o operador `<` não existe no Visualg e deve ser escrito `menor`.",
+          "certa": false,
+          "erro": "O `<` é um operador relacional válido, junto de `=`, `>`, `<=`, `>=` e `<>`. Não há o que trocar na condição."
+        }
+      ],
+      "dica": "Compare o trecho com o molde do condicional, peça por peça.",
+      "resposta": "Há um erro de sintaxe: falta `fimse` antes do `fimalgoritmo`.",
+      "jeitos": {
+        "visual": "Pense numa caixa com tampa. O `se` abre a caixa, o `entao` é a dobradiça, o `senao` é uma divisória e o `fimse` é a tampa. No programa, a caixa abre na linha 6 e a divisória aparece na linha 8, mas depois do último `escreva` não há tampa: a linha 10 já é o `fimalgoritmo`. O programa termina com a caixa aberta, sem saber onde a decisão acaba.",
+        "receita": [
+          "Linha 6: `se (saldo < 0) entao` está completa, com `se`, condição e `entao`.",
+          "Linha 7: `escreva(\"Conta no vermelho\")` é o bloco do verdadeiro, com texto entre aspas duplas.",
+          "Linha 8: `senao` abre o bloco do falso, e a linha 9 traz o `escreva` dele. Tudo permitido.",
+          "Procure o fechamento entre a linha 9 e o `fimalgoritmo` da linha 10: não existe `fimse`.",
+          "Todo `se` precisa do seu `fimse`, com ou sem `senao`. Resposta: falta `fimse` antes do `fimalgoritmo`."
+        ],
+        "cotidiano": "É abrir aspas numa carta e nunca fechar: o leitor não sabe onde a citação termina. O `fimse` é a aspa de fechamento da decisão e diz até onde vai o `senao`. Sem ele, o VisuAlg não sabe onde a estrutura acaba, mesmo que cada linha, sozinha, esteja bem escrita.",
+        "trabalho": "Em SQL, o CASE também tem fechamento: CASE WHEN saldo < 0 THEN 'Vermelho' ELSE 'Positivo' END. Esquecer o END faz a consulta falhar. No Excel, é como errar o fechamento de um SE: a planilha avisa ou conserta sozinha, e o resultado pode sair diferente do que você quis. No VisuAlg, o `fimse` é o END do `se`.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Marquei que não há erros. O `senao` já fecha o `se`, certo?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "O `senao` abre um bloco ou fecha?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Abre. Abre o bloco do falso."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Então quem fecha o bloco do falso e a estrutura toda?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O `fimse`. E ele não aparece no trecho."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Isso muda sua resposta?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Muda. Falta `fimse`: erro de sintaxe."
+          }
+        ],
+        "erro": "Achar que o `senao` encerra a estrutura, porque ele aparece perto do fim. O `senao` só separa os dois blocos; quem fecha é o `fimse`, sempre. Outra queda é caçar defeito nas partes que parecem estranhas (parênteses da condição, aspas) e deixar passar o que não está escrito.",
+        "confira": "Conte as aberturas e os fechamentos. O trecho tem um `se` e zero `fimse`. Em estrutura correta, os dois números são iguais. Vale o mesmo para `escolha` e `fimescolha`, `enquanto` e `fimenquanto`: toda abertura tem o seu fechamento. Aqui a conta dá 1 e 0, então há erro.",
+        "atalho": "Olhe as últimas linhas do programa. Se uma estrutura com abertura, como `se`, `enquanto` ou `para`, termina sem o seu fechamento, já é erro. Aqui, logo antes do `fimalgoritmo`, há só um `escreva`. Isso derruba a alternativa que diz não haver erros, e as outras acusam coisas válidas: parênteses, aspas e o sinal `<`."
+      }
+    },
+    {
+      "id": "lp-s6-sp-q05b",
+      "semana": 6,
+      "nivel": 1,
+      "minutos": 2,
+      "tema": "Se completo, sem erro",
+      "origem": "Simulado do professor · Semelhante · Q05b",
+      "enunciado": "Examine o trecho de código abaixo, que avisa quando o estoque está baixo. Sobre a existência de erros nesse conjunto de comandos, assinale a alternativa correta:",
+      "trecho": "se (estoque <= 10) entao\n   escreval(\"Repor produto\")\nfimse",
+      "alternativas": [
+        {
+          "t": "Não há erros; o trecho escreve \"Repor produto\" quando `estoque` for 10 ou menos.",
+          "certa": true
+        },
+        {
+          "t": "Há um erro, pois um `se` sem `senao` fica incompleto e não é aceito.",
+          "certa": false,
+          "erro": "O `senao` é opcional. Um `se` pode ir direto ao `fimse`, e nesse caso nada acontece quando a condição é falsa."
+        },
+        {
+          "t": "Há um erro, pois o operador `<=` não existe no Visualg; o correto é `=<`.",
+          "certa": false,
+          "erro": "O `<=` (menor ou igual) é um operador relacional válido do VisuAlg, junto de `=`, `<`, `>`, `>=` e `<>`."
+        },
+        {
+          "t": "Há um erro, pois dentro de um `se` só o comando `escreva` é permitido, nunca `escreval`.",
+          "certa": false,
+          "erro": "O `escreval` faz o mesmo que o `escreva` e ainda passa para a linha seguinte. Pode ser usado em qualquer ponto do programa, inclusive dentro de um `se`."
+        },
+        {
+          "t": "Há um erro, pois a condição de um `se` não pode vir entre parênteses.",
+          "certa": false,
+          "erro": "Parênteses em volta da condição são permitidos no VisuAlg. Aqui eles só deixam a leitura mais clara."
+        }
+      ],
+      "dica": "Confira, linha por linha, se cada peça do molde está presente: `se`, condição, `entao`, comando e `fimse`.",
+      "resposta": "Não há erros: o trecho está completo e escreve a mensagem quando `estoque` é 10 ou menos.",
+      "jeitos": {
+        "visual": "Passe o dedo por cima do molde do `se`, peça por peça. Linha 1: `se`, a condição entre parênteses e o `entao`. Linha 2: um comando de saída. Linha 3: o `fimse`. Cada peça está no seu lugar, e a porta abre e fecha sem sobra. Quando tudo encaixa, a resposta certa é dizer que não há erro, mesmo que a pergunta pareça pedir um defeito.",
+        "receita": [
+          "Linha 1: `se (estoque <= 10) entao`. Tem a condição, e o `entao` está no fim.",
+          "O operador `<=` (menor ou igual) é válido, e os parênteses em volta da condição são permitidos.",
+          "Linha 2: `escreval(\"Repor produto\")` escreve o texto e passa para a linha seguinte.",
+          "Linha 3: `fimse` fecha o bloco. O `senao` é opcional, então não faz falta.",
+          "Nenhuma peça falta nem sobra: não há erros. Com `estoque` em 10 ou menos, o texto aparece."
+        ],
+        "cotidiano": "É um aviso colado na prateleira: \"Se restarem 10 caixas ou menos, então peça reposição\". A frase está completa, com condição, ligação e ordem. Ninguém precisa acrescentar \"senão faça outra coisa\" para ela valer. O `se` sem `senao` é igual: age quando a condição vale e, no resto dos casos, o programa segue adiante sem fazer nada.",
+        "trabalho": "É o alerta de estoque mínimo de uma planilha: a formatação condicional pinta a célula quando a quantidade é menor ou igual ao mínimo. Não existe um \"senão pinte de outra cor\" obrigatório. Em SQL, seria um WHERE estoque <= 10: a condição seleciona e o que não atende fica de fora, sem aviso. O `se` sem `senao` funciona assim.",
+        "conversa": [
+          {
+            "quem": "Você",
+            "fala": "Procurei o erro e não achei. Estou desconfiado."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Toda pergunta sobre erros esconde um erro?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Nem sempre. Posso marcar que não há erros?"
+          },
+          {
+            "quem": "Monitor",
+            "fala": "Só depois de conferir peça por peça. A linha 1 tem o `entao`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "Tem. E o `fimse` está na linha 3."
+          },
+          {
+            "quem": "Monitor",
+            "fala": "E a falta do `senao`?"
+          },
+          {
+            "quem": "Você",
+            "fala": "O `senao` é opcional. Então está tudo certo."
+          }
+        ],
+        "erro": "Inventar defeito porque a pergunta pede o erro. As alternativas erradas apostam nisso: dizem que falta `senao`, que `<=` não existe, que `escreval` não serve ou que parênteses são proibidos. Nada disso vale: `senao` é opcional, `<=` é operador válido, `escreval` é um `escreva` com quebra de linha e os parênteses são permitidos.",
+        "confira": "Rode o trecho no papel com dois valores. Com `estoque` igual a 10: a condição 10 <= 10 é verdadeira e o texto aparece. Com 11: a condição é falsa e nada é escrito. O comportamento faz sentido nos dois testes e todas as peças do molde estão presentes, então a resposta é que não há erros.",
+        "atalho": "Faça a lista de checagem em dez segundos: `se`, condição, `entao`, comando, `fimse`. Cinco itens presentes, trecho correto. Depois olhe as alternativas de erro: cada uma acusa algo permitido. Quando todas as acusações caem, a que sobra é a que diz que não há erros."
+      }
+    }
+  ]
+}

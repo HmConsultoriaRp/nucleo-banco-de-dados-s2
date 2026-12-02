@@ -1,0 +1,73 @@
+{
+  "disciplina": "lp",
+  "saber": [
+    {
+      "ids": [
+        "lp-s6-sp-q01",
+        "lp-s6-sp-q01a",
+        "lp-s6-sp-q01b"
+      ],
+      "decore": [
+        "Os tipos do Visualg são só quatro: `inteiro`, `real`, `caractere` e `logico`. **Qualquer outra palavra é erro** (`string`, `int`, `texto`).",
+        "Depois de `var`, cada linha é `nome: tipo`. Vários nomes na mesma linha vão **separados por vírgula**.",
+        "Nome de variável: começa com **letra**; depois só letras, números ou `_`."
+      ],
+      "dicas": [
+        "Leia linha por linha e compare só o que vem depois dos dois pontos com os quatro tipos.",
+        "A linha `var` não tem tipo: ela só abre o bloco.",
+        "Antes de marcar que há erro, confira também o nome da variável. Antes de marcar que não há erros, passe as regras por todas as linhas."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s6-sp-q02",
+        "lp-s6-sp-q02a",
+        "lp-s6-sp-q02b"
+      ],
+      "decore": [
+        "`total, desconto: real`: o tipo vale para **todos os nomes da lista**, e a vírgula separa os nomes.",
+        "A palavra `var` aparece **uma vez**, antes das declarações. Ponto e vírgula no fim da linha **não é necessário**: basta pular a linha.",
+        "A palavra que declara o tipo lógico é `logico`. `booleano` e `texto` **não são palavras-chave** do Visualg."
+      ],
+      "dicas": [
+        "Faça a sua conferência do trecho antes de ler as alternativas, para não ser levado por uma regra inventada.",
+        "Alternativa que cita uma regra que você nunca viu costuma ser a errada.",
+        "Há questões em que a resposta certa é que não há erros: não procure defeito a qualquer custo."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s6-sp-q03",
+        "lp-s6-sp-q03a",
+        "lp-s6-sp-q03b"
+      ],
+      "decore": [
+        "`leia(a, b)` lê **variáveis**, sem aspas, separadas por vírgula, e vem **antes** de usar os valores.",
+        "`escreva(lista)`: texto fixo **entre aspas**, variável **sem aspas**, itens separados por vírgula.",
+        "`escreva` mantém a mesma linha; `escreval` **pula** a linha no fim."
+      ],
+      "dicas": [
+        "Elimine primeiro as alternativas em que o `leia` tem aspas ou falta uma variável.",
+        "Teste de mesa com dois valores inventados mostra na hora se a frase sai com os dados ou com as letras das variáveis.",
+        "Confira a ordem dos itens do `escreva` contra a frase pedida."
+      ]
+    },
+    {
+      "ids": [
+        "lp-s6-sp-q04",
+        "lp-s6-sp-q04a",
+        "lp-s6-sp-q04b"
+      ],
+      "decore": [
+        "Em `escreva(...)`, os itens são separados por **vírgula**: `escreva(\"Media: \", (n1 + n2) / 2)`.",
+        "Todo parêntese que abre precisa de um que **fecha**; texto fixo vai entre **aspas**.",
+        "Atribuição é `<-`; o `=` compara. Número real leva **ponto**: `0.15`."
+      ],
+      "dicas": [
+        "Ache a linha com erro antes de olhar as alternativas: normalmente é a mais longa ou a que tem número.",
+        "Procure primeiro o erro mecânico: parêntese sem par, vírgula faltando, aspas sem par, vírgula no lugar do ponto.",
+        "Desconfie da alternativa que mexe numa linha que parece correta: a correção certa mexe só no ponto quebrado."
+      ]
+    }
+  ]
+}
